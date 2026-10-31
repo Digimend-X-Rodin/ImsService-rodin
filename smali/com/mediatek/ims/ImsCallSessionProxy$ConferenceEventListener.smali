@@ -31,7 +31,7 @@
         }
     .end annotation
 
-    .line 4492
+    .line 4504
     iput-object p1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$ConferenceEventListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-direct {p0}, Lcom/mediatek/ims/DefaultConferenceHandler$Listener;-><init>()V
@@ -44,7 +44,7 @@
 .method public onAutoTerminate()V
     .locals 3
 
-    .line 4509
+    .line 4521
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$ConferenceEventListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v1, "onAutoTerminate()"
@@ -53,14 +53,14 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 4510
+    .line 4522
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$ConferenceEventListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const/4 v1, 0x0
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->terminate(I)V
 
-    .line 4511
+    .line 4523
     return-void
 .end method
 
@@ -68,7 +68,7 @@
     .locals 4
     .param p1, "confState"    # Landroid/telephony/ims/ImsConferenceState;
 
-    .line 4496
+    .line 4508
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$ConferenceEventListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v1, "onParticipantsUpdate()"
@@ -77,7 +77,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 4497
+    .line 4509
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$ConferenceEventListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -86,10 +86,10 @@
 
     if-nez v0, :cond_0
 
-    .line 4498
+    .line 4510
     return-void
 
-    .line 4501
+    .line 4513
     :cond_0
     :try_start_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$ConferenceEventListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -102,14 +102,14 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 4504
+    .line 4516
     goto :goto_0
 
-    .line 4502
+    .line 4514
     :catch_0
     move-exception v0
 
-    .line 4503
+    .line 4515
     .local v0, "e":Ljava/lang/RuntimeException;
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$ConferenceEventListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -119,7 +119,7 @@
 
     invoke-static {v1, v2, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 4505
+    .line 4517
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :goto_0
     return-void

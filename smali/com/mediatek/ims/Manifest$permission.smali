@@ -25,6 +25,8 @@
 
 .field public static final READ:Ljava/lang/String; = "com.mediatek.ims.config.provider.PERMISSION.READ"
 
+.field public static final READ_CALL_TYPE:Ljava/lang/String; = "com.mediatek.permission.READ_CALL_TYPE"
+
 .field public static final READ_LTE_MESSAGE_WAITING_INDICATION:Ljava/lang/String; = "com.mediatek.permission.READ_LTE_MESSAGE_WAITING_INDICATION"
 
 .field public static final WRITE:Ljava/lang/String; = "com.mediatek.ims.config.provider.PERMISSION.WRITE"

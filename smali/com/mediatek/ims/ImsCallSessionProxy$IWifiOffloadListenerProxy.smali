@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 4037
+    .line 4049
     iput-object p1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-direct {p0}, Lcom/mediatek/wfo/WifiOffloadManager$Listener;-><init>()V
@@ -54,7 +54,7 @@
     .param p2, "stage"    # I
     .param p3, "ratType"    # I
 
-    .line 4040
+    .line 4052
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmPhoneId(Lcom/mediatek/ims/ImsCallSessionProxy;)I
@@ -63,10 +63,10 @@
 
     if-eq p1, v0, :cond_0
 
-    .line 4041
+    .line 4053
     return-void
 
-    .line 4044
+    .line 4056
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -82,7 +82,7 @@
 
     goto :goto_1
 
-    .line 4048
+    .line 4060
     :cond_1
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -96,7 +96,7 @@
 
     move-result v0
 
-    .line 4049
+    .line 4061
     .local v0, "srcRadioTech":I
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -104,13 +104,13 @@
 
     move-result v1
 
-    .line 4050
+    .line 4062
     .local v1, "targetRadioTech":I
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2, p3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmRatType(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 4051
+    .line 4063
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -119,7 +119,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 4052
+    .line 4064
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v3, Ljava/lang/StringBuilder;
@@ -150,7 +150,7 @@
 
     invoke-static {v2, v3, v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 4054
+    .line 4066
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -166,7 +166,7 @@
 
     invoke-virtual {v2, v3}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionUpdated(Landroid/telephony/ims/ImsCallProfile;)V
 
-    .line 4055
+    .line 4067
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -181,14 +181,14 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 4058
+    .line 4070
     goto :goto_0
 
-    .line 4056
+    .line 4068
     :catch_0
     move-exception v2
 
-    .line 4057
+    .line 4069
     .local v2, "e":Ljava/lang/RuntimeException;
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -198,13 +198,13 @@
 
     invoke-static {v3, v4, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 4060
+    .line 4072
     .end local v2    # "e":Ljava/lang/RuntimeException;
     :cond_2
     :goto_0
     return-void
 
-    .line 4045
+    .line 4057
     .end local v0    # "srcRadioTech":I
     .end local v1    # "targetRadioTech":I
     :cond_3
@@ -217,6 +217,6 @@
     .param p1, "simIdx"    # I
     .param p2, "isImsOn"    # Z
 
-    .line 4066
+    .line 4078
     return-void
 .end method

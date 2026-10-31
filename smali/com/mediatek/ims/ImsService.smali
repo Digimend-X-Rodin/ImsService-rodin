@@ -127,6 +127,8 @@
 
 .field private static final IMS_ALLOW_INCOMING_CALL_INDICATION:I = 0x0
 
+.field private static final IMS_CALL_COMPOSER:I = 0x40
+
 .field private static final IMS_CALL_MODE_CLIENT_API:I = 0x2
 
 .field private static final IMS_DISALLOW_INCOMING_CALL_INDICATION:I = 0x1
@@ -1274,24 +1276,24 @@
 
     sput-object v1, Lcom/mediatek/ims/ImsService;->sMtkSipTranportImpl:Ljava/util/HashMap;
 
-    .line 458
+    .line 459
     sput-object v0, Lcom/mediatek/ims/ImsService;->sInstance:Lcom/mediatek/ims/ImsService;
 
-    .line 459
+    .line 460
     new-instance v0, Ljava/lang/Object;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     sput-object v0, Lcom/mediatek/ims/ImsService;->mLock:Ljava/lang/Object;
 
-    .line 3992
+    .line 3997
     new-instance v0, Ljava/util/HashMap;
 
     invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
     sput-object v0, Lcom/mediatek/ims/ImsService;->mRcsFeatureCallback:Ljava/util/HashMap;
 
-    .line 4014
+    .line 4019
     new-instance v0, Ljava/util/HashMap;
 
     invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
@@ -1305,7 +1307,7 @@
     .locals 12
     .param p1, "context"    # Landroid/content/Context;
 
-    .line 579
+    .line 580
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 198
@@ -1394,67 +1396,67 @@
 
     iput-object v3, p0, Lcom/mediatek/ims/ImsService;->mRttEmcGuardTimerUtil:[Lcom/mediatek/ims/RttEmcGuardTimerUtil;
 
-    .line 454
+    .line 455
     new-instance v3, Ljava/util/ArrayList;
 
     invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
     iput-object v3, p0, Lcom/mediatek/ims/ImsService;->mImsSmsListener:Ljava/util/ArrayList;
 
-    .line 464
+    .line 465
     iput-boolean v1, p0, Lcom/mediatek/ims/ImsService;->mRegisterSubInfoChange:Z
 
-    .line 467
+    .line 468
     iput v1, p0, Lcom/mediatek/ims/ImsService;->mWaitFeatureChange:I
 
-    .line 481
+    .line 482
     iput-object v0, p0, Lcom/mediatek/ims/ImsService;->mRedirectIncomingAsyncResult:Landroid/os/AsyncResult;
 
-    .line 482
+    .line 483
     const/4 v3, -0x1
 
     iput v3, p0, Lcom/mediatek/ims/ImsService;->mRedirectIncomingSocketId:I
 
-    .line 487
+    .line 488
     new-instance v4, Ljava/util/HashMap;
 
     invoke-direct {v4}, Ljava/util/HashMap;-><init>()V
 
     iput-object v4, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
-    .line 504
+    .line 505
     iput-boolean v1, p0, Lcom/mediatek/ims/ImsService;->mImsRegistry:Z
 
-    .line 505
+    .line 506
     new-instance v4, Lcom/mediatek/ims/ImsService$1;
 
     invoke-direct {v4, p0}, Lcom/mediatek/ims/ImsService$1;-><init>(Lcom/mediatek/ims/ImsService;)V
 
     iput-object v4, p0, Lcom/mediatek/ims/ImsService;->mBroadcastReceiver:Landroid/content/BroadcastReceiver;
 
-    .line 4314
+    .line 4319
     new-instance v4, Lcom/mediatek/ims/ImsService$2;
 
     invoke-direct {v4, p0}, Lcom/mediatek/ims/ImsService$2;-><init>(Lcom/mediatek/ims/ImsService;)V
 
     iput-object v4, p0, Lcom/mediatek/ims/ImsService;->mSubscriptionsChangedListener:Landroid/telephony/SubscriptionManager$OnSubscriptionsChangedListener;
 
-    .line 4339
+    .line 4344
     new-instance v4, Lcom/mediatek/ims/ImsService$3;
 
     invoke-direct {v4, p0}, Lcom/mediatek/ims/ImsService$3;-><init>(Lcom/mediatek/ims/ImsService;)V
 
     iput-object v4, p0, Lcom/mediatek/ims/ImsService;->mFeatureValueReceiver:Landroid/content/BroadcastReceiver;
 
-    .line 580
+    .line 581
     const-string v4, "init"
 
     invoke-direct {p0, v4}, Lcom/mediatek/ims/ImsService;->logi(Ljava/lang/String;)V
 
-    .line 581
+    .line 582
     iput-object p1, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
-    .line 583
+    .line 584
     invoke-static {}, Landroid/telephony/TelephonyManager;->getDefault()Landroid/telephony/TelephonyManager;
 
     move-result-object v4
@@ -1465,21 +1467,21 @@
 
     iput v4, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
-    .line 585
+    .line 586
     iget v4, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v4, v4, [Lcom/mediatek/ims/ImsService$MyHandler;
 
     iput-object v4, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
-    .line 586
+    .line 587
     iget v4, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v4, v4, [Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     iput-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
-    .line 587
+    .line 588
     const/4 v4, 0x0
 
     .local v4, "i":I
@@ -1490,7 +1492,7 @@
 
     if-ge v4, v5, :cond_1
 
-    .line 588
+    .line 589
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     new-instance v7, Lcom/mediatek/ims/ImsService$MyHandler;
@@ -1499,12 +1501,12 @@
 
     aput-object v7, v5, v4
 
-    .line 589
+    .line 590
     new-instance v5, Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     invoke-direct {v5, p1, v4}, Lcom/mediatek/ims/ril/ImsRILAdapter;-><init>(Landroid/content/Context;I)V
 
-    .line 592
+    .line 593
     .local v5, "ril":Lcom/mediatek/ims/ril/ImsRILAdapter;
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
@@ -1512,7 +1514,7 @@
 
     invoke-virtual {v5, v7, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForNotAvailable(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 593
+    .line 594
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v7, v7, v4
@@ -1521,7 +1523,7 @@
 
     invoke-virtual {v5, v7, v8, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForOff(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 594
+    .line 595
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v7, v7, v4
@@ -1530,14 +1532,14 @@
 
     invoke-virtual {v5, v7, v8, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForOn(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 596
+    .line 597
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v7, v7, v4
 
     invoke-virtual {v5, v7, v6, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsRegistrationInfo(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 597
+    .line 598
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1546,7 +1548,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsEnableStart(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 598
+    .line 599
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1555,7 +1557,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsEnableComplete(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 599
+    .line 600
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1564,7 +1566,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsDisableStart(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 600
+    .line 601
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1573,7 +1575,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsDisableComplete(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 601
+    .line 602
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1582,7 +1584,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnIncomingCallIndication(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 602
+    .line 603
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1591,7 +1593,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForCallProgressIndicator(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 603
+    .line 604
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1600,7 +1602,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsDeregisterComplete(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 605
+    .line 606
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1609,7 +1611,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsEccSupport(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 609
+    .line 610
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1618,7 +1620,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnUSSI(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 613
+    .line 614
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1627,7 +1629,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsRTPInfo(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 616
+    .line 617
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1636,7 +1638,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForVolteSettingChanged(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 618
+    .line 619
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1645,7 +1647,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsRegStatusInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 620
+    .line 621
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1654,7 +1656,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForSipRegInfoInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 621
+    .line 622
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1663,14 +1665,14 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForDetailImsRegistrationInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 624
+    .line 625
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMdAutoSetupIms()Z
 
     move-result v6
 
     if-eqz v6, :cond_0
 
-    .line 625
+    .line 626
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1679,7 +1681,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForXuiInfo(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 628
+    .line 629
     :cond_0
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
@@ -1689,7 +1691,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnSmsStatus(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 629
+    .line 630
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1698,7 +1700,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnNewSms(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 630
+    .line 631
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1707,7 +1709,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnNewCdmaSms(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 631
+    .line 632
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1716,7 +1718,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForVopsStatusInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 633
+    .line 634
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1725,7 +1727,7 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForCallAdditionalInfo(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 635
+    .line 636
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v6, v6, v4
@@ -1734,18 +1736,18 @@
 
     invoke-virtual {v5, v6, v7, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsRegFlagInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 637
+    .line 638
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aput-object v5, v6, v4
 
-    .line 587
+    .line 588
     .end local v5    # "ril":Lcom/mediatek/ims/ril/ImsRILAdapter;
     add-int/lit8 v4, v4, 0x1
 
     goto/16 :goto_0
 
-    .line 641
+    .line 642
     .end local v4    # "i":I
     :cond_1
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMdAutoSetupIms()Z
@@ -1754,12 +1756,12 @@
 
     if-eqz v4, :cond_2
 
-    .line 642
+    .line 643
     const-string v4, "Initializing"
 
     invoke-direct {p0, v4}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 643
+    .line 644
     new-instance v4, Lcom/mediatek/ims/internal/ImsDataTracker;
 
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
@@ -1768,7 +1770,7 @@
 
     iput-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsDataTracker:Lcom/mediatek/ims/internal/ImsDataTracker;
 
-    .line 645
+    .line 646
     :cond_2
     const/4 v4, 0x0
 
@@ -1776,7 +1778,7 @@
     :goto_1
     if-ge v4, v2, :cond_3
 
-    .line 646
+    .line 647
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mRttEmcGuardTimerUtil:[Lcom/mediatek/ims/RttEmcGuardTimerUtil;
 
     new-instance v7, Lcom/mediatek/ims/RttEmcGuardTimerUtil;
@@ -1785,30 +1787,30 @@
 
     aput-object v7, v5, v4
 
-    .line 645
+    .line 646
     add-int/lit8 v4, v4, 0x1
 
     goto :goto_1
 
-    .line 649
+    .line 650
     .end local v4    # "phoneId":I
     :cond_3
     new-instance v4, Landroid/content/IntentFilter;
 
     invoke-direct {v4}, Landroid/content/IntentFilter;-><init>()V
 
-    .line 650
+    .line 651
     .local v4, "filter":Landroid/content/IntentFilter;
     const-string v5, "android.intent.action.BOOT_COMPLETED"
 
     invoke-virtual {v4, v5}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 651
+    .line 652
     const-string v5, "android.intent.action.SIM_STATE_CHANGED"
 
     invoke-virtual {v4, v5}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 653
+    .line 654
     const-string v5, "ro.vendor.mtk_ims_notification"
 
     invoke-static {v5, v1}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
@@ -1817,18 +1819,18 @@
 
     if-ne v5, v6, :cond_4
 
-    .line 654
+    .line 655
     const-string v5, "android.intent.action.SERVICE_STATE"
 
     invoke-virtual {v4, v5}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 658
+    .line 659
     :cond_4
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     if-nez v5, :cond_5
 
-    .line 659
+    .line 660
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-static {v5}, Lcom/mediatek/ims/plugin/ExtensionFactory;->makeOemPluginFactory(Landroid/content/Context;)Lcom/mediatek/ims/plugin/OemPluginFactory;
@@ -1837,20 +1839,20 @@
 
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
-    .line 660
+    .line 661
     invoke-interface {v5, v7}, Lcom/mediatek/ims/plugin/OemPluginFactory;->makeImsManagerPlugin(Landroid/content/Context;)Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     move-result-object v5
 
     iput-object v5, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
-    .line 662
+    .line 663
     :cond_5
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     if-eqz v5, :cond_6
 
-    .line 663
+    .line 664
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     invoke-interface {v5}, Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;->isMergeRcsStateToImsSupport()Z
@@ -1859,172 +1861,172 @@
 
     if-eqz v5, :cond_6
 
-    .line 664
+    .line 665
     const-string v5, "com.mediatek.ims.MTK_RCS_REG_STATE"
 
     invoke-virtual {v4, v5}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 668
+    .line 669
     :cond_6
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mBroadcastReceiver:Landroid/content/BroadcastReceiver;
 
     invoke-virtual {p1, v5, v4, v2}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
-
-    .line 670
-    iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
-
-    new-array v2, v2, [I
-
-    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEccRegState:[I
 
     .line 671
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
-    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
+    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEccRegState:[I
 
     .line 672
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
-    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsExtInfo:[I
+    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
     .line 673
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
-    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsState:[I
+    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsExtInfo:[I
 
     .line 674
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
-    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mRegErrorCode:[I
+    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsState:[I
 
     .line 675
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
-    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
+    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mRegErrorCode:[I
 
     .line 676
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
-    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mCseq:[I
+    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
     .line 677
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
-    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mResponseCode:[I
+    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mCseq:[I
 
     .line 678
+    iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
+
+    new-array v2, v2, [I
+
+    iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mResponseCode:[I
+
+    .line 679
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mResponsePhrase:[Ljava/lang/String;
 
-    .line 679
+    .line 680
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderCause:[I
 
-    .line 680
+    .line 681
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderText:[Ljava/lang/String;
 
-    .line 681
+    .line 682
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mCallId:[Ljava/lang/String;
 
-    .line 682
+    .line 683
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccMethod:[I
 
-    .line 683
+    .line 684
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccCseq:[I
 
-    .line 684
+    .line 685
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccResponseCode:[I
 
-    .line 685
+    .line 686
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccResponsePhrase:[Ljava/lang/String;
 
-    .line 686
+    .line 687
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccReasonHeaderCause:[I
 
-    .line 687
+    .line 688
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccReasonHeaderText:[Ljava/lang/String;
 
-    .line 688
+    .line 689
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccCallId:[Ljava/lang/String;
 
-    .line 689
+    .line 690
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
 
-    .line 690
+    .line 691
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Lcom/mediatek/ims/ImsEcbmProxy;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEcbm:[Lcom/mediatek/ims/ImsEcbmProxy;
 
-    .line 691
+    .line 692
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Lcom/mediatek/ims/ImsEventPackageAdapter;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEvtPkgAdapter:[Lcom/mediatek/ims/ImsEventPackageAdapter;
 
-    .line 692
+    .line 693
     new-instance v2, Lcom/mediatek/ims/ImsConfigManager;
 
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
@@ -2033,193 +2035,193 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsConfigManager:Lcom/mediatek/ims/ImsConfigManager;
 
-    .line 693
+    .line 694
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsConfigMccmnc:[Ljava/lang/String;
 
-    .line 694
+    .line 695
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsConfigIccid:[Ljava/lang/String;
 
-    .line 695
+    .line 696
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsImsEccSupported:[I
 
-    .line 697
+    .line 698
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Z
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mWaitSubInfoChange:[Z
 
-    .line 698
+    .line 699
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Z
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mVolteEnable:[Z
 
-    .line 700
+    .line 701
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Z
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsDisabled:[Z
 
-    .line 701
+    .line 702
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Lcom/mediatek/ims/ImsRegInfo;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegInd:[Lcom/mediatek/ims/ImsRegInfo;
 
-    .line 704
+    .line 705
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMT:[Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    .line 705
+    .line 706
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
-    .line 706
+    .line 707
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMTCallId:[Ljava/lang/String;
 
-    .line 707
+    .line 708
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Ljava/lang/String;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMTSeqNum:[Ljava/lang/String;
 
-    .line 708
+    .line 709
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Z
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsPendingMTTerminated:[Z
 
-    .line 709
+    .line 710
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Landroid/telephony/ims/ImsCallProfile;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsCallProfile:[Landroid/telephony/ims/ImsCallProfile;
 
-    .line 710
+    .line 711
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Lcom/mediatek/ims/internal/ImsMultiEndpointProxy;
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mMultiEndpoints:[Lcom/mediatek/ims/internal/ImsMultiEndpointProxy;
 
-    .line 711
+    .line 712
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Z
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsMTredirect:[Z
 
-    .line 712
+    .line 713
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mWfcPdnState:[I
 
-    .line 713
+    .line 714
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mWfcRegErrorCode:[I
 
-    .line 714
+    .line 715
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mWfcHandoverToLteState:[I
 
-    .line 715
+    .line 716
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsPdnRat:[I
 
-    .line 716
+    .line 717
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegTech:[I
 
-    .line 717
+    .line 718
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEccRegTech:[I
 
-    .line 718
+    .line 719
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [Z
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mNotifyUseEireg:[Z
 
-    .line 719
+    .line 720
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mRcsState:[I
 
-    .line 720
+    .line 721
     iget v2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v2, v2, [I
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRttType:[I
 
-    .line 722
+    .line 723
     new-instance v2, Landroid/os/HandlerThread;
 
     const-string v5, "MtkSSExt"
 
     invoke-direct {v2, v5}, Landroid/os/HandlerThread;-><init>(Ljava/lang/String;)V
 
-    .line 723
+    .line 724
     .local v2, "ssHandlerThread":Landroid/os/HandlerThread;
     invoke-virtual {v2}, Landroid/os/HandlerThread;->start()V
 
-    .line 724
+    .line 725
     invoke-virtual {v2}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
     move-result-object v5
 
     iput-object v5, p0, Lcom/mediatek/ims/ImsService;->mSslooper:Landroid/os/Looper;
 
-    .line 726
+    .line 727
     const/4 v5, 0x0
 
     .local v5, "i":I
@@ -2228,7 +2230,7 @@
 
     if-ge v5, v7, :cond_8
 
-    .line 727
+    .line 728
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mListener:Ljava/util/ArrayList;
 
     new-instance v8, Ljava/util/HashSet;
@@ -2237,7 +2239,7 @@
 
     invoke-virtual {v7, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 728
+    .line 729
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mMtkListener:Ljava/util/ArrayList;
 
     new-instance v8, Ljava/util/HashSet;
@@ -2246,89 +2248,89 @@
 
     invoke-virtual {v7, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 729
+    .line 730
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsEccRegState:[I
 
     const/4 v8, 0x3
 
     aput v8, v7, v5
 
-    .line 730
+    .line 731
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
     aput v8, v7, v5
 
-    .line 731
+    .line 732
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsExtInfo:[I
 
     aput v1, v7, v5
 
-    .line 732
+    .line 733
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsState:[I
 
     aput v1, v7, v5
 
-    .line 733
+    .line 734
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mRegErrorCode:[I
 
     aput v1, v7, v5
 
-    .line 734
+    .line 735
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
     aput v1, v7, v5
 
-    .line 735
+    .line 736
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mCseq:[I
 
     aput v1, v7, v5
 
-    .line 736
+    .line 737
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mResponseCode:[I
 
     aput v1, v7, v5
 
-    .line 737
+    .line 738
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderCause:[I
 
     aput v1, v7, v5
 
-    .line 738
+    .line 739
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mEccMethod:[I
 
     aput v1, v7, v5
 
-    .line 739
+    .line 740
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mEccCseq:[I
 
     aput v1, v7, v5
 
-    .line 740
+    .line 741
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mEccResponseCode:[I
 
     aput v1, v7, v5
 
-    .line 741
+    .line 742
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mEccReasonHeaderCause:[I
 
     aput v1, v7, v5
 
-    .line 742
+    .line 743
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
 
     aput v6, v7, v5
 
-    .line 743
+    .line 744
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mWfcPdnState:[I
 
     aput v1, v7, v5
 
-    .line 744
+    .line 745
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mWfcRegErrorCode:[I
 
     aput v1, v7, v5
 
-    .line 745
+    .line 746
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsEcbm:[Lcom/mediatek/ims/ImsEcbmProxy;
 
     new-instance v8, Lcom/mediatek/ims/ImsEcbmProxy;
@@ -2343,24 +2345,24 @@
 
     aput-object v8, v7, v5
 
-    .line 746
+    .line 747
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsConfigManager:Lcom/mediatek/ims/ImsConfigManager;
 
     invoke-virtual {v7, v5, v0}, Lcom/mediatek/ims/ImsConfigManager;->init(I[Lcom/mediatek/ims/ril/ImsCommandsInterface;)V
 
-    .line 747
+    .line 748
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mIsImsEccSupported:[I
 
     aput v1, v7, v5
 
-    .line 748
+    .line 749
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMdAutoSetupIms()Z
 
     move-result v7
 
     if-eqz v7, :cond_7
 
-    .line 749
+    .line 750
     sget-object v7, Lcom/mediatek/ims/ImsService;->sMtkSSExt:Ljava/util/HashMap;
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -2377,7 +2379,7 @@
 
     invoke-virtual {v7, v8, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 752
+    .line 753
     :cond_7
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsEvtPkgAdapter:[Lcom/mediatek/ims/ImsEventPackageAdapter;
 
@@ -2397,72 +2399,72 @@
 
     aput-object v8, v7, v5
 
-    .line 755
+    .line 756
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mWaitSubInfoChange:[Z
 
     aput-boolean v1, v7, v5
 
-    .line 756
+    .line 757
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mVolteEnable:[Z
 
     aput-boolean v1, v7, v5
 
-    .line 758
+    .line 759
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsDisabled:[Z
 
     aput-boolean v1, v7, v5
 
-    .line 759
+    .line 760
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mIsPendingMTTerminated:[Z
 
     aput-boolean v1, v7, v5
 
-    .line 760
+    .line 761
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mIsMTredirect:[Z
 
     aput-boolean v1, v7, v5
 
-    .line 761
+    .line 762
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mWfcHandoverToLteState:[I
 
     aput v6, v7, v5
 
-    .line 762
+    .line 763
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsPdnRat:[I
 
     aput v3, v7, v5
 
-    .line 763
+    .line 764
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsRegTech:[I
 
     aput v3, v7, v5
 
-    .line 764
+    .line 765
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsEccRegTech:[I
 
     aput v3, v7, v5
 
-    .line 765
+    .line 766
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mNotifyUseEireg:[Z
 
     aput-boolean v1, v7, v5
 
-    .line 766
+    .line 767
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mRcsState:[I
 
     aput v1, v7, v5
 
-    .line 767
+    .line 768
     iget-object v7, p0, Lcom/mediatek/ims/ImsService;->mImsRttType:[I
 
     aput v1, v7, v5
 
-    .line 726
+    .line 727
     add-int/lit8 v5, v5, 0x1
 
     goto/16 :goto_2
 
-    .line 772
+    .line 773
     .end local v5    # "i":I
     :cond_8
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMims()Z
@@ -2473,12 +2475,12 @@
 
     if-nez v0, :cond_9
 
-    .line 773
+    .line 774
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->getMainCapabilityPhoneId()I
 
     move-result v0
 
-    .line 774
+    .line 775
     .local v0, "mainPhoneId":I
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -2500,7 +2502,7 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 777
+    .line 778
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v3, v3, v0
@@ -2509,19 +2511,19 @@
 
     aget-object v5, v5, v0
 
-    .line 778
+    .line 779
     invoke-virtual {v5, v1}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v1
 
-    .line 777
+    .line 778
     invoke-interface {v3, v1}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setImsRegistrationReport(Landroid/os/Message;)V
 
-    .line 779
+    .line 780
     .end local v0    # "mainPhoneId":I
     goto :goto_4
 
-    .line 780
+    .line 781
     :cond_9
     const/4 v0, 0x0
 
@@ -2531,7 +2533,7 @@
 
     if-ge v0, v3, :cond_a
 
-    .line 783
+    .line 784
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v3, v3, v0
@@ -2540,20 +2542,20 @@
 
     aget-object v5, v5, v0
 
-    .line 784
+    .line 785
     invoke-virtual {v5, v1}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v5
 
-    .line 783
+    .line 784
     invoke-interface {v3, v5}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setImsRegistrationReport(Landroid/os/Message;)V
 
-    .line 780
+    .line 781
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_3
 
-    .line 790
+    .line 791
     .end local v0    # "i":I
     :cond_a
     :goto_4
@@ -2561,17 +2563,17 @@
 
     invoke-static {v0}, Lcom/mediatek/ims/plugin/ExtensionFactory;->makeOemPluginFactory(Landroid/content/Context;)Lcom/mediatek/ims/plugin/OemPluginFactory;
 
-    .line 791
+    .line 792
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-static {v0}, Lcom/mediatek/ims/plugin/ExtensionFactory;->makeExtensionPluginFactory(Landroid/content/Context;)Lcom/mediatek/ims/plugin/ExtensionPluginFactory;
 
-    .line 794
+    .line 795
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     if-nez v0, :cond_b
 
-    .line 795
+    .line 796
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-static {v0}, Lcom/mediatek/ims/plugin/ExtensionFactory;->makeOemPluginFactory(Landroid/content/Context;)Lcom/mediatek/ims/plugin/OemPluginFactory;
@@ -2580,20 +2582,20 @@
 
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
-    .line 796
+    .line 797
     invoke-interface {v0, v1}, Lcom/mediatek/ims/plugin/OemPluginFactory;->makeImsManagerPlugin(Landroid/content/Context;)Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     move-result-object v0
 
     iput-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
-    .line 798
+    .line 799
     :cond_b
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     if-eqz v0, :cond_c
 
-    .line 800
+    .line 801
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     invoke-interface {v0}, Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;->isWfcSupport()Z
@@ -2602,21 +2604,21 @@
 
     if-eqz v0, :cond_d
 
-    .line 801
+    .line 802
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->startWfoService()V
 
     goto :goto_5
 
-    .line 805
+    .line 806
     :cond_c
     const-string v0, "ImsManagerOemPlugin is null"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 806
+    .line 807
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->startWfoService()V
 
-    .line 809
+    .line 810
     :cond_d
     :goto_5
     const/4 v0, 0x0
@@ -2627,7 +2629,7 @@
 
     if-ge v0, v1, :cond_e
 
-    .line 810
+    .line 811
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v1, v1, v0
@@ -2644,23 +2646,23 @@
 
     invoke-virtual {v1, v3}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    .line 809
+    .line 810
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_6
 
-    .line 813
+    .line 814
     .end local v0    # "i":I
     :cond_e
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->getOpImsService()Lcom/mediatek/ims/ext/IImsServiceExt;
 
     move-result-object v0
 
-    .line 814
+    .line 815
     .local v0, "opImsService":Lcom/mediatek/ims/ext/IImsServiceExt;
     if-eqz v0, :cond_f
 
-    .line 815
+    .line 816
     const/4 v1, 0x0
 
     .local v1, "i":I
@@ -2669,34 +2671,34 @@
 
     if-ge v1, v3, :cond_f
 
-    .line 816
+    .line 817
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v5, v5, v1
 
-    .line 817
+    .line 818
     const/16 v6, 0x27
 
     invoke-virtual {v5, v6}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v5
 
-    .line 816
+    .line 817
     invoke-interface {v0, v1, v3, v5}, Lcom/mediatek/ims/ext/IImsServiceExt;->notifyImsServiceEvent(ILandroid/content/Context;Landroid/os/Message;)V
 
-    .line 815
+    .line 816
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_7
 
-    .line 821
+    .line 822
     .end local v1    # "i":I
     :cond_f
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->clearupAllCalls()V
 
-    .line 822
+    .line 823
     return-void
 .end method
 
@@ -2705,16 +2707,16 @@
     .param p1, "phoneId"    # I
     .param p2, "c"    # Lcom/android/ims/internal/IImsCallSession;
 
-    .line 4112
+    .line 4117
     if-eqz p2, :cond_0
 
-    .line 4113
+    .line 4118
     :try_start_0
     const-string v0, "Fail to notifyIncomingCallSession, so hangup call"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4114
+    .line 4119
     const/16 v0, 0x1f8
 
     invoke-interface {p2, v0}, Lcom/android/ims/internal/IImsCallSession;->terminate(I)V
@@ -2723,11 +2725,11 @@
 
     goto :goto_0
 
-    .line 4116
+    .line 4121
     :catch_0
     move-exception v0
 
-    .line 4117
+    .line 4122
     .local v0, "e":Landroid/os/RemoteException;
     const-string v1, "HangupIncomingCallWhenNotifyFail: RemoteException"
 
@@ -2735,13 +2737,13 @@
 
     goto :goto_1
 
-    .line 4118
+    .line 4123
     .end local v0    # "e":Landroid/os/RemoteException;
     :cond_0
     :goto_0
     nop
 
-    .line 4119
+    .line 4124
     :goto_1
     return-void
 .end method
@@ -2749,28 +2751,28 @@
 .method private bindAndRegisterMWIService()V
     .locals 0
 
-    .line 1940
+    .line 1941
     invoke-virtual {p0}, Lcom/mediatek/ims/ImsService;->bindAndRegisterWifiOffloadService()V
 
-    .line 1941
+    .line 1942
     return-void
 .end method
 
 .method private checkAndBindWifiOffloadService()V
     .locals 4
 
-    .line 1882
+    .line 1883
     const-string v0, "mwis"
 
     invoke-static {v0}, Landroid/os/ServiceManager;->getService(Ljava/lang/String;)Landroid/os/IBinder;
 
     move-result-object v0
 
-    .line 1884
+    .line 1885
     .local v0, "b":Landroid/os/IBinder;
     if-eqz v0, :cond_1
 
-    .line 1885
+    .line 1886
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mDeathRecipient:Lcom/mediatek/ims/ImsService$IWifiOffloadServiceDeathRecipient;
 
@@ -2778,28 +2780,28 @@
 
     invoke-interface {v0, v1, v2}, Landroid/os/IBinder;->linkToDeath(Landroid/os/IBinder$DeathRecipient;I)V
 
-    .line 1886
+    .line 1887
     invoke-static {v0}, Lcom/mediatek/wfo/IMwiService$Stub;->asInterface(Landroid/os/IBinder;)Lcom/mediatek/wfo/IMwiService;
 
     move-result-object v1
 
-    .line 1887
+    .line 1888
     .local v1, "iMwiService":Lcom/mediatek/wfo/IMwiService;
     if-eqz v1, :cond_0
 
-    .line 1888
+    .line 1889
     invoke-interface {v1}, Lcom/mediatek/wfo/IMwiService;->getWfcHandlerInterface()Lcom/mediatek/wfo/IWifiOffloadService;
 
     move-result-object v2
 
     sput-object v2, Lcom/mediatek/ims/ImsService;->sWifiOffloadService:Lcom/mediatek/wfo/IWifiOffloadService;
 
-    .line 1890
+    .line 1891
     .end local v1    # "iMwiService":Lcom/mediatek/wfo/IMwiService;
     :cond_0
     goto :goto_0
 
-    .line 1891
+    .line 1892
     :cond_1
     const-string v1, "No MwiService exist"
 
@@ -2807,15 +2809,15 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1895
+    .line 1896
     :goto_0
     goto :goto_1
 
-    .line 1893
+    .line 1894
     :catch_0
     move-exception v1
 
-    .line 1894
+    .line 1895
     .local v1, "e":Landroid/os/RemoteException;
     const-string v2, "ImsService"
 
@@ -2823,7 +2825,7 @@
 
     invoke-static {v2, v3, v1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    .line 1898
+    .line 1899
     .end local v0    # "b":Landroid/os/IBinder;
     .end local v1    # "e":Landroid/os/RemoteException;
     :goto_1
@@ -2849,7 +2851,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1900
+    .line 1901
     return-void
 .end method
 
@@ -2858,17 +2860,17 @@
     .param p1, "callId"    # Ljava/lang/String;
     .param p2, "phoneId"    # I
 
-    .line 4859
+    .line 4864
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aget-object v0, v0, p2
 
     if-nez v0, :cond_0
 
-    .line 4860
+    .line 4865
     return-void
 
-    .line 4862
+    .line 4867
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
@@ -2878,7 +2880,7 @@
 
     move-result-object v0
 
-    .line 4863
+    .line 4868
     .local v0, "pendingMTsession":Lcom/mediatek/ims/internal/IMtkImsCallSession;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -2914,7 +2916,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4866
+    .line 4871
     if-eqz v0, :cond_2
 
     :try_start_0
@@ -2924,7 +2926,7 @@
 
     if-eqz v1, :cond_2
 
-    .line 4867
+    .line 4872
     invoke-interface {v0}, Lcom/mediatek/ims/internal/IMtkImsCallSession;->getCallId()Ljava/lang/String;
 
     move-result-object v1
@@ -2935,17 +2937,17 @@
 
     if-eqz v1, :cond_2
 
-    .line 4868
+    .line 4873
     const-string v1, "have unclosed ImsCallSessionProxy"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4869
+    .line 4874
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aget-object v1, v1, p2
 
-    .line 4870
+    .line 4875
     invoke-virtual {v1}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->getAospCallSessionProxy()Lcom/mediatek/ims/ImsCallSessionProxy;
 
     move-result-object v1
@@ -2954,7 +2956,7 @@
 
     move-result-object v1
 
-    .line 4871
+    .line 4876
     .local v1, "cs_impl":Lcom/android/ims/internal/IImsCallSession;
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
@@ -2964,12 +2966,12 @@
 
     if-eqz v2, :cond_1
 
-    .line 4872
+    .line 4877
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
     invoke-interface {v2, v1}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 4874
+    .line 4879
     :cond_1
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
@@ -2977,7 +2979,7 @@
 
     invoke-virtual {v2}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->callTerminated()V
 
-    .line 4875
+    .line 4880
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aget-object v2, v2, p2
@@ -2986,12 +2988,12 @@
 
     invoke-virtual {v2, v3}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->setServiceImpl(Lcom/mediatek/ims/internal/IMtkImsCallSession;)V
 
-    .line 4876
+    .line 4881
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aput-object v3, v2, p2
 
-    .line 4877
+    .line 4882
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsPendingMTTerminated:[Z
 
     const/4 v3, 0x0
@@ -3002,12 +3004,12 @@
 
     goto :goto_0
 
-    .line 4879
+    .line 4884
     .end local v1    # "cs_impl":Lcom/android/ims/internal/IImsCallSession;
     :catch_0
     move-exception v1
 
-    .line 4880
+    .line 4885
     .local v1, "e":Landroid/os/RemoteException;
     const-string v2, "checkIfClearUnclosedPendingMT : RemoteException"
 
@@ -3015,13 +3017,13 @@
 
     goto :goto_1
 
-    .line 4881
+    .line 4886
     .end local v1    # "e":Landroid/os/RemoteException;
     :cond_2
     :goto_0
     nop
 
-    .line 4882
+    .line 4887
     :goto_1
     return-void
 .end method
@@ -3031,19 +3033,19 @@
     .param p1, "capInfo"    # I
     .param p2, "phoneId"    # I
 
-    .line 4793
+    .line 4798
     and-int/lit8 v0, p1, 0x11
 
-    .line 4794
+    .line 4799
     .local v0, "imsRttCallType":I
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsRttType:[I
 
     aput v0, v1, p2
 
-    .line 4795
+    .line 4800
     const/4 v1, 0x0
 
-    .line 4796
+    .line 4801
     .local v1, "wholeSimStateInIms":Z
     const/4 v2, 0x0
 
@@ -3053,7 +3055,7 @@
 
     if-ge v2, v3, :cond_3
 
-    .line 4797
+    .line 4802
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -3088,7 +3090,7 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4798
+    .line 4803
     if-nez v1, :cond_1
 
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mImsRttType:[I
@@ -3111,25 +3113,25 @@
     :goto_2
     move v1, v3
 
-    .line 4799
+    .line 4804
     if-eqz v1, :cond_2
 
-    .line 4800
+    .line 4805
     goto :goto_3
 
-    .line 4796
+    .line 4801
     :cond_2
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 4803
+    .line 4808
     .end local v2    # "i":I
     :cond_3
     :goto_3
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
-    .line 4804
+    .line 4809
     const-string v3, "audio"
 
     invoke-virtual {v2, v3}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
@@ -3138,34 +3140,34 @@
 
     check-cast v2, Landroid/media/AudioManager;
 
-    .line 4805
+    .line 4810
     .local v2, "audioManager":Landroid/media/AudioManager;
     if-eqz v1, :cond_4
 
-    .line 4806
+    .line 4811
     const-string v3, "ims_rtt_capability=1"
 
     invoke-virtual {v2, v3}, Landroid/media/AudioManager;->setParameters(Ljava/lang/String;)V
 
-    .line 4807
+    .line 4812
     const-string v3, "checkRttCallType: set audio RTT capability 1"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
     goto :goto_4
 
-    .line 4809
+    .line 4814
     :cond_4
     const-string v3, "ims_rtt_capability=0"
 
     invoke-virtual {v2, v3}, Landroid/media/AudioManager;->setParameters(Ljava/lang/String;)V
 
-    .line 4810
+    .line 4815
     const-string v3, "checkRttCallType: set audio RTT capability 0"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4812
+    .line 4817
     :goto_4
     return-void
 .end method
@@ -3174,7 +3176,7 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 3413
+    .line 3418
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mWfcPdnState:[I
 
     aget v0, v0, p1
@@ -3197,12 +3199,12 @@
 
     if-ne v0, v1, :cond_0
 
-    .line 3416
+    .line 3421
     const/4 v0, 0x0
 
     return v0
 
-    .line 3418
+    .line 3423
     :cond_0
     return v1
 .end method
@@ -3210,12 +3212,12 @@
 .method private clearupAllCalls()V
     .locals 5
 
-    .line 4888
+    .line 4893
     const-string v0, "Clearing all calls..."
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->logi(Ljava/lang/String;)V
 
-    .line 4889
+    .line 4894
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     array-length v1, v0
@@ -3227,23 +3229,23 @@
 
     aget-object v3, v0, v2
 
-    .line 4890
+    .line 4895
     .local v3, "handler":Landroid/os/Handler;
     if-eqz v3, :cond_0
 
-    .line 4891
+    .line 4896
     const/16 v4, 0x2e
 
     invoke-virtual {v3, v4}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
-    .line 4889
+    .line 4894
     .end local v3    # "handler":Landroid/os/Handler;
     :cond_0
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 4894
+    .line 4899
     :cond_1
     return-void
 .end method
@@ -3252,16 +3254,16 @@
     .locals 6
     .param p1, "enabledFeatures"    # [I
 
-    .line 4035
+    .line 4040
     array-length v0, p1
 
     new-array v0, v0, [Z
 
-    .line 4036
+    .line 4041
     .local v0, "featuresEnabled":[Z
     const/4 v1, 0x0
 
-    .line 4038
+    .line 4043
     .local v1, "i":I
     :goto_0
     const/4 v2, 0x0
@@ -3276,17 +3278,17 @@
 
     if-ge v1, v5, :cond_2
 
-    .line 4039
+    .line 4044
     aget v3, p1, v1
 
     if-ne v3, v1, :cond_0
 
-    .line 4040
+    .line 4045
     aput-boolean v4, v0, v1
 
     goto :goto_1
 
-    .line 4041
+    .line 4046
     :cond_0
     aget v3, p1, v1
 
@@ -3294,24 +3296,24 @@
 
     if-ne v3, v4, :cond_1
 
-    .line 4043
+    .line 4048
     aput-boolean v2, v0, v1
 
-    .line 4038
+    .line 4043
     :cond_1
     :goto_1
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 4046
+    .line 4051
     .end local v1    # "i":I
     :cond_2
     new-instance v1, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;
 
     invoke-direct {v1}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;-><init>()V
 
-    .line 4047
+    .line 4052
     .local v1, "capabilities":Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;
     aget-boolean v2, v0, v2
 
@@ -3323,11 +3325,11 @@
 
     if-eqz v2, :cond_4
 
-    .line 4050
+    .line 4055
     :cond_3
     invoke-virtual {v1, v4}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
 
-    .line 4052
+    .line 4057
     :cond_4
     aget-boolean v2, v0, v4
 
@@ -3339,11 +3341,11 @@
 
     if-eqz v2, :cond_6
 
-    .line 4055
+    .line 4060
     :cond_5
     invoke-virtual {v1, v5}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
 
-    .line 4057
+    .line 4062
     :cond_6
     const/4 v2, 0x4
 
@@ -3355,11 +3357,11 @@
 
     if-eqz v3, :cond_8
 
-    .line 4060
+    .line 4065
     :cond_7
     invoke-virtual {v1, v2}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
 
-    .line 4062
+    .line 4067
     :cond_8
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -3381,7 +3383,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4063
+    .line 4068
     return-object v1
 .end method
 
@@ -3389,10 +3391,10 @@
     .locals 5
     .param p1, "phoneId"    # I
 
-    .line 1961
+    .line 1962
     const/4 v0, 0x0
 
-    .line 1962
+    .line 1963
     .local v0, "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     new-instance v1, Landroid/telephony/ims/ImsReasonInfo;
 
@@ -3404,7 +3406,7 @@
 
     aget v3, v3, p1
 
-    .line 1963
+    .line 1964
     invoke-static {v3}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
 
     move-result-object v3
@@ -3413,7 +3415,7 @@
 
     invoke-direct {v1, v4, v2, v3}, Landroid/telephony/ims/ImsReasonInfo;-><init>(IILjava/lang/String;)V
 
-    .line 1964
+    .line 1965
     .end local v0    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     .local v1, "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     return-object v1
@@ -3422,17 +3424,17 @@
 .method private createWifiOffloadListenerProxy()Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;
     .locals 2
 
-    .line 1698
+    .line 1699
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mProxy:Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;
 
     if-nez v0, :cond_0
 
-    .line 1699
+    .line 1700
     const-string v0, "create WifiOffloadListenerProxy"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1700
+    .line 1701
     new-instance v0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;
 
     const/4 v1, 0x0
@@ -3441,7 +3443,7 @@
 
     iput-object v0, p0, Lcom/mediatek/ims/ImsService;->mProxy:Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;
 
-    .line 1702
+    .line 1703
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mProxy:Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;
 
@@ -3453,21 +3455,21 @@
     .param p1, "phoneId"    # I
     .param p2, "isNormalDisable"    # Z
 
-    .line 3502
+    .line 3507
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsState:[I
 
     const/4 v1, 0x0
 
     aput v1, v0, p1
 
-    .line 3503
+    .line 3508
     return-void
 .end method
 
 .method private enforceModifyPermission()V
     .locals 3
 
-    .line 3598
+    .line 3603
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -3476,7 +3478,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3600
+    .line 3605
     return-void
 .end method
 
@@ -3484,15 +3486,15 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 3512
+    .line 3517
     sget-boolean v0, Lcom/mediatek/ims/ImsService;->ENGLOAD:Z
 
     if-eqz v0, :cond_0
 
-    .line 3513
+    .line 3518
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3515
+    .line 3520
     :cond_0
     return-void
 .end method
@@ -3501,10 +3503,10 @@
     .locals 2
     .param p1, "eventId"    # I
 
-    .line 2249
+    .line 2254
     packed-switch p1, :pswitch_data_0
 
-    .line 2325
+    .line 2330
     :pswitch_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -3526,217 +3528,217 @@
 
     return-object v0
 
-    .line 2323
+    .line 2328
     :pswitch_1
     const-string v0, "EVENT_CHECK_VOWIFI_REGISTRATION"
 
     return-object v0
 
-    .line 2321
+    .line 2326
     :pswitch_2
     const-string v0, "EVENT_TRIGGER_IMS_REGISTRATION_REPORT"
 
     return-object v0
 
-    .line 2319
+    .line 2324
     :pswitch_3
     const-string v0, "EVENT_IMS_REG_FLAG_IND_TIME_OUT"
 
     return-object v0
 
-    .line 2317
+    .line 2322
     :pswitch_4
     const-string v0, "EVENT_IMS_REG_FLAG_IND"
 
     return-object v0
 
-    .line 2315
+    .line 2320
     :pswitch_5
     const-string v0, "EVENT_CALL_ADDITIONAL_INFO_INDICATION"
 
     return-object v0
 
-    .line 2311
+    .line 2316
     :pswitch_6
     const-string v0, "EVENT_VOPS_STATUS_IND"
 
     return-object v0
 
-    .line 2313
+    .line 2318
     :pswitch_7
     const-string v0, "EVENT_READY_TO_RECEIVE_PENDING_IND"
 
     return-object v0
 
-    .line 2309
+    .line 2314
     :pswitch_8
     const-string v0, "EVENT_IMS_SMS_NEW_CDMA_SMS"
 
     return-object v0
 
-    .line 2307
+    .line 2312
     :pswitch_9
     const-string v0, "EVENT_IMS_SMS_NEW_SMS"
 
     return-object v0
 
-    .line 2305
+    .line 2310
     :pswitch_a
     const-string v0, "EVENT_IMS_SMS_STATUS_REPORT"
 
     return-object v0
 
-    .line 2303
+    .line 2308
     :pswitch_b
     const-string v0, "EVENT_SEND_SMS_DONE"
 
     return-object v0
 
-    .line 2301
+    .line 2306
     :pswitch_c
     const-string v0, "EVENT_INIT_CALL_SESSION_PROXY"
 
     return-object v0
 
-    .line 2299
+    .line 2304
     :pswitch_d
     const-string v0, "EVENT_START_GBA_SERVICE"
 
     return-object v0
 
-    .line 2297
+    .line 2302
     :pswitch_e
     const-string v0, "EVENT_IMS_SUPPORT_ECC_URC"
 
     return-object v0
 
-    .line 2295
+    .line 2300
     :pswitch_f
     const-string v0, "EVENT_SELF_IDENTIFY_UPDATE"
 
     return-object v0
 
-    .line 2293
+    .line 2298
     :pswitch_10
     const-string v0, "EVENT_RUN_GBA"
 
     return-object v0
 
-    .line 2291
+    .line 2296
     :pswitch_11
     const-string v0, "EVENT_IMS_VOLTE_SETTING_URC"
 
     return-object v0
 
-    .line 2289
+    .line 2294
     :pswitch_12
     const-string v0, "EVENT_SET_IMS_REGISTRATION_REPORT_DONE"
 
     return-object v0
 
-    .line 2287
+    .line 2292
     :pswitch_13
     const-string v0, "EVENT_IMS_RTP_INFO_URC"
 
     return-object v0
 
-    .line 2285
+    .line 2290
     :pswitch_14
     const-string v0, "EVENT_RADIO_ON"
 
     return-object v0
 
-    .line 2283
+    .line 2288
     :pswitch_15
     const-string v0, "EVENT_RADIO_OFF"
 
     return-object v0
 
-    .line 2281
+    .line 2286
     :pswitch_16
     const-string v0, "EVENT_IMS_DEREG_URC"
 
     return-object v0
 
-    .line 2279
+    .line 2284
     :pswitch_17
     const-string v0, "EVENT_IMS_DEREG_DONE"
 
     return-object v0
 
-    .line 2277
+    .line 2282
     :pswitch_18
     const-string v0, "EVENT_ON_USSI"
 
     return-object v0
 
-    .line 2275
+    .line 2280
     :pswitch_19
     const-string v0, "EVENT_SIP_CODE_INDICATION_DEREG"
 
     return-object v0
 
-    .line 2273
+    .line 2278
     :pswitch_1a
     const-string v0, "EVENT_SIP_CODE_INDICATION"
 
     return-object v0
 
-    .line 2271
+    .line 2276
     :pswitch_1b
     const-string v0, "EVENT_IMS_DISABLING_URC"
 
     return-object v0
 
-    .line 2269
+    .line 2274
     :pswitch_1c
     const-string v0, "EVENT_IMS_ENABLED_URC"
 
     return-object v0
 
-    .line 2267
+    .line 2272
     :pswitch_1d
     const-string v0, "EVENT_IMS_ENABLING_URC"
 
     return-object v0
 
-    .line 2265
+    .line 2270
     :pswitch_1e
     const-string v0, "EVENT_CALL_INFO_INDICATION"
 
     return-object v0
 
-    .line 2263
+    .line 2268
     :pswitch_1f
     const-string v0, "EVENT_INCOMING_CALL_INDICATION"
 
     return-object v0
 
-    .line 2259
+    .line 2264
     :pswitch_20
     const-string v0, "EVENT_IMS_DISABLED_URC"
 
     return-object v0
 
-    .line 2257
+    .line 2262
     :pswitch_21
     const-string v0, "EVENT_SET_IMS_DISABLE_DONE"
 
     return-object v0
 
-    .line 2255
+    .line 2260
     :pswitch_22
     const-string v0, "EVENT_SET_IMS_ENABLED_DONE"
 
     return-object v0
 
-    .line 2253
+    .line 2258
     :pswitch_23
     const-string v0, "EVENT_RADIO_NOT_AVAILABLE"
 
     return-object v0
 
-    .line 2251
+    .line 2256
     :pswitch_24
     const-string v0, "EVENT_IMS_REGISTRATION_INFO"
 
@@ -3796,20 +3798,20 @@
     .locals 6
     .param p1, "phoneId"    # I
 
-    .line 3442
+    .line 3447
     const/4 v0, 0x7
 
     new-array v0, v0, [I
 
     fill-array-data v0, :array_0
 
-    .line 3444
+    .line 3449
     .local v0, "ret":[I
     new-instance v1, Ljava/util/ArrayList;
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3445
+    .line 3450
     .local v1, "result":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
     const/4 v2, 0x0
 
@@ -3819,7 +3821,7 @@
 
     if-ge v2, v3, :cond_0
 
-    .line 3446
+    .line 3451
     aget v3, v0, v2
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -3828,12 +3830,12 @@
 
     invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3445
+    .line 3450
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 3448
+    .line 3453
     .end local v2    # "i":I
     :cond_0
     new-instance v2, Landroid/os/AsyncResult;
@@ -3842,7 +3844,7 @@
 
     invoke-direct {v2, v3, v1, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 3449
+    .line 3454
     .local v2, "ar":Landroid/os/AsyncResult;
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
@@ -3852,17 +3854,17 @@
 
     aget-object v4, v4, p1
 
-    .line 3450
+    .line 3455
     const/16 v5, 0x26
 
     invoke-virtual {v4, v5, v2}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
 
     move-result-object v4
 
-    .line 3449
+    .line 3454
     invoke-virtual {v3, v4}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    .line 3451
+    .line 3456
     return-void
 
     nop
@@ -3884,7 +3886,7 @@
     .param p1, "phoneId"    # I
     .param p2, "key"    # Ljava/lang/String;
 
-    .line 4761
+    .line 4766
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "carrier_config"
@@ -3895,7 +3897,7 @@
 
     check-cast v0, Landroid/telephony/CarrierConfigManager;
 
-    .line 4763
+    .line 4768
     .local v0, "configManager":Landroid/telephony/CarrierConfigManager;
     invoke-virtual {p0, p1}, Lcom/mediatek/ims/ImsService;->getSubIdUsingPhoneId(I)I
 
@@ -3905,22 +3907,22 @@
 
     move-result-object v1
 
-    .line 4764
+    .line 4769
     .local v1, "carrierConfig":Landroid/os/PersistableBundle;
     if-nez v1, :cond_0
 
-    .line 4765
+    .line 4770
     invoke-static {}, Landroid/telephony/CarrierConfigManager;->getDefaultConfig()Landroid/os/PersistableBundle;
 
     move-result-object v1
 
-    .line 4767
+    .line 4772
     :cond_0
     invoke-virtual {v1, p2}, Landroid/os/PersistableBundle;->getBoolean(Ljava/lang/String;)Z
 
     move-result v2
 
-    .line 4768
+    .line 4773
     .local v2, "result":Z
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -3952,7 +3954,7 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4769
+    .line 4774
     return v2
 .end method
 
@@ -3960,12 +3962,12 @@
     .locals 3
     .param p0, "context"    # Landroid/content/Context;
 
-    .line 494
+    .line 495
     sget-object v0, Lcom/mediatek/ims/ImsService;->mLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 495
+    .line 496
     :try_start_0
     sget-object v1, Lcom/mediatek/ims/ImsService;->sInstance:Lcom/mediatek/ims/ImsService;
 
@@ -3973,21 +3975,21 @@
 
     if-eqz p0, :cond_0
 
-    .line 496
+    .line 497
     new-instance v1, Lcom/mediatek/ims/ImsService;
 
     invoke-direct {v1, p0}, Lcom/mediatek/ims/ImsService;-><init>(Landroid/content/Context;)V
 
     sput-object v1, Lcom/mediatek/ims/ImsService;->sInstance:Lcom/mediatek/ims/ImsService;
 
-    .line 497
+    .line 498
     sget-object v1, Lcom/mediatek/ims/ImsService;->sInstance:Lcom/mediatek/ims/ImsService;
 
     const-string v2, "ImsService is created!"
 
     invoke-direct {v1, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 499
+    .line 500
     :cond_0
     sget-object v1, Lcom/mediatek/ims/ImsService;->sInstance:Lcom/mediatek/ims/ImsService;
 
@@ -3995,7 +3997,7 @@
 
     return-object v1
 
-    .line 500
+    .line 501
     :catchall_0
     move-exception v1
 
@@ -4009,7 +4011,7 @@
 .method private getOpImsService()Lcom/mediatek/ims/ext/IImsServiceExt;
     .locals 2
 
-    .line 1038
+    .line 1039
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-static {v0}, Lcom/mediatek/ims/ext/OpImsServiceCustomizationUtils;->getOpFactory(Landroid/content/Context;)Lcom/mediatek/ims/ext/OpImsServiceCustomizationFactoryBase;
@@ -4029,25 +4031,25 @@
     .locals 3
     .param p1, "phoneId"    # I
 
-    .line 3398
+    .line 3403
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-static {v0, p1}, Lcom/android/ims/ImsManager;->getInstance(Landroid/content/Context;I)Lcom/android/ims/ImsManager;
 
     move-result-object v0
 
-    .line 3399
+    .line 3404
     .local v0, "imsMgr":Lcom/android/ims/ImsManager;
     if-eqz v0, :cond_0
 
-    .line 3400
+    .line 3405
     invoke-virtual {v0}, Lcom/android/ims/ImsManager;->isWfcEnabledByUser()Z
 
     move-result v1
 
     return v1
 
-    .line 3402
+    .line 3407
     :cond_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -4075,7 +4077,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3403
+    .line 3408
     const/4 v1, 0x1
 
     return v1
@@ -4086,24 +4088,24 @@
     .param p1, "phoneId"    # I
     .param p2, "incomingCallInfo"    # [Ljava/lang/String;
 
-    .line 3456
+    .line 3461
     const/4 v0, 0x1
 
     aget-object v8, p2, v0
 
-    .line 3457
+    .line 3462
     .local v8, "callId":Ljava/lang/String;
     const/4 v1, 0x7
 
     aget-object v10, p2, v1
 
-    .line 3459
+    .line 3464
     .local v10, "callNum":Ljava/lang/String;
     new-instance v3, Landroid/telephony/ims/ImsCallProfile;
 
     invoke-direct {v3}, Landroid/telephony/ims/ImsCallProfile;-><init>()V
 
-    .line 3460
+    .line 3465
     .local v3, "imsCallProfile":Landroid/telephony/ims/ImsCallProfile;
     if-eqz v10, :cond_0
 
@@ -4115,7 +4117,7 @@
 
     if-nez v1, :cond_0
 
-    .line 3461
+    .line 3466
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -4140,19 +4142,19 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3462
+    .line 3467
     const-string v1, "oi"
 
     invoke-virtual {v3, v1, v10}, Landroid/telephony/ims/ImsCallProfile;->setCallExtra(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3463
+    .line 3468
     const-string v1, "oir"
 
     const/4 v2, 0x2
 
     invoke-virtual {v3, v1, v2}, Landroid/telephony/ims/ImsCallProfile;->setCallExtraInt(Ljava/lang/String;I)V
 
-    .line 3467
+    .line 3472
     :cond_0
     iget-object v11, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
@@ -4180,7 +4182,7 @@
 
     aput-object v1, v11, v9
 
-    .line 3471
+    .line 3476
     new-instance v1, Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v2, v5, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
@@ -4195,7 +4197,7 @@
 
     invoke-direct/range {v1 .. v9}, Lcom/mediatek/ims/ImsCallSessionProxy;-><init>(Landroid/content/Context;Landroid/telephony/ims/ImsCallProfile;Landroid/telephony/ims/ImsCallSessionListener;Lcom/mediatek/ims/ImsService;Landroid/os/Handler;Lcom/mediatek/ims/ril/ImsCommandsInterface;Ljava/lang/String;I)V
 
-    .line 3475
+    .line 3480
     .local v1, "imsCallSessionProxy":Lcom/mediatek/ims/ImsCallSessionProxy;
     iget-object p1, v5, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
@@ -4203,17 +4205,17 @@
 
     invoke-virtual {p1, v1}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->setAospCallSessionProxy(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 3476
+    .line 3481
     iget-object p1, v5, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aget-object p1, p1, v9
 
     invoke-virtual {v1, p1}, Lcom/mediatek/ims/ImsCallSessionProxy;->setMtkCallSessionProxy(Lcom/mediatek/ims/MtkImsCallSessionProxy;)V
 
-    .line 3478
+    .line 3483
     iget-object p1, v5, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
-    .line 3479
+    .line 3484
     invoke-virtual {v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->getServiceImpl()Lcom/android/ims/internal/IImsCallSession;
 
     move-result-object v2
@@ -4222,10 +4224,10 @@
 
     aget-object v4, v4, v9
 
-    .line 3478
+    .line 3483
     invoke-interface {p1, v2, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3483
+    .line 3488
     array-length p1, p2
 
     invoke-static {p2, v0, p1}, Ljava/util/Arrays;->copyOfRange([Ljava/lang/Object;II)[Ljava/lang/Object;
@@ -4234,36 +4236,36 @@
 
     check-cast p1, [Ljava/lang/String;
 
-    .line 3484
+    .line 3489
     .local p1, "callInfo":[Ljava/lang/String;
     invoke-static {v9}, Lcom/mediatek/ims/ImsServiceCallTracker;->getInstance(I)Lcom/mediatek/ims/ImsServiceCallTracker;
 
     move-result-object v2
 
-    .line 3485
+    .line 3490
     .local v2, "imsCallTracker":Lcom/mediatek/ims/ImsServiceCallTracker;
     nop
 
-    .line 3486
+    .line 3491
     invoke-virtual {v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->getCallProfile()Landroid/telephony/ims/ImsCallProfile;
 
     move-result-object v4
 
-    .line 3485
+    .line 3490
     invoke-virtual {v2, p1, v1, v4}, Lcom/mediatek/ims/ImsServiceCallTracker;->processCallInfoIndication([Ljava/lang/String;Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/telephony/ims/ImsCallProfile;)V
 
-    .line 3488
+    .line 3493
     new-instance v4, Landroid/os/Bundle;
 
     invoke-direct {v4}, Landroid/os/Bundle;-><init>()V
 
-    .line 3489
+    .line 3494
     .local v4, "extras":Landroid/os/Bundle;
     const-string v6, "android:imsCallID"
 
     invoke-virtual {v4, v6, v8}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3490
+    .line 3495
     const/4 v6, 0x6
 
     aget-object v6, p2, v6
@@ -4272,24 +4274,24 @@
 
     invoke-virtual {v4, v7, v6}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3491
+    .line 3496
     const-string v6, "android:imsServiceId"
 
     invoke-virtual {v4, v6, v9}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
 
-    .line 3492
+    .line 3497
     const-string v6, "android:isUnknown"
 
     invoke-virtual {v4, v6, v0}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
 
-    .line 3493
+    .line 3498
     invoke-virtual {v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->getServiceImpl()Lcom/android/ims/internal/IImsCallSession;
 
     move-result-object v0
 
     invoke-virtual {p0, v9, v0, v4}, Lcom/mediatek/ims/ImsService;->notifyIncomingCallSession(ILcom/android/ims/internal/IImsCallSession;Landroid/os/Bundle;)V
 
-    .line 3494
+    .line 3499
     return-void
 .end method
 
@@ -4298,14 +4300,14 @@
     .param p1, "ar"    # Landroid/os/AsyncResult;
     .param p2, "socketId"    # I
 
-    .line 3848
+    .line 3853
     iget-object v0, p1, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    .line 3849
+    .line 3854
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -4328,68 +4330,68 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3850
+    .line 3855
     return v1
 
-    .line 3852
+    .line 3857
     :cond_0
     iget-object v0, p1, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v0, Landroid/telephony/SmsMessage;
 
-    .line 3853
+    .line 3858
     .local v0, "sms":Landroid/telephony/SmsMessage;
     if-nez v0, :cond_1
 
-    .line 3854
+    .line 3859
     const-string v2, "SmsMessage is null"
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
-
-    .line 3855
-    return v1
-
-    .line 3857
-    :cond_1
-    iget-object v2, v0, Landroid/telephony/SmsMessage;->mWrappedSmsMessage:Lcom/android/internal/telephony/SmsMessageBase;
-
-    .line 3858
-    .local v2, "smsb":Lcom/android/internal/telephony/SmsMessageBase;
-    if-nez v2, :cond_2
-
-    .line 3859
-    const-string v3, "SmsMessageBase is null"
-
-    invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
     .line 3860
     return v1
 
     .line 3862
+    :cond_1
+    iget-object v2, v0, Landroid/telephony/SmsMessage;->mWrappedSmsMessage:Lcom/android/internal/telephony/SmsMessageBase;
+
+    .line 3863
+    .local v2, "smsb":Lcom/android/internal/telephony/SmsMessageBase;
+    if-nez v2, :cond_2
+
+    .line 3864
+    const-string v3, "SmsMessageBase is null"
+
+    invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
+
+    .line 3865
+    return v1
+
+    .line 3867
     :cond_2
     sget-object v3, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
     if-nez v3, :cond_3
 
-    .line 3863
+    .line 3868
     const-string v3, "mMmTelFeatureCallback is null"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3864
+    .line 3869
     return v1
 
-    .line 3866
+    .line 3871
     :cond_3
     const/4 v3, 0x0
 
-    .line 3867
+    .line 3872
     .local v3, "statusReport":Z
     move-object v4, v2
 
     check-cast v4, Lcom/android/internal/telephony/cdma/SmsMessage;
 
-    .line 3869
+    .line 3874
     .local v4, "cdmaSms":Lcom/android/internal/telephony/cdma/SmsMessage;
     invoke-virtual {v4}, Lcom/android/internal/telephony/cdma/SmsMessage;->getMessageType()I
 
@@ -4397,11 +4399,11 @@
 
     if-nez v5, :cond_5
 
-    .line 3872
+    .line 3877
     :try_start_0
     invoke-virtual {v4}, Lcom/android/internal/telephony/cdma/SmsMessage;->parseSms()V
 
-    .line 3873
+    .line 3878
     invoke-virtual {v4}, Lcom/android/internal/telephony/cdma/SmsMessage;->isStatusReportMessage()Z
 
     move-result v1
@@ -4410,20 +4412,20 @@
 
     if-eqz v1, :cond_4
 
-    .line 3874
+    .line 3879
     const/4 v1, 0x1
 
     move v3, v1
 
-    .line 3879
+    .line 3884
     :cond_4
     goto :goto_0
 
-    .line 3876
+    .line 3881
     :catch_0
     move-exception v5
 
-    .line 3877
+    .line 3882
     .local v5, "ex":Ljava/lang/RuntimeException;
     new-instance v6, Ljava/lang/StringBuilder;
 
@@ -4445,10 +4447,10 @@
 
     invoke-direct {p0, v6}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3878
+    .line 3883
     return v1
 
-    .line 3881
+    .line 3886
     .end local v5    # "ex":Ljava/lang/RuntimeException;
     :cond_5
     :goto_0
@@ -4456,57 +4458,12 @@
 
     if-eqz v3, :cond_6
 
-    .line 3882
+    .line 3887
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
     const-string v6, "EVENT_IMS_SMS_STATUS_REPORT, socketId = "
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-direct {p0, v5}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
-
-    .line 3883
-    sget-object v5, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
-
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v6
-
-    invoke-virtual {v5, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;
-
-    .line 3884
-    invoke-virtual {v2}, Lcom/android/internal/telephony/SmsMessageBase;->getPdu()[B
-
-    move-result-object v6
-
-    .line 3883
-    invoke-interface {v5, v6, v1}, Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;->newStatusReportInd([BLjava/lang/String;)V
-
-    goto :goto_1
-
-    .line 3887
-    :cond_6
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "EVENT_IMS_SMS_NEW_SMS, socketId = "
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -4541,9 +4498,54 @@
     move-result-object v6
 
     .line 3888
-    invoke-interface {v5, v6, v1}, Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;->newImsSmsInd([BLjava/lang/String;)V
+    invoke-interface {v5, v6, v1}, Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;->newStatusReportInd([BLjava/lang/String;)V
+
+    goto :goto_1
 
     .line 3892
+    :cond_6
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v6, "EVENT_IMS_SMS_NEW_SMS, socketId = "
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-direct {p0, v5}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
+
+    .line 3893
+    sget-object v5, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
+
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;
+
+    .line 3894
+    invoke-virtual {v2}, Lcom/android/internal/telephony/SmsMessageBase;->getPdu()[B
+
+    move-result-object v6
+
+    .line 3893
+    invoke-interface {v5, v6, v1}, Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;->newImsSmsInd([BLjava/lang/String;)V
+
+    .line 3897
     :goto_1
     const/4 v1, 0x1
 
@@ -4555,7 +4557,7 @@
     .param p1, "simIdx"    # I
     .param p2, "oosState"    # I
 
-    .line 1782
+    .line 1783
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -4576,7 +4578,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1783
+    .line 1784
     if-ltz p1, :cond_2
 
     iget v0, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
@@ -4585,11 +4587,11 @@
 
     goto :goto_1
 
-    .line 1788
+    .line 1789
     :cond_0
     const/4 v0, 0x1
 
-    .line 1789
+    .line 1790
     .local v0, "forceNotify":Z
     const/4 v1, 0x0
 
@@ -4597,16 +4599,16 @@
 
     goto :goto_0
 
-    .line 1798
+    .line 1799
     :pswitch_0
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mTempDisableWFC:[Z
 
     aput-boolean v1, v2, p1
 
-    .line 1799
+    .line 1800
     goto :goto_0
 
-    .line 1795
+    .line 1796
     :pswitch_1
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mTempDisableWFC:[Z
 
@@ -4614,33 +4616,33 @@
 
     aput-boolean v2, v1, p1
 
-    .line 1796
+    .line 1797
     goto :goto_0
 
-    .line 1791
+    .line 1792
     :pswitch_2
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mTempDisableWFC:[Z
 
     aput-boolean v1, v2, p1
 
-    .line 1792
+    .line 1793
     const/4 v0, 0x0
 
-    .line 1793
+    .line 1794
     nop
 
-    .line 1803
+    .line 1804
     :goto_0
     if-eqz v0, :cond_1
 
-    .line 1804
+    .line 1805
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsService;->forceNotifyImsCapabilityChange(I)V
 
-    .line 1806
+    .line 1807
     :cond_1
     return-void
 
-    .line 1784
+    .line 1785
     .end local v0    # "forceNotify":Z
     :cond_2
     :goto_1
@@ -4664,7 +4666,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1785
+    .line 1786
     return-void
 
     nop
@@ -4681,14 +4683,14 @@
     .locals 3
     .param p1, "phoneId"    # I
 
-    .line 3387
+    .line 3392
     const/4 v0, 0x0
 
     const/4 v1, 0x1
 
     if-nez p1, :cond_1
 
-    .line 3388
+    .line 3393
     const-string v2, "persist.vendor.mtk.dch.enable"
 
     invoke-static {v2, v0}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
@@ -4702,11 +4704,11 @@
     :cond_0
     return v0
 
-    .line 3389
+    .line 3394
     :cond_1
     if-ne p1, v1, :cond_3
 
-    .line 3390
+    .line 3395
     const-string v2, "persist.vendor.mtk.dch.enable.2"
 
     invoke-static {v2, v0}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
@@ -4720,7 +4722,7 @@
     :cond_2
     return v0
 
-    .line 3392
+    .line 3397
     :cond_3
     return v0
 .end method
@@ -4729,10 +4731,10 @@
     .locals 2
     .param p1, "iccId"    # Ljava/lang/String;
 
-    .line 4410
+    .line 4415
     const/4 v0, 0x0
 
-    .line 4411
+    .line 4416
     .local v0, "isOp09Card":Z
     const-string v1, "898603"
 
@@ -4750,7 +4752,7 @@
 
     if-nez v1, :cond_0
 
-    .line 4412
+    .line 4417
     const-string v1, "8985302"
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -4767,7 +4769,7 @@
 
     if-nez v1, :cond_0
 
-    .line 4413
+    .line 4418
     const-string v1, "8985231"
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -4776,11 +4778,11 @@
 
     if-eqz v1, :cond_1
 
-    .line 4414
+    .line 4419
     :cond_0
     const/4 v0, 0x1
 
-    .line 4416
+    .line 4421
     :cond_1
     return v0
 .end method
@@ -4789,7 +4791,7 @@
     .locals 1
     .param p0, "phoneId"    # I
 
-    .line 4815
+    .line 4820
     if-ltz p0, :cond_0
 
     invoke-static {}, Landroid/telephony/TelephonyManager;->getDefault()Landroid/telephony/TelephonyManager;
@@ -4819,7 +4821,7 @@
     .param p1, "disabledFeatures"    # [I
     .param p2, "l"    # Lcom/android/ims/internal/IImsRegistrationListener;
 
-    .line 2163
+    .line 2164
     const/4 v0, 0x1
 
     :try_start_0
@@ -4827,14 +4829,14 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 2167
+    .line 2168
     goto :goto_0
 
-    .line 2165
+    .line 2166
     :catch_0
     move-exception v0
 
-    .line 2168
+    .line 2169
     :goto_0
     return-void
 .end method
@@ -4846,7 +4848,7 @@
     .param p3, "imsReasonInfo"    # Landroid/telephony/ims/ImsReasonInfo;
     .param p4, "l"    # Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;
 
-    .line 4533
+    .line 4538
     :try_start_0
     iget v0, p1, Lcom/mediatek/ims/ImsRegInfo;->mReportType:I
 
@@ -4856,20 +4858,20 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 4537
+    .line 4542
     goto :goto_0
 
-    .line 4535
+    .line 4540
     :catch_0
     move-exception v0
 
-    .line 4536
+    .line 4541
     .local v0, "e":Landroid/os/RemoteException;
     const-string v1, "onRegistrationImsStateChanged failed!!"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4538
+    .line 4543
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_0
     return-void
@@ -4881,7 +4883,7 @@
     .param p2, "ar"    # Landroid/os/AsyncResult;
     .param p3, "l"    # Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;
 
-    .line 4562
+    .line 4567
     :try_start_0
     iget-object v0, p2, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
@@ -4891,20 +4893,20 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 4565
+    .line 4570
     goto :goto_0
 
-    .line 4563
+    .line 4568
     :catch_0
     move-exception v0
 
-    .line 4564
+    .line 4569
     .local v0, "e":Landroid/os/RemoteException;
     const-string v1, "onRedirectIncomingCallIndication failed!!"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4566
+    .line 4571
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_0
     return-void
@@ -4915,26 +4917,26 @@
     .param p1, "uris"    # [Landroid/net/Uri;
     .param p2, "l"    # Lcom/android/ims/internal/IImsRegistrationListener;
 
-    .line 1993
+    .line 1994
     :try_start_0
     invoke-interface {p2, p1}, Lcom/android/ims/internal/IImsRegistrationListener;->registrationAssociatedUriChanged([Landroid/net/Uri;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1996
+    .line 1997
     goto :goto_0
 
-    .line 1994
+    .line 1995
     :catch_0
     move-exception v0
 
-    .line 1995
+    .line 1996
     .local v0, "e":Landroid/os/RemoteException;
     const-string v1, "handle self identify update failed!!"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1997
+    .line 1998
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_0
     return-void
@@ -4945,7 +4947,7 @@
     .param p1, "errorCode"    # I
     .param p2, "l"    # Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;
 
-    .line 3962
+    .line 3967
     :try_start_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -4967,25 +4969,25 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3963
+    .line 3968
     invoke-interface {p2, p1}, Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;->onRegistrationErrorCodeIndication(I)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 3966
+    .line 3971
     goto :goto_0
 
-    .line 3964
+    .line 3969
     :catch_0
     move-exception v0
 
-    .line 3965
+    .line 3970
     .local v0, "e":Landroid/os/RemoteException;
     const-string v1, "notifyRegistrationErrorCode failed!!"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3967
+    .line 3972
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_0
     return-void
@@ -4996,26 +4998,26 @@
     .param p1, "uris"    # [Landroid/net/Uri;
     .param p2, "l"    # Lcom/android/ims/internal/IImsRegistrationListener;
 
-    .line 3787
+    .line 3792
     :try_start_0
     invoke-interface {p2, p1}, Lcom/android/ims/internal/IImsRegistrationListener;->registrationAssociatedUriChanged([Landroid/net/Uri;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 3790
+    .line 3795
     goto :goto_0
 
-    .line 3788
+    .line 3793
     :catch_0
     move-exception v0
 
-    .line 3789
+    .line 3794
     .local v0, "e":Landroid/os/RemoteException;
     const-string v1, "clear self identify failed!!"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3791
+    .line 3796
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_0
     return-void
@@ -5026,7 +5028,7 @@
     .param p0, "phoneId"    # I
     .param p1, "mgr"    # Lcom/mediatek/ims/rcs/UaServiceManager;
 
-    .line 4005
+    .line 4010
     invoke-virtual {p1, p0}, Lcom/mediatek/ims/rcs/UaServiceManager;->imsRegistered(I)Z
 
     move-result v0
@@ -5039,12 +5041,12 @@
     .param p1, "capabilities"    # Landroid/telephony/ims/feature/RcsFeature$RcsImsCapabilities;
     .param p2, "it"    # Lcom/mediatek/ims/rcs/UaServiceManager;
 
-    .line 4006
+    .line 4011
     const/4 v0, 0x2
 
     invoke-virtual {p1, v0}, Landroid/telephony/ims/feature/RcsFeature$RcsImsCapabilities;->addCapabilities(I)V
 
-    .line 4008
+    .line 4013
     const-string v0, "add uce capability"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
@@ -5056,7 +5058,7 @@
     .locals 2
     .param p1, "tag"    # Ljava/lang/Object;
 
-    .line 4205
+    .line 4210
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5085,26 +5087,26 @@
     .param p1, "tech"    # I
     .param p2, "l"    # Lcom/android/ims/internal/IImsRegistrationListener;
 
-    .line 2030
+    .line 2031
     :try_start_0
     invoke-interface {p2, p1}, Lcom/android/ims/internal/IImsRegistrationListener;->registrationConnectedWithRadioTech(I)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 2034
+    .line 2035
     goto :goto_0
 
-    .line 2031
+    .line 2032
     :catch_0
     move-exception v0
 
-    .line 2033
+    .line 2034
     .local v0, "e":Landroid/os/RemoteException;
     const-string v1, "IMS: l.registrationConnectedWithRadioTech failed"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 2035
+    .line 2036
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_0
     return-void
@@ -5115,20 +5117,20 @@
     .param p0, "imsReasonInfo"    # Landroid/telephony/ims/ImsReasonInfo;
     .param p1, "l"    # Lcom/android/ims/internal/IImsRegistrationListener;
 
-    .line 2039
+    .line 2040
     :try_start_0
     invoke-interface {p1, p0}, Lcom/android/ims/internal/IImsRegistrationListener;->registrationDisconnected(Landroid/telephony/ims/ImsReasonInfo;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 2042
+    .line 2043
     goto :goto_0
 
-    .line 2040
+    .line 2041
     :catch_0
     move-exception v0
 
-    .line 2043
+    .line 2044
     :goto_0
     return-void
 .end method
@@ -5137,12 +5139,12 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 3507
+    .line 3512
     const-string v0, "ImsService"
 
     invoke-static {v0, p1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3509
+    .line 3514
     return-void
 .end method
 
@@ -5150,12 +5152,12 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 3522
+    .line 3527
     const-string v0, "ImsService"
 
     invoke-static {v0, p1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3523
+    .line 3528
     return-void
 .end method
 
@@ -5163,12 +5165,12 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 3526
+    .line 3531
     const-string v0, "ImsService"
 
     invoke-static {v0, p1}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3527
+    .line 3532
     return-void
 .end method
 
@@ -5176,12 +5178,12 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 3518
+    .line 3523
     const-string v0, "ImsService"
 
     invoke-static {v0, p1}, Landroid/telephony/Rlog;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3519
+    .line 3524
     return-void
 .end method
 
@@ -5189,28 +5191,28 @@
     .locals 5
     .param p1, "code"    # I
 
-    .line 4432
+    .line 4437
     const/16 v0, 0x12c
 
     const/16 v1, 0x3e8
 
     if-ge p1, v0, :cond_0
 
-    .line 4433
+    .line 4438
     return v1
 
-    .line 4434
+    .line 4439
     :cond_0
     const/16 v0, 0x190
 
     if-ge p1, v0, :cond_1
 
-    .line 4436
+    .line 4441
     const/16 v0, 0x141
 
     return v0
 
-    .line 4437
+    .line 4442
     :cond_1
     const/16 v0, 0x1f4
 
@@ -5222,141 +5224,141 @@
 
     if-ge p1, v0, :cond_2
 
-    .line 4439
+    .line 4444
     sparse-switch p1, :sswitch_data_0
 
-    .line 4466
+    .line 4471
     const/16 v0, 0x156
 
     return v0
 
-    .line 4464
+    .line 4469
     :sswitch_0
     const/16 v0, 0x153
 
     return v0
 
-    .line 4462
+    .line 4467
     :sswitch_1
     return v2
 
-    .line 4460
+    .line 4465
     :sswitch_2
     const/16 v0, 0x151
 
     return v0
 
-    .line 4458
+    .line 4463
     :sswitch_3
     const/16 v0, 0x150
 
     return v0
 
-    .line 4456
+    .line 4461
     :sswitch_4
     const/16 v0, 0x14e
 
     return v0
 
-    .line 4452
+    .line 4457
     :sswitch_5
     return v3
 
-    .line 4450
+    .line 4455
     :sswitch_6
     const/16 v0, 0x14f
 
     return v0
 
-    .line 4448
+    .line 4453
     :sswitch_7
     return v4
 
-    .line 4445
+    .line 4450
     :sswitch_8
     const/16 v0, 0x14d
 
     return v0
 
-    .line 4443
+    .line 4448
     :sswitch_9
     const/16 v0, 0x14c
 
     return v0
 
-    .line 4441
+    .line 4446
     :sswitch_a
     const/16 v0, 0x14b
 
     return v0
 
-    .line 4468
+    .line 4473
     :cond_2
     const/16 v0, 0x258
 
     if-ge p1, v0, :cond_3
 
-    .line 4470
+    .line 4475
     packed-switch p1, :pswitch_data_0
 
-    .line 4478
+    .line 4483
     :pswitch_0
     const/16 v0, 0x162
 
     return v0
 
-    .line 4476
+    .line 4481
     :pswitch_1
     const/16 v0, 0x161
 
     return v0
 
-    .line 4474
+    .line 4479
     :pswitch_2
     const/16 v0, 0x160
 
     return v0
 
-    .line 4472
+    .line 4477
     :pswitch_3
     const/16 v0, 0x15f
 
     return v0
 
-    .line 4480
+    .line 4485
     :cond_3
     const/16 v0, 0x2bc
 
     if-ge p1, v0, :cond_4
 
-    .line 4482
+    .line 4487
     packed-switch p1, :pswitch_data_1
 
-    .line 4492
+    .line 4497
     :pswitch_4
     const/16 v0, 0x16a
 
     return v0
 
-    .line 4488
+    .line 4493
     :pswitch_5
     return v4
 
-    .line 4490
+    .line 4495
     :pswitch_6
     return v3
 
-    .line 4486
+    .line 4491
     :pswitch_7
     const/16 v0, 0x169
 
     return v0
 
-    .line 4484
+    .line 4489
     :pswitch_8
     return v2
 
-    .line 4495
+    .line 4500
     :cond_4
     return v1
 
@@ -5406,10 +5408,10 @@
     .param p2, "sipMethod"    # I
     .param p3, "sipReasonText"    # Ljava/lang/String;
 
-    .line 1715
+    .line 1716
     const/16 v0, 0x3e7
 
-    .line 1717
+    .line 1718
     .local v0, "wfcRegErrorCode":I
     const-string v1, "SHOW_WIFI_REG09"
 
@@ -5417,42 +5419,42 @@
 
     goto/16 :goto_0
 
-    .line 1755
+    .line 1756
     :sswitch_0
     const/16 v0, 0x645
 
-    .line 1756
+    .line 1757
     goto :goto_0
 
-    .line 1752
+    .line 1753
     :sswitch_1
     const/16 v0, 0x644
 
-    .line 1753
+    .line 1754
     goto :goto_0
 
-    .line 1749
+    .line 1750
     :sswitch_2
     const/16 v0, 0x643
 
-    .line 1750
+    .line 1751
     goto :goto_0
 
-    .line 1745
+    .line 1746
     :sswitch_3
     const/16 v0, 0x642
 
-    .line 1746
+    .line 1747
     goto :goto_0
 
-    .line 1742
+    .line 1743
     :sswitch_4
     const/16 v0, 0x641
 
-    .line 1743
+    .line 1744
     goto :goto_0
 
-    .line 1769
+    .line 1770
     :sswitch_5
     if-nez p2, :cond_3
 
@@ -5464,12 +5466,12 @@
 
     if-eqz v1, :cond_3
 
-    .line 1770
+    .line 1771
     const/16 v0, 0x6a7
 
     goto :goto_0
 
-    .line 1761
+    .line 1762
     :sswitch_6
     if-nez p2, :cond_3
 
@@ -5481,19 +5483,19 @@
 
     if-eqz v1, :cond_3
 
-    .line 1765
+    .line 1766
     const/16 v0, 0x6a6
 
     goto :goto_0
 
-    .line 1758
+    .line 1759
     :sswitch_7
     const/16 v0, 0x57e
 
-    .line 1759
+    .line 1760
     goto :goto_0
 
-    .line 1719
+    .line 1720
     :sswitch_8
     const/16 v2, 0x9
 
@@ -5505,12 +5507,12 @@
 
     if-eqz v1, :cond_0
 
-    .line 1721
+    .line 1722
     const/16 v0, 0x6a5
 
     goto :goto_0
 
-    .line 1722
+    .line 1723
     :cond_0
     if-nez p2, :cond_1
 
@@ -5522,28 +5524,28 @@
 
     if-eqz v1, :cond_1
 
-    .line 1725
+    .line 1726
     const/16 v0, 0x646
 
     goto :goto_0
 
-    .line 1727
+    .line 1728
     :cond_1
     if-nez p2, :cond_2
 
-    .line 1729
+    .line 1730
     const/16 v0, 0x640
 
     goto :goto_0
 
-    .line 1732
+    .line 1733
     :cond_2
     const/16 v0, 0x643
 
-    .line 1734
+    .line 1735
     goto :goto_0
 
-    .line 1736
+    .line 1737
     :sswitch_9
     const/16 v2, 0xa
 
@@ -5555,10 +5557,10 @@
 
     if-eqz v1, :cond_3
 
-    .line 1738
+    .line 1739
     const/16 v0, 0x6a5
 
-    .line 1776
+    .line 1777
     :cond_3
     :goto_0
     new-instance v1, Ljava/lang/StringBuilder;
@@ -5611,7 +5613,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1778
+    .line 1779
     return v0
 
     :sswitch_data_0
@@ -5634,12 +5636,12 @@
     .param p1, "phoneId"    # I
     .param p2, "c"    # Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;
 
-    .line 4067
+    .line 4072
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mCapLockObj:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 4068
+    .line 4073
     :try_start_0
     sget-object v1, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
@@ -5653,7 +5655,7 @@
 
     if-eqz v1, :cond_0
 
-    .line 4069
+    .line 4074
     sget-object v1, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -5670,7 +5672,7 @@
 
     goto :goto_0
 
-    .line 4071
+    .line 4076
     :cond_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -5692,14 +5694,14 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4073
+    .line 4078
     :goto_0
     monitor-exit v0
 
-    .line 4074
+    .line 4079
     return-void
 
-    .line 4073
+    .line 4078
     :catchall_0
     move-exception v1
 
@@ -5716,7 +5718,7 @@
     .param p2, "enabledFeatures"    # [I
     .param p3, "disabledFeatures"    # [I
 
-    .line 2157
+    .line 2158
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mListener:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -5725,14 +5727,14 @@
 
     check-cast v0, Ljava/util/HashSet;
 
-    .line 2159
+    .line 2160
     .local v0, "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/android/ims/internal/IImsRegistrationListener;>;"
     if-eqz v0, :cond_0
 
-    .line 2160
+    .line 2161
     monitor-enter v0
 
-    .line 2161
+    .line 2162
     :try_start_0
     new-instance v1, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda10;
 
@@ -5740,7 +5742,7 @@
 
     invoke-virtual {v0, v1}, Ljava/util/HashSet;->forEach(Ljava/util/function/Consumer;)V
 
-    .line 2169
+    .line 2170
     monitor-exit v0
 
     goto :goto_0
@@ -5754,7 +5756,7 @@
 
     throw v1
 
-    .line 2171
+    .line 2172
     :cond_0
     :goto_0
     return-void
@@ -5766,19 +5768,19 @@
     .param p2, "listener"    # Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;
     .param p3, "phoneId"    # I
 
-    .line 4514
+    .line 4519
     if-eqz p1, :cond_2
 
     iget v0, p1, Lcom/mediatek/ims/ImsRegInfo;->mReportType:I
 
     if-ltz v0, :cond_2
 
-    .line 4515
+    .line 4520
     new-instance v0, Landroid/telephony/ims/ImsReasonInfo;
 
     iget v1, p1, Lcom/mediatek/ims/ImsRegInfo;->mErrorCode:I
 
-    .line 4516
+    .line 4521
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->mapSipErrorCode(I)I
 
     move-result v1
@@ -5789,7 +5791,7 @@
 
     invoke-direct {v0, v1, v2, v3}, Landroid/telephony/ims/ImsReasonInfo;-><init>(IILjava/lang/String;)V
 
-    .line 4519
+    .line 4524
     .local v0, "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     iget-object v1, p1, Lcom/mediatek/ims/ImsRegInfo;->mUri:Ljava/lang/String;
 
@@ -5797,7 +5799,7 @@
 
     move-result-object v1
 
-    .line 4521
+    .line 4526
     .local v1, "uris":[Landroid/net/Uri;
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -5829,7 +5831,7 @@
 
     iget-object v4, p1, Lcom/mediatek/ims/ImsRegInfo;->mUri:Ljava/lang/String;
 
-    .line 4522
+    .line 4527
     invoke-static {v3, v4}, Landroid/telephony/Rlog;->pii(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v3
@@ -5874,30 +5876,30 @@
 
     move-result-object v2
 
-    .line 4521
+    .line 4526
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->englog(Ljava/lang/String;)V
 
-    .line 4525
+    .line 4530
     if-nez p2, :cond_1
 
-    .line 4527
+    .line 4532
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMtkListener:Ljava/util/ArrayList;
 
-    .line 4528
+    .line 4533
     invoke-virtual {v2, p3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Ljava/util/HashSet;
 
-    .line 4529
+    .line 4534
     .local v2, "mtklisteners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;>;"
     if-eqz v2, :cond_0
 
-    .line 4530
+    .line 4535
     monitor-enter v2
 
-    .line 4531
+    .line 4536
     :try_start_0
     new-instance v3, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda8;
 
@@ -5905,7 +5907,7 @@
 
     invoke-virtual {v2, v3}, Ljava/util/HashSet;->forEach(Ljava/util/function/Consumer;)V
 
-    .line 4539
+    .line 4544
     monitor-exit v2
 
     goto :goto_0
@@ -5919,13 +5921,13 @@
 
     throw v3
 
-    .line 4541
+    .line 4546
     .end local v2    # "mtklisteners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;>;"
     :cond_0
     :goto_0
     goto :goto_1
 
-    .line 4543
+    .line 4548
     :cond_1
     :try_start_1
     iget v2, p1, Lcom/mediatek/ims/ImsRegInfo;->mReportType:I
@@ -5936,33 +5938,33 @@
     :try_end_1
     .catch Landroid/os/RemoteException; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 4547
+    .line 4552
     goto :goto_1
 
-    .line 4545
+    .line 4550
     :catch_0
     move-exception v2
 
-    .line 4546
+    .line 4551
     .local v2, "e":Landroid/os/RemoteException;
     const-string v3, "onRegistrationImsStateChanged failed!!"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4549
+    .line 4554
     .end local v0    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     .end local v1    # "uris":[Landroid/net/Uri;
     .end local v2    # "e":Landroid/os/RemoteException;
     :goto_1
     goto :goto_2
 
-    .line 4550
+    .line 4555
     :cond_2
     const-string v0, "Do not get +IMSREGURI yet."
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4552
+    .line 4557
     :goto_2
     return-void
 .end method
@@ -5973,7 +5975,7 @@
     .param p2, "c"    # Landroid/telephony/ims/stub/ImsCallSessionImplBase;
     .param p3, "extras"    # Landroid/os/Bundle;
 
-    .line 4087
+    .line 4092
     sget-object v0, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -5986,7 +5988,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 4088
+    .line 4093
     sget-object v0, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -6001,7 +6003,7 @@
 
     invoke-interface {v0, p2, p3}, Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;->notifyIncomingCall(Landroid/telephony/ims/stub/ImsCallSessionImplBase;Landroid/os/Bundle;)V
 
-    .line 4090
+    .line 4095
     :cond_0
     return-void
 .end method
@@ -6011,24 +6013,24 @@
     .param p1, "phoneId"    # I
     .param p2, "ar"    # Landroid/os/AsyncResult;
 
-    .line 4556
+    .line 4561
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mMtkListener:Ljava/util/ArrayList;
 
-    .line 4557
+    .line 4562
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Ljava/util/HashSet;
 
-    .line 4558
+    .line 4563
     .local v0, "mtklisteners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;>;"
     if-eqz v0, :cond_0
 
-    .line 4559
+    .line 4564
     monitor-enter v0
 
-    .line 4560
+    .line 4565
     :try_start_0
     new-instance v1, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda9;
 
@@ -6036,7 +6038,7 @@
 
     invoke-virtual {v0, v1}, Ljava/util/HashSet;->forEach(Ljava/util/function/Consumer;)V
 
-    .line 4567
+    .line 4572
     monitor-exit v0
 
     goto :goto_0
@@ -6050,7 +6052,7 @@
 
     throw v1
 
-    .line 4569
+    .line 4574
     :cond_0
     :goto_0
     return-void
@@ -6061,12 +6063,12 @@
     .param p1, "xuiManager"    # Lcom/mediatek/ims/internal/ImsXuiManager;
     .param p2, "phoneId"    # I
 
-    .line 1985
+    .line 1986
     invoke-virtual {p1, p2}, Lcom/mediatek/ims/internal/ImsXuiManager;->getSelfIdentifyUri(I)[Landroid/net/Uri;
 
     move-result-object v0
 
-    .line 1986
+    .line 1987
     .local v0, "uris":[Landroid/net/Uri;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -6088,7 +6090,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1987
+    .line 1988
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -6115,7 +6117,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->englog(Ljava/lang/String;)V
 
-    .line 1988
+    .line 1989
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mListener:Ljava/util/ArrayList;
 
     invoke-virtual {v1, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -6124,16 +6126,16 @@
 
     check-cast v1, Ljava/util/HashSet;
 
-    .line 1989
+    .line 1990
     .local v1, "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/android/ims/internal/IImsRegistrationListener;>;"
     if-eqz v1, :cond_0
 
     if-eqz v0, :cond_0
 
-    .line 1990
+    .line 1991
     monitor-enter v1
 
-    .line 1991
+    .line 1992
     :try_start_0
     new-instance v2, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda7;
 
@@ -6141,7 +6143,7 @@
 
     invoke-virtual {v1, v2}, Ljava/util/HashSet;->forEach(Ljava/util/function/Consumer;)V
 
-    .line 1998
+    .line 1999
     monitor-exit v1
 
     goto :goto_0
@@ -6155,22 +6157,22 @@
 
     throw v2
 
-    .line 2000
+    .line 2001
     :cond_0
     :goto_0
     invoke-direct {p0, p2, v0}, Lcom/mediatek/ims/ImsService;->updateAssociatedUriChanged(I[Landroid/net/Uri;)V
 
-    .line 2001
+    .line 2002
     return-void
 .end method
 
 .method private notifyRegistrationCapabilityChange(IIZ)V
-    .locals 7
+    .locals 8
     .param p1, "phoneId"    # I
     .param p2, "imsExtInfo"    # I
     .param p3, "staticReg"    # Z
 
-    .line 2182
+    .line 2183
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6211,28 +6213,28 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 2185
+    .line 2186
     const/4 v0, 0x6
 
     new-array v1, v0, [I
 
-    .line 2186
+    .line 2187
     .local v1, "enabledFeatures":[I
     new-array v0, v0, [I
 
-    .line 2187
+    .line 2188
     .local v0, "disabledFeatures":[I
     invoke-direct {p0, p1, p2, v1, v0}, Lcom/mediatek/ims/ImsService;->updateCapabilityChange(II[I[I)V
 
-    .line 2190
+    .line 2191
     invoke-direct {p0, p1, v1, v0}, Lcom/mediatek/ims/ImsService;->updateUtCapabilityChange(I[I[I)V
 
-    .line 2193
+    .line 2194
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->convertCapabilities([I)Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;
 
     move-result-object v2
 
-    .line 2194
+    .line 2195
     .local v2, "capabilities":Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;
     and-int/lit8 v3, p2, 0x4
 
@@ -6240,82 +6242,93 @@
 
     if-ne v3, v4, :cond_0
 
-    .line 2195
+    .line 2196
     const/16 v3, 0x8
 
     invoke-virtual {v2, v3}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
 
-    .line 2198
+    .line 2199
     :cond_0
+    and-int/lit8 v3, p2, 0x40
+
+    const/16 v4, 0x10
+
+    const/16 v5, 0x40
+
+    if-ne v3, v5, :cond_1
+
+    .line 2200
+    invoke-virtual {v2, v4}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
+
+    .line 2203
+    :cond_1
     invoke-static {}, Lcom/mediatek/ims/rcs/UaServiceManager;->getInstance()Lcom/mediatek/ims/rcs/UaServiceManager;
 
     move-result-object v3
 
-    .line 2199
+    .line 2204
     .local v3, "uaSrvMgr":Lcom/mediatek/ims/rcs/UaServiceManager;
-    if-eqz v3, :cond_1
+    if-eqz v3, :cond_2
 
-    .line 2200
-    const/4 v4, 0x0
+    .line 2205
+    const/4 v5, 0x0
 
-    invoke-virtual {v3, p1, v4}, Lcom/mediatek/ims/rcs/UaServiceManager;->setCcNotified(IZ)V
+    invoke-virtual {v3, p1, v5}, Lcom/mediatek/ims/rcs/UaServiceManager;->setCcNotified(IZ)V
 
-    .line 2201
+    .line 2206
     invoke-virtual {v3, p1}, Lcom/mediatek/ims/rcs/UaServiceManager;->imsRegistered(I)Z
 
-    move-result v4
+    move-result v5
 
-    if-eqz v4, :cond_1
+    if-eqz v5, :cond_2
 
-    invoke-virtual {v3, p1}, Lcom/mediatek/ims/rcs/UaServiceManager;->getCapabilities(I)Lcom/mediatek/ims/rcsua/Capability;
-
-    move-result-object v4
-
-    if-eqz v4, :cond_1
-
-    .line 2202
-    const-string v4, "+g.gsma.callcomposer"
-
-    .line 2203
-    .local v4, "capCallComposer":Ljava/lang/String;
     invoke-virtual {v3, p1}, Lcom/mediatek/ims/rcs/UaServiceManager;->getCapabilities(I)Lcom/mediatek/ims/rcsua/Capability;
 
     move-result-object v5
 
-    const-string v6, "+g.gsma.callcomposer"
+    if-eqz v5, :cond_2
 
-    invoke-virtual {v5, v6}, Lcom/mediatek/ims/rcsua/Capability;->contains(Ljava/lang/String;)Z
+    .line 2207
+    const-string v5, "+g.gsma.callcomposer"
 
-    move-result v5
+    .line 2208
+    .local v5, "capCallComposer":Ljava/lang/String;
+    invoke-virtual {v3, p1}, Lcom/mediatek/ims/rcs/UaServiceManager;->getCapabilities(I)Lcom/mediatek/ims/rcsua/Capability;
 
-    if-eqz v5, :cond_1
+    move-result-object v6
 
-    .line 2204
-    const/4 v5, 0x1
+    const-string v7, "+g.gsma.callcomposer"
 
-    invoke-virtual {v3, p1, v5}, Lcom/mediatek/ims/rcs/UaServiceManager;->setCcNotified(IZ)V
+    invoke-virtual {v6, v7}, Lcom/mediatek/ims/rcsua/Capability;->contains(Ljava/lang/String;)Z
 
-    .line 2205
-    const/16 v5, 0x10
+    move-result v6
 
-    invoke-virtual {v2, v5}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
+    if-eqz v6, :cond_2
+
+    .line 2209
+    const/4 v6, 0x1
+
+    invoke-virtual {v3, p1, v6}, Lcom/mediatek/ims/rcs/UaServiceManager;->setCcNotified(IZ)V
 
     .line 2210
-    .end local v4    # "capCallComposer":Ljava/lang/String;
-    :cond_1
-    if-nez p3, :cond_2
-
-    .line 2211
-    invoke-direct {p0, p1, v2}, Lcom/mediatek/ims/ImsService;->notifyCapabilityChanged(ILandroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;)V
+    invoke-virtual {v2, v4}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
 
     .line 2215
+    .end local v5    # "capCallComposer":Ljava/lang/String;
     :cond_2
+    if-nez p3, :cond_3
+
+    .line 2216
+    invoke-direct {p0, p1, v2}, Lcom/mediatek/ims/ImsService;->notifyCapabilityChanged(ILandroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;)V
+
+    .line 2220
+    :cond_3
     invoke-direct {p0, p2, p1}, Lcom/mediatek/ims/ImsService;->checkRttCallType(II)V
 
-    .line 2217
+    .line 2222
     invoke-direct {p0, p1, v1, v0}, Lcom/mediatek/ims/ImsService;->notifyCapabilityChangedEx(I[I[I)V
 
-    .line 2218
+    .line 2223
     return-void
 .end method
 
@@ -6324,33 +6337,33 @@
     .param p1, "phoneId"    # I
     .param p2, "errorCode"    # I
 
-    .line 3953
+    .line 3958
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mMtkListener:Ljava/util/ArrayList;
 
-    .line 3954
+    .line 3959
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Ljava/util/HashSet;
 
-    .line 3955
+    .line 3960
     .local v0, "mtklisteners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;>;"
     if-nez v0, :cond_0
 
-    .line 3956
+    .line 3961
     const-string v1, "notifyRegistrationErrorCode: listeners is null"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3957
+    .line 3962
     return-void
 
-    .line 3959
+    .line 3964
     :cond_0
     monitor-enter v0
 
-    .line 3960
+    .line 3965
     :try_start_0
     new-instance v1, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda0;
 
@@ -6358,13 +6371,13 @@
 
     invoke-virtual {v0, v1}, Ljava/util/HashSet;->forEach(Ljava/util/function/Consumer;)V
 
-    .line 3968
+    .line 3973
     monitor-exit v0
 
-    .line 3969
+    .line 3974
     return-void
 
-    .line 3968
+    .line 3973
     :catchall_0
     move-exception v1
 
@@ -6380,10 +6393,10 @@
     .param p1, "simId"    # I
     .param p2, "oosState"    # I
 
-    .line 3915
+    .line 3920
     invoke-direct {p0, p1, p2}, Lcom/mediatek/ims/ImsService;->handleWifiPdnOOS(II)V
 
-    .line 3917
+    .line 3922
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mListener:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -6392,52 +6405,52 @@
 
     check-cast v0, Ljava/util/HashSet;
 
-    .line 3918
+    .line 3923
     .local v0, "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/android/ims/internal/IImsRegistrationListener;>;"
     if-nez v0, :cond_0
 
-    .line 3919
+    .line 3924
     const-string v1, "notifyRegistrationOOSStateChanged: listeners is null"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3920
+    .line 3925
     return-void
 
-    .line 3922
+    .line 3927
     :cond_0
     monitor-enter v0
 
-    .line 3923
+    .line 3928
     const/4 v1, 0x5
 
-    .line 3924
+    .line 3929
     .local v1, "resultEvent":I
     packed-switch p2, :pswitch_data_0
 
     goto :goto_0
 
-    .line 3934
+    .line 3939
     :pswitch_0
     const/4 v1, 0x7
 
     goto :goto_0
 
-    .line 3930
+    .line 3935
     :pswitch_1
     const/4 v1, 0x5
 
-    .line 3932
+    .line 3937
     goto :goto_0
 
-    .line 3926
+    .line 3931
     :pswitch_2
     const/4 v1, 0x6
 
-    .line 3928
+    .line 3933
     nop
 
-    .line 3939
+    .line 3944
     :goto_0
     :try_start_0
     new-instance v2, Ljava/lang/StringBuilder;
@@ -6464,7 +6477,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3940
+    .line 3945
     invoke-virtual {v0}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
 
     move-result-object v2
@@ -6482,7 +6495,7 @@
 
     check-cast v3, Lcom/android/ims/internal/IImsRegistrationListener;
 
-    .line 3941
+    .line 3946
     .local v3, "l":Lcom/android/ims/internal/IImsRegistrationListener;
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -6504,7 +6517,7 @@
 
     invoke-direct {p0, v4}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3942
+    .line 3947
     const/4 v4, 0x1
 
     invoke-interface {v3, v4, v1}, Lcom/android/ims/internal/IImsRegistrationListener;->registrationServiceCapabilityChanged(II)V
@@ -6512,27 +6525,27 @@
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 3944
+    .line 3949
     .end local v3    # "l":Lcom/android/ims/internal/IImsRegistrationListener;
     goto :goto_1
 
-    .line 3947
+    .line 3952
     :cond_1
     goto :goto_2
 
-    .line 3948
+    .line 3953
     .end local v1    # "resultEvent":I
     :catchall_0
     move-exception v1
 
     goto :goto_3
 
-    .line 3945
+    .line 3950
     .restart local v1    # "resultEvent":I
     :catch_0
     move-exception v2
 
-    .line 3946
+    .line 3951
     .local v2, "e":Landroid/os/RemoteException;
     :try_start_1
     invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -6541,16 +6554,16 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3948
+    .line 3953
     .end local v1    # "resultEvent":I
     .end local v2    # "e":Landroid/os/RemoteException;
     :goto_2
     monitor-exit v0
 
-    .line 3949
+    .line 3954
     return-void
 
-    .line 3948
+    .line 3953
     :goto_3
     monitor-exit v0
     :try_end_1
@@ -6574,12 +6587,12 @@
     .param p2, "imsRegInfo"    # I
     .param p3, "staticReg"    # Z
 
-    .line 2058
+    .line 2059
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mLockObj:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 2059
+    .line 2060
     :try_start_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -6635,7 +6648,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 2063
+    .line 2064
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mListener:Ljava/util/ArrayList;
 
     invoke-virtual {v1, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -6644,45 +6657,45 @@
 
     check-cast v1, Ljava/util/HashSet;
 
-    .line 2064
+    .line 2065
     .local v1, "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/android/ims/internal/IImsRegistrationListener;>;"
     if-nez p2, :cond_2
 
-    .line 2065
+    .line 2066
     invoke-virtual {p0, p1}, Lcom/mediatek/ims/ImsService;->getImsRegistrationTech(I)I
 
     move-result v2
 
-    .line 2066
+    .line 2067
     .local v2, "radioTech":I
     const/4 v3, 0x0
 
     invoke-virtual {p0, p1, v3}, Lcom/mediatek/ims/ImsService;->setWfcRegErrorCodeWithPdn(II)V
 
-    .line 2067
+    .line 2068
     const/4 v4, 0x0
 
     if-nez p3, :cond_0
 
-    .line 2068
+    .line 2069
     const/4 v5, 0x2
 
     invoke-virtual {p0, p1, v5, v2, v4}, Lcom/mediatek/ims/ImsService;->updateImsRegstration(IIILandroid/telephony/ims/ImsReasonInfo;)V
 
-    .line 2073
+    .line 2074
     :cond_0
     invoke-direct {p0, p1, p2, v2, v4}, Lcom/mediatek/ims/ImsService;->updateImsRegstrationEx(IIILandroid/telephony/ims/ImsReasonInfo;)V
 
-    .line 2076
+    .line 2077
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->getOpImsService()Lcom/mediatek/ims/ext/IImsServiceExt;
 
     move-result-object v4
 
-    .line 2077
+    .line 2078
     .local v4, "opImsService":Lcom/mediatek/ims/ext/IImsServiceExt;
     if-eqz v4, :cond_1
 
-    .line 2078
+    .line 2079
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
 
     aget v5, v5, p1
@@ -6697,18 +6710,18 @@
 
     invoke-interface {v4, v5, v6, v7}, Lcom/mediatek/ims/ext/IImsServiceExt;->notifyRegistrationStateChange(ILandroid/os/Handler;Ljava/lang/Object;)V
 
-    .line 2081
+    .line 2082
     :cond_1
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mRegErrorCode:[I
 
     aput v3, v5, p1
 
-    .line 2082
+    .line 2083
     .end local v2    # "radioTech":I
     .end local v4    # "opImsService":Lcom/mediatek/ims/ext/IImsServiceExt;
     goto :goto_0
 
-    .line 2083
+    .line 2084
     :cond_2
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mRegErrorCode:[I
 
@@ -6716,12 +6729,12 @@
 
     invoke-virtual {p0, p1, v2}, Lcom/mediatek/ims/ImsService;->setWfcRegErrorCodeWithPdn(II)V
 
-    .line 2085
+    .line 2086
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsService;->createImsReasonInfo(I)Landroid/telephony/ims/ImsReasonInfo;
 
     move-result-object v2
 
-    .line 2087
+    .line 2088
     .local v2, "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     const/4 v3, 0x3
 
@@ -6729,19 +6742,19 @@
 
     invoke-virtual {p0, p1, v3, v4, v2}, Lcom/mediatek/ims/ImsService;->updateImsRegstration(IIILandroid/telephony/ims/ImsReasonInfo;)V
 
-    .line 2091
+    .line 2092
     invoke-direct {p0, p1, p2, v4, v2}, Lcom/mediatek/ims/ImsService;->updateImsRegstrationEx(IIILandroid/telephony/ims/ImsReasonInfo;)V
 
-    .line 2094
+    .line 2095
     .end local v1    # "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/android/ims/internal/IImsRegistrationListener;>;"
     .end local v2    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     :goto_0
     monitor-exit v0
 
-    .line 2095
+    .line 2096
     return-void
 
-    .line 2094
+    .line 2095
     :catchall_0
     move-exception v1
 
@@ -6756,27 +6769,27 @@
     .locals 1
     .param p1, "state"    # I
 
-    .line 4500
+    .line 4505
     packed-switch p1, :pswitch_data_0
 
-    .line 4508
+    .line 4513
     const-string v0, ""
 
     return-object v0
 
-    .line 4506
+    .line 4511
     :pswitch_0
     const-string v0, "IMS_REGISTER_FAIL"
 
     return-object v0
 
-    .line 4504
+    .line 4509
     :pswitch_1
     const-string v0, "IMS_REGISTERED"
 
     return-object v0
 
-    .line 4502
+    .line 4507
     :pswitch_2
     const-string v0, "IMS_REGISTERING"
 
@@ -6796,7 +6809,7 @@
     .locals 4
     .param p1, "phoneId"    # I
 
-    .line 3779
+    .line 3784
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6817,7 +6830,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3780
+    .line 3785
     invoke-static {}, Lcom/mediatek/ims/internal/ImsXuiManager;->getInstance()Lcom/mediatek/ims/internal/ImsXuiManager;
 
     move-result-object v0
@@ -6826,7 +6839,7 @@
 
     invoke-virtual {v0, p1, v1}, Lcom/mediatek/ims/internal/ImsXuiManager;->setXui(ILjava/lang/String;)V
 
-    .line 3781
+    .line 3786
     const/4 v0, 0x1
 
     new-array v0, v0, [Landroid/net/Uri;
@@ -6841,7 +6854,7 @@
 
     aput-object v2, v0, v3
 
-    .line 3782
+    .line 3787
     .local v0, "uris":[Landroid/net/Uri;
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mListener:Ljava/util/ArrayList;
 
@@ -6851,14 +6864,14 @@
 
     check-cast v2, Ljava/util/HashSet;
 
-    .line 3783
+    .line 3788
     .local v2, "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/android/ims/internal/IImsRegistrationListener;>;"
     if-eqz v2, :cond_0
 
-    .line 3784
+    .line 3789
     monitor-enter v2
 
-    .line 3785
+    .line 3790
     :try_start_0
     new-instance v3, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda4;
 
@@ -6866,7 +6879,7 @@
 
     invoke-virtual {v2, v3}, Ljava/util/HashSet;->forEach(Ljava/util/function/Consumer;)V
 
-    .line 3792
+    .line 3797
     monitor-exit v2
 
     goto :goto_0
@@ -6880,12 +6893,12 @@
 
     throw v1
 
-    .line 3794
+    .line 3799
     :cond_0
     :goto_0
     invoke-direct {p0, p1, v1}, Lcom/mediatek/ims/ImsService;->updateAssociatedUriChanged(I[Landroid/net/Uri;)V
 
-    .line 3795
+    .line 3800
     return-void
 .end method
 
@@ -6893,32 +6906,32 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 3379
+    .line 3384
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsService;->isDcEnableForPhoneId(I)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 3380
+    .line 3385
     new-instance v0, Landroid/content/Intent;
 
     const-string v1, "miui.intent.action.BOOTUP_FONTDO_DCSERVICE"
 
     invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 3381
+    .line 3386
     .local v0, "intent":Landroid/content/Intent;
     const-string v1, "com.cmcc.dcservice"
 
     invoke-virtual {v0, v1}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 3382
+    .line 3387
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-virtual {v1, v0}, Landroid/content/Context;->sendBroadcast(Landroid/content/Intent;)V
 
-    .line 3384
+    .line 3389
     .end local v0    # "intent":Landroid/content/Intent;
     :cond_0
     return-void
@@ -6929,7 +6942,7 @@
     .param p1, "phoneId"    # I
     .param p2, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3640
+    .line 3645
     move/from16 v1, p1
 
     move-object/from16 v8, p2
@@ -6940,7 +6953,7 @@
 
     aput-boolean v2, v0, v1
 
-    .line 3642
+    .line 3647
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v0, v0, v1
@@ -6955,20 +6968,20 @@
 
     invoke-interface {v0, v3, v4, v5}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->registerForCallInfo(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 3645
+    .line 3650
     iget-object v0, v8, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v0, [Ljava/lang/String;
 
     aget-object v2, v0, v2
 
-    .line 3646
+    .line 3651
     .local v2, "callId":Ljava/lang/String;
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mPendingMTCallId:[Ljava/lang/String;
 
     aput-object v2, v0, v1
 
-    .line 3648
+    .line 3653
     iget-object v0, v8, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v0, [Ljava/lang/String;
@@ -6977,7 +6990,7 @@
 
     aget-object v0, v0, v3
 
-    .line 3649
+    .line 3654
     .local v0, "dialString":Ljava/lang/String;
     iget-object v4, v8, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
@@ -6987,7 +7000,7 @@
 
     aget-object v9, v4, v5
 
-    .line 3650
+    .line 3655
     .local v9, "callMode":Ljava/lang/String;
     iget-object v4, v8, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
@@ -6997,7 +7010,7 @@
 
     aget-object v10, v4, v5
 
-    .line 3651
+    .line 3656
     .local v10, "seqNum":Ljava/lang/String;
     iget-object v4, v8, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
@@ -7007,7 +7020,7 @@
 
     aget-object v5, v4, v5
 
-    .line 3653
+    .line 3658
     .local v5, "toLineNum":Ljava/lang/String;
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -7029,7 +7042,7 @@
 
     move-result-object v4
 
-    .line 3654
+    .line 3659
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
@@ -7062,19 +7075,19 @@
 
     move-result-object v4
 
-    .line 3653
+    .line 3658
     invoke-direct {p0, v4}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3657
+    .line 3662
     invoke-static {v1}, Lcom/mediatek/ims/ImsServiceCallTracker;->getInstance(I)Lcom/mediatek/ims/ImsServiceCallTracker;
 
     move-result-object v11
 
-    .line 3659
+    .line 3664
     .local v11, "imsCallTracker":Lcom/mediatek/ims/ImsServiceCallTracker;
     const/4 v4, 0x1
 
-    .line 3662
+    .line 3667
     .local v4, "isAllow":Z
     sget-object v6, Lcom/mediatek/ims/ImsConstants;->PROPERTY_TBCW_MODE:Ljava/lang/String;
 
@@ -7084,7 +7097,7 @@
 
     move-result-object v12
 
-    .line 3666
+    .line 3671
     .local v12, "callWaitingSetting":Ljava/lang/String;
     sget-object v6, Lcom/mediatek/ims/ImsConstants;->TBCW_OFF:Ljava/lang/String;
 
@@ -7100,15 +7113,15 @@
 
     if-eqz v3, :cond_0
 
-    .line 3668
+    .line 3673
     const-string v3, "sendIncomingCallIndication() : PROPERTY_TBCW_MODE = TBCW_OFF. Reject the call as UDUB "
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3670
+    .line 3675
     const/4 v4, 0x0
 
-    .line 3674
+    .line 3679
     :cond_0
     invoke-static {}, Lcom/mediatek/ims/ImsServiceCallTracker;->isEccExistOnAnySlot()Z
 
@@ -7116,15 +7129,15 @@
 
     if-eqz v3, :cond_1
 
-    .line 3675
+    .line 3680
     const-string v3, "sendIncomingCallIndication() : there is an ECC call, dis-allow this incoming call!"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3676
+    .line 3681
     const/4 v4, 0x0
 
-    .line 3680
+    .line 3685
     :cond_1
     const-string v3, "allow_hold_video_call_bool"
 
@@ -7132,33 +7145,33 @@
 
     move-result v13
 
-    .line 3682
+    .line 3687
     .local v13, "isAllowHoldingVideoCall":Z
     if-nez v13, :cond_3
 
-    .line 3684
+    .line 3689
     const-string v3, "sendIncomingCallIndication() : OP01 or OP09 case"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3687
+    .line 3692
     invoke-virtual {v11}, Lcom/mediatek/ims/ImsServiceCallTracker;->isVideoCallExist()Z
 
     move-result v3
 
     if-eqz v3, :cond_2
 
-    .line 3688
+    .line 3693
     const-string v3, "sendIncomingCallIndication() : there is video calls, dis-allow this incoming call!"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3689
+    .line 3694
     const/4 v4, 0x0
 
     goto :goto_0
 
-    .line 3692
+    .line 3697
     :cond_2
     invoke-static {v9}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
@@ -7176,15 +7189,15 @@
 
     if-eqz v3, :cond_3
 
-    .line 3693
+    .line 3698
     const-string v3, "sendIncomingCallIndication() : MT is video calls during call, dis-allow this incoming call!"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3694
+    .line 3699
     const/4 v4, 0x0
 
-    .line 3699
+    .line 3704
     :cond_3
     :goto_0
     sget-object v3, Lcom/mediatek/ims/OperatorUtils$OPID;->OP129:Lcom/mediatek/ims/OperatorUtils$OPID;
@@ -7195,27 +7208,27 @@
 
     if-eqz v3, :cond_4
 
-    .line 3701
+    .line 3706
     const-string v3, "sendIncomingCallIndication() : OP129 case"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3704
+    .line 3709
     invoke-virtual {v11}, Lcom/mediatek/ims/ImsServiceCallTracker;->isConferenceHostCallExist()Z
 
     move-result v3
 
     if-eqz v3, :cond_4
 
-    .line 3705
+    .line 3710
     const-string v3, "sendIncomingCallIndication() : there is conference call, dis-allow this incoming call!"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3706
+    .line 3711
     const/4 v4, 0x0
 
-    .line 3715
+    .line 3720
     :cond_4
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
@@ -7223,7 +7236,7 @@
 
     move-result-object v14
 
-    .line 3716
+    .line 3721
     .local v14, "imsMgr":Lcom/android/ims/ImsManager;
     if-eqz v14, :cond_6
 
@@ -7240,19 +7253,19 @@
 
     goto :goto_2
 
-    .line 3717
+    .line 3722
     :cond_6
     :goto_1
     const-string v3, "sendIncomingCallIndication() : ImsService is not ready"
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3718
+    .line 3723
     const/4 v4, 0x0
 
     move v6, v4
 
-    .line 3724
+    .line 3729
     .end local v4    # "isAllow":Z
     .local v6, "isAllow":Z
     :goto_2
@@ -7276,7 +7289,7 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3756
+    .line 3761
     invoke-static {v10}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v4
@@ -7291,7 +7304,7 @@
     .local v3, "dialString":Ljava/lang/String;
     invoke-direct/range {v0 .. v7}, Lcom/mediatek/ims/ImsService;->setCallIndicationInternal(ILjava/lang/String;Ljava/lang/String;ILjava/lang/String;ZI)V
 
-    .line 3759
+    .line 3764
     return-void
 .end method
 
@@ -7299,7 +7312,7 @@
     .locals 1
     .param p1, "msg"    # Ljava/lang/String;
 
-    .line 4649
+    .line 4654
     invoke-static {p1}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
@@ -7317,10 +7330,10 @@
     .param p6, "isAllow"    # Z
     .param p7, "cause"    # I
 
-    .line 3561
+    .line 3566
     if-eqz p6, :cond_1
 
-    .line 3562
+    .line 3567
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsCallProfile:[Landroid/telephony/ims/ImsCallProfile;
 
     new-instance v1, Landroid/telephony/ims/ImsCallProfile;
@@ -7329,7 +7342,7 @@
 
     aput-object v1, v0, p1
 
-    .line 3563
+    .line 3568
     if-eqz p3, :cond_0
 
     const-string v0, ""
@@ -7340,7 +7353,7 @@
 
     if-nez v0, :cond_0
 
-    .line 3564
+    .line 3569
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7365,7 +7378,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3565
+    .line 3570
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsCallProfile:[Landroid/telephony/ims/ImsCallProfile;
 
     aget-object v0, v0, p1
@@ -7374,7 +7387,7 @@
 
     invoke-virtual {v0, v1, p3}, Landroid/telephony/ims/ImsCallProfile;->setCallExtra(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3566
+    .line 3571
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsCallProfile:[Landroid/telephony/ims/ImsCallProfile;
 
     aget-object v0, v0, p1
@@ -7385,7 +7398,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/telephony/ims/ImsCallProfile;->setCallExtraInt(Ljava/lang/String;I)V
 
-    .line 3574
+    .line 3579
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
@@ -7397,60 +7410,60 @@
 
     move-result-object v0
 
-    .line 3575
+    .line 3580
     .local v0, "msg":Landroid/os/Message;
     new-instance v1, Landroid/os/Bundle;
 
     invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
 
-    .line 3576
+    .line 3581
     .local v1, "b":Landroid/os/Bundle;
     const-string v2, "callId"
 
     invoke-virtual {v1, v2, p2}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3577
+    .line 3582
     const-string v2, "phoneId"
 
     invoke-virtual {v1, v2, p1}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
 
-    .line 3578
+    .line 3583
     const-string v2, "seqNum"
 
     invoke-virtual {v1, v2, p4}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
 
-    .line 3579
+    .line 3584
     invoke-virtual {v0, v1}, Landroid/os/Message;->setData(Landroid/os/Bundle;)V
 
-    .line 3580
+    .line 3585
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v2, v2, p1
 
     invoke-virtual {v2, v0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    .line 3583
+    .line 3588
     .end local v0    # "msg":Landroid/os/Message;
     .end local v1    # "b":Landroid/os/Bundle;
     goto :goto_0
 
-    .line 3584
+    .line 3589
     :cond_1
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v0, v0, p1
 
-    .line 3586
+    .line 3591
     invoke-static {p2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v1
 
-    .line 3584
+    .line 3589
     const/4 v2, 0x1
 
     invoke-interface {v0, v2, v1, p4, p7}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setCallIndication(IIII)V
 
-    .line 3590
+    .line 3595
     :goto_0
     return-void
 .end method
@@ -7460,7 +7473,7 @@
     .param p1, "phoneId"    # I
     .param p2, "enabled"    # Z
 
-    .line 4370
+    .line 4375
     invoke-static {}, Landroid/telephony/CarrierConfigManager;->getDefaultConfig()Landroid/os/PersistableBundle;
 
     move-result-object v0
@@ -7471,13 +7484,13 @@
 
     move-result v0
 
-    .line 4377
+    .line 4382
     .local v0, "defaultSupportVolte":Z
     invoke-virtual {p0, p1}, Lcom/mediatek/ims/ImsService;->getSubIdUsingPhoneId(I)I
 
     move-result v1
 
-    .line 4378
+    .line 4383
     .local v1, "subId":I
     invoke-static {v1}, Landroid/telephony/SubscriptionManager;->isValidSubscriptionId(I)Z
 
@@ -7485,7 +7498,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 4379
+    .line 4384
     const/4 v2, -0x1
 
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
@@ -7496,17 +7509,17 @@
 
     move-result v2
 
-    .line 4381
+    .line 4386
     .local v2, "prevSetting":I
     if-ne v2, p2, :cond_0
 
     goto :goto_1
 
-    .line 4384
+    .line 4389
     :cond_0
     nop
 
-    .line 4385
+    .line 4390
     if-eqz p2, :cond_1
 
     const-string v3, "1"
@@ -7516,11 +7529,11 @@
     :cond_1
     const-string v3, "0"
 
-    .line 4384
+    .line 4389
     :goto_0
     invoke-static {v1, v4, v3}, Landroid/telephony/SubscriptionManager;->setSubscriptionProperty(ILjava/lang/String;Ljava/lang/String;)V
 
-    .line 4393
+    .line 4398
     .end local v1    # "subId":I
     .end local v2    # "prevSetting":I
     :cond_2
@@ -7532,7 +7545,7 @@
 
     move-result-object v1
 
-    .line 4396
+    .line 4401
     const/4 v2, 0x0
 
     if-eqz p2, :cond_3
@@ -7541,41 +7554,41 @@
 
     goto :goto_2
 
-    .line 4397
+    .line 4402
     :cond_3
     move v3, v2
 
     :goto_2
     nop
 
-    .line 4393
+    .line 4398
     const/16 v4, 0xd
 
     const/4 v5, 0x0
 
     invoke-interface {v1, v2, v4, v3, v5}, Lcom/android/ims/internal/IImsConfig;->setFeatureValue(IIILcom/android/ims/ImsConfigListener;)V
 
-    .line 4399
+    .line 4404
     const-string v1, "volte_setting setEnhanced4gLteModeSetting with service not ready yet."
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 4402
+    .line 4407
     goto :goto_3
 
-    .line 4400
+    .line 4405
     :catch_0
     move-exception v1
 
-    .line 4401
+    .line 4406
     .local v1, "e":Landroid/os/RemoteException;
     const-string v2, "volte_setting setEnhanced4gLteModeSetting with exception."
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4407
+    .line 4412
     .end local v0    # "defaultSupportVolte":Z
     .end local v1    # "e":Landroid/os/RemoteException;
     :goto_3
@@ -7587,26 +7600,26 @@
     .param p1, "slot"    # I
     .param p2, "status"    # I
 
-    .line 2330
+    .line 2335
     const-string v0, "Volte status"
 
-    .line 2331
+    .line 2336
     .local v0, "title":Ljava/lang/String;
     const/4 v1, 0x0
 
-    .line 2332
+    .line 2337
     .local v1, "detail":Ljava/lang/String;
     const-string v2, "Volte Icon"
 
-    .line 2333
+    .line 2338
     .local v2, "notificationTag":Ljava/lang/String;
     add-int/lit8 v3, p1, 0x1
 
-    .line 2334
+    .line 2339
     .local v3, "simId":I
     move v4, v3
 
-    .line 2336
+    .line 2341
     .local v4, "notificationId":I
     const-string v5, "ro.vendor.mtk_ims_notification"
 
@@ -7620,10 +7633,10 @@
 
     if-eq v5, v7, :cond_0
 
-    .line 2337
+    .line 2342
     return-void
 
-    .line 2339
+    .line 2344
     :cond_0
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -7645,7 +7658,7 @@
 
     invoke-direct {p0, v5}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 2341
+    .line 2346
     new-instance v5, Landroid/app/NotificationChannel;
 
     sget-object v8, Lcom/mediatek/ims/ImsService;->IMSSERVICE_NOTIFICATION_NAME:Ljava/lang/CharSequence;
@@ -7656,11 +7669,11 @@
 
     invoke-direct {v5, v10, v8, v9}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
 
-    .line 2343
+    .line 2348
     .local v5, "channel":Landroid/app/NotificationChannel;
     iget-object v8, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
-    .line 2344
+    .line 2349
     const-string v9, "notification"
 
     invoke-virtual {v8, v9}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
@@ -7669,13 +7682,13 @@
 
     check-cast v8, Landroid/app/NotificationManager;
 
-    .line 2347
+    .line 2352
     .local v8, "notificationManager":Landroid/app/NotificationManager;
     const-string v9, "IMS "
 
     if-nez p2, :cond_1
 
-    .line 2348
+    .line 2353
     new-instance v11, Ljava/lang/StringBuilder;
 
     invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
@@ -7700,7 +7713,7 @@
 
     goto :goto_0
 
-    .line 2350
+    .line 2355
     :cond_1
     new-instance v11, Ljava/lang/StringBuilder;
 
@@ -7724,104 +7737,104 @@
 
     move-result-object v1
 
-    .line 2353
+    .line 2358
     :goto_0
     invoke-virtual {v8, v5}, Landroid/app/NotificationManager;->createNotificationChannel(Landroid/app/NotificationChannel;)V
 
-    .line 2354
+    .line 2359
     new-instance v9, Landroid/app/Notification$Builder;
 
     iget-object v11, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-direct {v9, v11}, Landroid/app/Notification$Builder;-><init>(Landroid/content/Context;)V
 
-    .line 2355
+    .line 2360
     const v11, 0x108008a
 
     invoke-virtual {v9, v11}, Landroid/app/Notification$Builder;->setSmallIcon(I)Landroid/app/Notification$Builder;
 
     move-result-object v9
 
-    .line 2356
+    .line 2361
     invoke-virtual {v9, v0}, Landroid/app/Notification$Builder;->setContentTitle(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
 
     move-result-object v9
 
-    .line 2357
+    .line 2362
     invoke-virtual {v9, v1}, Landroid/app/Notification$Builder;->setContentText(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
 
     move-result-object v9
 
-    .line 2358
+    .line 2363
     invoke-virtual {v9, v6}, Landroid/app/Notification$Builder;->setAutoCancel(Z)Landroid/app/Notification$Builder;
 
     move-result-object v6
 
-    .line 2359
+    .line 2364
     invoke-virtual {v6, v7}, Landroid/app/Notification$Builder;->setVisibility(I)Landroid/app/Notification$Builder;
 
     move-result-object v6
 
-    .line 2360
+    .line 2365
     const/4 v7, -0x1
 
     invoke-virtual {v6, v7}, Landroid/app/Notification$Builder;->setDefaults(I)Landroid/app/Notification$Builder;
 
     move-result-object v6
 
-    .line 2361
+    .line 2366
     invoke-virtual {v6, v10}, Landroid/app/Notification$Builder;->setChannelId(Ljava/lang/String;)Landroid/app/Notification$Builder;
 
     move-result-object v6
 
-    .line 2362
+    .line 2367
     invoke-virtual {v6}, Landroid/app/Notification$Builder;->build()Landroid/app/Notification;
 
     move-result-object v6
 
-    .line 2364
+    .line 2369
     .local v6, "notification":Landroid/app/Notification;
     const-string v7, "Volte Icon"
 
     invoke-virtual {v8, v7, v4, v6}, Landroid/app/NotificationManager;->notify(Ljava/lang/String;ILandroid/app/Notification;)V
 
-    .line 2366
+    .line 2371
     return-void
 .end method
 
 .method private startWfoService()V
     .locals 2
 
-    .line 1052
+    .line 1053
     iget v0, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     new-array v0, v0, [Z
 
     iput-object v0, p0, Lcom/mediatek/ims/ImsService;->mTempDisableWFC:[Z
 
-    .line 1054
+    .line 1055
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/WfoService;->getInstance(Landroid/content/Context;)Lcom/mediatek/wfo/impl/WfoService;
 
     move-result-object v0
 
-    .line 1055
+    .line 1056
     .local v0, "wService":Lcom/mediatek/wfo/impl/WfoService;
     if-eqz v0, :cond_0
 
-    .line 1056
+    .line 1057
     invoke-virtual {v0}, Lcom/mediatek/wfo/impl/WfoService;->makeWfoService()V
 
     goto :goto_0
 
-    .line 1058
+    .line 1059
     :cond_0
     const-string v1, "startWfoService fail, getInstance is null"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1060
+    .line 1061
     :goto_0
     return-void
 .end method
@@ -7830,31 +7843,31 @@
     .locals 5
     .param p1, "before"    # Ljava/lang/String;
 
-    .line 4624
+    .line 4629
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 4625
+    .line 4630
     const-string v0, ""
 
     return-object v0
 
-    .line 4628
+    .line 4633
     :cond_0
     invoke-virtual {p1}, Ljava/lang/String;->getBytes()[B
 
     move-result-object v0
 
-    .line 4629
+    .line 4634
     .local v0, "bytes":[B
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 4630
+    .line 4635
     .local v1, "str":Ljava/lang/StringBuilder;
     const/4 v2, 0x0
 
@@ -7864,7 +7877,7 @@
 
     if-ge v2, v3, :cond_1
 
-    .line 4631
+    .line 4636
     aget-byte v3, v0, v2
 
     invoke-static {v3}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
@@ -7883,12 +7896,12 @@
 
     invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4630
+    .line 4635
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 4634
+    .line 4639
     .end local v2    # "i":I
     :cond_1
     new-instance v2, Ljava/lang/StringBuilder;
@@ -7925,7 +7938,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4635
+    .line 4640
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
@@ -7938,7 +7951,7 @@
     .param p1, "phoneId"    # I
     .param p2, "errCode"    # I
 
-    .line 3423
+    .line 3428
     const-string v0, "ro.vendor.mtk_telephony_add_on_policy"
 
     const-string v1, "0"
@@ -7955,23 +7968,23 @@
 
     if-eqz v0, :cond_2
 
-    .line 3424
+    .line 3429
     if-eqz p2, :cond_1
 
-    .line 3425
+    .line 3430
     const/4 v0, 0x7
 
     new-array v0, v0, [I
 
     fill-array-data v0, :array_0
 
-    .line 3427
+    .line 3432
     .local v0, "ret":[I
     new-instance v1, Ljava/util/ArrayList;
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3428
+    .line 3433
     .local v1, "result":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
     const/4 v2, 0x0
 
@@ -7981,7 +7994,7 @@
 
     if-ge v2, v3, :cond_0
 
-    .line 3429
+    .line 3434
     aget v3, v0, v2
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -7990,12 +8003,12 @@
 
     invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3428
+    .line 3433
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 3431
+    .line 3436
     .end local v2    # "i":I
     :cond_0
     new-instance v2, Landroid/os/AsyncResult;
@@ -8004,7 +8017,7 @@
 
     invoke-direct {v2, v3, v1, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 3432
+    .line 3437
     .local v2, "ar":Landroid/os/AsyncResult;
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
@@ -8014,19 +8027,19 @@
 
     aget-object v4, v4, p1
 
-    .line 3433
+    .line 3438
     const/16 v5, 0x26
 
     invoke-virtual {v4, v5, v2}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
 
     move-result-object v4
 
-    .line 3432
+    .line 3437
     const-wide/16 v5, 0x3e8
 
     invoke-virtual {v3, v4, v5, v6}, Landroid/os/Handler;->sendMessageDelayed(Landroid/os/Message;J)Z
 
-    .line 3436
+    .line 3441
     .end local v0    # "ret":[I
     .end local v1    # "result":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
     .end local v2    # "ar":Landroid/os/AsyncResult;
@@ -8035,7 +8048,7 @@
 
     return v0
 
-    .line 3438
+    .line 3443
     :cond_2
     const/4 v0, 0x0
 
@@ -8058,12 +8071,12 @@
     .param p1, "slotId"    # I
     .param p2, "uris"    # [Landroid/net/Uri;
 
-    .line 2004
+    .line 2005
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mLockUri:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 2005
+    .line 2006
     :try_start_0
     sget-object v1, Lcom/mediatek/ims/ImsService;->sMtkImsRegImpl:Ljava/util/HashMap;
 
@@ -8079,11 +8092,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2006
+    .line 2007
     .local v1, "imsReg":Lcom/mediatek/ims/MtkImsRegistrationImpl;
     if-eqz v1, :cond_0
 
-    .line 2008
+    .line 2009
     :try_start_1
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -8111,7 +8124,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 2009
+    .line 2010
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -8138,7 +8151,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->englog(Ljava/lang/String;)V
 
-    .line 2010
+    .line 2011
     invoke-virtual {v1, p2}, Lcom/mediatek/ims/MtkImsRegistrationImpl;->onSubscriberAssociatedUriChanged([Landroid/net/Uri;)V
     :try_end_1
     .catch Ljava/lang/IllegalStateException; {:try_start_1 .. :try_end_1} :catch_0
@@ -8146,11 +8159,11 @@
 
     goto :goto_0
 
-    .line 2011
+    .line 2012
     :catch_0
     move-exception v2
 
-    .line 2012
+    .line 2013
     .local v2, "e":Ljava/lang/IllegalStateException;
     :try_start_2
     new-instance v3, Ljava/lang/StringBuilder;
@@ -8173,12 +8186,12 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 2013
+    .line 2014
     .end local v2    # "e":Ljava/lang/IllegalStateException;
     :goto_0
     goto :goto_1
 
-    .line 2015
+    .line 2016
     :cond_0
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -8200,15 +8213,15 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 2017
+    .line 2018
     .end local v1    # "imsReg":Lcom/mediatek/ims/MtkImsRegistrationImpl;
     :goto_1
     monitor-exit v0
 
-    .line 2018
+    .line 2019
     return-void
 
-    .line 2017
+    .line 2018
     :catchall_0
     move-exception v1
 
@@ -8226,7 +8239,7 @@
     .param p3, "enabledFeatures"    # [I
     .param p4, "disabledFeatures"    # [I
 
-    .line 2099
+    .line 2100
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8257,7 +8270,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 2101
+    .line 2102
     const/4 v0, 0x0
 
     .local v0, "i":I
@@ -8266,20 +8279,20 @@
 
     if-ge v0, v1, :cond_0
 
-    .line 2102
+    .line 2103
     const/4 v1, -0x1
 
     aput v1, p3, v0
 
-    .line 2103
+    .line 2104
     aput v1, p4, v0
 
-    .line 2101
+    .line 2102
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 2106
+    .line 2107
     .end local v0    # "i":I
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
@@ -8298,22 +8311,22 @@
 
     if-ne v0, v3, :cond_1
 
-    .line 2108
+    .line 2109
     aput v2, p3, v2
 
-    .line 2110
+    .line 2111
     aput v1, p3, v1
 
     goto :goto_1
 
-    .line 2113
+    .line 2114
     :cond_1
     aput v2, p4, v2
 
-    .line 2115
+    .line 2116
     aput v1, p4, v1
 
-    .line 2119
+    .line 2120
     :goto_1
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
 
@@ -8327,16 +8340,16 @@
 
     if-ne v0, v1, :cond_2
 
-    .line 2121
+    .line 2122
     aput v3, p3, v3
 
     goto :goto_2
 
-    .line 2124
+    .line 2125
     :cond_2
     aput v3, p4, v3
 
-    .line 2128
+    .line 2129
     :goto_2
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
 
@@ -8358,27 +8371,27 @@
 
     if-nez v0, :cond_3
 
-    .line 2131
+    .line 2132
     aput v4, p3, v4
 
-    .line 2133
+    .line 2134
     aput v2, p3, v2
 
-    .line 2135
+    .line 2136
     const-string v0, "[WFC]IMS_VOICE_OVER_WIFI"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
     goto :goto_3
 
-    .line 2137
+    .line 2138
     :cond_3
     aput v4, p4, v4
 
-    .line 2139
+    .line 2140
     aput v2, p4, v2
 
-    .line 2143
+    .line 2144
     :goto_3
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
 
@@ -8392,21 +8405,21 @@
 
     if-ne v0, v1, :cond_4
 
-    .line 2145
+    .line 2146
     aput v2, p3, v2
 
-    .line 2147
+    .line 2148
     const-string v0, "[WFC]IMS_VIDEO_OVER_WIFI"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
     goto :goto_4
 
-    .line 2149
+    .line 2150
     :cond_4
     aput v2, p4, v2
 
-    .line 2153
+    .line 2154
     :goto_4
     return-void
 .end method
@@ -8416,7 +8429,7 @@
     .param p1, "slotId"    # I
     .param p2, "rat"    # I
 
-    .line 4774
+    .line 4779
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8447,25 +8460,25 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4776
+    .line 4781
     new-instance v0, Landroid/content/Intent;
 
     const-string v1, "com.mediatek.ims.ACTION_VODATA_PDN_STATUS"
 
     invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 4778
+    .line 4783
     .local v0, "intent":Landroid/content/Intent;
     const-string v1, "android:phone_id"
 
     invoke-virtual {v0, v1, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
-    .line 4779
+    .line 4784
     const-string v1, "ims_pdn_over_rat"
 
     invoke-virtual {v0, v1, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
-    .line 4781
+    .line 4786
     return-void
 .end method
 
@@ -8476,7 +8489,7 @@
     .param p3, "tech"    # I
     .param p4, "imsReasonInfo"    # Landroid/telephony/ims/ImsReasonInfo;
 
-    .line 2023
+    .line 2024
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mListener:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -8485,17 +8498,17 @@
 
     check-cast v0, Ljava/util/HashSet;
 
-    .line 2025
+    .line 2026
     .local v0, "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/android/ims/internal/IImsRegistrationListener;>;"
     if-eqz v0, :cond_1
 
-    .line 2026
+    .line 2027
     monitor-enter v0
 
-    .line 2027
+    .line 2028
     if-nez p2, :cond_0
 
-    .line 2028
+    .line 2029
     :try_start_0
     new-instance v1, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda2;
 
@@ -8505,7 +8518,7 @@
 
     goto :goto_0
 
-    .line 2037
+    .line 2038
     :cond_0
     new-instance v1, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda3;
 
@@ -8513,7 +8526,7 @@
 
     invoke-virtual {v0, v1}, Ljava/util/HashSet;->forEach(Ljava/util/function/Consumer;)V
 
-    .line 2045
+    .line 2046
     :goto_0
     monitor-exit v0
 
@@ -8528,7 +8541,7 @@
 
     throw v1
 
-    .line 2047
+    .line 2048
     :cond_1
     :goto_1
     return-void
@@ -8539,24 +8552,24 @@
     .param p1, "context"    # Landroid/content/Context;
     .param p2, "phoneId"    # I
 
-    .line 1339
+    .line 1340
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     if-nez v0, :cond_0
 
-    .line 1340
+    .line 1341
     invoke-static {p1}, Lcom/mediatek/ims/plugin/ExtensionFactory;->makeOemPluginFactory(Landroid/content/Context;)Lcom/mediatek/ims/plugin/OemPluginFactory;
 
     move-result-object v0
 
-    .line 1341
+    .line 1342
     invoke-interface {v0, p1}, Lcom/mediatek/ims/plugin/OemPluginFactory;->makeImsManagerPlugin(Landroid/content/Context;)Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     move-result-object v0
 
     iput-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
-    .line 1344
+    .line 1345
     :cond_0
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMims()Z
 
@@ -8564,7 +8577,7 @@
 
     if-nez v0, :cond_2
 
-    .line 1345
+    .line 1346
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->getMainCapabilityPhoneId()I
 
     move-result v0
@@ -8573,7 +8586,7 @@
 
     goto :goto_0
 
-    .line 1349
+    .line 1350
     :cond_1
     const-string v0, "updateImsServiceConfig, Do not update if phoneId is not main capability"
 
@@ -8581,14 +8594,14 @@
 
     goto :goto_1
 
-    .line 1347
+    .line 1348
     :cond_2
     :goto_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     invoke-interface {v0, p1, p2}, Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;->updateImsServiceConfig(Landroid/content/Context;I)V
 
-    .line 1351
+    .line 1352
     :goto_1
     return-void
 .end method
@@ -8599,7 +8612,7 @@
     .param p2, "enabledFeatures"    # [I
     .param p3, "disabledFeatures"    # [I
 
-    .line 2234
+    .line 2239
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkSSExt:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -8612,7 +8625,7 @@
 
     if-eqz v0, :cond_2
 
-    .line 2235
+    .line 2240
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkSSExt:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -8629,7 +8642,7 @@
 
     move-result v0
 
-    .line 2236
+    .line 2241
     .local v0, "utCap":I
     sget-object v1, Lcom/mediatek/ims/OperatorUtils$OPID;->OP09:Lcom/mediatek/ims/OperatorUtils$OPID;
 
@@ -8643,7 +8656,7 @@
 
     if-eqz v1, :cond_0
 
-    .line 2237
+    .line 2242
     const-string v1, "persist.vendor.mtk_ct_volte_support"
 
     invoke-static {v1, v3}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
@@ -8659,7 +8672,7 @@
     :cond_0
     nop
 
-    .line 2238
+    .line 2243
     .local v3, "isUtDefaultEnabled":Z
     :goto_0
     new-instance v1, Ljava/lang/StringBuilder;
@@ -8702,20 +8715,20 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 2241
+    .line 2246
     if-eq v0, v2, :cond_1
 
     if-nez v0, :cond_2
 
     if-eqz v3, :cond_2
 
-    .line 2242
+    .line 2247
     :cond_1
     const/4 v1, 0x4
 
     aput v1, p2, v1
 
-    .line 2246
+    .line 2251
     .end local v0    # "utCap":I
     .end local v3    # "isUtDefaultEnabled":Z
     :cond_2
@@ -8730,12 +8743,62 @@
     .param p2, "success"    # Z
     .param p3, "cause"    # I
 
-    .line 3843
+    .line 3848
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
     const-string v1, "acknowledgeLastIncomingCdmaSms, success "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    const-string v1, ", cause "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
+
+    .line 3849
+    iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
+
+    aget-object v0, v0, p1
+
+    const/4 v1, 0x0
+
+    invoke-interface {v0, p2, p3, v1}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->acknowledgeLastIncomingCdmaSmsEx(ZILandroid/os/Message;)V
+
+    .line 3850
+    return-void
+.end method
+
+.method public acknowledgeLastIncomingGsmSms(IZI)V
+    .locals 2
+    .param p1, "phoneId"    # I
+    .param p2, "success"    # Z
+    .param p3, "cause"    # I
+
+    .line 3843
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "acknowledgeLastIncomingGsmSms, success "
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -8768,110 +8831,60 @@
 
     const/4 v1, 0x0
 
-    invoke-interface {v0, p2, p3, v1}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->acknowledgeLastIncomingCdmaSmsEx(ZILandroid/os/Message;)V
-
-    .line 3845
-    return-void
-.end method
-
-.method public acknowledgeLastIncomingGsmSms(IZI)V
-    .locals 2
-    .param p1, "phoneId"    # I
-    .param p2, "success"    # Z
-    .param p3, "cause"    # I
-
-    .line 3838
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "acknowledgeLastIncomingGsmSms, success "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    const-string v1, ", cause "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
-
-    .line 3839
-    iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    aget-object v0, v0, p1
-
-    const/4 v1, 0x0
-
     invoke-interface {v0, p2, p3, v1}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->acknowledgeLastIncomingGsmSms(ZILandroid/os/Message;)V
 
-    .line 3840
+    .line 3845
     return-void
 .end method
 
 .method bindAndRegisterWifiOffloadService()V
     .locals 2
 
-    .line 1916
+    .line 1917
     sget-object v0, Lcom/mediatek/ims/ImsService;->sWifiOffloadService:Lcom/mediatek/wfo/IWifiOffloadService;
 
     if-nez v0, :cond_1
 
-    .line 1918
+    .line 1919
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->checkAndBindWifiOffloadService()V
 
-    .line 1919
+    .line 1920
     sget-object v0, Lcom/mediatek/ims/ImsService;->sWifiOffloadService:Lcom/mediatek/wfo/IWifiOffloadService;
 
     if-eqz v0, :cond_0
 
-    .line 1921
+    .line 1922
     :try_start_0
     sget-object v0, Lcom/mediatek/ims/ImsService;->sWifiOffloadService:Lcom/mediatek/wfo/IWifiOffloadService;
 
-    .line 1922
+    .line 1923
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->createWifiOffloadListenerProxy()Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;
 
     move-result-object v1
 
-    .line 1921
+    .line 1922
     invoke-interface {v0, v1}, Lcom/mediatek/wfo/IWifiOffloadService;->registerForHandoverEvent(Lcom/mediatek/wfo/IWifiOffloadListener;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
     goto :goto_0
 
-    .line 1923
+    .line 1924
     :catch_0
     move-exception v0
 
-    .line 1924
+    .line 1925
     .local v0, "e":Landroid/os/RemoteException;
     const-string v1, "can\'t register handover event"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1925
+    .line 1926
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_0
     goto :goto_1
 
-    .line 1927
+    .line 1928
     :cond_0
     const-string v0, "persist.vendor.mtk_wfc_support"
 
@@ -8885,12 +8898,12 @@
 
     if-ne v0, v1, :cond_1
 
-    .line 1928
+    .line 1929
     const-string v0, "can\'t get WifiOffloadService"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1932
+    .line 1933
     :cond_1
     :goto_1
     return-void
@@ -8901,7 +8914,7 @@
     .param p1, "phoneId"    # I
     .param p2, "request"    # Landroid/telephony/ims/feature/CapabilityChangeRequest;
 
-    .line 4641
+    .line 4646
     sget-object v0, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -8914,7 +8927,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 4642
+    .line 4647
     sget-object v0, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -8931,7 +8944,7 @@
 
     goto :goto_0
 
-    .line 4644
+    .line 4649
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -8953,7 +8966,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4646
+    .line 4651
     :goto_0
     return-void
 .end method
@@ -8965,7 +8978,7 @@
     .param p3, "callId"    # Ljava/lang/String;
     .param p4, "phoneId"    # I
 
-    .line 1187
+    .line 1188
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8986,7 +8999,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1189
+    .line 1190
     const/4 v0, 0x0
 
     if-eqz p2, :cond_1
@@ -8997,7 +9010,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 1190
+    .line 1191
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aget-object v1, v1, p4
@@ -9006,7 +9019,7 @@
 
     move-result-object v1
 
-    .line 1192
+    .line 1193
     .local v1, "pendingMTsession":Lcom/mediatek/ims/internal/IMtkImsCallSession;
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -9042,7 +9055,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1195
+    .line 1196
     :try_start_0
     invoke-interface {v1}, Lcom/mediatek/ims/internal/IMtkImsCallSession;->getCallId()Ljava/lang/String;
 
@@ -9054,22 +9067,22 @@
 
     if-eqz v2, :cond_0
 
-    .line 1196
+    .line 1197
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aput-object v0, v2, p4
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1200
+    .line 1201
     :cond_0
     goto :goto_0
 
-    .line 1198
+    .line 1199
     :catch_0
     move-exception v2
 
-    .line 1203
+    .line 1204
     .end local v1    # "pendingMTsession":Lcom/mediatek/ims/internal/IMtkImsCallSession;
     :cond_1
     :goto_0
@@ -9077,7 +9090,7 @@
 
     move-result-object v1
 
-    .line 1205
+    .line 1206
     .local v1, "aospCallSessionImpl":Lcom/android/ims/internal/IImsCallSession;
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -9099,7 +9112,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1207
+    .line 1208
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
     invoke-interface {v2, v1}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
@@ -9108,7 +9121,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 1209
+    .line 1210
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
     invoke-interface {v2, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -9117,7 +9130,7 @@
 
     check-cast v2, Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
-    .line 1211
+    .line 1212
     .local v2, "mtk_cs":Lcom/mediatek/ims/MtkImsCallSessionProxy;
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -9139,22 +9152,22 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1213
+    .line 1214
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
     invoke-interface {v3, v1}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 1215
+    .line 1216
     invoke-virtual {v2, v0}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->setAospCallSessionProxy(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 1216
+    .line 1217
     .end local v2    # "mtk_cs":Lcom/mediatek/ims/MtkImsCallSessionProxy;
     invoke-virtual {p1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->setMtkCallSessionProxy(Lcom/mediatek/ims/MtkImsCallSessionProxy;)V
 
-    .line 1218
+    .line 1219
     nop
 
-    .line 1220
+    .line 1221
     :cond_2
     return-void
 .end method
@@ -9163,19 +9176,19 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1969
+    .line 1970
     const-string v0, "cleanMtkPendingMT()"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1970
+    .line 1971
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aget-object v0, v0, p1
 
     if-eqz v0, :cond_0
 
-    .line 1971
+    .line 1972
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aget-object v0, v0, p1
@@ -9184,19 +9197,19 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->setServiceImpl(Lcom/mediatek/ims/internal/IMtkImsCallSession;)V
 
-    .line 1972
+    .line 1973
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aput-object v1, v0, p1
 
-    .line 1973
+    .line 1974
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mIsPendingMTTerminated:[Z
 
     const/4 v1, 0x0
 
     aput-boolean v1, v0, p1
 
-    .line 1975
+    .line 1976
     :cond_0
     return-void
 .end method
@@ -9208,24 +9221,24 @@
     .param p3, "callId"    # Ljava/lang/String;
     .param p4, "phoneId"    # I
 
-    .line 4825
+    .line 4830
     if-nez p1, :cond_0
 
-    .line 4826
+    .line 4831
     const-string v0, "cleanMtkPendingMT : cs = null"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4827
+    .line 4832
     return-void
 
-    .line 4829
+    .line 4834
     :cond_0
     invoke-virtual {p1}, Lcom/mediatek/ims/ImsCallSessionProxy;->getServiceImpl()Lcom/android/ims/internal/IImsCallSession;
 
     move-result-object v0
 
-    .line 4830
+    .line 4835
     .local v0, "aospCallSessionImpl":Lcom/android/ims/internal/IImsCallSession;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -9247,7 +9260,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4831
+    .line 4836
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
     invoke-interface {v1, v0}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
@@ -9256,17 +9269,17 @@
 
     if-eqz v1, :cond_4
 
-    .line 4832
+    .line 4837
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
-    .line 4833
+    .line 4838
     invoke-interface {v1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
-    .line 4834
+    .line 4839
     .local v1, "mtk_cs":Lcom/mediatek/ims/MtkImsCallSessionProxy;
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -9288,7 +9301,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4835
+    .line 4840
     const/4 v2, 0x0
 
     if-eqz p2, :cond_2
@@ -9306,7 +9319,7 @@
 
     if-ne v3, v1, :cond_2
 
-    .line 4836
+    .line 4841
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aget-object v3, v3, p4
@@ -9315,7 +9328,7 @@
 
     move-result-object v3
 
-    .line 4837
+    .line 4842
     .local v3, "pendingMTsession":Lcom/mediatek/ims/internal/IMtkImsCallSession;
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -9351,7 +9364,7 @@
 
     invoke-direct {p0, v4}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4840
+    .line 4845
     if-eqz v3, :cond_1
 
     :try_start_0
@@ -9361,7 +9374,7 @@
 
     if-eqz v4, :cond_1
 
-    .line 4841
+    .line 4846
     invoke-interface {v3}, Lcom/mediatek/ims/internal/IMtkImsCallSession;->getCallId()Ljava/lang/String;
 
     move-result-object v4
@@ -9372,7 +9385,7 @@
 
     if-eqz v4, :cond_1
 
-    .line 4842
+    .line 4847
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aput-object v2, v4, p4
@@ -9381,11 +9394,11 @@
 
     goto :goto_0
 
-    .line 4844
+    .line 4849
     :catch_0
     move-exception v4
 
-    .line 4845
+    .line 4850
     .local v4, "e":Landroid/os/RemoteException;
     const-string v5, "cleanMtkPendingMT : RemoteException"
 
@@ -9393,13 +9406,13 @@
 
     goto :goto_1
 
-    .line 4846
+    .line 4851
     .end local v4    # "e":Landroid/os/RemoteException;
     :cond_1
     :goto_0
     nop
 
-    .line 4849
+    .line 4854
     .end local v3    # "pendingMTsession":Lcom/mediatek/ims/internal/IMtkImsCallSession;
     :cond_2
     :goto_1
@@ -9407,20 +9420,20 @@
 
     invoke-interface {v3, v0}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 4850
+    .line 4855
     if-eqz v1, :cond_3
 
-    .line 4851
+    .line 4856
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->setAospCallSessionProxy(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 4853
+    .line 4858
     :cond_3
     invoke-virtual {p1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->setMtkCallSessionProxy(Lcom/mediatek/ims/MtkImsCallSessionProxy;)V
 
-    .line 4854
+    .line 4859
     nop
 
-    .line 4856
+    .line 4861
     :cond_4
     return-void
 .end method
@@ -9428,12 +9441,12 @@
 .method protected clearImsRilRequest()V
     .locals 3
 
-    .line 4784
+    .line 4789
     const-string v0, "clearImsRilRequest()"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4785
+    .line 4790
     const/4 v0, 0x0
 
     .local v0, "i":I
@@ -9442,14 +9455,14 @@
 
     if-ge v0, v1, :cond_1
 
-    .line 4786
+    .line 4791
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v1, v1, v0
 
     if-eqz v1, :cond_0
 
-    .line 4787
+    .line 4792
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v1, v1, v0
@@ -9460,13 +9473,13 @@
 
     invoke-virtual {v1, v2, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->clearRequestList(IZ)V
 
-    .line 4785
+    .line 4790
     :cond_0
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 4790
+    .line 4795
     .end local v0    # "i":I
     :cond_1
     return-void
@@ -9476,15 +9489,15 @@
     .locals 10
     .param p1, "xui"    # Ljava/lang/String;
 
-    .line 4653
+    .line 4658
     if-nez p1, :cond_0
 
-    .line 4654
+    .line 4659
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 4656
+    .line 4661
     :cond_0
     const-string v0, ","
 
@@ -9492,15 +9505,15 @@
 
     move-result-object v0
 
-    .line 4657
+    .line 4662
     .local v0, "ids":[Ljava/lang/String;
     array-length v1, v0
 
-    .line 4658
+    .line 4663
     .local v1, "len":I
     new-array v2, v1, [Landroid/net/Uri;
 
-    .line 4660
+    .line 4665
     .local v2, "uris":[Landroid/net/Uri;
     const/4 v3, 0x0
 
@@ -9508,20 +9521,20 @@
     :goto_0
     if-ge v3, v1, :cond_3
 
-    .line 4661
+    .line 4666
     aget-object v4, v0, v3
 
     invoke-static {v4}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     move-result-object v4
 
-    .line 4662
+    .line 4667
     .local v4, "uri":Landroid/net/Uri;
     invoke-virtual {v4}, Landroid/net/Uri;->getSchemeSpecificPart()Ljava/lang/String;
 
     move-result-object v5
 
-    .line 4663
+    .line 4668
     .local v5, "number":Ljava/lang/String;
     invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -9529,15 +9542,15 @@
 
     if-eqz v6, :cond_1
 
-    .line 4664
+    .line 4669
     const-string v6, "empty XUI"
 
     invoke-direct {p0, v6}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4665
+    .line 4670
     goto :goto_1
 
-    .line 4667
+    .line 4672
     :cond_1
     const-string v6, "[@;:]"
 
@@ -9545,34 +9558,34 @@
 
     move-result-object v6
 
-    .line 4668
+    .line 4673
     .local v6, "numberParts":[Ljava/lang/String;
     array-length v7, v6
 
     if-nez v7, :cond_2
 
-    .line 4669
+    .line 4674
     const-string v7, "no number in XUI handle"
 
     invoke-direct {p0, v7}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4670
+    .line 4675
     goto :goto_1
 
-    .line 4672
+    .line 4677
     :cond_2
     const/4 v7, 0x0
 
     aget-object v5, v6, v7
 
-    .line 4673
+    .line 4678
     invoke-static {v5}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     move-result-object v7
 
     aput-object v7, v2, v3
 
-    .line 4675
+    .line 4680
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
@@ -9601,7 +9614,7 @@
 
     invoke-direct {p0, v7}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4660
+    .line 4665
     .end local v4    # "uri":Landroid/net/Uri;
     .end local v5    # "number":Ljava/lang/String;
     .end local v6    # "numberParts":[Ljava/lang/String;
@@ -9610,7 +9623,7 @@
 
     goto :goto_0
 
-    .line 4677
+    .line 4682
     .end local v3    # "i":I
     :cond_3
     return-object v2
@@ -9620,14 +9633,14 @@
     .locals 3
     .param p1, "phoneId"    # I
 
-    .line 1476
+    .line 1477
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1477
+    .line 1478
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9648,10 +9661,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1478
+    .line 1479
     return-void
 
-    .line 1480
+    .line 1481
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -9673,19 +9686,19 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1481
+    .line 1482
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMims()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    .line 1482
+    .line 1483
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->getMainCapabilityPhoneId()I
 
     move-result p1
 
-    .line 1483
+    .line 1484
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9706,7 +9719,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1485
+    .line 1486
     :cond_1
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -9716,17 +9729,17 @@
 
     aget-object v1, v1, p1
 
-    .line 1486
+    .line 1487
     const/16 v2, 0x10
 
     invoke-virtual {v1, v2}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v1
 
-    .line 1485
+    .line 1486
     invoke-interface {v0, v1}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->deregisterIms(Landroid/os/Message;)V
 
-    .line 1487
+    .line 1488
     return-void
 .end method
 
@@ -9735,7 +9748,7 @@
     .param p1, "phoneId"    # I
     .param p2, "cause"    # I
 
-    .line 1493
+    .line 1494
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9766,19 +9779,19 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1495
+    .line 1496
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMims()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1496
+    .line 1497
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->getMainCapabilityPhoneId()I
 
     move-result p1
 
-    .line 1497
+    .line 1498
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9799,7 +9812,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1499
+    .line 1500
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -9809,17 +9822,17 @@
 
     aget-object v1, v1, p1
 
-    .line 1500
+    .line 1501
     const/16 v2, 0x10
 
     invoke-virtual {v1, v2}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v1
 
-    .line 1499
+    .line 1500
     invoke-interface {v0, p2, v1}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->deregisterImsWithCause(ILandroid/os/Message;)V
 
-    .line 1501
+    .line 1502
     return-void
 .end method
 
@@ -9827,7 +9840,7 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1375
+    .line 1376
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9848,14 +9861,14 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1377
+    .line 1378
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1378
+    .line 1379
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9882,10 +9895,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1379
+    .line 1380
     return-void
 
-    .line 1382
+    .line 1383
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
@@ -9899,14 +9912,14 @@
 
     if-eqz v0, :cond_1
 
-    .line 1383
+    .line 1384
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsDisabled:[Z
 
     const/4 v1, 0x1
 
     aput-boolean v1, v0, p1
 
-    .line 1385
+    .line 1386
     :cond_1
     return-void
 .end method
@@ -9915,7 +9928,7 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1357
+    .line 1358
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9936,14 +9949,14 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1359
+    .line 1360
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1360
+    .line 1361
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9970,10 +9983,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1361
+    .line 1362
     return-void
 
-    .line 1364
+    .line 1365
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsDisabled:[Z
 
@@ -9981,19 +9994,19 @@
 
     if-eqz v0, :cond_1
 
-    .line 1365
+    .line 1366
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsDisabled:[Z
 
     const/4 v1, 0x0
 
     aput-boolean v1, v0, p1
 
-    .line 1366
+    .line 1367
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-direct {p0, v0, p1}, Lcom/mediatek/ims/ImsService;->updateImsServiceConfig(Landroid/content/Context;I)V
 
-    .line 1368
+    .line 1369
     :cond_1
     return-void
 .end method
@@ -10004,7 +10017,7 @@
     .param p2, "result"    # Landroid/os/Message;
     .param p3, "target"    # Landroid/os/Messenger;
 
-    .line 3897
+    .line 3902
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10025,51 +10038,51 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3899
+    .line 3904
     invoke-static {p1}, Lcom/mediatek/ims/ImsServiceCallTracker;->getInstance(I)Lcom/mediatek/ims/ImsServiceCallTracker;
 
     move-result-object v0
 
-    .line 3900
+    .line 3905
     .local v0, "imsCallTracker":Lcom/mediatek/ims/ImsServiceCallTracker;
     invoke-virtual {v0}, Lcom/mediatek/ims/ImsServiceCallTracker;->getFgCall()Lcom/mediatek/ims/ImsCallSessionProxy;
 
     move-result-object v1
 
-    .line 3902
+    .line 3907
     .local v1, "fgCallSession":Lcom/mediatek/ims/ImsCallSessionProxy;
     if-eqz v1, :cond_0
 
-    .line 3903
+    .line 3908
     invoke-virtual {v1, p2, p3}, Lcom/mediatek/ims/ImsCallSessionProxy;->explicitCallTransferWithCallback(Landroid/os/Message;Landroid/os/Messenger;)V
 
     goto :goto_0
 
-    .line 3904
+    .line 3909
     :cond_0
     if-eqz p2, :cond_1
 
     if-eqz p3, :cond_1
 
-    .line 3905
+    .line 3910
     const/4 v2, 0x0
 
     iput v2, p2, Landroid/os/Message;->arg1:I
 
-    .line 3907
+    .line 3912
     :try_start_0
     invoke-virtual {p3, p2}, Landroid/os/Messenger;->send(Landroid/os/Message;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 3910
+    .line 3915
     goto :goto_0
 
-    .line 3908
+    .line 3913
     :catch_0
     move-exception v2
 
-    .line 3909
+    .line 3914
     .local v2, "e":Landroid/os/RemoteException;
     invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
@@ -10077,7 +10090,7 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3912
+    .line 3917
     .end local v2    # "e":Landroid/os/RemoteException;
     :cond_1
     :goto_0
@@ -10088,7 +10101,7 @@
     .locals 3
     .param p1, "phoneId"    # I
 
-    .line 4577
+    .line 4582
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10109,7 +10122,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4578
+    .line 4583
     iget v0, p0, Lcom/mediatek/ims/ImsService;->mRedirectIncomingSocketId:I
 
     const/4 v1, -0x1
@@ -10120,23 +10133,23 @@
 
     if-eqz v0, :cond_0
 
-    .line 4579
+    .line 4584
     iget v0, p0, Lcom/mediatek/ims/ImsService;->mRedirectIncomingSocketId:I
 
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mRedirectIncomingAsyncResult:Landroid/os/AsyncResult;
 
     invoke-direct {p0, v0, v2}, Lcom/mediatek/ims/ImsService;->sendIncomingCallIndication(ILandroid/os/AsyncResult;)V
 
-    .line 4581
+    .line 4586
     :cond_0
     iput v1, p0, Lcom/mediatek/ims/ImsService;->mRedirectIncomingSocketId:I
 
-    .line 4582
+    .line 4587
     const/4 v0, 0x0
 
     iput-object v0, p0, Lcom/mediatek/ims/ImsService;->mRedirectIncomingAsyncResult:Landroid/os/AsyncResult;
 
-    .line 4583
+    .line 4588
     return-void
 .end method
 
@@ -10144,14 +10157,14 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1328
+    .line 1329
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1329
+    .line 1330
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10178,14 +10191,14 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1330
+    .line 1331
     const/4 p1, 0x0
 
-    .line 1333
+    .line 1334
     :cond_0
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->bindAndRegisterMWIService()V
 
-    .line 1335
+    .line 1336
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsConfigManager:Lcom/mediatek/ims/ImsConfigManager;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/ImsConfigManager;->getEx(I)Lcom/mediatek/ims/internal/IMtkImsConfig;
@@ -10199,7 +10212,7 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 3762
+    .line 3767
     if-ltz p1, :cond_1
 
     iget v0, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
@@ -10210,7 +10223,7 @@
 
     goto :goto_0
 
-    .line 3767
+    .line 3772
     :cond_0
     invoke-static {p1}, Lcom/mediatek/ims/ImsServiceCallTracker;->getInstance(I)Lcom/mediatek/ims/ImsServiceCallTracker;
 
@@ -10222,7 +10235,7 @@
 
     return v0
 
-    .line 3763
+    .line 3768
     :cond_1
     :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -10245,7 +10258,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3764
+    .line 3769
     const/4 v0, 0x0
 
     return v0
@@ -10254,7 +10267,7 @@
 .method public getImsConfigManager()Lcom/mediatek/ims/ImsConfigManager;
     .locals 1
 
-    .line 1864
+    .line 1865
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsConfigManager:Lcom/mediatek/ims/ImsConfigManager;
 
     return-object v0
@@ -10264,7 +10277,7 @@
     .locals 1
     .param p1, "capability"    # I
 
-    .line 3797
+    .line 3802
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsDataTracker:Lcom/mediatek/ims/internal/ImsDataTracker;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/internal/ImsDataTracker;->getImsNetworkState(I)[I
@@ -10278,7 +10291,7 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1953
+    .line 1954
     if-ltz p1, :cond_1
 
     iget v0, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
@@ -10287,7 +10300,7 @@
 
     goto :goto_0
 
-    .line 1957
+    .line 1958
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsPdnRat:[I
 
@@ -10295,7 +10308,7 @@
 
     return v0
 
-    .line 1954
+    .line 1955
     :cond_1
     :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -10318,7 +10331,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->logi(Ljava/lang/String;)V
 
-    .line 1955
+    .line 1956
     const/4 v0, -0x1
 
     return v0
@@ -10328,14 +10341,14 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1857
+    .line 1858
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v0, v0, p1
 
     if-nez v0, :cond_0
 
-    .line 1858
+    .line 1859
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10362,7 +10375,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->logw(Ljava/lang/String;)V
 
-    .line 1860
+    .line 1861
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -10375,10 +10388,10 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1944
+    .line 1945
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->bindAndRegisterMWIService()V
 
-    .line 1945
+    .line 1946
     if-ltz p1, :cond_1
 
     iget v0, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
@@ -10387,7 +10400,7 @@
 
     goto :goto_0
 
-    .line 1949
+    .line 1950
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRegTech:[I
 
@@ -10395,7 +10408,7 @@
 
     return v0
 
-    .line 1946
+    .line 1947
     :cond_1
     :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -10418,7 +10431,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->logi(Ljava/lang/String;)V
 
-    .line 1947
+    .line 1948
     const/4 v0, -0x1
 
     return v0
@@ -10428,19 +10441,19 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1667
+    .line 1668
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMims()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1668
+    .line 1669
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->getMainCapabilityPhoneId()I
 
     move-result p1
 
-    .line 1670
+    .line 1671
     :cond_0
     if-ltz p1, :cond_2
 
@@ -10450,7 +10463,7 @@
 
     goto :goto_0
 
-    .line 1674
+    .line 1675
     :cond_1
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
@@ -10458,7 +10471,7 @@
 
     return v0
 
-    .line 1671
+    .line 1672
     :cond_2
     :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -10481,7 +10494,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1672
+    .line 1673
     const/4 v0, 0x3
 
     return v0
@@ -10491,14 +10504,14 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1453
+    .line 1454
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1454
+    .line 1455
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10525,10 +10538,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1455
+    .line 1456
     const/4 p1, 0x0
 
-    .line 1457
+    .line 1458
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsState:[I
 
@@ -10540,15 +10553,15 @@
 .method public getModemMultiImsCount()I
     .locals 4
 
-    .line 1682
+    .line 1683
     const-string v0, "getModemMultiImsCount"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1683
+    .line 1684
     nop
 
-    .line 1684
+    .line 1685
     const-string v0, "ro.vendor.md_mims_support"
 
     const/4 v1, -0x1
@@ -10557,7 +10570,7 @@
 
     move-result v0
 
-    .line 1685
+    .line 1686
     .local v0, "mdMultiImsCount":I
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -10579,15 +10592,15 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1686
+    .line 1687
     if-ne v0, v1, :cond_0
 
-    .line 1687
+    .line 1688
     const-string v1, "MD Multi IMS Count not initialized"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->logw(Ljava/lang/String;)V
 
-    .line 1689
+    .line 1690
     :cond_0
     return v0
 .end method
@@ -10596,7 +10609,7 @@
     .locals 1
     .param p1, "phoneId"    # I
 
-    .line 4819
+    .line 4824
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mRttEmcGuardTimerUtil:[Lcom/mediatek/ims/RttEmcGuardTimerUtil;
 
     aget-object v0, v0, p1
@@ -10608,7 +10621,7 @@
     .locals 2
     .param p1, "slotId"    # I
 
-    .line 4161
+    .line 4166
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkSipTranportImpl:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -10628,16 +10641,16 @@
     .locals 4
     .param p1, "phoneId"    # I
 
-    .line 4305
+    .line 4310
     invoke-static {p1}, Landroid/telephony/SubscriptionManager;->getSubId(I)[I
 
     move-result-object v0
 
-    .line 4306
+    .line 4311
     .local v0, "subIds":[I
     const/4 v1, -0x1
 
-    .line 4307
+    .line 4312
     .local v1, "subId":I
     if-eqz v0, :cond_0
 
@@ -10647,12 +10660,12 @@
 
     if-lt v2, v3, :cond_0
 
-    .line 4308
+    .line 4313
     const/4 v2, 0x0
 
     aget v1, v0, v2
 
-    .line 4310
+    .line 4315
     :cond_0
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -10674,7 +10687,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4311
+    .line 4316
     return v1
 .end method
 
@@ -10682,7 +10695,7 @@
     .locals 1
     .param p1, "phoneId"    # I
 
-    .line 4692
+    .line 4697
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mWfcRegErrorCode:[I
 
     aget v0, v0, p1
@@ -10694,7 +10707,7 @@
     .locals 1
     .param p1, "phoneId"    # I
 
-    .line 3775
+    .line 3780
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mIsImsEccSupported:[I
 
     aget v0, v0, p1
@@ -10718,15 +10731,15 @@
     .locals 4
     .param p1, "phoneId"    # I
 
-    .line 4421
+    .line 4426
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkSSExt:Ljava/util/HashMap;
 
     monitor-enter v0
 
-    .line 4422
+    .line 4427
     const/4 v1, 0x0
 
-    .line 4423
+    .line 4428
     .local v1, "isSupport":Z
     :try_start_0
     sget-object v2, Lcom/mediatek/ims/ImsService;->sMtkSSExt:Ljava/util/HashMap;
@@ -10741,7 +10754,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 4424
+    .line 4429
     sget-object v2, Lcom/mediatek/ims/ImsService;->sMtkSSExt:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -10760,7 +10773,7 @@
 
     move v1, v2
 
-    .line 4426
+    .line 4431
     :cond_0
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -10782,12 +10795,12 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4427
+    .line 4432
     monitor-exit v0
 
     return v1
 
-    .line 4428
+    .line 4433
     .end local v1    # "isSupport":Z
     :catchall_0
     move-exception v1
@@ -10803,7 +10816,7 @@
     .locals 1
     .param p1, "phoneId"    # I
 
-    .line 1658
+    .line 1659
     add-int/lit8 v0, p1, 0x1
 
     return v0
@@ -10813,7 +10826,7 @@
     .locals 4
     .param p1, "phoneId"    # I
 
-    .line 2227
+    .line 2232
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10834,7 +10847,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 2228
+    .line 2233
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v0, v0, p1
@@ -10853,7 +10866,7 @@
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    .line 2230
+    .line 2235
     return-void
 .end method
 
@@ -10863,7 +10876,7 @@
     .param p2, "c"    # Lcom/android/ims/internal/IImsCallSession;
     .param p3, "extras"    # Landroid/os/Bundle;
 
-    .line 4093
+    .line 4098
     sget-object v0, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -10876,7 +10889,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 4095
+    .line 4100
     :try_start_0
     sget-object v0, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
@@ -10896,11 +10909,11 @@
 
     goto :goto_0
 
-    .line 4096
+    .line 4101
     :catch_0
     move-exception v0
 
-    .line 4097
+    .line 4102
     .local v0, "e":Ljava/lang/RuntimeException;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -10944,19 +10957,19 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4098
+    .line 4103
     invoke-direct {p0, p1, p2}, Lcom/mediatek/ims/ImsService;->HangupIncomingCallWhenNotifyFail(ILcom/android/ims/internal/IImsCallSession;)V
 
-    .line 4099
+    .line 4104
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :goto_0
     goto :goto_1
 
-    .line 4101
+    .line 4106
     :cond_0
     invoke-direct {p0, p1, p2}, Lcom/mediatek/ims/ImsService;->HangupIncomingCallWhenNotifyFail(ILcom/android/ims/internal/IImsCallSession;)V
 
-    .line 4103
+    .line 4108
     :goto_1
     return-void
 .end method
@@ -10966,18 +10979,18 @@
     .param p1, "context"    # Landroid/content/Context;
     .param p2, "activeModemCount"    # I
 
-    .line 825
+    .line 826
     sget-object v0, Lcom/mediatek/ims/ImsService;->mLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 826
+    .line 827
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     array-length v1, v1
 
-    .line 827
+    .line 828
     .local v1, "prevActiveModemCount":I
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -11021,23 +11034,23 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->logi(Ljava/lang/String;)V
 
-    .line 830
+    .line 831
     iput p2, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
-    .line 831
+    .line 832
     if-lt v1, p2, :cond_0
 
     monitor-exit v0
 
     return-void
 
-    .line 835
+    .line 836
     :cond_0
     const-string v2, "notifyMultiSimConfigChanged, run"
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->logi(Ljava/lang/String;)V
 
-    .line 837
+    .line 838
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11048,7 +11061,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
-    .line 838
+    .line 839
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11059,7 +11072,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
-    .line 839
+    .line 840
     move v2, v1
 
     .local v2, "i":I
@@ -11068,7 +11081,7 @@
 
     if-ge v2, p2, :cond_2
 
-    .line 840
+    .line 841
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     new-instance v5, Lcom/mediatek/ims/ImsService$MyHandler;
@@ -11077,12 +11090,12 @@
 
     aput-object v5, v4, v2
 
-    .line 841
+    .line 842
     new-instance v4, Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     invoke-direct {v4, p1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;-><init>(Landroid/content/Context;I)V
 
-    .line 844
+    .line 845
     .local v4, "ril":Lcom/mediatek/ims/ril/ImsRILAdapter;
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
@@ -11094,7 +11107,7 @@
 
     invoke-virtual {v4, v5, v6, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForNotAvailable(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 845
+    .line 846
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v5, v5, v2
@@ -11103,7 +11116,7 @@
 
     invoke-virtual {v4, v5, v6, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForOff(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 846
+    .line 847
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v5, v5, v2
@@ -11112,14 +11125,14 @@
 
     invoke-virtual {v4, v5, v6, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForOn(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 847
+    .line 848
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v5, v5, v2
 
     invoke-virtual {v4, v5, v3, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsRegistrationInfo(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 848
+    .line 849
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11128,7 +11141,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsEnableStart(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 849
+    .line 850
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11137,7 +11150,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsEnableComplete(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 850
+    .line 851
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11146,7 +11159,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsDisableStart(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 851
+    .line 852
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11155,7 +11168,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsDisableComplete(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 852
+    .line 853
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11164,7 +11177,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnIncomingCallIndication(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 853
+    .line 854
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11173,7 +11186,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForCallProgressIndicator(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 854
+    .line 855
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11182,7 +11195,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsDeregisterComplete(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 856
+    .line 857
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11191,7 +11204,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsEccSupport(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 860
+    .line 861
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11200,7 +11213,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnUSSI(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 864
+    .line 865
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11209,7 +11222,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsRTPInfo(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 867
+    .line 868
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11218,7 +11231,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForVolteSettingChanged(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 869
+    .line 870
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11227,7 +11240,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsRegStatusInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 871
+    .line 872
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11236,7 +11249,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForSipRegInfoInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 872
+    .line 873
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11245,14 +11258,14 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForDetailImsRegistrationInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 875
+    .line 876
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMdAutoSetupIms()Z
 
     move-result v3
 
     if-eqz v3, :cond_1
 
-    .line 876
+    .line 877
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11261,7 +11274,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForXuiInfo(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 879
+    .line 880
     :cond_1
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
@@ -11271,7 +11284,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnSmsStatus(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 880
+    .line 881
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11280,7 +11293,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnNewSms(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 881
+    .line 882
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11289,7 +11302,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->setOnNewCdmaSms(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 882
+    .line 883
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11298,7 +11311,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForVopsStatusInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 884
+    .line 885
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11307,7 +11320,7 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForCallAdditionalInfo(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 886
+    .line 887
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -11316,18 +11329,18 @@
 
     invoke-virtual {v4, v3, v5, v7}, Lcom/mediatek/ims/ril/ImsRILAdapter;->registerForImsRegFlagInd(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 888
+    .line 889
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aput-object v4, v3, v2
 
-    .line 839
+    .line 840
     .end local v4    # "ril":Lcom/mediatek/ims/ril/ImsRILAdapter;
     add-int/lit8 v2, v2, 0x1
 
     goto/16 :goto_0
 
-    .line 892
+    .line 893
     .end local v2    # "i":I
     :cond_2
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMdAutoSetupIms()Z
@@ -11336,19 +11349,19 @@
 
     if-eqz v2, :cond_3
 
-    .line 893
+    .line 894
     const-string v2, "Initializing"
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 894
+    .line 895
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsDataTracker:Lcom/mediatek/ims/internal/ImsDataTracker;
 
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     invoke-virtual {v2, p2, v4}, Lcom/mediatek/ims/internal/ImsDataTracker;->notifyMultiSimConfigChanged(I[Lcom/mediatek/ims/ril/ImsCommandsInterface;)V
 
-    .line 897
+    .line 898
     :cond_3
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
@@ -11358,7 +11371,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEccRegState:[I
 
-    .line 898
+    .line 899
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11367,7 +11380,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
-    .line 899
+    .line 900
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsExtInfo:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11376,7 +11389,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsExtInfo:[I
 
-    .line 900
+    .line 901
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsState:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11385,7 +11398,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsState:[I
 
-    .line 901
+    .line 902
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mRegErrorCode:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11394,7 +11407,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mRegErrorCode:[I
 
-    .line 902
+    .line 903
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11403,7 +11416,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
-    .line 903
+    .line 904
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mCseq:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11412,7 +11425,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mCseq:[I
 
-    .line 904
+    .line 905
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mResponseCode:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11421,7 +11434,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mResponseCode:[I
 
-    .line 905
+    .line 906
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mResponsePhrase:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11432,7 +11445,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mResponsePhrase:[Ljava/lang/String;
 
-    .line 906
+    .line 907
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderCause:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11441,7 +11454,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderCause:[I
 
-    .line 907
+    .line 908
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderText:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11452,7 +11465,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderText:[Ljava/lang/String;
 
-    .line 908
+    .line 909
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mCallId:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11463,7 +11476,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mCallId:[Ljava/lang/String;
 
-    .line 909
+    .line 910
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11472,7 +11485,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccMethod:[I
 
-    .line 910
+    .line 911
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mCseq:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11481,7 +11494,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccCseq:[I
 
-    .line 911
+    .line 912
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mResponseCode:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11490,7 +11503,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccResponseCode:[I
 
-    .line 912
+    .line 913
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mResponsePhrase:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11501,7 +11514,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccResponsePhrase:[Ljava/lang/String;
 
-    .line 913
+    .line 914
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderCause:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11510,7 +11523,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccReasonHeaderCause:[I
 
-    .line 914
+    .line 915
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderText:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11521,7 +11534,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccReasonHeaderText:[Ljava/lang/String;
 
-    .line 915
+    .line 916
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mCallId:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11532,7 +11545,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccCallId:[Ljava/lang/String;
 
-    .line 916
+    .line 917
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11541,7 +11554,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
 
-    .line 917
+    .line 918
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEcbm:[Lcom/mediatek/ims/ImsEcbmProxy;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11552,7 +11565,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEcbm:[Lcom/mediatek/ims/ImsEcbmProxy;
 
-    .line 918
+    .line 919
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEvtPkgAdapter:[Lcom/mediatek/ims/ImsEventPackageAdapter;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11563,7 +11576,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEvtPkgAdapter:[Lcom/mediatek/ims/ImsEventPackageAdapter;
 
-    .line 920
+    .line 921
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsConfigMccmnc:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11574,7 +11587,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsConfigMccmnc:[Ljava/lang/String;
 
-    .line 921
+    .line 922
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsConfigIccid:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11585,7 +11598,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsConfigIccid:[Ljava/lang/String;
 
-    .line 922
+    .line 923
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsImsEccSupported:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11594,7 +11607,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsImsEccSupported:[I
 
-    .line 924
+    .line 925
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mWaitSubInfoChange:[Z
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([ZI)[Z
@@ -11603,7 +11616,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mWaitSubInfoChange:[Z
 
-    .line 925
+    .line 926
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mVolteEnable:[Z
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([ZI)[Z
@@ -11612,7 +11625,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mVolteEnable:[Z
 
-    .line 927
+    .line 928
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsDisabled:[Z
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([ZI)[Z
@@ -11621,7 +11634,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsDisabled:[Z
 
-    .line 928
+    .line 929
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegInd:[Lcom/mediatek/ims/ImsRegInfo;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11632,7 +11645,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegInd:[Lcom/mediatek/ims/ImsRegInfo;
 
-    .line 931
+    .line 932
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMT:[Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11643,7 +11656,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMT:[Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    .line 932
+    .line 933
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11654,7 +11667,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
-    .line 933
+    .line 934
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMTCallId:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11665,7 +11678,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMTCallId:[Ljava/lang/String;
 
-    .line 934
+    .line 935
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMTSeqNum:[Ljava/lang/String;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11676,7 +11689,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mPendingMTSeqNum:[Ljava/lang/String;
 
-    .line 935
+    .line 936
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsPendingMTTerminated:[Z
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([ZI)[Z
@@ -11685,7 +11698,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsPendingMTTerminated:[Z
 
-    .line 936
+    .line 937
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsCallProfile:[Landroid/telephony/ims/ImsCallProfile;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11696,7 +11709,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsCallProfile:[Landroid/telephony/ims/ImsCallProfile;
 
-    .line 937
+    .line 938
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMultiEndpoints:[Lcom/mediatek/ims/internal/ImsMultiEndpointProxy;
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -11707,7 +11720,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mMultiEndpoints:[Lcom/mediatek/ims/internal/ImsMultiEndpointProxy;
 
-    .line 938
+    .line 939
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsMTredirect:[Z
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([ZI)[Z
@@ -11716,7 +11729,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mIsMTredirect:[Z
 
-    .line 939
+    .line 940
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mWfcPdnState:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11725,7 +11738,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mWfcPdnState:[I
 
-    .line 940
+    .line 941
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mWfcRegErrorCode:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11734,7 +11747,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mWfcRegErrorCode:[I
 
-    .line 941
+    .line 942
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mTempDisableWFC:[Z
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([ZI)[Z
@@ -11743,7 +11756,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mTempDisableWFC:[Z
 
-    .line 942
+    .line 943
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mWfcHandoverToLteState:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11752,7 +11765,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mWfcHandoverToLteState:[I
 
-    .line 943
+    .line 944
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsPdnRat:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11761,7 +11774,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsPdnRat:[I
 
-    .line 944
+    .line 945
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegTech:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11770,7 +11783,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegTech:[I
 
-    .line 945
+    .line 946
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRegTech:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11779,7 +11792,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsEccRegTech:[I
 
-    .line 946
+    .line 947
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mNotifyUseEireg:[Z
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([ZI)[Z
@@ -11788,7 +11801,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mNotifyUseEireg:[Z
 
-    .line 947
+    .line 948
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mRcsState:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11797,7 +11810,7 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mRcsState:[I
 
-    .line 948
+    .line 949
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRttType:[I
 
     invoke-static {v2, p2}, Ljava/util/Arrays;->copyOf([II)[I
@@ -11806,14 +11819,14 @@
 
     iput-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsRttType:[I
 
-    .line 954
+    .line 955
     move v2, v1
 
     .restart local v2    # "i":I
     :goto_1
     if-ge v2, p2, :cond_5
 
-    .line 955
+    .line 956
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mListener:Ljava/util/ArrayList;
 
     new-instance v5, Ljava/util/HashSet;
@@ -11822,7 +11835,7 @@
 
     invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 956
+    .line 957
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mMtkListener:Ljava/util/ArrayList;
 
     new-instance v5, Ljava/util/HashSet;
@@ -11831,91 +11844,91 @@
 
     invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 957
+    .line 958
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsEccRegState:[I
 
     const/4 v5, 0x3
 
     aput v5, v4, v2
 
-    .line 958
+    .line 959
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
     aput v5, v4, v2
 
-    .line 959
+    .line 960
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsExtInfo:[I
 
     const/4 v5, 0x0
 
     aput v5, v4, v2
 
-    .line 960
+    .line 961
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsState:[I
 
     aput v5, v4, v2
 
-    .line 961
+    .line 962
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mRegErrorCode:[I
 
     aput v5, v4, v2
 
-    .line 962
+    .line 963
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
     aput v5, v4, v2
 
-    .line 963
+    .line 964
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mCseq:[I
 
     aput v5, v4, v2
 
-    .line 964
+    .line 965
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mResponseCode:[I
 
     aput v5, v4, v2
 
-    .line 965
+    .line 966
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mReasonHeaderCause:[I
 
     aput v5, v4, v2
 
-    .line 966
+    .line 967
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mEccMethod:[I
 
     aput v5, v4, v2
 
-    .line 967
+    .line 968
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mEccCseq:[I
 
     aput v5, v4, v2
 
-    .line 968
+    .line 969
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mEccResponseCode:[I
 
     aput v5, v4, v2
 
-    .line 969
+    .line 970
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mEccReasonHeaderCause:[I
 
     aput v5, v4, v2
 
-    .line 970
+    .line 971
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mRAN:[I
 
     aput v3, v4, v2
 
-    .line 971
+    .line 972
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mWfcPdnState:[I
 
     aput v5, v4, v2
 
-    .line 972
+    .line 973
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mWfcRegErrorCode:[I
 
     aput v5, v4, v2
 
-    .line 973
+    .line 974
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsEcbm:[Lcom/mediatek/ims/ImsEcbmProxy;
 
     new-instance v6, Lcom/mediatek/ims/ImsEcbmProxy;
@@ -11930,26 +11943,26 @@
 
     aput-object v6, v4, v2
 
-    .line 974
+    .line 975
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsConfigManager:Lcom/mediatek/ims/ImsConfigManager;
 
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     invoke-virtual {v4, v2, v6}, Lcom/mediatek/ims/ImsConfigManager;->init(I[Lcom/mediatek/ims/ril/ImsCommandsInterface;)V
 
-    .line 975
+    .line 976
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mIsImsEccSupported:[I
 
     aput v5, v4, v2
 
-    .line 976
+    .line 977
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMdAutoSetupIms()Z
 
     move-result v4
 
     if-eqz v4, :cond_4
 
-    .line 977
+    .line 978
     sget-object v4, Lcom/mediatek/ims/ImsService;->sMtkSSExt:Ljava/util/HashMap;
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -11966,7 +11979,7 @@
 
     invoke-virtual {v4, v6, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 980
+    .line 981
     :cond_4
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsEvtPkgAdapter:[Lcom/mediatek/ims/ImsEventPackageAdapter;
 
@@ -11986,74 +11999,74 @@
 
     aput-object v6, v4, v2
 
-    .line 983
+    .line 984
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mWaitSubInfoChange:[Z
 
     aput-boolean v5, v4, v2
 
-    .line 984
+    .line 985
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mVolteEnable:[Z
 
     aput-boolean v5, v4, v2
 
-    .line 986
+    .line 987
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsDisabled:[Z
 
     aput-boolean v5, v4, v2
 
-    .line 987
+    .line 988
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mIsPendingMTTerminated:[Z
 
     aput-boolean v5, v4, v2
 
-    .line 988
+    .line 989
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mIsMTredirect:[Z
 
     aput-boolean v5, v4, v2
 
-    .line 989
+    .line 990
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mWfcHandoverToLteState:[I
 
     aput v3, v4, v2
 
-    .line 990
+    .line 991
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsPdnRat:[I
 
     const/4 v6, -0x1
 
     aput v6, v4, v2
 
-    .line 991
+    .line 992
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsRegTech:[I
 
     aput v6, v4, v2
 
-    .line 992
+    .line 993
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsEccRegTech:[I
 
     aput v6, v4, v2
 
-    .line 993
+    .line 994
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mNotifyUseEireg:[Z
 
     aput-boolean v5, v4, v2
 
-    .line 994
+    .line 995
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mRcsState:[I
 
     aput v5, v4, v2
 
-    .line 995
+    .line 996
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsRttType:[I
 
     aput v5, v4, v2
 
-    .line 954
+    .line 955
     add-int/lit8 v2, v2, 0x1
 
     goto/16 :goto_1
 
-    .line 1000
+    .line 1001
     .end local v2    # "i":I
     :cond_5
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMims()Z
@@ -12064,12 +12077,12 @@
 
     if-nez v2, :cond_6
 
-    .line 1001
+    .line 1002
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->getMainCapabilityPhoneId()I
 
     move-result v2
 
-    .line 1002
+    .line 1003
     .local v2, "mainPhoneId":I
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -12091,7 +12104,7 @@
 
     invoke-direct {p0, v4}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1004
+    .line 1005
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v4, v4, v2
@@ -12100,19 +12113,19 @@
 
     aget-object v5, v5, v2
 
-    .line 1005
+    .line 1006
     invoke-virtual {v5, v3}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v3
 
-    .line 1004
+    .line 1005
     invoke-interface {v4, v3}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setImsRegistrationReport(Landroid/os/Message;)V
 
-    .line 1006
+    .line 1007
     .end local v2    # "mainPhoneId":I
     goto :goto_3
 
-    .line 1007
+    .line 1008
     :cond_6
     const/4 v2, 0x0
 
@@ -12120,7 +12133,7 @@
     :goto_2
     if-ge v2, p2, :cond_7
 
-    .line 1009
+    .line 1010
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v4, v4, v2
@@ -12129,20 +12142,20 @@
 
     aget-object v5, v5, v2
 
-    .line 1010
+    .line 1011
     invoke-virtual {v5, v3}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v5
 
-    .line 1009
+    .line 1010
     invoke-interface {v4, v5}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setImsRegistrationReport(Landroid/os/Message;)V
 
-    .line 1007
+    .line 1008
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_2
 
-    .line 1021
+    .line 1022
     .end local v2    # "i":I
     :cond_7
     :goto_3
@@ -12152,7 +12165,7 @@
     :goto_4
     if-ge v2, p2, :cond_8
 
-    .line 1022
+    .line 1023
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v3, v3, v2
@@ -12169,62 +12182,62 @@
 
     invoke-virtual {v3, v4}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    .line 1021
+    .line 1022
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_4
 
-    .line 1025
+    .line 1026
     .end local v2    # "i":I
     :cond_8
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->getOpImsService()Lcom/mediatek/ims/ext/IImsServiceExt;
 
     move-result-object v2
 
-    .line 1026
+    .line 1027
     .local v2, "opImsService":Lcom/mediatek/ims/ext/IImsServiceExt;
     if-eqz v2, :cond_9
 
-    .line 1027
+    .line 1028
     move v3, v1
 
     .local v3, "i":I
     :goto_5
     if-ge v3, p2, :cond_9
 
-    .line 1028
+    .line 1029
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v5, v5, v3
 
-    .line 1029
+    .line 1030
     const/16 v6, 0x27
 
     invoke-virtual {v5, v6}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v5
 
-    .line 1028
+    .line 1029
     invoke-interface {v2, v3, v4, v5}, Lcom/mediatek/ims/ext/IImsServiceExt;->notifyImsServiceEvent(ILandroid/content/Context;Landroid/os/Message;)V
 
-    .line 1027
+    .line 1028
     add-int/lit8 v3, v3, 0x1
 
     goto :goto_5
 
-    .line 1033
+    .line 1034
     .end local v1    # "prevActiveModemCount":I
     .end local v2    # "opImsService":Lcom/mediatek/ims/ext/IImsServiceExt;
     .end local v3    # "i":I
     :cond_9
     monitor-exit v0
 
-    .line 1034
+    .line 1035
     return-void
 
-    .line 1033
+    .line 1034
     :catchall_0
     move-exception v1
 
@@ -12240,12 +12253,12 @@
     .param p1, "phoneId"    # I
     .param p2, "c"    # Landroid/telephony/ims/feature/RcsFeature$RcsImsCapabilities;
 
-    .line 4077
+    .line 4082
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mCapLockObj:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 4078
+    .line 4083
     :try_start_0
     sget-object v1, Lcom/mediatek/ims/ImsService;->mRcsFeatureCallback:Ljava/util/HashMap;
 
@@ -12259,7 +12272,7 @@
 
     if-eqz v1, :cond_0
 
-    .line 4079
+    .line 4084
     sget-object v1, Lcom/mediatek/ims/ImsService;->mRcsFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -12276,7 +12289,7 @@
 
     goto :goto_0
 
-    .line 4081
+    .line 4086
     :cond_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -12298,14 +12311,14 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4083
+    .line 4088
     :goto_0
     monitor-exit v0
 
-    .line 4084
+    .line 4089
     return-void
 
-    .line 4083
+    .line 4088
     :catchall_0
     move-exception v1
 
@@ -12320,7 +12333,7 @@
     .locals 4
     .param p1, "phoneId"    # I
 
-    .line 2221
+    .line 2226
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -12341,7 +12354,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 2222
+    .line 2227
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v0, v0, p1
@@ -12360,7 +12373,7 @@
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    .line 2224
+    .line 2229
     return-void
 .end method
 
@@ -12369,7 +12382,7 @@
     .param p1, "phoneId"    # I
     .param p2, "listener"    # Landroid/telephony/ims/aidl/IImsSmsListener;
 
-    .line 3802
+    .line 3807
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
@@ -12380,7 +12393,7 @@
 
     goto :goto_0
 
-    .line 3806
+    .line 3811
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -12412,7 +12425,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3807
+    .line 3812
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsSmsListener:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -12421,11 +12434,11 @@
 
     check-cast v0, Ljava/util/HashSet;
 
-    .line 3808
+    .line 3813
     .local v0, "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Landroid/telephony/ims/aidl/IImsSmsListener;>;"
     monitor-enter v0
 
-    .line 3809
+    .line 3814
     :try_start_0
     invoke-virtual {v0}, Ljava/util/HashSet;->isEmpty()Z
 
@@ -12433,14 +12446,14 @@
 
     if-nez v1, :cond_1
 
-    .line 3811
+    .line 3816
     invoke-virtual {v0}, Ljava/util/HashSet;->clear()V
 
-    .line 3813
+    .line 3818
     :cond_1
     invoke-virtual {v0, p2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    .line 3814
+    .line 3819
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -12465,13 +12478,13 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3815
+    .line 3820
     monitor-exit v0
 
-    .line 3816
+    .line 3821
     return-void
 
-    .line 3815
+    .line 3820
     :catchall_0
     move-exception v1
 
@@ -12481,7 +12494,7 @@
 
     throw v1
 
-    .line 3803
+    .line 3808
     .end local v0    # "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Landroid/telephony/ims/aidl/IImsSmsListener;>;"
     :cond_2
     :goto_0
@@ -12505,7 +12518,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3804
+    .line 3809
     return-void
 .end method
 
@@ -12517,7 +12530,7 @@
     .param p4, "mtklistener"    # Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;
     .param p5, "notifyOnly"    # Z
 
-    .line 1065
+    .line 1066
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
@@ -12530,7 +12543,7 @@
 
     goto/16 :goto_5
 
-    .line 1069
+    .line 1070
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -12582,7 +12595,7 @@
 
     move-result-object v0
 
-    .line 1071
+    .line 1072
     if-eqz p5, :cond_1
 
     const-string v1, "true"
@@ -12601,13 +12614,13 @@
 
     move-result-object v0
 
-    .line 1069
+    .line 1070
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1072
+    .line 1073
     if-nez p5, :cond_3
 
-    .line 1073
+    .line 1074
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mListener:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -12616,11 +12629,11 @@
 
     check-cast v0, Ljava/util/HashSet;
 
-    .line 1074
+    .line 1075
     .local v0, "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/android/ims/internal/IImsRegistrationListener;>;"
     monitor-enter v0
 
-    .line 1075
+    .line 1076
     :try_start_0
     invoke-virtual {v0, p3}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
 
@@ -12628,18 +12641,18 @@
 
     if-eqz v1, :cond_2
 
-    .line 1076
+    .line 1077
     const-string v1, "listener already exist"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
     goto :goto_1
 
-    .line 1078
+    .line 1079
     :cond_2
     invoke-virtual {v0, p3}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    .line 1079
+    .line 1080
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -12664,7 +12677,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1081
+    .line 1082
     :goto_1
     monitor-exit v0
 
@@ -12679,7 +12692,7 @@
 
     throw v1
 
-    .line 1084
+    .line 1085
     .end local v0    # "listeners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/android/ims/internal/IImsRegistrationListener;>;"
     :cond_3
     :goto_2
@@ -12687,7 +12700,7 @@
 
     aget v0, v0, p1
 
-    .line 1086
+    .line 1087
     .local v0, "curImsExtInfo":I
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
@@ -12699,14 +12712,14 @@
 
     if-eq v1, v2, :cond_4
 
-    .line 1087
+    .line 1088
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
     aget v1, v1, p1
 
     invoke-direct {p0, p1, v1, v3}, Lcom/mediatek/ims/ImsService;->notifyRegistrationStateChange(IIZ)V
 
-    .line 1090
+    .line 1091
     :cond_4
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
@@ -12714,28 +12727,28 @@
 
     if-nez v1, :cond_5
 
-    .line 1091
+    .line 1092
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsExtInfo:[I
 
     aget v1, v1, p1
 
     invoke-direct {p0, p1, v1, v3}, Lcom/mediatek/ims/ImsService;->notifyRegistrationCapabilityChange(IIZ)V
 
-    .line 1093
+    .line 1094
     invoke-static {}, Lcom/mediatek/ims/internal/ImsXuiManager;->getInstance()Lcom/mediatek/ims/internal/ImsXuiManager;
 
     move-result-object v1
 
-    .line 1094
+    .line 1095
     .local v1, "xuiManager":Lcom/mediatek/ims/internal/ImsXuiManager;
     invoke-direct {p0, v1, p1}, Lcom/mediatek/ims/ImsService;->notifyRegistrationAssociatedUriChange(Lcom/mediatek/ims/internal/ImsXuiManager;I)V
 
-    .line 1097
+    .line 1098
     .end local v1    # "xuiManager":Lcom/mediatek/ims/internal/ImsXuiManager;
     :cond_5
     if-nez p5, :cond_7
 
-    .line 1098
+    .line 1099
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mMtkListener:Ljava/util/ArrayList;
 
     invoke-virtual {v1, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -12744,11 +12757,11 @@
 
     check-cast v1, Ljava/util/HashSet;
 
-    .line 1099
+    .line 1100
     .local v1, "mtklisteners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;>;"
     monitor-enter v1
 
-    .line 1100
+    .line 1101
     :try_start_1
     invoke-virtual {v1, p4}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
 
@@ -12756,18 +12769,18 @@
 
     if-eqz v2, :cond_6
 
-    .line 1101
+    .line 1102
     const-string v2, "mtklistener already exist"
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
     goto :goto_3
 
-    .line 1103
+    .line 1104
     :cond_6
     invoke-virtual {v1, p4}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    .line 1104
+    .line 1105
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -12794,7 +12807,7 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1106
+    .line 1107
     :goto_3
     monitor-exit v1
 
@@ -12809,7 +12822,7 @@
 
     throw v2
 
-    .line 1109
+    .line 1110
     .end local v1    # "mtklisteners":Ljava/util/HashSet;, "Ljava/util/HashSet<Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;>;"
     :cond_7
     :goto_4
@@ -12819,14 +12832,14 @@
 
     invoke-direct {p0, v1, p4, p1}, Lcom/mediatek/ims/ImsService;->notifyImsRegInd(Lcom/mediatek/ims/ImsRegInfo;Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;I)V
 
-    .line 1112
+    .line 1113
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsExtInfo:[I
 
     aget v1, v1, p1
 
     if-eq v0, v1, :cond_8
 
-    .line 1113
+    .line 1114
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -12847,14 +12860,14 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1114
+    .line 1115
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsService;->forceNotifyImsCapabilityChange(I)V
 
-    .line 1116
+    .line 1117
     :cond_8
     return-void
 
-    .line 1066
+    .line 1067
     .end local v0    # "curImsExtInfo":I
     :cond_9
     :goto_5
@@ -12884,7 +12897,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1067
+    .line 1068
     return-void
 .end method
 
@@ -12894,7 +12907,7 @@
     .param p2, "serviceType"    # I
     .param p3, "callType"    # I
 
-    .line 1119
+    .line 1120
     new-instance v0, Landroid/telephony/ims/ImsCallProfile;
 
     invoke-direct {v0, p2, p3}, Landroid/telephony/ims/ImsCallProfile;-><init>(II)V
@@ -12908,7 +12921,7 @@
     .param p2, "profile"    # Landroid/telephony/ims/ImsCallProfile;
     .param p3, "listener"    # Landroid/telephony/ims/aidl/IImsCallSessionListener;
 
-    .line 1125
+    .line 1126
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -12949,14 +12962,14 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1127
+    .line 1128
     const/4 v0, 0x0
 
-    .line 1128
+    .line 1129
     .local v0, "sessionListener":Landroid/telephony/ims/ImsCallSessionListener;
     if-eqz p3, :cond_0
 
-    .line 1129
+    .line 1130
     new-instance v1, Landroid/telephony/ims/ImsCallSessionListener;
 
     invoke-direct {v1, p3}, Landroid/telephony/ims/ImsCallSessionListener;-><init>(Landroid/telephony/ims/aidl/IImsCallSessionListener;)V
@@ -12967,17 +12980,17 @@
 
     goto :goto_0
 
-    .line 1128
+    .line 1129
     :cond_0
     move-object v4, v0
 
-    .line 1132
+    .line 1133
     .end local v0    # "sessionListener":Landroid/telephony/ims/ImsCallSessionListener;
     .local v4, "sessionListener":Landroid/telephony/ims/ImsCallSessionListener;
     :goto_0
     move v8, p1
 
-    .line 1133
+    .line 1134
     .local v8, "phoneId":I
     new-instance v1, Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -13001,7 +13014,7 @@
 
     move-object p2, v1
 
-    .line 1136
+    .line 1137
     .local p2, "cs":Lcom/mediatek/ims/ImsCallSessionProxy;
     new-instance v1, Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
@@ -13017,14 +13030,14 @@
 
     invoke-direct/range {v1 .. v8}, Lcom/mediatek/ims/MtkImsCallSessionProxy;-><init>(Landroid/content/Context;Landroid/telephony/ims/ImsCallProfile;Landroid/telephony/ims/ImsCallSessionListener;Lcom/mediatek/ims/ImsService;Landroid/os/Handler;Lcom/mediatek/ims/ril/ImsCommandsInterface;I)V
 
-    .line 1139
+    .line 1140
     .local v1, "mtk_cs":Lcom/mediatek/ims/MtkImsCallSessionProxy;
     invoke-virtual {v1, p2}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->setAospCallSessionProxy(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 1140
+    .line 1141
     invoke-virtual {p2, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->setMtkCallSessionProxy(Lcom/mediatek/ims/MtkImsCallSessionProxy;)V
 
-    .line 1142
+    .line 1143
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -13049,7 +13062,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1144
+    .line 1145
     iget-object v0, v5, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
     invoke-virtual {p2}, Lcom/mediatek/ims/ImsCallSessionProxy;->getServiceImpl()Lcom/android/ims/internal/IImsCallSession;
@@ -13058,7 +13071,7 @@
 
     invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 1146
+    .line 1147
     return-object p2
 .end method
 
@@ -13069,26 +13082,26 @@
     .param p3, "listener"    # Landroid/telephony/ims/aidl/IImsCallSessionListener;
     .param p4, "aospCallSessionImpl"    # Lcom/android/ims/internal/IImsCallSession;
 
-    .line 1154
+    .line 1155
     invoke-virtual {p0, p1, p2, p3, p4}, Lcom/mediatek/ims/ImsService;->onCreateMtkCallSessionProxy(ILandroid/telephony/ims/ImsCallProfile;Landroid/telephony/ims/aidl/IImsCallSessionListener;Lcom/android/ims/internal/IImsCallSession;)Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     move-result-object v0
 
-    .line 1156
+    .line 1157
     .local v0, "mtk_cs":Lcom/mediatek/ims/MtkImsCallSessionProxy;
     if-nez v0, :cond_0
 
-    .line 1157
+    .line 1158
     const-string v1, "onCreateMtkCallSessionProxy: return null"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1158
+    .line 1159
     const/4 v1, 0x0
 
     return-object v1
 
-    .line 1160
+    .line 1161
     :cond_0
     invoke-virtual {v0}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->getServiceImpl()Lcom/mediatek/ims/internal/IMtkImsCallSession;
 
@@ -13104,7 +13117,7 @@
     .param p3, "listener"    # Landroid/telephony/ims/aidl/IImsCallSessionListener;
     .param p4, "aospCallSessionImpl"    # Lcom/android/ims/internal/IImsCallSession;
 
-    .line 1167
+    .line 1168
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -13125,7 +13138,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1168
+    .line 1169
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -13152,10 +13165,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1170
+    .line 1171
     const/4 v0, 0x0
 
-    .line 1172
+    .line 1173
     .local v0, "mtk_cs":Lcom/mediatek/ims/MtkImsCallSessionProxy;
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
@@ -13165,7 +13178,7 @@
 
     if-eqz v1, :cond_0
 
-    .line 1174
+    .line 1175
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
     invoke-interface {v1, p4}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -13176,12 +13189,12 @@
 
     check-cast v0, Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
-    .line 1175
+    .line 1176
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
     invoke-interface {v1, p4}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 1178
+    .line 1179
     :cond_0
     return-object v0
 .end method
@@ -13190,14 +13203,14 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1314
+    .line 1315
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1315
+    .line 1316
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -13224,14 +13237,14 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1316
+    .line 1317
     const/4 p1, 0x0
 
-    .line 1319
+    .line 1320
     :cond_0
     invoke-direct {p0}, Lcom/mediatek/ims/ImsService;->bindAndRegisterMWIService()V
 
-    .line 1321
+    .line 1322
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsConfigManager:Lcom/mediatek/ims/ImsConfigManager;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/ImsConfigManager;->get(I)Lcom/android/ims/internal/IImsConfig;
@@ -13245,21 +13258,21 @@
     .locals 2
     .param p1, "serviceId"    # I
 
-    .line 1391
+    .line 1392
     invoke-virtual {p0, p1}, Lcom/mediatek/ims/ImsService;->onGetEcbmProxy(I)Landroid/telephony/ims/stub/ImsEcbmImplBase;
 
     move-result-object v0
 
-    .line 1393
+    .line 1394
     .local v0, "imsEcbmImplBase":Landroid/telephony/ims/stub/ImsEcbmImplBase;
     if-nez v0, :cond_0
 
-    .line 1394
+    .line 1395
     const/4 v1, 0x0
 
     return-object v1
 
-    .line 1396
+    .line 1397
     :cond_0
     invoke-virtual {v0}, Landroid/telephony/ims/stub/ImsEcbmImplBase;->getImsEcbm()Lcom/android/ims/internal/IImsEcbm;
 
@@ -13272,10 +13285,10 @@
     .locals 5
     .param p1, "serviceId"    # I
 
-    .line 1403
+    .line 1404
     move v0, p1
 
-    .line 1405
+    .line 1406
     .local v0, "phoneId":I
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsEcbm:[Lcom/mediatek/ims/ImsEcbmProxy;
 
@@ -13283,7 +13296,7 @@
 
     if-nez v1, :cond_0
 
-    .line 1406
+    .line 1407
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsEcbm:[Lcom/mediatek/ims/ImsEcbmProxy;
 
     new-instance v2, Lcom/mediatek/ims/ImsEcbmProxy;
@@ -13298,7 +13311,7 @@
 
     aput-object v2, v1, v0
 
-    .line 1408
+    .line 1409
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsEcbm:[Lcom/mediatek/ims/ImsEcbmProxy;
 
@@ -13311,7 +13324,7 @@
     .locals 3
     .param p1, "phoneId"    # I
 
-    .line 1297
+    .line 1298
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -13320,14 +13333,14 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1300
+    .line 1301
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1301
+    .line 1302
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -13354,10 +13367,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1302
+    .line 1303
     const/4 p1, 0x0
 
-    .line 1305
+    .line 1306
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
@@ -13369,7 +13382,7 @@
 
     move-result-object v0
 
-    .line 1307
+    .line 1308
     .local v0, "inst":Lcom/mediatek/ims/internal/IMtkImsUt;
     return-object v0
 .end method
@@ -13378,21 +13391,21 @@
     .locals 2
     .param p1, "serviceId"    # I
 
-    .line 1425
+    .line 1426
     invoke-virtual {p0, p1}, Lcom/mediatek/ims/ImsService;->onGetMultiEndpointProxy(I)Landroid/telephony/ims/stub/ImsMultiEndpointImplBase;
 
     move-result-object v0
 
-    .line 1427
+    .line 1428
     .local v0, "imsMultiendPoinImplBase":Landroid/telephony/ims/stub/ImsMultiEndpointImplBase;
     if-nez v0, :cond_0
 
-    .line 1428
+    .line 1429
     const/4 v1, 0x0
 
     return-object v1
 
-    .line 1430
+    .line 1431
     :cond_0
     invoke-virtual {v0}, Landroid/telephony/ims/stub/ImsMultiEndpointImplBase;->getIImsMultiEndpoint()Lcom/android/ims/internal/IImsMultiEndpoint;
 
@@ -13405,10 +13418,10 @@
     .locals 4
     .param p1, "serviceId"    # I
 
-    .line 1434
+    .line 1435
     move v0, p1
 
-    .line 1436
+    .line 1437
     .local v0, "phoneId":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -13430,17 +13443,17 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1437
+    .line 1438
     iget v1, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     if-lt v0, v1, :cond_0
 
-    .line 1438
+    .line 1439
     const/4 v1, 0x0
 
     return-object v1
 
-    .line 1440
+    .line 1441
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mMultiEndpoints:[Lcom/mediatek/ims/internal/ImsMultiEndpointProxy;
 
@@ -13448,7 +13461,7 @@
 
     if-nez v1, :cond_1
 
-    .line 1441
+    .line 1442
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mMultiEndpoints:[Lcom/mediatek/ims/internal/ImsMultiEndpointProxy;
 
     new-instance v2, Lcom/mediatek/ims/internal/ImsMultiEndpointProxy;
@@ -13459,7 +13472,7 @@
 
     aput-object v2, v1, v0
 
-    .line 1442
+    .line 1443
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -13484,7 +13497,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1444
+    .line 1445
     :cond_1
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mMultiEndpoints:[Lcom/mediatek/ims/internal/ImsMultiEndpointProxy;
 
@@ -13498,10 +13511,10 @@
     .param p1, "serviceId"    # I
     .param p2, "callId"    # Ljava/lang/String;
 
-    .line 1253
+    .line 1254
     move v0, p1
 
-    .line 1256
+    .line 1257
     .local v0, "phoneId":I
     iget v1, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
@@ -13517,7 +13530,7 @@
 
     goto :goto_1
 
-    .line 1261
+    .line 1262
     :cond_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -13563,7 +13576,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1264
+    .line 1265
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mPendingMT:[Lcom/mediatek/ims/ImsCallSessionProxy;
 
     aget-object v1, v1, v0
@@ -13572,7 +13585,7 @@
 
     move-result-object v1
 
-    .line 1267
+    .line 1268
     .local v1, "pendingMTsession":Lcom/android/ims/internal/IImsCallSession;
     :try_start_0
     invoke-interface {v1}, Lcom/android/ims/internal/IImsCallSession;->getCallId()Ljava/lang/String;
@@ -13585,29 +13598,29 @@
 
     if-eqz v3, :cond_1
 
-    .line 1268
+    .line 1269
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mPendingMT:[Lcom/mediatek/ims/ImsCallSessionProxy;
 
     aput-object v2, v3, v0
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1269
+    .line 1270
     return-object v1
 
-    .line 1273
+    .line 1274
     :cond_1
     goto :goto_0
 
-    .line 1271
+    .line 1272
     :catch_0
     move-exception v3
 
-    .line 1275
+    .line 1276
     :goto_0
     return-object v2
 
-    .line 1257
+    .line 1258
     .end local v1    # "pendingMTsession":Lcom/android/ims/internal/IImsCallSession;
     :cond_2
     :goto_1
@@ -13631,7 +13644,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1258
+    .line 1259
     return-object v2
 .end method
 
@@ -13640,7 +13653,7 @@
     .param p1, "phoneId"    # I
     .param p2, "callId"    # Ljava/lang/String;
 
-    .line 3604
+    .line 3609
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -13675,7 +13688,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3608
+    .line 3613
     iget v0, p0, Lcom/mediatek/ims/ImsService;->mNumOfPhones:I
 
     const/4 v1, 0x0
@@ -13690,7 +13703,7 @@
 
     goto :goto_1
 
-    .line 3612
+    .line 3617
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
@@ -13700,7 +13713,7 @@
 
     move-result-object v0
 
-    .line 3615
+    .line 3620
     .local v0, "pendingMTsession":Lcom/mediatek/ims/internal/IMtkImsCallSession;
     :try_start_0
     invoke-interface {v0}, Lcom/mediatek/ims/internal/IMtkImsCallSession;->getCallId()Ljava/lang/String;
@@ -13713,7 +13726,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 3616
+    .line 3621
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     aget-object v2, v2, p1
@@ -13722,7 +13735,7 @@
 
     move-result-object v2
 
-    .line 3618
+    .line 3623
     .local v2, "aospCallSession":Lcom/mediatek/ims/ImsCallSessionProxy;
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -13744,15 +13757,15 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3620
+    .line 3625
     if-eqz v2, :cond_1
 
-    .line 3621
+    .line 3626
     invoke-virtual {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->getServiceImpl()Lcom/android/ims/internal/IImsCallSession;
 
     move-result-object v3
 
-    .line 3623
+    .line 3628
     .local v3, "aospCallSessionImpl":Lcom/android/ims/internal/IImsCallSession;
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
@@ -13762,12 +13775,12 @@
 
     if-eqz v4, :cond_1
 
-    .line 3624
+    .line 3629
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mPendingMtkImsCallSessionProxy:Ljava/util/Map;
 
     invoke-interface {v4, v3}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3627
+    .line 3632
     .end local v3    # "aospCallSessionImpl":Lcom/android/ims/internal/IImsCallSession;
     :cond_1
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mMtkPendingMT:[Lcom/mediatek/ims/MtkImsCallSessionProxy;
@@ -13776,23 +13789,23 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 3629
+    .line 3634
     return-object v0
 
-    .line 3633
+    .line 3638
     .end local v2    # "aospCallSession":Lcom/mediatek/ims/ImsCallSessionProxy;
     :cond_2
     goto :goto_0
 
-    .line 3631
+    .line 3636
     :catch_0
     move-exception v2
 
-    .line 3635
+    .line 3640
     :goto_0
     return-object v1
 
-    .line 3609
+    .line 3614
     .end local v0    # "pendingMTsession":Lcom/mediatek/ims/internal/IMtkImsCallSession;
     :cond_3
     :goto_1
@@ -13803,7 +13816,7 @@
     .locals 3
     .param p1, "phoneId"    # I
 
-    .line 1282
+    .line 1283
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -13812,14 +13825,14 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 1285
+    .line 1286
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1286
+    .line 1287
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -13846,10 +13859,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1287
+    .line 1288
     const/4 p1, 0x0
 
-    .line 1290
+    .line 1291
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
@@ -13861,7 +13874,7 @@
 
     move-result-object v0
 
-    .line 1292
+    .line 1293
     .local v0, "inst":Lcom/android/ims/internal/IImsUt;
     return-object v0
 .end method
@@ -13870,14 +13883,14 @@
     .locals 2
     .param p1, "phoneId"    # I
 
-    .line 1465
+    .line 1466
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1466
+    .line 1467
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -13898,10 +13911,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1467
+    .line 1468
     return-void
 
-    .line 1469
+    .line 1470
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -13911,7 +13924,7 @@
 
     invoke-interface {v0, v1}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->hangupAllCall(Landroid/os/Message;)V
 
-    .line 1470
+    .line 1471
     return-void
 .end method
 
@@ -13923,14 +13936,14 @@
     .param p4, "netId"    # I
     .param p5, "phoneId"    # I
 
-    .line 1228
+    .line 1229
     invoke-static {p5}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1229
+    .line 1230
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -13957,10 +13970,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1230
+    .line 1231
     const/4 p5, 0x0
 
-    .line 1232
+    .line 1233
     :cond_0
     new-instance v0, Lcom/mediatek/ims/ImsService$NafSessionKeyResult;
 
@@ -13970,7 +13983,7 @@
 
     move-object v1, v0
 
-    .line 1233
+    .line 1234
     .local v1, "result":Lcom/mediatek/ims/ImsService$NafSessionKeyResult;
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
@@ -13982,26 +13995,26 @@
 
     move-result-object v8
 
-    .line 1235
+    .line 1236
     .local v8, "msg":Landroid/os/Message;
     iget-object v2, v1, Lcom/mediatek/ims/ImsService$NafSessionKeyResult;->lockObj:Ljava/lang/Object;
 
     monitor-enter v2
 
-    .line 1236
+    .line 1237
     :try_start_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v3, v0, p5
 
-    .line 1237
+    .line 1238
     invoke-static {p2}, Lcom/mediatek/ims/ImsCommonUtil;->bytesToHex([B)Ljava/lang/String;
 
     move-result-object v5
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1236
+    .line 1237
     move-object v4, p1
 
     move v6, p3
@@ -14019,7 +14032,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    .line 1239
+    .line 1240
     :try_start_2
     iget-object p1, v1, Lcom/mediatek/ims/ImsService$NafSessionKeyResult;->lockObj:Ljava/lang/Object;
 
@@ -14030,35 +14043,35 @@
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    .line 1243
+    .line 1244
     goto :goto_0
 
-    .line 1240
+    .line 1241
     :catch_0
     move-exception v0
 
     move-object p1, v0
 
-    .line 1241
+    .line 1242
     .local p1, "e":Ljava/lang/InterruptedException;
     :try_start_3
     const-string p3, "onRunGbaAuthentication() InterruptedException occured"
 
     invoke-direct {p0, p3}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1242
+    .line 1243
     const/4 p3, 0x2
 
     iput p3, v1, Lcom/mediatek/ims/ImsService$NafSessionKeyResult;->cmdResult:I
 
-    .line 1244
+    .line 1245
     .end local p1    # "e":Ljava/lang/InterruptedException;
     :goto_0
     monitor-exit v2
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    .line 1245
+    .line 1246
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -14093,12 +14106,12 @@
 
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1248
+    .line 1249
     iget-object p1, v1, Lcom/mediatek/ims/ImsService$NafSessionKeyResult;->nafSessionKey:Lcom/mediatek/gba/NafSessionKey;
 
     return-object p1
 
-    .line 1244
+    .line 1245
     .end local v4    # "nafFqdn":Ljava/lang/String;
     .end local v6    # "forceRun":Z
     .end local v7    # "netId":I
@@ -14148,14 +14161,14 @@
     .param p6, "isAllow"    # Z
     .param p7, "cause"    # I
 
-    .line 3537
+    .line 3542
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 3538
+    .line 3543
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -14176,10 +14189,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3539
+    .line 3544
     return-void
 
-    .line 3541
+    .line 3546
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mRedirectIncomingAsyncResult:Landroid/os/AsyncResult;
 
@@ -14189,7 +14202,7 @@
 
     if-eqz v0, :cond_2
 
-    .line 3542
+    .line 3547
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mRedirectIncomingAsyncResult:Landroid/os/AsyncResult;
 
     iget-object v0, v0, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
@@ -14216,14 +14229,14 @@
 
     aget-object v0, v0, v3
 
-    .line 3543
+    .line 3548
     invoke-static {v0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v0
 
     if-eq p4, v0, :cond_4
 
-    .line 3544
+    .line 3549
     :cond_1
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -14251,10 +14264,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3545
+    .line 3550
     return-void
 
-    .line 3548
+    .line 3553
     :cond_2
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mPendingMTCallId:[Ljava/lang/String;
 
@@ -14270,7 +14283,7 @@
 
     aget-object v0, v0, p1
 
-    .line 3549
+    .line 3554
     invoke-static {v0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v0
@@ -14295,7 +14308,7 @@
 
     goto :goto_0
 
-    .line 3553
+    .line 3558
     :cond_3
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mPendingMTSeqNum:[Ljava/lang/String;
 
@@ -14303,11 +14316,11 @@
 
     aput-object v1, v0, p1
 
-    .line 3556
+    .line 3561
     :cond_4
     invoke-direct/range {p0 .. p7}, Lcom/mediatek/ims/ImsService;->setCallIndicationInternal(ILjava/lang/String;Ljava/lang/String;ILjava/lang/String;ZI)V
 
-    .line 3557
+    .line 3562
     move v0, p7
 
     move p7, p6
@@ -14334,7 +14347,7 @@
     .local p7, "isAllow":Z
     return-void
 
-    .line 3548
+    .line 3553
     .end local v0    # "cause":I
     .restart local p1    # "phoneId":I
     .local p2, "callId":Ljava/lang/String;
@@ -14360,7 +14373,7 @@
 
     move-object p1, p0
 
-    .line 3550
+    .line 3555
     .end local p1    # "phoneId":I
     .restart local v0    # "cause":I
     .local p2, "phoneId":I
@@ -14396,7 +14409,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3551
+    .line 3556
     return-void
 .end method
 
@@ -14406,7 +14419,7 @@
     .param p2, "uiTtyMode"    # I
     .param p3, "onComplete"    # Landroid/os/Message;
 
-    .line 1415
+    .line 1416
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -14427,10 +14440,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1416
+    .line 1417
     move v0, p1
 
-    .line 1418
+    .line 1419
     .local v0, "phoneId":I
     return-void
 .end method
@@ -14445,14 +14458,14 @@
     .param p6, "isRetry"    # Z
     .param p7, "pdu"    # [B
 
-    .line 3824
+    .line 3829
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 3825
+    .line 3830
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -14473,10 +14486,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 3826
+    .line 3831
     return-void
 
-    .line 3828
+    .line 3833
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -14508,7 +14521,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 3829
+    .line 3834
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v0, v0, p1
@@ -14519,7 +14532,7 @@
 
     move-result-object v7
 
-    .line 3830
+    .line 3835
     .local v7, "response":Landroid/os/Message;
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -14539,7 +14552,7 @@
 
     invoke-interface/range {v0 .. v7}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->sendSms(IILjava/lang/String;Ljava/lang/String;Z[BLandroid/os/Message;)V
 
-    .line 3831
+    .line 3836
     return-void
 .end method
 
@@ -14564,7 +14577,7 @@
         }
     .end annotation
 
-    .line 4699
+    .line 4704
     .local p5, "extraHeaders":Ljava/util/HashMap;, "Ljava/util/HashMap<Ljava/lang/String;Ljava/lang/String;>;"
     move-object/from16 v0, p0
 
@@ -14584,32 +14597,32 @@
 
     if-eqz v2, :cond_6
 
-    .line 4700
+    .line 4705
     :cond_0
     new-instance v8, Ljava/util/ArrayList;
 
     invoke-direct {v8}, Ljava/util/ArrayList;-><init>()V
 
-    .line 4702
+    .line 4707
     .local v8, "headerInfo":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/String;>;"
     const/4 v9, 0x0
 
-    .line 4703
+    .line 4708
     .local v9, "headerCount":I
     new-instance v10, Ljava/lang/StringBuilder;
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 4704
+    .line 4709
     .local v10, "headerValuePair":Ljava/lang/StringBuilder;
     if-eqz p5, :cond_2
 
-    .line 4705
+    .line 4710
     invoke-virtual/range {p5 .. p5}, Ljava/util/HashMap;->size()I
 
     move-result v11
 
-    .line 4706
+    .line 4711
     .local v11, "size":I
     invoke-virtual/range {p5 .. p5}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
 
@@ -14632,7 +14645,7 @@
 
     check-cast v13, Ljava/util/Map$Entry;
 
-    .line 4707
+    .line 4712
     .local v13, "entry":Ljava/util/Map$Entry;, "Ljava/util/Map$Entry<Ljava/lang/String;Ljava/lang/String;>;"
     invoke-interface {v13}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
@@ -14640,7 +14653,7 @@
 
     check-cast v14, Ljava/lang/String;
 
-    .line 4708
+    .line 4713
     .local v14, "key":Ljava/lang/String;
     invoke-interface {v13}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
@@ -14648,7 +14661,7 @@
 
     check-cast v15, Ljava/lang/String;
 
-    .line 4709
+    .line 4714
     .local v15, "value":Ljava/lang/String;
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -14688,7 +14701,7 @@
 
     invoke-virtual {v10, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4710
+    .line 4715
     .end local v13    # "entry":Ljava/util/Map$Entry;, "Ljava/util/Map$Entry<Ljava/lang/String;Ljava/lang/String;>;"
     .end local v14    # "key":Ljava/lang/String;
     .end local v15    # "value":Ljava/lang/String;
@@ -14696,7 +14709,7 @@
 
     goto :goto_0
 
-    .line 4711
+    .line 4716
     .end local v16    # "headerCount":I
     .restart local v9    # "headerCount":I
     :cond_1
@@ -14710,16 +14723,16 @@
     .restart local v9    # "headerCount":I
     goto :goto_1
 
-    .line 4704
+    .line 4709
     .end local v11    # "size":I
     :cond_2
     move/from16 v16, v9
 
-    .line 4714
+    .line 4719
     :goto_1
     if-eqz v2, :cond_3
 
-    .line 4715
+    .line 4720
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
@@ -14756,10 +14769,10 @@
 
     invoke-virtual {v10, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4716
+    .line 4721
     add-int/lit8 v9, v9, 0x1
 
-    .line 4720
+    .line 4725
     :cond_3
     invoke-virtual {v10}, Ljava/lang/StringBuilder;->length()I
 
@@ -14769,16 +14782,16 @@
 
     invoke-virtual {v10, v4}, Ljava/lang/StringBuilder;->setLength(I)V
 
-    .line 4721
+    .line 4726
     invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 4723
+    .line 4728
     .local v4, "header":Ljava/lang/String;
     const/16 v11, 0x3e8
 
-    .line 4724
+    .line 4729
     .local v11, "maxLength":I
     new-instance v12, Ljava/lang/StringBuilder;
 
@@ -14798,10 +14811,10 @@
 
     invoke-virtual {v8, v12}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4725
+    .line 4730
     invoke-virtual {v8, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4726
+    .line 4731
     invoke-virtual {v10}, Ljava/lang/StringBuilder;->length()I
 
     move-result v12
@@ -14810,7 +14823,7 @@
 
     add-int/lit8 v12, v12, 0x1
 
-    .line 4727
+    .line 4732
     .local v12, "total":I
     new-instance v13, Ljava/lang/StringBuilder;
 
@@ -14830,10 +14843,10 @@
 
     invoke-virtual {v8, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4728
+    .line 4733
     invoke-virtual {v8, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4729
+    .line 4734
     new-instance v13, Ljava/lang/StringBuilder;
 
     invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
@@ -14852,17 +14865,17 @@
 
     invoke-virtual {v8, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4730
+    .line 4735
     invoke-virtual {v8, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4731
+    .line 4736
     const/4 v13, 0x1
 
     .local v13, "i":I
     :goto_2
     if-gt v13, v12, :cond_5
 
-    .line 4732
+    .line 4737
     new-instance v14, Ljava/lang/StringBuilder;
 
     invoke-direct {v14}, Ljava/lang/StringBuilder;-><init>()V
@@ -14883,7 +14896,7 @@
 
     invoke-virtual {v8, v15, v14}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
-    .line 4733
+    .line 4738
     new-instance v14, Ljava/lang/StringBuilder;
 
     invoke-direct {v14}, Ljava/lang/StringBuilder;-><init>()V
@@ -14908,7 +14921,7 @@
 
     if-ge v2, v9, :cond_4
 
-    .line 4734
+    .line 4739
     mul-int/lit16 v2, v13, 0x3e8
 
     goto :goto_3
@@ -14918,7 +14931,7 @@
 
     move-result v2
 
-    .line 4733
+    .line 4738
     :goto_3
     invoke-virtual {v4, v15, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
@@ -14936,7 +14949,7 @@
 
     invoke-virtual {v8, v9, v2}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
-    .line 4735
+    .line 4740
     iget-object v2, v0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v2, v2, p1
@@ -14945,7 +14958,7 @@
 
     invoke-interface {v2, v8, v9}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setCallAdditionalInfo(Ljava/util/ArrayList;Landroid/os/Message;)V
 
-    .line 4731
+    .line 4736
     add-int/lit8 v13, v13, 0x1
 
     move-object/from16 v2, p4
@@ -14959,7 +14972,7 @@
     :cond_5
     move/from16 v16, v9
 
-    .line 4740
+    .line 4745
     .end local v4    # "header":Ljava/lang/String;
     .end local v8    # "headerInfo":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/String;>;"
     .end local v9    # "headerCount":I
@@ -14970,18 +14983,18 @@
     :cond_6
     if-eqz v3, :cond_8
 
-    .line 4741
+    .line 4746
     new-instance v2, Ljava/util/ArrayList;
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    .line 4743
+    .line 4748
     .local v2, "locationInfo":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/String;>;"
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 4744
+    .line 4749
     .local v4, "locationString":Ljava/lang/StringBuilder;
     const/4 v8, 0x0
 
@@ -14991,7 +15004,7 @@
 
     if-ge v8, v9, :cond_7
 
-    .line 4745
+    .line 4750
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
@@ -15012,12 +15025,12 @@
 
     invoke-virtual {v4, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4744
+    .line 4749
     add-int/lit8 v8, v8, 0x1
 
     goto :goto_4
 
-    .line 4749
+    .line 4754
     .end local v8    # "i":I
     :cond_7
     invoke-virtual {v4}, Ljava/lang/StringBuilder;->length()I
@@ -15028,7 +15041,7 @@
 
     invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->setLength(I)V
 
-    .line 4750
+    .line 4755
     new-instance v6, Ljava/lang/StringBuilder;
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
@@ -15047,18 +15060,18 @@
 
     invoke-virtual {v2, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4751
+    .line 4756
     const-string v6, "2"
 
     invoke-virtual {v2, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4752
+    .line 4757
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4753
+    .line 4758
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4754
+    .line 4759
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -15079,14 +15092,14 @@
 
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4755
+    .line 4760
     invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v5
 
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 4756
+    .line 4761
     iget-object v5, v0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v5, v5, p1
@@ -15095,7 +15108,7 @@
 
     invoke-interface {v5, v2, v9}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setCallAdditionalInfo(Ljava/util/ArrayList;Landroid/os/Message;)V
 
-    .line 4758
+    .line 4763
     .end local v2    # "locationInfo":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/String;>;"
     .end local v4    # "locationString":Ljava/lang/StringBuilder;
     :cond_8
@@ -15107,7 +15120,7 @@
     .param p1, "slotId"    # I
     .param p2, "imsRegImpl"    # Lcom/mediatek/ims/MtkImsRegistrationImpl;
 
-    .line 4123
+    .line 4128
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkImsRegImpl:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -15116,10 +15129,10 @@
 
     invoke-virtual {v0, v1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 4124
+    .line 4129
     if-eqz p2, :cond_4
 
-    .line 4125
+    .line 4130
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkImsRegImpl:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -15128,7 +15141,7 @@
 
     invoke-virtual {v0, v1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 4126
+    .line 4131
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
     aget v0, v0, p1
@@ -15143,26 +15156,26 @@
 
     if-eq v0, v4, :cond_2
 
-    .line 4127
+    .line 4132
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
     aget v0, v0, p1
 
     if-nez v0, :cond_0
 
-    .line 4128
+    .line 4133
     invoke-virtual {p0, p1}, Lcom/mediatek/ims/ImsService;->getImsRegistrationTech(I)I
 
     move-result v0
 
-    .line 4129
+    .line 4134
     .local v0, "radioTech":I
     invoke-virtual {p0, p1, v2, v0, v1}, Lcom/mediatek/ims/ImsService;->updateImsRegstration(IIILandroid/telephony/ims/ImsReasonInfo;)V
 
     .end local v0    # "radioTech":I
     goto :goto_0
 
-    .line 4132
+    .line 4137
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRegInfo:[I
 
@@ -15170,12 +15183,12 @@
 
     if-ne v0, v3, :cond_1
 
-    .line 4133
+    .line 4138
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsService;->createImsReasonInfo(I)Landroid/telephony/ims/ImsReasonInfo;
 
     move-result-object v0
 
-    .line 4134
+    .line 4139
     .local v0, "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     const/4 v5, -0x1
 
@@ -15183,13 +15196,13 @@
 
     goto :goto_1
 
-    .line 4132
+    .line 4137
     .end local v0    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     :cond_1
     :goto_0
     nop
 
-    .line 4140
+    .line 4145
     :cond_2
     :goto_1
     invoke-static {}, Lcom/mediatek/ims/internal/ImsXuiManager;->getInstance()Lcom/mediatek/ims/internal/ImsXuiManager;
@@ -15200,16 +15213,16 @@
 
     move-result-object v0
 
-    .line 4141
+    .line 4146
     .local v0, "uris":[Landroid/net/Uri;
     invoke-direct {p0, p1, v0}, Lcom/mediatek/ims/ImsService;->updateAssociatedUriChanged(I[Landroid/net/Uri;)V
 
-    .line 4143
+    .line 4148
     invoke-static {}, Lcom/mediatek/ims/rcs/UaServiceManager;->getInstance()Lcom/mediatek/ims/rcs/UaServiceManager;
 
     move-result-object v4
 
-    .line 4144
+    .line 4149
     .local v4, "uaSrvMgr":Lcom/mediatek/ims/rcs/UaServiceManager;
     if-eqz v4, :cond_4
 
@@ -15219,7 +15232,7 @@
 
     if-eqz v5, :cond_4
 
-    .line 4145
+    .line 4150
     invoke-virtual {v4, p1}, Lcom/mediatek/ims/rcs/UaServiceManager;->getRegistrationInfo(I)Lcom/mediatek/ims/rcsua/RegistrationInfo;
 
     move-result-object v5
@@ -15230,27 +15243,27 @@
 
     if-ne v5, v2, :cond_4
 
-    .line 4146
+    .line 4151
     invoke-virtual {v4, p1}, Lcom/mediatek/ims/rcs/UaServiceManager;->readConfiguraion(I)Lcom/mediatek/ims/rcsua/Configuration;
 
     move-result-object v2
 
-    .line 4147
+    .line 4152
     .local v2, "config":Lcom/mediatek/ims/rcsua/Configuration;
     nop
 
-    .line 4148
+    .line 4153
     if-eqz v2, :cond_3
 
     invoke-virtual {v2}, Lcom/mediatek/ims/rcsua/Configuration;->getPAssociatedUri()[Ljava/lang/String;
 
     move-result-object v1
 
-    .line 4147
+    .line 4152
     :cond_3
     invoke-virtual {p0, p1, v3, v1}, Lcom/mediatek/ims/ImsService;->updateRoiRegistration(IZ[Ljava/lang/String;)V
 
-    .line 4151
+    .line 4156
     .end local v0    # "uris":[Landroid/net/Uri;
     .end local v2    # "config":Lcom/mediatek/ims/rcsua/Configuration;
     .end local v4    # "uaSrvMgr":Lcom/mediatek/ims/rcs/UaServiceManager;
@@ -15263,7 +15276,7 @@
     .param p1, "phoneId"    # I
     .param p2, "enable"    # Z
 
-    .line 4573
+    .line 4578
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -15294,12 +15307,12 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4574
+    .line 4579
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mIsMTredirect:[Z
 
     aput-boolean p2, v0, p1
 
-    .line 4575
+    .line 4580
     return-void
 .end method
 
@@ -15308,7 +15321,7 @@
     .param p1, "phoneId"    # I
     .param p2, "c"    # Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;
 
-    .line 4018
+    .line 4023
     sget-object v0, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -15317,7 +15330,7 @@
 
     invoke-virtual {v0, v1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 4019
+    .line 4024
     if-eqz p2, :cond_0
 
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
@@ -15326,7 +15339,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 4020
+    .line 4025
     sget-object v0, Lcom/mediatek/ims/ImsService;->mMmTelFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -15335,38 +15348,38 @@
 
     invoke-virtual {v0, v1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 4021
+    .line 4026
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-interface {p2, v0}, Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;->notifyContextChanged(Landroid/content/Context;)V
 
-    .line 4024
+    .line 4029
     new-instance v0, Landroid/content/Intent;
 
     const-string v1, "com.mediatek.ims.MTK_MMTEL_READY"
 
     invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 4025
+    .line 4030
     .local v0, "intent":Landroid/content/Intent;
     const-string v1, "com.mediatek.ims"
 
     invoke-virtual {v0, v1}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 4026
+    .line 4031
     const-string v1, "android:phone_id"
 
     invoke-virtual {v0, v1, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
-    .line 4027
+    .line 4032
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-virtual {v1, v0}, Landroid/content/Context;->sendBroadcast(Landroid/content/Intent;)V
 
-    .line 4030
+    .line 4035
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsService;->forceNotifyImsCapabilityChange(I)V
 
-    .line 4032
+    .line 4037
     .end local v0    # "intent":Landroid/content/Intent;
     :cond_0
     return-void
@@ -15377,7 +15390,7 @@
     .param p1, "phoneId"    # I
     .param p2, "rcsCallback"    # Lcom/mediatek/ims/ImsService$IMtkRcsFeatureCallback;
 
-    .line 3996
+    .line 4001
     sget-object v0, Lcom/mediatek/ims/ImsService;->mRcsFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -15386,7 +15399,7 @@
 
     invoke-virtual {v0, v1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3997
+    .line 4002
     if-eqz p2, :cond_1
 
     invoke-static {p1}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
@@ -15395,7 +15408,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 3998
+    .line 4003
     sget-object v0, Lcom/mediatek/ims/ImsService;->mRcsFeatureCallback:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -15404,19 +15417,19 @@
 
     invoke-virtual {v0, v1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3999
+    .line 4004
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-interface {p2, v0}, Lcom/mediatek/ims/ImsService$IMtkRcsFeatureCallback;->notifyContextChanged(Landroid/content/Context;)V
 
-    .line 4002
+    .line 4007
     new-instance v0, Landroid/telephony/ims/feature/RcsFeature$RcsImsCapabilities;
 
     const/4 v1, 0x0
 
     invoke-direct {v0, v1}, Landroid/telephony/ims/feature/RcsFeature$RcsImsCapabilities;-><init>(I)V
 
-    .line 4003
+    .line 4008
     .local v0, "capabilities":Landroid/telephony/ims/feature/RcsFeature$RcsImsCapabilities;
     const-string v2, "persist.vendor.mtk_uce_support"
 
@@ -15428,7 +15441,7 @@
 
     if-ne v1, v2, :cond_0
 
-    .line 4004
+    .line 4009
     invoke-static {}, Lcom/mediatek/ims/rcs/UaServiceManager;->getInstance()Lcom/mediatek/ims/rcs/UaServiceManager;
 
     move-result-object v1
@@ -15441,7 +15454,7 @@
 
     invoke-direct {v2, p1}, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda5;-><init>(I)V
 
-    .line 4005
+    .line 4010
     invoke-virtual {v1, v2}, Ljava/util/Optional;->filter(Ljava/util/function/Predicate;)Ljava/util/Optional;
 
     move-result-object v1
@@ -15450,14 +15463,14 @@
 
     invoke-direct {v2, p0, v0}, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda6;-><init>(Lcom/mediatek/ims/ImsService;Landroid/telephony/ims/feature/RcsFeature$RcsImsCapabilities;)V
 
-    .line 4006
+    .line 4011
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    .line 4010
+    .line 4015
     :cond_0
     invoke-virtual {p0, p1, v0}, Lcom/mediatek/ims/ImsService;->notifyRcsCapabilityChanged(ILandroid/telephony/ims/feature/RcsFeature$RcsImsCapabilities;)V
 
-    .line 4012
+    .line 4017
     .end local v0    # "capabilities":Landroid/telephony/ims/feature/RcsFeature$RcsImsCapabilities;
     :cond_1
     return-void
@@ -15479,7 +15492,7 @@
         }
     .end annotation
 
-    .line 4588
+    .line 4593
     .local p2, "extraHeaders":Ljava/util/HashMap;, "Ljava/util/HashMap<Ljava/lang/String;Ljava/lang/String;>;"
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -15521,36 +15534,36 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4590
+    .line 4595
     const/4 v0, 0x0
 
-    .line 4591
+    .line 4596
     .local v0, "headerCount":I
     if-nez p2, :cond_0
 
     if-nez p3, :cond_0
 
-    .line 4592
+    .line 4597
     return-void
 
-    .line 4595
+    .line 4600
     :cond_0
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 4596
+    .line 4601
     .local v1, "headerValuePair":Ljava/lang/StringBuilder;
     const-string v2, ","
 
     if-eqz p2, :cond_2
 
-    .line 4597
+    .line 4602
     invoke-virtual {p2}, Ljava/util/HashMap;->size()I
 
     move-result v3
 
-    .line 4598
+    .line 4603
     .local v3, "size":I
     invoke-virtual {p2}, Ljava/util/HashMap;->entrySet()Ljava/util/Set;
 
@@ -15573,7 +15586,7 @@
 
     check-cast v5, Ljava/util/Map$Entry;
 
-    .line 4599
+    .line 4604
     .local v5, "entry":Ljava/util/Map$Entry;, "Ljava/util/Map$Entry<Ljava/lang/String;Ljava/lang/String;>;"
     invoke-interface {v5}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
@@ -15581,7 +15594,7 @@
 
     check-cast v6, Ljava/lang/String;
 
-    .line 4600
+    .line 4605
     .local v6, "key":Ljava/lang/String;
     invoke-interface {v5}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
@@ -15589,7 +15602,7 @@
 
     check-cast v7, Ljava/lang/String;
 
-    .line 4601
+    .line 4606
     .local v7, "value":Ljava/lang/String;
     new-instance v8, Ljava/lang/StringBuilder;
 
@@ -15621,7 +15634,7 @@
 
     invoke-direct {p0, v8}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4602
+    .line 4607
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
@@ -15652,22 +15665,22 @@
 
     invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4603
+    .line 4608
     .end local v5    # "entry":Ljava/util/Map$Entry;, "Ljava/util/Map$Entry<Ljava/lang/String;Ljava/lang/String;>;"
     .end local v6    # "key":Ljava/lang/String;
     .end local v7    # "value":Ljava/lang/String;
     goto :goto_0
 
-    .line 4604
+    .line 4609
     :cond_1
     add-int/2addr v0, v3
 
-    .line 4607
+    .line 4612
     .end local v3    # "size":I
     :cond_2
     if-eqz p3, :cond_3
 
-    .line 4608
+    .line 4613
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -15696,18 +15709,18 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4609
+    .line 4614
     add-int/lit8 v0, v0, 0x1
 
     move v5, v0
 
     goto :goto_1
 
-    .line 4607
+    .line 4612
     :cond_3
     move v5, v0
 
-    .line 4613
+    .line 4618
     .end local v0    # "headerCount":I
     .local v5, "headerCount":I
     :goto_1
@@ -15719,7 +15732,7 @@
 
     invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->setLength(I)V
 
-    .line 4614
+    .line 4619
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -15744,7 +15757,7 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 4617
+    .line 4622
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v6, v0, p1
@@ -15761,7 +15774,7 @@
 
     invoke-interface/range {v6 .. v11}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setSipHeader(IIILjava/lang/String;Landroid/os/Message;)V
 
-    .line 4620
+    .line 4625
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsRILAdapters:[Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     aget-object v2, v0, p1
@@ -15778,7 +15791,7 @@
 
     invoke-interface/range {v2 .. v7}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setSipHeader(IIILjava/lang/String;Landroid/os/Message;)V
 
-    .line 4621
+    .line 4626
     return-void
 .end method
 
@@ -15787,7 +15800,7 @@
     .param p1, "slotId"    # I
     .param p2, "sipTransportImpl"    # Lcom/mediatek/ims/rcs/MtkSipTransportImpl;
 
-    .line 4154
+    .line 4159
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkSipTranportImpl:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -15796,10 +15809,10 @@
 
     invoke-virtual {v0, v1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 4155
+    .line 4160
     if-eqz p2, :cond_0
 
-    .line 4156
+    .line 4161
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkSipTranportImpl:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -15808,7 +15821,7 @@
 
     invoke-virtual {v0, v1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 4158
+    .line 4163
     :cond_0
     return-void
 .end method
@@ -15818,12 +15831,12 @@
     .param p1, "phoneId"    # I
     .param p2, "errorCode"    # I
 
-    .line 4688
+    .line 4693
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mWfcRegErrorCode:[I
 
     aput p2, v0, p1
 
-    .line 4689
+    .line 4694
     return-void
 .end method
 
@@ -15832,19 +15845,19 @@
     .param p1, "phoneId"    # I
     .param p2, "errorCode"    # I
 
-    .line 4681
+    .line 4686
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mWfcPdnState:[I
 
     aget v0, v0, p1
 
     if-eqz v0, :cond_0
 
-    .line 4683
+    .line 4688
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mWfcRegErrorCode:[I
 
     aput p2, v0, p1
 
-    .line 4685
+    .line 4690
     :cond_0
     return-void
 .end method
@@ -15855,7 +15868,7 @@
     .param p2, "state"    # I
     .param p3, "imsRadioTech"    # I
 
-    .line 4247
+    .line 4252
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkImsRegImpl:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -15868,11 +15881,11 @@
 
     check-cast v0, Lcom/mediatek/ims/MtkImsRegistrationImpl;
 
-    .line 4248
+    .line 4253
     .local v0, "imsReg":Lcom/mediatek/ims/MtkImsRegistrationImpl;
     if-eqz v0, :cond_1
 
-    .line 4250
+    .line 4255
     :try_start_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -15914,16 +15927,16 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->logi(Ljava/lang/String;)V
 
-    .line 4252
+    .line 4257
     new-instance v1, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
 
     invoke-direct {v1, p3}, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;-><init>(I)V
 
-    .line 4253
+    .line 4258
     .local v1, "builder":Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
     invoke-virtual {v1}, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;->setFlagRegistrationTypeEmergency()Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
 
-    .line 4254
+    .line 4259
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mEccMethod:[I
 
     aget v2, v2, p1
@@ -15934,7 +15947,7 @@
 
     if-ne v2, v4, :cond_0
 
-    .line 4255
+    .line 4260
     new-instance v2, Landroid/telephony/ims/SipDetails$Builder;
 
     invoke-direct {v2, v4}, Landroid/telephony/ims/SipDetails$Builder;-><init>(I)V
@@ -15943,7 +15956,7 @@
 
     aget v4, v4, p1
 
-    .line 4256
+    .line 4261
     invoke-virtual {v2, v4}, Landroid/telephony/ims/SipDetails$Builder;->setCSeq(I)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -15956,7 +15969,7 @@
 
     aget-object v5, v5, p1
 
-    .line 4257
+    .line 4262
     invoke-virtual {v2, v4, v5}, Landroid/telephony/ims/SipDetails$Builder;->setSipResponseCode(ILjava/lang/String;)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -15969,7 +15982,7 @@
 
     aget-object v5, v5, p1
 
-    .line 4258
+    .line 4263
     invoke-virtual {v2, v4, v5}, Landroid/telephony/ims/SipDetails$Builder;->setSipResponseReasonHeader(ILjava/lang/String;)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -15978,7 +15991,7 @@
 
     aget-object v4, v4, p1
 
-    .line 4259
+    .line 4264
     invoke-virtual {v2, v4}, Landroid/telephony/ims/SipDetails$Builder;->setCallId(Ljava/lang/String;)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -15987,23 +16000,23 @@
 
     move-result-object v2
 
-    .line 4260
+    .line 4265
     .local v2, "details":Landroid/telephony/ims/SipDetails;
     invoke-virtual {v1, v2}, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;->setSipDetails(Landroid/telephony/ims/SipDetails;)Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
 
-    .line 4261
+    .line 4266
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mEccMethod:[I
 
     aput v3, v4, p1
 
-    .line 4264
+    .line 4269
     .end local v2    # "details":Landroid/telephony/ims/SipDetails;
     :cond_0
     packed-switch p2, :pswitch_data_0
 
     goto :goto_0
 
-    .line 4269
+    .line 4274
     :pswitch_0
     new-instance v2, Landroid/telephony/ims/ImsReasonInfo;
 
@@ -16015,7 +16028,7 @@
 
     invoke-direct {v2, v5, v4}, Landroid/telephony/ims/ImsReasonInfo;-><init>(II)V
 
-    .line 4271
+    .line 4276
     .local v2, "reason":Landroid/telephony/ims/ImsReasonInfo;
     invoke-virtual {v1}, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;->build()Landroid/telephony/ims/ImsRegistrationAttributes;
 
@@ -16023,10 +16036,10 @@
 
     invoke-virtual {v0, v2, v3, v4}, Lcom/mediatek/ims/MtkImsRegistrationImpl;->onDeregistered(Landroid/telephony/ims/ImsReasonInfo;ILandroid/telephony/ims/ImsRegistrationAttributes;)V
 
-    .line 4272
+    .line 4277
     goto :goto_0
 
-    .line 4266
+    .line 4271
     .end local v2    # "reason":Landroid/telephony/ims/ImsReasonInfo;
     :pswitch_1
     invoke-virtual {v1}, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;->build()Landroid/telephony/ims/ImsRegistrationAttributes;
@@ -16037,15 +16050,15 @@
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 4267
+    .line 4272
     goto :goto_0
 
-    .line 4275
+    .line 4280
     .end local v1    # "builder":Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
     :catch_0
     move-exception v1
 
-    .line 4276
+    .line 4281
     .local v1, "e":Ljava/lang/IllegalStateException;
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -16067,12 +16080,12 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4277
+    .line 4282
     .end local v1    # "e":Ljava/lang/IllegalStateException;
     :goto_0
     goto :goto_1
 
-    .line 4279
+    .line 4284
     :cond_1
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -16094,7 +16107,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4281
+    .line 4286
     :goto_1
     return-void
 
@@ -16112,7 +16125,7 @@
     .param p3, "imsRadioTech"    # I
     .param p4, "reason"    # Landroid/telephony/ims/ImsReasonInfo;
 
-    .line 4168
+    .line 4173
     sget-object v0, Lcom/mediatek/ims/ImsService;->sMtkImsRegImpl:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -16125,11 +16138,11 @@
 
     check-cast v0, Lcom/mediatek/ims/MtkImsRegistrationImpl;
 
-    .line 4169
+    .line 4174
     .local v0, "imsReg":Lcom/mediatek/ims/MtkImsRegistrationImpl;
     if-eqz v0, :cond_c
 
-    .line 4171
+    .line 4176
     :try_start_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -16181,7 +16194,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->logi(Ljava/lang/String;)V
 
-    .line 4173
+    .line 4178
     const/4 v1, 0x0
 
     const/4 v2, 0x1
@@ -16190,7 +16203,7 @@
 
     goto/16 :goto_5
 
-    .line 4223
+    .line 4228
     :pswitch_0
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
@@ -16198,7 +16211,7 @@
 
     if-ne v3, v2, :cond_0
 
-    .line 4224
+    .line 4229
     new-instance v3, Landroid/telephony/ims/SipDetails$Builder;
 
     invoke-direct {v3, v2}, Landroid/telephony/ims/SipDetails$Builder;-><init>(I)V
@@ -16207,7 +16220,7 @@
 
     aget v2, v2, p1
 
-    .line 4225
+    .line 4230
     invoke-virtual {v3, v2}, Landroid/telephony/ims/SipDetails$Builder;->setCSeq(I)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -16220,7 +16233,7 @@
 
     aget-object v4, v4, p1
 
-    .line 4226
+    .line 4231
     invoke-virtual {v2, v3, v4}, Landroid/telephony/ims/SipDetails$Builder;->setSipResponseCode(ILjava/lang/String;)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -16233,7 +16246,7 @@
 
     aget-object v4, v4, p1
 
-    .line 4227
+    .line 4232
     invoke-virtual {v2, v3, v4}, Landroid/telephony/ims/SipDetails$Builder;->setSipResponseReasonHeader(ILjava/lang/String;)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -16242,7 +16255,7 @@
 
     aget-object v3, v3, p1
 
-    .line 4228
+    .line 4233
     invoke-virtual {v2, v3}, Landroid/telephony/ims/SipDetails$Builder;->setCallId(Ljava/lang/String;)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -16251,40 +16264,40 @@
 
     move-result-object v2
 
-    .line 4229
+    .line 4234
     .local v2, "details":Landroid/telephony/ims/SipDetails;
     iget-object v3, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
     aput v1, v3, p1
 
-    .line 4230
+    .line 4235
     invoke-virtual {v0, p4, v2}, Lcom/mediatek/ims/MtkImsRegistrationImpl;->onDeregistered(Landroid/telephony/ims/ImsReasonInfo;Landroid/telephony/ims/SipDetails;)V
 
-    .line 4231
+    .line 4236
     .end local v2    # "details":Landroid/telephony/ims/SipDetails;
     goto/16 :goto_5
 
-    .line 4232
+    .line 4237
     :cond_0
     invoke-virtual {v0, p4}, Lcom/mediatek/ims/MtkImsRegistrationImpl;->onDeregistered(Landroid/telephony/ims/ImsReasonInfo;)V
 
     goto/16 :goto_5
 
-    .line 4178
+    .line 4183
     :pswitch_1
     const/4 v3, 0x0
 
-    .line 4179
+    .line 4184
     .local v3, "featureTags":Ljava/util/Set;
     invoke-static {}, Lcom/mediatek/ims/rcs/UaServiceManager;->getInstance()Lcom/mediatek/ims/rcs/UaServiceManager;
 
     move-result-object v4
 
-    .line 4180
+    .line 4185
     .local v4, "uaSrvMgr":Lcom/mediatek/ims/rcs/UaServiceManager;
     if-eqz v4, :cond_6
 
-    .line 4181
+    .line 4186
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->rcsSingleRegistrationCapable()Z
 
     move-result v5
@@ -16293,7 +16306,7 @@
 
     if-eqz v5, :cond_6
 
-    .line 4183
+    .line 4188
     :try_start_1
     invoke-virtual {v4, p1}, Lcom/mediatek/ims/rcs/UaServiceManager;->serviceConnected(I)Z
 
@@ -16307,10 +16320,10 @@
 
     if-eqz v5, :cond_2
 
-    .line 4184
+    .line 4189
     const/4 v5, 0x0
 
-    .line 4185
+    .line 4190
     .local v5, "capability":Lcom/mediatek/ims/rcsua/Capability;
     invoke-virtual {v4, p1}, Lcom/mediatek/ims/rcs/UaServiceManager;->readConfiguraion(I)Lcom/mediatek/ims/rcsua/Configuration;
 
@@ -16318,7 +16331,7 @@
 
     if-eqz v6, :cond_1
 
-    .line 4186
+    .line 4191
     new-instance v6, Lcom/mediatek/ims/rcsua/Capability;
 
     invoke-virtual {v4, p1}, Lcom/mediatek/ims/rcs/UaServiceManager;->readConfiguraion(I)Lcom/mediatek/ims/rcsua/Configuration;
@@ -16337,7 +16350,7 @@
     .local v6, "capability":Lcom/mediatek/ims/rcsua/Capability;
     goto :goto_0
 
-    .line 4188
+    .line 4193
     .end local v6    # "capability":Lcom/mediatek/ims/rcsua/Capability;
     .restart local v5    # "capability":Lcom/mediatek/ims/rcsua/Capability;
     :cond_1
@@ -16345,13 +16358,13 @@
 
     move-result-object v6
 
-    .line 4190
+    .line 4195
     .end local v5    # "capability":Lcom/mediatek/ims/rcsua/Capability;
     .restart local v6    # "capability":Lcom/mediatek/ims/rcsua/Capability;
     :goto_0
     if-eqz v6, :cond_2
 
-    .line 4191
+    .line 4196
     invoke-virtual {v6}, Lcom/mediatek/ims/rcsua/Capability;->toFeatureTags()Ljava/util/Set;
 
     move-result-object v5
@@ -16361,12 +16374,12 @@
 
     move-object v3, v5
 
-    .line 4197
+    .line 4202
     .end local v6    # "capability":Lcom/mediatek/ims/rcsua/Capability;
     :cond_2
     if-eqz v3, :cond_3
 
-    .line 4198
+    .line 4203
     :try_start_2
     invoke-interface {v3}, Ljava/util/Set;->size()I
 
@@ -16381,26 +16394,26 @@
     :cond_3
     move v5, v1
 
-    .line 4197
+    .line 4202
     :goto_1
     invoke-virtual {v4, p1, v5}, Lcom/mediatek/ims/rcs/UaServiceManager;->setUpdateRcsFeatureTagState(IZ)V
     :try_end_2
     .catch Ljava/lang/IllegalStateException; {:try_start_2 .. :try_end_2} :catch_1
 
-    .line 4199
+    .line 4204
     goto :goto_4
 
-    .line 4197
+    .line 4202
     :catchall_0
     move-exception v5
 
     goto :goto_2
 
-    .line 4194
+    .line 4199
     :catch_0
     move-exception v5
 
-    .line 4195
+    .line 4200
     .local v5, "e":Ljava/lang/Exception;
     :try_start_3
     new-instance v6, Ljava/lang/StringBuilder;
@@ -16425,11 +16438,11 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 4197
+    .line 4202
     .end local v5    # "e":Ljava/lang/Exception;
     if-eqz v3, :cond_4
 
-    .line 4198
+    .line 4203
     :try_start_4
     invoke-interface {v3}, Ljava/util/Set;->size()I
 
@@ -16446,11 +16459,11 @@
 
     goto :goto_1
 
-    .line 4197
+    .line 4202
     :goto_2
     if-eqz v3, :cond_5
 
-    .line 4198
+    .line 4203
     invoke-interface {v3}, Ljava/util/Set;->size()I
 
     move-result v6
@@ -16464,11 +16477,11 @@
     :cond_5
     nop
 
-    .line 4197
+    .line 4202
     :goto_3
     invoke-virtual {v4, p1, v1}, Lcom/mediatek/ims/rcs/UaServiceManager;->setUpdateRcsFeatureTagState(IZ)V
 
-    .line 4199
+    .line 4204
     nop
 
     .end local v0    # "imsReg":Lcom/mediatek/ims/MtkImsRegistrationImpl;
@@ -16479,7 +16492,7 @@
     .end local p4    # "reason":Landroid/telephony/ims/ImsReasonInfo;
     throw v5
 
-    .line 4202
+    .line 4207
     .restart local v0    # "imsReg":Lcom/mediatek/ims/MtkImsRegistrationImpl;
     .restart local p0    # "this":Lcom/mediatek/ims/ImsService;
     .restart local p1    # "slotId":I
@@ -16503,13 +16516,13 @@
 
     if-ne v5, v2, :cond_b
 
-    .line 4203
+    .line 4208
     :cond_8
     new-instance v5, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
 
     invoke-direct {v5, p3}, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;-><init>(I)V
 
-    .line 4204
+    .line 4209
     .local v5, "builder":Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
     if-eqz v3, :cond_9
 
@@ -16519,17 +16532,17 @@
 
     if-lez v6, :cond_9
 
-    .line 4205
+    .line 4210
     new-instance v6, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda1;
 
     invoke-direct {v6, p0}, Lcom/mediatek/ims/ImsService$$ExternalSyntheticLambda1;-><init>(Lcom/mediatek/ims/ImsService;)V
 
     invoke-interface {v3, v6}, Ljava/util/Set;->forEach(Ljava/util/function/Consumer;)V
 
-    .line 4206
+    .line 4211
     invoke-virtual {v5, v3}, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;->setFeatureTags(Ljava/util/Set;)Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
 
-    .line 4208
+    .line 4213
     :cond_9
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
@@ -16537,7 +16550,7 @@
 
     if-ne v6, v2, :cond_a
 
-    .line 4209
+    .line 4214
     new-instance v6, Landroid/telephony/ims/SipDetails$Builder;
 
     invoke-direct {v6, v2}, Landroid/telephony/ims/SipDetails$Builder;-><init>(I)V
@@ -16546,7 +16559,7 @@
 
     aget v2, v2, p1
 
-    .line 4210
+    .line 4215
     invoke-virtual {v6, v2}, Landroid/telephony/ims/SipDetails$Builder;->setCSeq(I)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -16559,7 +16572,7 @@
 
     aget-object v7, v7, p1
 
-    .line 4211
+    .line 4216
     invoke-virtual {v2, v6, v7}, Landroid/telephony/ims/SipDetails$Builder;->setSipResponseCode(ILjava/lang/String;)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -16572,7 +16585,7 @@
 
     aget-object v7, v7, p1
 
-    .line 4212
+    .line 4217
     invoke-virtual {v2, v6, v7}, Landroid/telephony/ims/SipDetails$Builder;->setSipResponseReasonHeader(ILjava/lang/String;)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -16581,7 +16594,7 @@
 
     aget-object v6, v6, p1
 
-    .line 4213
+    .line 4218
     invoke-virtual {v2, v6}, Landroid/telephony/ims/SipDetails$Builder;->setCallId(Ljava/lang/String;)Landroid/telephony/ims/SipDetails$Builder;
 
     move-result-object v2
@@ -16590,16 +16603,16 @@
 
     move-result-object v2
 
-    .line 4214
+    .line 4219
     .restart local v2    # "details":Landroid/telephony/ims/SipDetails;
     invoke-virtual {v5, v2}, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;->setSipDetails(Landroid/telephony/ims/SipDetails;)Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
 
-    .line 4215
+    .line 4220
     iget-object v6, p0, Lcom/mediatek/ims/ImsService;->mMethod:[I
 
     aput v1, v6, p1
 
-    .line 4217
+    .line 4222
     .end local v2    # "details":Landroid/telephony/ims/SipDetails;
     :cond_a
     invoke-virtual {v5}, Landroid/telephony/ims/ImsRegistrationAttributes$Builder;->build()Landroid/telephony/ims/ImsRegistrationAttributes;
@@ -16608,18 +16621,18 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/MtkImsRegistrationImpl;->onRegistered(Landroid/telephony/ims/ImsRegistrationAttributes;)V
 
-    .line 4218
+    .line 4223
     .end local v5    # "builder":Landroid/telephony/ims/ImsRegistrationAttributes$Builder;
     goto :goto_5
 
-    .line 4219
+    .line 4224
     :cond_b
     invoke-virtual {v0, p3}, Lcom/mediatek/ims/MtkImsRegistrationImpl;->onRegistered(I)V
 
-    .line 4221
+    .line 4226
     goto :goto_5
 
-    .line 4175
+    .line 4180
     .end local v3    # "featureTags":Ljava/util/Set;
     .end local v4    # "uaSrvMgr":Lcom/mediatek/ims/rcs/UaServiceManager;
     :pswitch_2
@@ -16627,14 +16640,14 @@
     :try_end_4
     .catch Ljava/lang/IllegalStateException; {:try_start_4 .. :try_end_4} :catch_1
 
-    .line 4176
+    .line 4181
     goto :goto_5
 
-    .line 4236
+    .line 4241
     :catch_1
     move-exception v1
 
-    .line 4237
+    .line 4242
     .local v1, "e":Ljava/lang/IllegalStateException;
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -16656,12 +16669,12 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4238
+    .line 4243
     .end local v1    # "e":Ljava/lang/IllegalStateException;
     :goto_5
     goto :goto_6
 
-    .line 4240
+    .line 4245
     :cond_c
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -16683,7 +16696,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4242
+    .line 4247
     :goto_6
     return-void
 
@@ -16702,14 +16715,14 @@
     .param p1, "radioState"    # I
     .param p2, "phoneId"    # I
 
-    .line 1510
+    .line 1511
     invoke-static {p2}, Lcom/mediatek/ims/ImsService;->isValidPhoneId(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    .line 1511
+    .line 1512
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -16730,10 +16743,10 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1512
+    .line 1513
     return-void
 
-    .line 1515
+    .line 1516
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -16765,15 +16778,15 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1517
+    .line 1518
     invoke-virtual {p0}, Lcom/mediatek/ims/ImsService;->bindAndRegisterWifiOffloadService()V
 
-    .line 1519
+    .line 1520
     sget-object v0, Lcom/mediatek/ims/ImsService;->sWifiOffloadService:Lcom/mediatek/wfo/IWifiOffloadService;
 
     if-eqz v0, :cond_1
 
-    .line 1521
+    .line 1522
     :try_start_0
     sget-object v0, Lcom/mediatek/ims/ImsService;->sWifiOffloadService:Lcom/mediatek/wfo/IWifiOffloadService;
 
@@ -16783,28 +16796,28 @@
 
     goto :goto_0
 
-    .line 1522
+    .line 1523
     :catch_0
     move-exception v0
 
-    .line 1523
+    .line 1524
     .local v0, "e":Landroid/os/RemoteException;
     const-string v1, "can\'t update radio state"
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1524
+    .line 1525
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_0
     goto :goto_1
 
-    .line 1526
+    .line 1527
     :cond_1
     const-string v0, "can\'t get WifiOffloadService"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 1529
+    .line 1530
     :goto_1
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMdAutoSetupIms()Z
 
@@ -16812,7 +16825,7 @@
 
     if-eqz v0, :cond_15
 
-    .line 1530
+    .line 1531
     invoke-static {p2}, Lcom/mediatek/ims/ImsCommonUtil;->isPhoneIdSupportIms(I)Z
 
     move-result v0
@@ -16821,7 +16834,7 @@
 
     if-nez v0, :cond_2
 
-    .line 1531
+    .line 1532
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -16842,20 +16855,20 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1532
+    .line 1533
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsConfigMccmnc:[Ljava/lang/String;
 
     aput-object v1, v0, p2
 
-    .line 1533
+    .line 1534
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mImsConfigIccid:[Ljava/lang/String;
 
     aput-object v1, v0, p2
 
-    .line 1534
+    .line 1535
     return-void
 
-    .line 1537
+    .line 1538
     :cond_2
     iget-object v0, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
@@ -16877,42 +16890,42 @@
 
     move v3, v2
 
-    .line 1540
+    .line 1541
     .local v3, "isAirPlaneMode":Z
     :cond_3
     if-eqz v3, :cond_4
 
-    .line 1541
+    .line 1542
     return-void
 
-    .line 1545
+    .line 1546
     :cond_4
     invoke-static {p2}, Landroid/telephony/TelephonyManager;->getSimStateForSlotIndex(I)I
 
     move-result v0
 
-    .line 1548
+    .line 1549
     .local v0, "simState":I
     const/16 v4, 0xa
 
     if-eq v0, v4, :cond_9
 
-    .line 1549
+    .line 1550
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-static {v4}, Landroid/telephony/SubscriptionManager;->from(Landroid/content/Context;)Landroid/telephony/SubscriptionManager;
 
     move-result-object v4
 
-    .line 1550
+    .line 1551
     .local v4, "subMgr":Landroid/telephony/SubscriptionManager;
     const/4 v5, 0x0
 
-    .line 1551
+    .line 1552
     .local v5, "subInfo":Landroid/telephony/SubscriptionInfo;
     if-eqz v4, :cond_5
 
-    .line 1552
+    .line 1553
     invoke-virtual {p0, p2}, Lcom/mediatek/ims/ImsService;->getSubIdUsingPhoneId(I)I
 
     move-result v6
@@ -16921,7 +16934,7 @@
 
     move-result-object v5
 
-    .line 1554
+    .line 1555
     :cond_5
     if-eqz v5, :cond_6
 
@@ -16934,7 +16947,7 @@
     :cond_6
     const/4 v6, 0x0
 
-    .line 1555
+    .line 1556
     .local v6, "iccid":Ljava/lang/String;
     :goto_2
     invoke-static {v6}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -16949,7 +16962,7 @@
 
     if-nez v7, :cond_8
 
-    .line 1556
+    .line 1557
     :cond_7
     invoke-static {v6}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -16963,16 +16976,16 @@
 
     if-eqz v7, :cond_9
 
-    .line 1557
+    .line 1558
     :cond_8
     const-string v1, "updateRadioState CT sim state isn\'t loaded, don\'t update."
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1558
+    .line 1559
     return-void
 
-    .line 1563
+    .line 1564
     .end local v4    # "subMgr":Landroid/telephony/SubscriptionManager;
     .end local v5    # "subInfo":Landroid/telephony/SubscriptionInfo;
     .end local v6    # "iccid":Ljava/lang/String;
@@ -16981,7 +16994,7 @@
 
     if-eq v4, p1, :cond_15
 
-    .line 1564
+    .line 1565
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v4, v4, p2
@@ -16994,14 +17007,14 @@
 
     if-eqz v4, :cond_a
 
-    .line 1565
+    .line 1566
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v4, v4, p2
 
     invoke-virtual {v4, v5}, Landroid/os/Handler;->removeMessages(I)V
 
-    .line 1567
+    .line 1568
     :cond_a
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
@@ -17015,20 +17028,20 @@
 
     if-eqz v4, :cond_b
 
-    .line 1568
+    .line 1569
     iget-object v4, p0, Lcom/mediatek/ims/ImsService;->mHandler:[Landroid/os/Handler;
 
     aget-object v4, v4, p2
 
     invoke-virtual {v4, v5}, Landroid/os/Handler;->removeMessages(I)V
 
-    .line 1571
+    .line 1572
     :cond_b
     invoke-static {p2}, Lcom/mediatek/ims/OperatorUtils;->getSimOperatorNumericForPhone(I)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 1573
+    .line 1574
     .local v4, "currentMccmnc":Ljava/lang/String;
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mImsConfigMccmnc:[Ljava/lang/String;
 
@@ -17036,7 +17049,7 @@
 
     if-eqz v5, :cond_c
 
-    .line 1574
+    .line 1575
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -17073,7 +17086,7 @@
 
     goto :goto_3
 
-    .line 1578
+    .line 1579
     :cond_c
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -17095,7 +17108,7 @@
 
     invoke-direct {p0, v5}, Lcom/mediatek/ims/ImsService;->englog(Ljava/lang/String;)V
 
-    .line 1582
+    .line 1583
     :goto_3
     iget-object v5, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
@@ -17103,19 +17116,19 @@
 
     move-result-object v5
 
-    .line 1583
+    .line 1584
     .local v5, "subMgr":Landroid/telephony/SubscriptionManager;
     const/4 v6, 0x0
 
-    .line 1584
+    .line 1585
     .local v6, "subInfo":Landroid/telephony/SubscriptionInfo;
     const/4 v7, 0x0
 
-    .line 1586
+    .line 1587
     .local v7, "currentIccid":Ljava/lang/String;
     if-eqz v5, :cond_d
 
-    .line 1587
+    .line 1588
     invoke-virtual {p0, p2}, Lcom/mediatek/ims/ImsService;->getSubIdUsingPhoneId(I)I
 
     move-result v8
@@ -17124,23 +17137,23 @@
 
     move-result-object v6
 
-    .line 1590
+    .line 1591
     :cond_d
     if-eqz v6, :cond_e
 
-    .line 1591
+    .line 1592
     invoke-virtual {v6}, Landroid/telephony/SubscriptionInfo;->getIccId()Ljava/lang/String;
 
     move-result-object v7
 
-    .line 1594
+    .line 1595
     :cond_e
     if-nez v7, :cond_f
 
-    .line 1595
+    .line 1596
     const-string v7, ""
 
-    .line 1598
+    .line 1599
     :cond_f
     iget-object v8, p0, Lcom/mediatek/ims/ImsService;->mImsConfigIccid:[Ljava/lang/String;
 
@@ -17150,7 +17163,7 @@
 
     if-eqz v8, :cond_10
 
-    .line 1599
+    .line 1600
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
@@ -17165,7 +17178,7 @@
 
     aget-object v10, v10, p2
 
-    .line 1600
+    .line 1601
     invoke-static {v9, v10}, Landroid/telephony/Rlog;->pii(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v10
@@ -17180,7 +17193,7 @@
 
     move-result-object v8
 
-    .line 1601
+    .line 1602
     invoke-static {v9, v7}, Landroid/telephony/Rlog;->pii(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v9
@@ -17193,12 +17206,12 @@
 
     move-result-object v8
 
-    .line 1599
+    .line 1600
     invoke-direct {p0, v8}, Lcom/mediatek/ims/ImsService;->englog(Ljava/lang/String;)V
 
     goto :goto_4
 
-    .line 1603
+    .line 1604
     :cond_10
     new-instance v8, Ljava/lang/StringBuilder;
 
@@ -17210,7 +17223,7 @@
 
     move-result-object v8
 
-    .line 1604
+    .line 1605
     invoke-static {v9, v7}, Landroid/telephony/Rlog;->pii(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v9
@@ -17223,10 +17236,10 @@
 
     move-result-object v8
 
-    .line 1603
+    .line 1604
     invoke-direct {p0, v8}, Lcom/mediatek/ims/ImsService;->englog(Ljava/lang/String;)V
 
-    .line 1609
+    .line 1610
     :goto_4
     iget-object v8, p0, Lcom/mediatek/ims/ImsService;->mImsConfigMccmnc:[Ljava/lang/String;
 
@@ -17248,7 +17261,7 @@
 
     aget-object v8, v8, p2
 
-    .line 1610
+    .line 1611
     invoke-virtual {v8, v4}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
 
     move-result v8
@@ -17265,7 +17278,7 @@
 
     aget-object v8, v8, p2
 
-    .line 1611
+    .line 1612
     invoke-virtual {v8, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result v1
@@ -17276,20 +17289,20 @@
 
     aget-object v1, v1, p2
 
-    .line 1612
+    .line 1613
     invoke-virtual {v1, v7}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
 
     move-result v1
 
     if-eqz v1, :cond_15
 
-    .line 1613
+    .line 1614
     :cond_11
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     if-nez v1, :cond_12
 
-    .line 1614
+    .line 1615
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
     invoke-static {v1}, Lcom/mediatek/ims/plugin/ExtensionFactory;->makeOemPluginFactory(Landroid/content/Context;)Lcom/mediatek/ims/plugin/OemPluginFactory;
@@ -17298,25 +17311,25 @@
 
     iget-object v8, p0, Lcom/mediatek/ims/ImsService;->mContext:Landroid/content/Context;
 
-    .line 1615
+    .line 1616
     invoke-interface {v1, v8}, Lcom/mediatek/ims/plugin/OemPluginFactory;->makeImsManagerPlugin(Landroid/content/Context;)Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
     move-result-object v1
 
     iput-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
-    .line 1618
+    .line 1619
     :cond_12
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsConfigMccmnc:[Ljava/lang/String;
 
     aput-object v4, v1, p2
 
-    .line 1619
+    .line 1620
     iget-object v1, p0, Lcom/mediatek/ims/ImsService;->mImsConfigIccid:[Ljava/lang/String;
 
     aput-object v7, v1, p2
 
-    .line 1624
+    .line 1625
     invoke-static {}, Landroid/telephony/CarrierConfigManager;->getDefaultConfig()Landroid/os/PersistableBundle;
 
     move-result-object v1
@@ -17327,13 +17340,13 @@
 
     move-result v1
 
-    .line 1626
+    .line 1627
     .local v1, "defaultSupportVolte":Z
     invoke-direct {p0, p2, v8}, Lcom/mediatek/ims/ImsService;->getBooleanFromCarrierConfig(ILjava/lang/String;)Z
 
     move-result v8
 
-    .line 1628
+    .line 1629
     .local v8, "volteSupport":Z
     const-string v9, "carrier_wfc_ims_available_bool"
 
@@ -17341,7 +17354,7 @@
 
     move-result v9
 
-    .line 1630
+    .line 1631
     .local v9, "wfcSupport":Z
     if-nez v1, :cond_13
 
@@ -17349,14 +17362,14 @@
 
     if-nez v9, :cond_13
 
-    .line 1632
+    .line 1633
     return-void
 
-    .line 1638
+    .line 1639
     :cond_13
     if-eq v0, v2, :cond_14
 
-    .line 1639
+    .line 1640
     invoke-virtual {p0, p2}, Lcom/mediatek/ims/ImsService;->getSubIdUsingPhoneId(I)I
 
     move-result v2
@@ -17365,15 +17378,15 @@
 
     if-ne v2, v10, :cond_14
 
-    .line 1640
+    .line 1641
     const-string v2, "updateRadioState sim is loading, don\'t update."
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/ImsService;->log(Ljava/lang/String;)V
 
-    .line 1641
+    .line 1642
     return-void
 
-    .line 1644
+    .line 1645
     :cond_14
     iget-object v2, p0, Lcom/mediatek/ims/ImsService;->mImsManagerOemPlugin:Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;
 
@@ -17381,7 +17394,7 @@
 
     invoke-interface {v2, v10, p2}, Lcom/mediatek/ims/plugin/ImsManagerOemPlugin;->updateImsServiceConfig(Landroid/content/Context;I)V
 
-    .line 1649
+    .line 1650
     .end local v0    # "simState":I
     .end local v1    # "defaultSupportVolte":Z
     .end local v3    # "isAirPlaneMode":Z
@@ -17401,23 +17414,23 @@
     .param p2, "registered"    # Z
     .param p3, "uris"    # [Ljava/lang/String;
 
-    .line 4285
+    .line 4290
     const/4 v0, 0x0
 
     const/4 v1, 0x0
 
     if-eqz p2, :cond_0
 
-    .line 4286
+    .line 4291
     const/4 v2, 0x2
 
     :try_start_0
     invoke-virtual {p0, p1, v2, v1, v0}, Lcom/mediatek/ims/ImsService;->updateImsRegstration(IIILandroid/telephony/ims/ImsReasonInfo;)V
 
-    .line 4289
+    .line 4294
     if-eqz p3, :cond_1
 
-    .line 4290
+    .line 4295
     invoke-static {p3}, Ljava/util/Arrays;->stream([Ljava/lang/Object;)Ljava/util/stream/Stream;
 
     move-result-object v0
@@ -17430,7 +17443,7 @@
 
     move-result-object v0
 
-    .line 4291
+    .line 4296
     invoke-static {}, Ljava/util/stream/Collectors;->toList()Ljava/util/stream/Collector;
 
     move-result-object v2
@@ -17449,12 +17462,12 @@
 
     check-cast v0, [Landroid/net/Uri;
 
-    .line 4290
+    .line 4295
     invoke-direct {p0, p1, v0}, Lcom/mediatek/ims/ImsService;->updateAssociatedUriChanged(I[Landroid/net/Uri;)V
 
     goto :goto_0
 
-    .line 4294
+    .line 4299
     :cond_0
     const/4 v2, 0x3
 
@@ -17462,16 +17475,16 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 4300
+    .line 4305
     :cond_1
     :goto_0
     goto :goto_1
 
-    .line 4298
+    .line 4303
     :catch_0
     move-exception v0
 
-    .line 4299
+    .line 4304
     .local v0, "e":Ljava/lang/Exception;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -17493,7 +17506,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsService;->loge(Ljava/lang/String;)V
 
-    .line 4301
+    .line 4306
     .end local v0    # "e":Ljava/lang/Exception;
     :goto_1
     return-void

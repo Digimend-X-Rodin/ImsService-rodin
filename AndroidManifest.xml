@@ -21,12 +21,14 @@
     <uses-permission android:name="android.permission.LOCATION_BYPASS"/>
     <uses-permission android:name="android.permission.CAPTURE_VIDEO_OUTPUT"/>
     <uses-permission android:name="com.mediatek.ims.permission.INTERNAL_ACESS"/>
+    <uses-permission android:name="com.mediatek.permission.READ_CALL_TYPE"/>
     <permission android:label="IMS config provider read permission" android:name="com.mediatek.ims.config.provider.PERMISSION.READ" android:protectionLevel="signatureOrSystem"/>
     <permission android:label="IMS config provider write permission" android:name="com.mediatek.ims.config.provider.PERMISSION.WRITE" android:protectionLevel="signatureOrSystem"/>
     <permission android:label="Read LTE message waiting indication permission" android:name="com.mediatek.permission.READ_LTE_MESSAGE_WAITING_INDICATION" android:protectionLevel="signatureOrSystem"/>
     <permission android:label="Ims reg error notification" android:name="com.mediatek.permission.IMS_ERR_NOTIFICATION" android:protectionLevel="signatureOrSystem"/>
     <permission android:label="bind AR Call Service" android:name="com.newcall.permission.BIND_ARCALL_SERVICE" android:protectionLevel="normal"/>
     <permission android:label="bind VT OEM Service" android:name="com.mediatek.permission.BIND_VT_OEM_SERVICE" android:protectionLevel="normal"/>
+    <permission android:label="Normal call changes to ecc" android:name="com.mediatek.permission.READ_CALL_TYPE" android:protectionLevel="signatureOrSystem"/>
     <protected-broadcast android:name="com.android.ims.IMS_SERVICE_DEREGISTERED"/>
     <protected-broadcast android:name="com.android.ims.IMS_INCOMING_CALL_INDICATION"/>
     <protected-broadcast android:name="mediatek.intent.action.lte.mwi"/>
@@ -46,6 +48,7 @@
     <protected-broadcast android:name="com.mediatek.intent.action.LOCATION_HANDLE"/>
     <protected-broadcast android:name="com.mediatek.internal.telephony.imsphone.rtt_emc_guard_timer_180"/>
     <protected-broadcast android:name="miui.intent.action.BOOTUP_FONTDO_DCSERVICE"/>
+    <protected-broadcast android:name="com.mediatek.ims.ACTION_REDIAL_ECC"/>
     <permission android:name="androidx.legacy.coreutils.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
     <uses-permission android:name="androidx.legacy.coreutils.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:directBootAware="true" android:extractNativeLibs="false" android:label="ImsApp" android:name="com.mediatek.ims.ImsApp" android:persistent="true" android:usesNonSdkApi="true">

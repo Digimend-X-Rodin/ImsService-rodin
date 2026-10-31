@@ -99,7 +99,7 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->sendMessage(Landroid/os/Message;)Z
 
-    goto/16 :goto_0
+    goto/16 :goto_1
 
     .line 1006
     :cond_0
@@ -126,7 +126,7 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->sendMessage(Landroid/os/Message;)Z
 
-    goto/16 :goto_0
+    goto/16 :goto_1
 
     .line 1008
     :cond_1
@@ -207,7 +207,7 @@
     .end local v0    # "phoneId":I
     .end local v1    # "mgr":Lcom/android/ims/ImsManager;
     :cond_2
-    goto/16 :goto_0
+    goto/16 :goto_1
 
     :cond_3
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
@@ -227,7 +227,7 @@
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$mcreateWosExt(Lcom/mediatek/wfo/impl/WfcHandler;)V
 
-    goto :goto_0
+    goto/16 :goto_1
 
     .line 1023
     :cond_4
@@ -256,20 +256,33 @@
 
     invoke-static {v0, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fputmScreenState(Lcom/mediatek/wfo/impl/WfcHandler;I)V
 
-    .line 1027
+    .line 1025
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
-    invoke-virtual {v2, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->obtainMessage(I)Landroid/os/Message;
+    invoke-static {v2}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fgetmScreenState(Lcom/mediatek/wfo/impl/WfcHandler;)I
 
-    move-result-object v1
+    move-result v2
 
-    invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->sendMessage(Landroid/os/Message;)Z
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    goto :goto_0
+    move-result-object v2
 
-    .line 1029
+    invoke-virtual {v0, v1, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+
+    move-result-object v0
+
+    .line 1026
+    .local v0, "msg":Landroid/os/Message;
+    iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
+
+    invoke-virtual {v1, v0}, Lcom/mediatek/wfo/impl/WfcHandler;->sendMessage(Landroid/os/Message;)Z
+
+    .line 1027
+    .end local v0    # "msg":Landroid/os/Message;
+    goto :goto_1
+
     :cond_5
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
@@ -283,7 +296,7 @@
 
     if-eqz v0, :cond_6
 
-    .line 1030
+    .line 1028
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     sget-object v2, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->SCREEN_ON:Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
@@ -294,20 +307,33 @@
 
     invoke-static {v0, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fputmScreenState(Lcom/mediatek/wfo/impl/WfcHandler;I)V
 
-    .line 1033
+    .line 1029
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
-    invoke-virtual {v2, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->obtainMessage(I)Landroid/os/Message;
+    invoke-static {v2}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fgetmScreenState(Lcom/mediatek/wfo/impl/WfcHandler;)I
 
-    move-result-object v1
+    move-result v2
 
-    invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->sendMessage(Landroid/os/Message;)Z
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    move-result-object v2
+
+    invoke-virtual {v0, v1, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+
+    move-result-object v0
+
+    .line 1030
+    .restart local v0    # "msg":Landroid/os/Message;
+    iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
+
+    invoke-virtual {v1, v0}, Lcom/mediatek/wfo/impl/WfcHandler;->sendMessage(Landroid/os/Message;)Z
+
+    .end local v0    # "msg":Landroid/os/Message;
     goto :goto_0
 
-    .line 1035
+    .line 1031
     :cond_6
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
@@ -321,7 +347,7 @@
 
     if-eqz v0, :cond_7
 
-    .line 1036
+    .line 1032
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     sget-object v2, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->USER_PRESENT:Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
@@ -332,19 +358,38 @@
 
     invoke-static {v0, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fputmScreenState(Lcom/mediatek/wfo/impl/WfcHandler;I)V
 
-    .line 1039
+    .line 1033
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
-    invoke-virtual {v2, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->obtainMessage(I)Landroid/os/Message;
+    invoke-static {v2}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fgetmScreenState(Lcom/mediatek/wfo/impl/WfcHandler;)I
 
-    move-result-object v1
+    move-result v2
 
-    invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->sendMessage(Landroid/os/Message;)Z
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 1042
+    move-result-object v2
+
+    invoke-virtual {v0, v1, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+
+    move-result-object v0
+
+    .line 1034
+    .restart local v0    # "msg":Landroid/os/Message;
+    iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler$4;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
+
+    invoke-virtual {v1, v0}, Lcom/mediatek/wfo/impl/WfcHandler;->sendMessage(Landroid/os/Message;)Z
+
+    goto :goto_1
+
+    .line 1031
+    .end local v0    # "msg":Landroid/os/Message;
     :cond_7
     :goto_0
+    nop
+
+    .line 1036
+    :goto_1
     return-void
 .end method

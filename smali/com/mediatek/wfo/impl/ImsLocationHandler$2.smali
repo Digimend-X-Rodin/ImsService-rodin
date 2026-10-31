@@ -31,7 +31,7 @@
         }
     .end annotation
 
-    .line 766
+    .line 773
     iput-object p1, p0, Lcom/mediatek/wfo/impl/ImsLocationHandler$2;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-direct {p0}, Landroid/net/ConnectivityManager$NetworkCallback;-><init>()V
@@ -45,28 +45,28 @@
     .locals 2
     .param p1, "network"    # Landroid/net/Network;
 
-    .line 769
+    .line 776
     const-string v0, "ImsLocationHandler"
 
     const-string v1, "NetworkCallback.onAvailable()"
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 770
+    .line 777
     iget-object v0, p0, Lcom/mediatek/wfo/impl/ImsLocationHandler$2;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     const/4 v1, 0x1
 
     invoke-static {v0, v1}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$fputmNetworkAvailable(Lcom/mediatek/wfo/impl/ImsLocationHandler;Z)V
 
-    .line 771
+    .line 778
     iget-object v0, p0, Lcom/mediatek/wfo/impl/ImsLocationHandler$2;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     const/16 v1, 0xbc0
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->sendEmptyMessage(I)Z
 
-    .line 772
+    .line 779
     return-void
 .end method
 
@@ -74,20 +74,20 @@
     .locals 2
     .param p1, "network"    # Landroid/net/Network;
 
-    .line 776
+    .line 783
     const-string v0, "ImsLocationHandler"
 
     const-string v1, "NetworkCallback.onLost()"
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 777
+    .line 784
     iget-object v0, p0, Lcom/mediatek/wfo/impl/ImsLocationHandler$2;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     const/4 v1, 0x0
 
     invoke-static {v0, v1}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$fputmNetworkAvailable(Lcom/mediatek/wfo/impl/ImsLocationHandler;Z)V
 
-    .line 778
+    .line 785
     return-void
 .end method

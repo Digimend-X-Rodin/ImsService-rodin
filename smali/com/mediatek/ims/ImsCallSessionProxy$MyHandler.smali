@@ -71,13 +71,13 @@
         }
     .end annotation
 
-    .line 3432
+    .line 3437
     .local p1, "users":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lcom/mediatek/ims/ImsCallSessionProxy$User;>;"
     new-instance v0, Landroid/telephony/ims/ImsConferenceState;
 
     invoke-direct {v0}, Landroid/telephony/ims/ImsConferenceState;-><init>()V
 
-    .line 3433
+    .line 3438
     .local v0, "confState":Landroid/telephony/ims/ImsConferenceState;
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -87,10 +87,10 @@
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
 
-    .line 3434
+    .line 3439
     const/4 v1, 0x1
 
-    .line 3435
+    .line 3440
     .local v1, "index":I
     const/4 v2, 0x0
 
@@ -100,14 +100,14 @@
 
     move-result v3
 
-    if-ge v2, v3, :cond_2
+    if-ge v2, v3, :cond_3
 
-    .line 3436
+    .line 3441
     new-instance v3, Landroid/os/Bundle;
 
     invoke-direct {v3}, Landroid/os/Bundle;-><init>()V
 
-    .line 3437
+    .line 3442
     .local v3, "userInfo":Landroid/os/Bundle;
     invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
@@ -117,7 +117,7 @@
 
     iget-object v4, v4, Lcom/mediatek/ims/ImsCallSessionProxy$User;->mUserAddr:Ljava/lang/String;
 
-    .line 3438
+    .line 3443
     .local v4, "userAddr":Ljava/lang/String;
     invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
@@ -127,13 +127,13 @@
 
     iget-object v5, v5, Lcom/mediatek/ims/ImsCallSessionProxy$User;->mEndPoint:Ljava/lang/String;
 
-    .line 3439
+    .line 3444
     .local v5, "endPoint":Ljava/lang/String;
     const-string v6, "user"
 
     invoke-virtual {v3, v6, v4}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3440
+    .line 3445
     invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v6
@@ -146,12 +146,12 @@
 
     invoke-virtual {v3, v7, v6}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3441
+    .line 3446
     const-string v6, "endpoint"
 
     invoke-virtual {v3, v6, v5}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3442
+    .line 3447
     invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v7
@@ -164,10 +164,10 @@
 
     invoke-virtual {v3, v8, v7}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3443
+    .line 3448
     const-string v7, "_"
 
-    if-eqz v4, :cond_1
+    if-eqz v4, :cond_2
 
     invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -181,8 +181,92 @@
 
     goto :goto_1
 
-    .line 3449
+    .line 3454
     :cond_0
+    iget-object v8, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    invoke-static {v8}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmParticipantsList(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/util/ArrayList;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v4}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_1
+
+    .line 3455
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v8, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v3, v6, v8}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 3456
+    iget-object v6, v0, Landroid/telephony/ims/ImsConferenceState;->mParticipants:Ljava/util/HashMap;
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
+    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v6, v7, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 3457
+    iget-object v6, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    invoke-static {v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmParticipantsList(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/util/ArrayList;
+
+    move-result-object v6
+
+    invoke-virtual {v6, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 3458
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_2
+
+    .line 3461
+    :cond_1
     iget-object v6, v0, Landroid/telephony/ims/ImsConferenceState;->mParticipants:Ljava/util/HashMap;
 
     new-instance v8, Ljava/lang/StringBuilder;
@@ -207,7 +291,7 @@
 
     invoke-virtual {v6, v7, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3450
+    .line 3462
     iget-object v6, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmParticipantsList(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/util/ArrayList;
@@ -218,8 +302,8 @@
 
     goto :goto_2
 
-    .line 3444
-    :cond_1
+    .line 3449
+    :cond_2
     :goto_1
     new-instance v8, Ljava/lang/StringBuilder;
 
@@ -243,7 +327,7 @@
 
     invoke-virtual {v3, v6, v7}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3445
+    .line 3450
     iget-object v6, v0, Landroid/telephony/ims/ImsConferenceState;->mParticipants:Ljava/util/HashMap;
 
     invoke-static {v1}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
@@ -252,7 +336,7 @@
 
     invoke-virtual {v6, v7, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3446
+    .line 3451
     iget-object v6, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmParticipantsList(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/util/ArrayList;
@@ -265,10 +349,10 @@
 
     invoke-virtual {v6, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3447
+    .line 3452
     add-int/lit8 v1, v1, 0x1
 
-    .line 3435
+    .line 3440
     .end local v3    # "userInfo":Landroid/os/Bundle;
     .end local v4    # "userAddr":Ljava/lang/String;
     .end local v5    # "endPoint":Ljava/lang/String;
@@ -277,16 +361,16 @@
 
     goto/16 :goto_0
 
-    .line 3453
+    .line 3465
     .end local v2    # "i":I
-    :cond_2
+    :cond_3
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v3, v0, Landroid/telephony/ims/ImsConferenceState;->mParticipants:Ljava/util/HashMap;
 
     invoke-static {v2, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmParticipants(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/util/HashMap;)V
 
-    .line 3454
+    .line 3466
     return-object v0
 .end method
 
@@ -482,7 +566,7 @@
     .locals 7
     .param p1, "causeCode"    # I
 
-    .line 3669
+    .line 3681
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -513,7 +597,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3670
+    .line 3682
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmWfoService(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/wfo/IWifiOffloadService;
@@ -538,11 +622,11 @@
 
     goto :goto_2
 
-    .line 3675
+    .line 3687
     :cond_0
     const/4 v0, 0x0
 
-    .line 3677
+    .line 3689
     .local v0, "disconnectCause":Lcom/mediatek/wfo/DisconnectCause;
     :try_start_0
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -565,14 +649,14 @@
 
     move-object v0, v3
 
-    .line 3680
+    .line 3692
     goto :goto_0
 
-    .line 3678
+    .line 3690
     :catch_0
     move-exception v3
 
-    .line 3679
+    .line 3691
     .local v3, "e":Landroid/os/RemoteException;
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -582,21 +666,21 @@
 
     invoke-static {v4, v5, v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3681
+    .line 3693
     .end local v3    # "e":Landroid/os/RemoteException;
     :goto_0
     if-nez v0, :cond_1
 
-    .line 3682
+    .line 3694
     return v1
 
-    .line 3684
+    .line 3696
     :cond_1
     invoke-virtual {v0}, Lcom/mediatek/wfo/DisconnectCause;->getErrorCause()I
 
     move-result v3
 
-    .line 3685
+    .line 3697
     .local v3, "wfcErrorCause":I
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -620,17 +704,17 @@
 
     invoke-static {v4, v5, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3686
+    .line 3698
     const/16 v2, 0x7d1
 
     if-ne v3, v2, :cond_2
 
-    .line 3687
+    .line 3699
     const v1, 0xf00b
 
     return v1
 
-    .line 3688
+    .line 3700
     :cond_2
     const/16 v2, 0x7d3
 
@@ -642,29 +726,29 @@
 
     goto :goto_1
 
-    .line 3691
+    .line 3703
     :cond_3
     const/16 v2, 0x7d4
 
     if-ne v3, v2, :cond_4
 
-    .line 3693
+    .line 3705
     const v1, 0xf00e
 
     return v1
 
-    .line 3695
+    .line 3707
     :cond_4
     return v1
 
-    .line 3690
+    .line 3702
     :cond_5
     :goto_1
     const v1, 0xf00d
 
     return v1
 
-    .line 3672
+    .line 3684
     .end local v0    # "disconnectCause":Lcom/mediatek/wfo/DisconnectCause;
     .end local v3    # "wfcErrorCause":I
     :cond_6
@@ -676,7 +760,7 @@
     .locals 4
     .param p1, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3371
+    .line 3376
     if-eqz p1, :cond_3
 
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -689,7 +773,7 @@
 
     goto :goto_1
 
-    .line 3380
+    .line 3385
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -711,12 +795,12 @@
 
     invoke-static {v0, v1, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogEventResult(Lcom/mediatek/ims/ImsCallSessionProxy;ZLjava/lang/String;)V
 
-    .line 3382
+    .line 3387
     iget-object v0, p1, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     if-eqz v0, :cond_2
 
-    .line 3383
+    .line 3388
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmHandler(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/os/Handler;
@@ -729,7 +813,7 @@
 
     move-result-object v0
 
-    .line 3384
+    .line 3389
     .local v0, "result":Landroid/os/Message;
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -737,7 +821,7 @@
 
     invoke-static {v1, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmCallErrorState(Lcom/mediatek/ims/ImsCallSessionProxy;Lcom/mediatek/ims/ImsCallSessionProxy$CallErrorState;)V
 
-    .line 3385
+    .line 3390
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsRILAdapter(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ril/ImsCommandsInterface;
@@ -752,17 +836,17 @@
 
     invoke-interface {v1, v3, v0}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->getLastCallFailCause(ILandroid/os/Message;)V
 
-    .line 3386
+    .line 3391
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmHasPendingMo(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3388
+    .line 3393
     .end local v0    # "result":Landroid/os/Message;
     :cond_2
     return-void
 
-    .line 3373
+    .line 3378
     :cond_3
     :goto_1
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -773,7 +857,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3376
+    .line 3381
     return-void
 .end method
 
@@ -781,24 +865,24 @@
     .locals 11
     .param p1, "params"    # [Ljava/lang/String;
 
-    .line 3163
+    .line 3168
     const/4 v0, 0x0
 
     aget-object v1, p1, v0
 
-    .line 3164
+    .line 3169
     .local v1, "confCallId":Ljava/lang/String;
     const/4 v2, 0x3
 
     aget-object v3, p1, v2
 
-    .line 3165
+    .line 3170
     .local v3, "result":Ljava/lang/String;
     const/4 v4, 0x5
 
     aget-object v4, p1, v4
 
-    .line 3168
+    .line 3173
     .local v4, "joinedCallId":Ljava/lang/String;
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -858,7 +942,7 @@
 
     aget-object v10, p1, v9
 
-    .line 3170
+    .line 3175
     invoke-static {v8, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msensitiveEncode(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
@@ -893,10 +977,10 @@
 
     move-result-object v2
 
-    .line 3168
+    .line 3173
     invoke-static {v5, v2, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3174
+    .line 3179
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallId(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/lang/String;
@@ -925,12 +1009,12 @@
 
     if-eqz v2, :cond_0
 
-    .line 3175
+    .line 3180
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmMerged(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3178
+    .line 3183
     :cond_0
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -940,10 +1024,10 @@
 
     if-eq v2, v7, :cond_1
 
-    .line 3179
+    .line 3184
     return-void
 
-    .line 3184
+    .line 3189
     :cond_1
     invoke-virtual {v3, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
@@ -951,7 +1035,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 3185
+    .line 3190
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsServiceCT(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ImsServiceCallTracker;
@@ -970,7 +1054,7 @@
 
     move-result-object v2
 
-    .line 3186
+    .line 3191
     invoke-virtual {v2, v4}, Lcom/mediatek/ims/ImsServiceCallTracker;->getCallInfo(Ljava/lang/String;)Lcom/mediatek/ims/ImsCallInfo;
 
     move-result-object v2
@@ -979,7 +1063,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 3187
+    .line 3192
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsServiceCT(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ImsServiceCallTracker;
@@ -996,7 +1080,7 @@
 
     invoke-static {v2, v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmState(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 3190
+    .line 3195
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v6, Ljava/lang/StringBuilder;
@@ -1025,7 +1109,7 @@
 
     invoke-static {v2, v6, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3196
+    .line 3201
     :cond_2
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1035,7 +1119,7 @@
 
     if-eqz v2, :cond_b
 
-    .line 3198
+    .line 3203
     invoke-virtual {v3, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result v2
@@ -1044,14 +1128,14 @@
 
     if-eqz v4, :cond_3
 
-    .line 3199
+    .line 3204
     invoke-static {}, Lcom/mediatek/ims/ImsConferenceHandler;->getInstance()Lcom/mediatek/ims/DefaultConferenceHandler;
 
     move-result-object v2
 
     invoke-virtual {v2, v4}, Lcom/mediatek/ims/DefaultConferenceHandler;->addFirstMergeParticipant(Ljava/lang/String;)V
 
-    .line 3201
+    .line 3206
     :cond_3
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1063,19 +1147,19 @@
 
     invoke-static {v2, v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmEconfCount(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 3202
+    .line 3207
     invoke-virtual {v3, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result v2
 
     if-eqz v2, :cond_4
 
-    .line 3203
+    .line 3208
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmThreeWayMergeSucceeded(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3205
+    .line 3210
     :cond_4
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1085,7 +1169,7 @@
 
     if-ne v2, v9, :cond_d
 
-    .line 3206
+    .line 3211
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmThreeWayMergeSucceeded(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -1101,7 +1185,7 @@
     :cond_5
     const-string v2, " failed"
 
-    .line 3208
+    .line 3213
     .local v2, "ret":Ljava/lang/String;
     :goto_0
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -1126,7 +1210,7 @@
 
     invoke-static {v5, v6, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3211
+    .line 3216
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmThreeWayMergeSucceeded(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -1135,7 +1219,7 @@
 
     if-eqz v5, :cond_9
 
-    .line 3212
+    .line 3217
     invoke-static {}, Lcom/mediatek/ims/ImsConferenceHandler;->getInstance()Lcom/mediatek/ims/DefaultConferenceHandler;
 
     move-result-object v5
@@ -1146,12 +1230,12 @@
 
     if-eqz v5, :cond_9
 
-    .line 3213
+    .line 3218
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mmergeCompleted(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 3216
+    .line 3221
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmMerged(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -1160,14 +1244,14 @@
 
     if-eqz v5, :cond_6
 
-    .line 3217
+    .line 3222
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-virtual {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->close()V
 
     goto :goto_1
 
-    .line 3221
+    .line 3226
     :cond_6
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1181,7 +1265,7 @@
 
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    .line 3225
+    .line 3230
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$misUserPerfromedHangup(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
 
     move-result v5
@@ -1200,7 +1284,7 @@
 
     move-result-object v7
 
-    .line 3228
+    .line 3233
     invoke-virtual {v5, v7}, Lcom/mediatek/ims/ImsServiceCallTracker;->getCallInfo(Ljava/lang/String;)Lcom/mediatek/ims/ImsCallInfo;
 
     move-result-object v5
@@ -1219,7 +1303,7 @@
 
     move-result-object v7
 
-    .line 3229
+    .line 3234
     invoke-virtual {v5, v7}, Lcom/mediatek/ims/ImsServiceCallTracker;->getCallInfo(Ljava/lang/String;)Lcom/mediatek/ims/ImsCallInfo;
 
     move-result-object v5
@@ -1228,7 +1312,7 @@
 
     if-eqz v5, :cond_7
 
-    .line 3230
+    .line 3235
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsServiceCT(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ImsServiceCallTracker;
@@ -1249,7 +1333,7 @@
 
     invoke-virtual {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->close()V
 
-    .line 3234
+    .line 3239
     :cond_7
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1261,14 +1345,14 @@
 
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    .line 3238
+    .line 3243
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$misUserPerfromedHangup(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
 
     move-result v5
 
     if-eqz v5, :cond_a
 
-    .line 3240
+    .line 3245
     :cond_8
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1276,13 +1360,13 @@
 
     goto :goto_1
 
-    .line 3246
+    .line 3251
     :cond_9
     invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v5
 
-    .line 3247
+    .line 3252
     .local v5, "confCallIdInt":I
     iget-object v6, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1292,10 +1376,10 @@
 
     invoke-interface {v6, v5}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->terminate(I)V
 
-    .line 3249
+    .line 3254
     invoke-direct {p0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->retrieveMergeFail()V
 
-    .line 3254
+    .line 3259
     .end local v5    # "confCallIdInt":I
     :cond_a
     :goto_1
@@ -1303,21 +1387,21 @@
 
     invoke-static {v5, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmEconfCount(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 3255
+    .line 3260
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmNormalCallsMerge(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3256
+    .line 3261
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmThreeWayMergeSucceeded(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3257
+    .line 3262
     .end local v2    # "ret":Ljava/lang/String;
     goto :goto_2
 
-    .line 3260
+    .line 3265
     :cond_b
     invoke-virtual {v3, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
@@ -1325,14 +1409,14 @@
 
     if-eqz v2, :cond_c
 
-    .line 3261
+    .line 3266
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v5, "handleEconfIndication() : ConfCreated successed"
 
     invoke-static {v2, v5, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3263
+    .line 3268
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsServiceCT(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ImsServiceCallTracker;
@@ -1347,7 +1431,7 @@
 
     invoke-virtual {v2, v5, v0}, Lcom/mediatek/ims/ImsServiceCallTracker;->setIgnoreUpdateStatus(Ljava/lang/String;Z)V
 
-    .line 3264
+    .line 3269
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsServiceCT(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ImsServiceCallTracker;
@@ -1362,14 +1446,14 @@
 
     invoke-virtual {v2, v5, v0}, Lcom/mediatek/ims/ImsServiceCallTracker;->setIgnoreUpdateStatus(Ljava/lang/String;Z)V
 
-    .line 3265
+    .line 3270
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mmergeCompleted(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
     goto :goto_2
 
-    .line 3267
+    .line 3272
     :cond_c
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1377,10 +1461,10 @@
 
     invoke-static {v0, v2, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3269
+    .line 3274
     invoke-direct {p0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->retrieveMergeFail()V
 
-    .line 3272
+    .line 3277
     :cond_d
     :goto_2
     return-void
@@ -1390,7 +1474,7 @@
     .locals 6
     .param p1, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3319
+    .line 3324
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v1, "handleEctIndication()"
@@ -1399,14 +1483,14 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3320
+    .line 3325
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const/4 v1, 0x0
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsHideHoldDuringECT(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3321
+    .line 3326
     if-eqz p1, :cond_8
 
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -1417,13 +1501,13 @@
 
     goto/16 :goto_4
 
-    .line 3329
+    .line 3334
     :cond_0
     iget-object v0, p1, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v0, [I
 
-    .line 3330
+    .line 3335
     .local v0, "result":[I
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1449,7 +1533,7 @@
 
     goto/16 :goto_3
 
-    .line 3334
+    .line 3339
     :cond_1
     const/4 v1, 0x1
 
@@ -1459,7 +1543,7 @@
 
     if-nez v2, :cond_3
 
-    .line 3336
+    .line 3341
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1469,7 +1553,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 3337
+    .line 3342
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -1486,11 +1570,11 @@
 
     goto :goto_0
 
-    .line 3339
+    .line 3344
     :catch_0
     move-exception v2
 
-    .line 3340
+    .line 3345
     .local v2, "e":Ljava/lang/RuntimeException;
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1498,19 +1582,19 @@
 
     invoke-static {v4, v5, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3342
+    .line 3347
     .end local v2    # "e":Ljava/lang/RuntimeException;
     :cond_2
     :goto_0
     goto :goto_1
 
-    .line 3343
+    .line 3348
     :cond_3
     aget v2, v0, v1
 
     if-ne v2, v1, :cond_5
 
-    .line 3345
+    .line 3350
     :try_start_1
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1520,7 +1604,7 @@
 
     if-eqz v2, :cond_4
 
-    .line 3346
+    .line 3351
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -1531,15 +1615,15 @@
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
 
-    .line 3351
+    .line 3356
     :cond_4
     goto :goto_1
 
-    .line 3348
+    .line 3353
     :catch_1
     move-exception v2
 
-    .line 3349
+    .line 3354
     .restart local v2    # "e":Ljava/lang/RuntimeException;
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1547,7 +1631,7 @@
 
     invoke-static {v4, v5, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3357
+    .line 3362
     .end local v2    # "e":Ljava/lang/RuntimeException;
     :cond_5
     :goto_1
@@ -1575,7 +1659,7 @@
 
     if-eqz v2, :cond_6
 
-    .line 3358
+    .line 3363
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmEctMsg(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/os/Message;
@@ -1586,7 +1670,7 @@
 
     iput v1, v2, Landroid/os/Message;->arg1:I
 
-    .line 3360
+    .line 3365
     :try_start_2
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1604,14 +1688,14 @@
     :try_end_2
     .catch Landroid/os/RemoteException; {:try_start_2 .. :try_end_2} :catch_2
 
-    .line 3364
+    .line 3369
     goto :goto_2
 
-    .line 3361
+    .line 3366
     :catch_2
     move-exception v1
 
-    .line 3362
+    .line 3367
     .local v1, "e":Landroid/os/RemoteException;
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1619,7 +1703,7 @@
 
     invoke-static {v2, v4, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3366
+    .line 3371
     .end local v1    # "e":Landroid/os/RemoteException;
     :cond_6
     :goto_2
@@ -1629,20 +1713,20 @@
 
     invoke-static {v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmEctTarget(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/Messenger;)V
 
-    .line 3367
+    .line 3372
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmEctMsg(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/Message;)V
 
-    .line 3368
+    .line 3373
     return-void
 
-    .line 3331
+    .line 3336
     :cond_7
     :goto_3
     return-void
 
-    .line 3323
+    .line 3328
     .end local v0    # "result":[I
     :cond_8
     :goto_4
@@ -1652,7 +1736,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3326
+    .line 3331
     return-void
 .end method
 
@@ -1660,7 +1744,7 @@
     .locals 4
     .param p1, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3275
+    .line 3280
     const/4 v0, 0x2
 
     if-eqz p1, :cond_4
@@ -1675,7 +1759,7 @@
 
     goto :goto_2
 
-    .line 3283
+    .line 3288
     :cond_0
     iget-object v1, p1, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
@@ -1683,21 +1767,21 @@
 
     if-eqz v1, :cond_2
 
-    .line 3285
+    .line 3290
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v3, "handleEctResult() : explicit call transfer failed!!"
 
     invoke-static {v1, v3, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3288
+    .line 3293
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const/4 v1, 0x0
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsHideHoldDuringECT(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3291
+    .line 3296
     :try_start_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1707,7 +1791,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 3292
+    .line 3297
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -1724,11 +1808,11 @@
 
     goto :goto_0
 
-    .line 3294
+    .line 3299
     :catch_0
     move-exception v0
 
-    .line 3295
+    .line 3300
     .local v0, "e":Ljava/lang/RuntimeException;
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1736,13 +1820,13 @@
 
     invoke-static {v1, v3, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3297
+    .line 3302
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :cond_1
     :goto_0
     goto :goto_1
 
-    .line 3300
+    .line 3305
     :cond_2
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1750,7 +1834,7 @@
 
     invoke-static {v1, v3, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3305
+    .line 3310
     :try_start_1
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1760,7 +1844,7 @@
 
     if-eqz v0, :cond_3
 
-    .line 3306
+    .line 3311
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -1771,15 +1855,15 @@
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
 
-    .line 3311
+    .line 3316
     :cond_3
     goto :goto_1
 
-    .line 3308
+    .line 3313
     :catch_1
     move-exception v0
 
-    .line 3309
+    .line 3314
     .restart local v0    # "e":Ljava/lang/RuntimeException;
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1787,12 +1871,12 @@
 
     invoke-static {v1, v3, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3313
+    .line 3318
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :goto_1
     return-void
 
-    .line 3277
+    .line 3282
     :cond_4
     :goto_2
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -1801,7 +1885,7 @@
 
     invoke-static {v1, v2, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3280
+    .line 3285
     return-void
 .end method
 
@@ -1809,7 +1893,7 @@
     .locals 6
     .param p1, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3391
+    .line 3396
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmIsConferenceHost(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -1818,26 +1902,26 @@
 
     if-nez v0, :cond_0
 
-    .line 3392
+    .line 3397
     return-void
 
-    .line 3394
+    .line 3399
     :cond_0
     const/4 v0, 0x2
 
     if-nez p1, :cond_1
 
-    .line 3396
+    .line 3401
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v2, "handleImsConferenceIndication() : ar is null"
 
     invoke-static {v1, v2, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3399
+    .line 3404
     return-void
 
-    .line 3400
+    .line 3405
     :cond_1
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1847,28 +1931,28 @@
 
     if-nez v1, :cond_2
 
-    .line 3402
+    .line 3407
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v2, "handleImsConferenceIndication() : mListener is null, cache info"
 
     invoke-static {v1, v2, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3405
+    .line 3410
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, p1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmCachedUserInfo(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
-    .line 3406
+    .line 3411
     return-void
 
-    .line 3408
+    .line 3413
     :cond_2
     iget-object v1, p1, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v1, Ljava/util/ArrayList;
 
-    .line 3409
+    .line 3414
     .local v1, "result":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lcom/mediatek/ims/ImsCallSessionProxy$User;>;"
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1876,14 +1960,14 @@
 
     invoke-static {v2, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmActiveParticipantsNum(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 3410
+    .line 3415
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     move-result v2
 
     if-lez v2, :cond_5
 
-    .line 3411
+    .line 3416
     invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -1901,7 +1985,7 @@
 
     check-cast v2, Lcom/mediatek/ims/ImsCallSessionProxy$User;
 
-    .line 3412
+    .line 3417
     .local v2, "user":Lcom/mediatek/ims/ImsCallSessionProxy$User;
     const-string v3, "disconnected"
 
@@ -1913,7 +1997,7 @@
 
     if-nez v3, :cond_3
 
-    .line 3413
+    .line 3418
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmActiveParticipantsNum(Lcom/mediatek/ims/ImsCallSessionProxy;)I
@@ -1924,18 +2008,18 @@
 
     invoke-static {v3, v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmActiveParticipantsNum(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 3415
+    .line 3420
     .end local v2    # "user":Lcom/mediatek/ims/ImsCallSessionProxy$User;
     :cond_3
     goto :goto_0
 
-    .line 3416
+    .line 3421
     :cond_4
     invoke-direct {p0, v1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->convertToImsConferenceState(Ljava/util/ArrayList;)Landroid/telephony/ims/ImsConferenceState;
 
     move-result-object v0
 
-    .line 3418
+    .line 3423
     .local v0, "confState":Landroid/telephony/ims/ImsConferenceState;
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -1948,14 +2032,14 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 3422
+    .line 3427
     goto :goto_1
 
-    .line 3419
+    .line 3424
     :catch_0
     move-exception v2
 
-    .line 3420
+    .line 3425
     .local v2, "e":Ljava/lang/RuntimeException;
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1965,13 +2049,13 @@
 
     invoke-static {v3, v4, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3423
+    .line 3428
     .end local v0    # "confState":Landroid/telephony/ims/ImsConferenceState;
     .end local v2    # "e":Ljava/lang/RuntimeException;
     :goto_1
     goto :goto_2
 
-    .line 3425
+    .line 3430
     :cond_5
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -1979,12 +2063,12 @@
 
     invoke-static {v2, v4, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3427
+    .line 3432
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-virtual {v0, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->terminate(I)V
 
-    .line 3429
+    .line 3434
     :goto_2
     return-void
 .end method
@@ -1993,19 +2077,19 @@
     .locals 3
     .param p1, "pau"    # Ljava/lang/String;
 
-    .line 3608
+    .line 3620
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 3609
+    .line 3621
     const/4 v0, 0x0
 
     return v0
 
-    .line 3612
+    .line 3624
     :cond_0
     const-string v0, "<sip:"
 
@@ -2013,7 +2097,7 @@
 
     move-result-object v0
 
-    .line 3613
+    .line 3625
     .local v0, "sipNumber":Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2025,12 +2109,12 @@
 
     invoke-virtual {v1, v2, v0}, Landroid/telephony/ims/ImsCallProfile;->setCallExtra(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3614
+    .line 3626
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateAddressFromPau(Ljava/lang/String;)Z
 
     move-result v1
 
-    .line 3615
+    .line 3627
     .local v1, "ret":Z
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateDisplayNameFromPau(Ljava/lang/String;)Z
 
@@ -2038,14 +2122,14 @@
 
     or-int/2addr v1, v2
 
-    .line 3616
+    .line 3628
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateVerstatFromPau(Ljava/lang/String;)Z
 
     move-result v2
 
     or-int/2addr v1, v2
 
-    .line 3617
+    .line 3629
     return v1
 .end method
 
@@ -2053,7 +2137,7 @@
     .locals 8
     .param p1, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3888
+    .line 3900
     if-eqz p1, :cond_5
 
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -2066,13 +2150,13 @@
 
     goto :goto_2
 
-    .line 3893
+    .line 3905
     :cond_0
     iget-object v0, p1, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v0, [I
 
-    .line 3894
+    .line 3906
     .local v0, "result":[I
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2100,19 +2184,19 @@
 
     goto :goto_1
 
-    .line 3897
+    .line 3909
     :cond_1
     const/4 v2, 0x1
 
     aget v3, v0, v2
 
-    .line 3898
+    .line 3910
     .local v3, "status":I
     new-instance v4, Landroid/telephony/ims/ImsStreamMediaProfile;
 
     invoke-direct {v4}, Landroid/telephony/ims/ImsStreamMediaProfile;-><init>()V
 
-    .line 3899
+    .line 3911
     .local v4, "profile":Landroid/telephony/ims/ImsStreamMediaProfile;
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2148,7 +2232,7 @@
 
     invoke-static {v5, v6, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3901
+    .line 3913
     if-nez v3, :cond_3
 
     move v1, v2
@@ -2156,7 +2240,7 @@
     :cond_3
     invoke-virtual {v4, v1}, Landroid/telephony/ims/ImsStreamMediaProfile;->setReceivingRttAudio(Z)V
 
-    .line 3902
+    .line 3914
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -2165,17 +2249,17 @@
 
     invoke-virtual {v1, v4}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionRttAudioIndicatorChanged(Landroid/telephony/ims/ImsStreamMediaProfile;)V
 
-    .line 3903
+    .line 3915
     return-void
 
-    .line 3895
+    .line 3907
     .end local v3    # "status":I
     .end local v4    # "profile":Landroid/telephony/ims/ImsStreamMediaProfile;
     :cond_4
     :goto_1
     return-void
 
-    .line 3889
+    .line 3901
     .end local v0    # "result":[I
     :cond_5
     :goto_2
@@ -2187,7 +2271,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3891
+    .line 3903
     return-void
 .end method
 
@@ -2195,18 +2279,18 @@
     .locals 13
     .param p1, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3704
+    .line 3716
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallId(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 3705
+    .line 3717
     .local v0, "callId":Ljava/lang/String;
     if-nez p1, :cond_0
 
-    .line 3706
+    .line 3718
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v2, "handleRttCapabilityIndication ar is null"
@@ -2215,16 +2299,16 @@
 
     invoke-static {v1, v2, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3708
+    .line 3720
     return-void
 
-    .line 3711
+    .line 3723
     :cond_0
     iget-object v1, p1, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v1, [I
 
-    .line 3712
+    .line 3724
     .local v1, "result":[I
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2238,7 +2322,7 @@
 
     aget v3, v1, v2
 
-    .line 3713
+    .line 3725
     invoke-static {v0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v4
@@ -2247,31 +2331,31 @@
 
     goto/16 :goto_1
 
-    .line 3716
+    .line 3728
     :cond_1
     const/4 v3, 0x1
 
     aget v4, v1, v3
 
-    .line 3717
+    .line 3729
     .local v4, "localCapability":I
     const/4 v5, 0x2
 
     aget v6, v1, v5
 
-    .line 3718
+    .line 3730
     .local v6, "remoteCapability":I
     const/4 v7, 0x3
 
     aget v7, v1, v7
 
-    .line 3719
+    .line 3731
     .local v7, "localTextStatus":I
     const/4 v8, 0x4
 
     aget v8, v1, v8
 
-    .line 3720
+    .line 3732
     .local v8, "realRemoteTextCapability":I
     iget-object v9, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2325,7 +2409,7 @@
 
     invoke-static {v9, v10, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3726
+    .line 3738
     iget-object v9, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     if-ne v6, v3, :cond_2
@@ -2342,12 +2426,12 @@
     :goto_0
     invoke-static {v9, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsRttEnabledForCallSession(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3728
+    .line 3740
     iget-object v9, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v9, v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mprocessMtRttWithoutPrecondition(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 3730
+    .line 3742
     iget-object v9, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v10, Ljava/lang/StringBuilder;
@@ -2376,17 +2460,17 @@
 
     invoke-static {v9, v10, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3733
+    .line 3745
     iget-object v9, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v9, v9, Lcom/mediatek/ims/ImsCallSessionProxy;->mMtkImsCallSessionProxy:Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     invoke-virtual {v9, v4, v6, v7, v8}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->notifyTextCapabilityChanged(IIII)V
 
-    .line 3737
+    .line 3749
     const/4 v9, 0x0
 
-    .line 3738
+    .line 3750
     .local v9, "status":I
     iget-object v10, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2396,10 +2480,10 @@
 
     if-eqz v10, :cond_3
 
-    .line 3739
+    .line 3751
     const/4 v9, 0x1
 
-    .line 3741
+    .line 3753
     :cond_3
     iget-object v10, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2411,22 +2495,22 @@
 
     invoke-virtual {v10, v9}, Landroid/telephony/ims/ImsStreamMediaProfile;->setRttMode(I)V
 
-    .line 3742
+    .line 3754
     iget-object v10, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 3745
+    .line 3757
     iget-object v10, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mcheckAndSendRttBom(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 3748
+    .line 3760
     iget-object v10, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mtoggleRttAudioIndication(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 3751
+    .line 3763
     iget-object v10, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsService(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ImsService;
@@ -2443,7 +2527,7 @@
 
     move-result-object v10
 
-    .line 3752
+    .line 3764
     invoke-virtual {v10}, Lcom/mediatek/ims/RttEmcGuardTimerUtil;->checkIncomingCallInRttEmcGuardTime()Z
 
     move-result v10
@@ -2466,7 +2550,7 @@
 
     if-eqz v10, :cond_4
 
-    .line 3754
+    .line 3766
     iget-object v10, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v11, Ljava/lang/StringBuilder;
@@ -2489,7 +2573,7 @@
 
     invoke-static {v10, v11, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3756
+    .line 3768
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsRILAdapter(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ril/ImsCommandsInterface;
@@ -2504,16 +2588,16 @@
 
     invoke-interface {v5, v10, v3, v11}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->sendRttModifyRequest(IILandroid/os/Message;)V
 
-    .line 3757
+    .line 3769
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v3, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsIncomingForRtt(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3759
+    .line 3771
     :cond_4
     return-void
 
-    .line 3714
+    .line 3726
     .end local v4    # "localCapability":I
     .end local v6    # "remoteCapability":I
     .end local v7    # "localTextStatus":I
@@ -2527,7 +2611,7 @@
 .method private handleRttECCRedialEvent()V
     .locals 3
 
-    .line 3762
+    .line 3774
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v1, "notifyRttECCRedialEvent"
@@ -2536,17 +2620,17 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3763
+    .line 3775
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v0, v0, Lcom/mediatek/ims/ImsCallSessionProxy;->mMtkImsCallSessionProxy:Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     if-nez v0, :cond_0
 
-    .line 3764
+    .line 3776
     return-void
 
-    .line 3766
+    .line 3778
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2554,7 +2638,7 @@
 
     invoke-virtual {v0}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->notifyRttECCRedialEvent()V
 
-    .line 3767
+    .line 3779
     return-void
 .end method
 
@@ -2562,7 +2646,7 @@
     .locals 9
     .param p1, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3845
+    .line 3857
     if-eqz p1, :cond_5
 
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -2575,13 +2659,13 @@
 
     goto :goto_2
 
-    .line 3850
+    .line 3862
     :cond_0
     iget-object v0, p1, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v0, [I
 
-    .line 3851
+    .line 3863
     .local v0, "result":[I
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2609,7 +2693,7 @@
 
     goto :goto_1
 
-    .line 3855
+    .line 3867
     :cond_1
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2621,34 +2705,34 @@
 
     if-nez v2, :cond_2
 
-    .line 3856
+    .line 3868
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v4, "handleRttModifyRequestReceived() : RTT and video not switchable"
 
     invoke-static {v2, v4, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3858
+    .line 3870
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-virtual {v2, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->sendRttModifyResponse(Z)V
 
-    .line 3859
+    .line 3871
     return-void
 
-    .line 3862
+    .line 3874
     :cond_2
     const/4 v2, 0x1
 
     aget v4, v0, v2
 
-    .line 3863
+    .line 3875
     .local v4, "status":I
     new-instance v5, Landroid/telephony/ims/ImsCallProfile;
 
     invoke-direct {v5}, Landroid/telephony/ims/ImsCallProfile;-><init>()V
 
-    .line 3864
+    .line 3876
     .local v5, "imsCallProfile":Landroid/telephony/ims/ImsCallProfile;
     iget-object v6, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2672,28 +2756,28 @@
 
     invoke-static {v6, v7, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3866
+    .line 3878
     if-ne v4, v2, :cond_3
 
-    .line 3867
+    .line 3879
     iget-object v1, v5, Landroid/telephony/ims/ImsCallProfile;->mMediaProfile:Landroid/telephony/ims/ImsStreamMediaProfile;
 
     invoke-virtual {v1, v2}, Landroid/telephony/ims/ImsStreamMediaProfile;->setRttMode(I)V
 
     goto :goto_0
 
-    .line 3869
+    .line 3881
     :cond_3
     iget-object v3, v5, Landroid/telephony/ims/ImsCallProfile;->mMediaProfile:Landroid/telephony/ims/ImsStreamMediaProfile;
 
     invoke-virtual {v3, v1}, Landroid/telephony/ims/ImsStreamMediaProfile;->setRttMode(I)V
 
-    .line 3871
+    .line 3883
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->sendRttModifyResponse(Z)V
 
-    .line 3874
+    .line 3886
     :goto_0
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2703,17 +2787,17 @@
 
     invoke-virtual {v1, v5}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionRttModifyRequestReceived(Landroid/telephony/ims/ImsCallProfile;)V
 
-    .line 3875
+    .line 3887
     return-void
 
-    .line 3852
+    .line 3864
     .end local v4    # "status":I
     .end local v5    # "imsCallProfile":Landroid/telephony/ims/ImsCallProfile;
     :cond_4
     :goto_1
     return-void
 
-    .line 3846
+    .line 3858
     .end local v0    # "result":[I
     :cond_5
     :goto_2
@@ -2725,7 +2809,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3848
+    .line 3860
     return-void
 .end method
 
@@ -2733,7 +2817,7 @@
     .locals 7
     .param p1, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3811
+    .line 3823
     if-eqz p1, :cond_4
 
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -2746,13 +2830,13 @@
 
     goto :goto_2
 
-    .line 3816
+    .line 3828
     :cond_0
     iget-object v0, p1, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v0, [I
 
-    .line 3817
+    .line 3829
     .local v0, "result":[I
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2780,35 +2864,35 @@
 
     goto :goto_1
 
-    .line 3820
+    .line 3832
     :cond_1
     const/4 v1, 0x1
 
     aget v1, v0, v1
 
-    .line 3821
+    .line 3833
     .local v1, "response":I
     const/4 v2, 0x0
 
-    .line 3827
+    .line 3839
     .local v2, "status":I
     const/4 v3, 0x2
 
     if-nez v1, :cond_2
 
-    .line 3828
+    .line 3840
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v5, "handleRttModifyResponse success"
 
     invoke-static {v4, v5, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3829
+    .line 3841
     const/4 v2, 0x1
 
     goto :goto_0
 
-    .line 3831
+    .line 3843
     :cond_2
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2832,10 +2916,10 @@
 
     invoke-static {v4, v5, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3833
+    .line 3845
     const/4 v2, 0x3
 
-    .line 3836
+    .line 3848
     :goto_0
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2845,17 +2929,17 @@
 
     invoke-virtual {v3, v2}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionRttModifyResponseReceived(I)V
 
-    .line 3837
+    .line 3849
     return-void
 
-    .line 3818
+    .line 3830
     .end local v1    # "response":I
     .end local v2    # "status":I
     :cond_3
     :goto_1
     return-void
 
-    .line 3812
+    .line 3824
     .end local v0    # "result":[I
     :cond_4
     :goto_2
@@ -2867,7 +2951,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3814
+    .line 3826
     return-void
 .end method
 
@@ -2875,28 +2959,28 @@
     .locals 9
     .param p1, "ar"    # Landroid/os/AsyncResult;
 
-    .line 3770
+    .line 3782
     const/4 v0, 0x5
 
     if-nez p1, :cond_0
 
-    .line 3771
+    .line 3783
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v2, "handleRttTextReceived ar is null"
 
     invoke-static {v1, v2, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3772
+    .line 3784
     return-void
 
-    .line 3774
+    .line 3786
     :cond_0
     iget-object v1, p1, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v1, [Ljava/lang/String;
 
-    .line 3775
+    .line 3787
     .local v1, "textReceived":[Ljava/lang/String;
     const/4 v2, 0x0
 
@@ -2918,7 +3002,7 @@
 
     goto/16 :goto_3
 
-    .line 3779
+    .line 3791
     :cond_1
     aget-object v5, v1, v2
 
@@ -2926,7 +3010,7 @@
 
     move-result v5
 
-    .line 3780
+    .line 3792
     .local v5, "targetCallid":I
     iget-object v6, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2950,7 +3034,7 @@
 
     move-result-object v6
 
-    .line 3781
+    .line 3793
     invoke-static {v6}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v6
@@ -2959,7 +3043,7 @@
 
     goto/16 :goto_2
 
-    .line 3784
+    .line 3796
     :cond_2
     iget-object v6, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -2989,7 +3073,7 @@
 
     aget-object v8, v1, v3
 
-    .line 3785
+    .line 3797
     invoke-static {v8}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v8
@@ -3012,7 +3096,7 @@
 
     aget-object v8, v1, v4
 
-    .line 3786
+    .line 3798
     invoke-static {v7, v8}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msensitiveEncode(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
@@ -3031,7 +3115,7 @@
 
     aget-object v8, v1, v4
 
-    .line 3787
+    .line 3799
     invoke-virtual {v8}, Ljava/lang/String;->length()I
 
     move-result v8
@@ -3052,10 +3136,10 @@
 
     move-result-object v2
 
-    .line 3784
+    .line 3796
     invoke-static {v6, v2, v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3789
+    .line 3801
     aget-object v2, v1, v4
 
     invoke-virtual {v2}, Ljava/lang/String;->length()I
@@ -3074,7 +3158,7 @@
 
     goto :goto_1
 
-    .line 3795
+    .line 3807
     :cond_3
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -3088,7 +3172,7 @@
 
     move-result-object v2
 
-    .line 3796
+    .line 3808
     .local v2, "decodeText":Ljava/lang/String;
     if-eqz v2, :cond_5
 
@@ -3100,7 +3184,7 @@
 
     goto :goto_0
 
-    .line 3802
+    .line 3814
     :cond_4
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -3110,10 +3194,10 @@
 
     invoke-virtual {v0, v2}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionRttMessageReceived(Ljava/lang/String;)V
 
-    .line 3803
+    .line 3815
     return-void
 
-    .line 3797
+    .line 3809
     :cond_5
     :goto_0
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -3122,10 +3206,10 @@
 
     invoke-static {v3, v4, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3799
+    .line 3811
     return-void
 
-    .line 3790
+    .line 3802
     .end local v2    # "decodeText":Ljava/lang/String;
     :cond_6
     :goto_1
@@ -3135,15 +3219,15 @@
 
     invoke-static {v2, v3, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3792
+    .line 3804
     return-void
 
-    .line 3782
+    .line 3794
     :cond_7
     :goto_2
     return-void
 
-    .line 3776
+    .line 3788
     .end local v5    # "targetCallid":I
     :cond_8
     :goto_3
@@ -3153,7 +3237,7 @@
 
     invoke-static {v2, v3, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3777
+    .line 3789
     return-void
 .end method
 
@@ -3858,19 +3942,19 @@
     .locals 5
     .param p1, "callMode"    # I
 
-    .line 3494
+    .line 3506
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateMultipartyState(I)Z
 
     move-result v0
 
-    .line 3495
+    .line 3507
     .local v0, "stateChanged":Z
     if-nez v0, :cond_0
 
-    .line 3496
+    .line 3508
     return-void
 
-    .line 3499
+    .line 3511
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -3886,7 +3970,7 @@
 
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    .line 3500
+    .line 3512
     invoke-virtual {v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->isMultiparty()Z
 
     move-result v3
@@ -3899,12 +3983,12 @@
 
     move-result-object v2
 
-    .line 3499
+    .line 3511
     const/4 v3, 0x2
 
     invoke-static {v1, v2, v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3503
+    .line 3515
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -3913,7 +3997,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 3505
+    .line 3517
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -3931,14 +4015,14 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 3509
+    .line 3521
     goto :goto_0
 
-    .line 3506
+    .line 3518
     :catch_0
     move-exception v1
 
-    .line 3507
+    .line 3519
     .local v1, "e":Ljava/lang/RuntimeException;
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -3948,7 +4032,7 @@
 
     invoke-static {v2, v3, v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3511
+    .line 3523
     .end local v1    # "e":Ljava/lang/RuntimeException;
     :cond_1
     :goto_0
@@ -4570,7 +4654,7 @@
     .locals 10
     .param p1, "pau"    # Ljava/lang/String;
 
-    .line 3550
+    .line 3562
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmShouldUpdateAddressByPau(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -4583,21 +4667,21 @@
 
     if-nez v0, :cond_0
 
-    .line 3551
+    .line 3563
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v3, "updateAddressFromPau() : MO call, should not update addr by PAU"
 
     invoke-static {v0, v3, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3553
+    .line 3565
     return v1
 
-    .line 3556
+    .line 3568
     :cond_0
     const/4 v0, 0x0
 
-    .line 3558
+    .line 3570
     .local v0, "changed":Z
     const-string v3, "<sip:"
 
@@ -4605,7 +4689,7 @@
 
     move-result-object v3
 
-    .line 3559
+    .line 3571
     .local v3, "sipField":Ljava/lang/String;
     const-string v4, "<tel:"
 
@@ -4613,7 +4697,7 @@
 
     move-result-object v4
 
-    .line 3561
+    .line 3573
     .local v4, "telField":Ljava/lang/String;
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -4629,7 +4713,7 @@
 
     iget-object v7, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    .line 3562
+    .line 3574
     invoke-static {v7, v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msensitiveEncode(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
@@ -4658,10 +4742,10 @@
 
     move-result-object v6
 
-    .line 3561
+    .line 3573
     invoke-static {v5, v6, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3566
+    .line 3578
     invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v5
@@ -4676,7 +4760,7 @@
 
     if-eqz v5, :cond_1
 
-    .line 3567
+    .line 3579
     move-object v5, v3
 
     goto :goto_0
@@ -4684,7 +4768,7 @@
     :cond_1
     move-object v5, v4
 
-    .line 3568
+    .line 3580
     .local v5, "addr":Ljava/lang/String;
     :goto_0
     const-string v6, "[;@,]+"
@@ -4693,11 +4777,11 @@
 
     move-result-object v6
 
-    .line 3569
+    .line 3581
     .local v6, "split":[Ljava/lang/String;
     aget-object v1, v6, v1
 
-    .line 3571
+    .line 3583
     .end local v5    # "addr":Ljava/lang/String;
     .local v1, "addr":Ljava/lang/String;
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -4712,7 +4796,7 @@
 
     move-result-object v5
 
-    .line 3572
+    .line 3584
     .local v5, "currentOI":Ljava/lang/String;
     invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -4720,17 +4804,17 @@
 
     if-nez v8, :cond_2
 
-    .line 3573
+    .line 3585
     invoke-static {v5, v1}, Landroid/telephony/PhoneNumberUtils;->compareLoosely(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v8
 
     if-nez v8, :cond_2
 
-    .line 3574
+    .line 3586
     const/4 v0, 0x1
 
-    .line 3575
+    .line 3587
     iget-object v8, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v8}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -4739,7 +4823,7 @@
 
     invoke-virtual {v8, v7, v1}, Landroid/telephony/ims/ImsCallProfile;->setCallExtra(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3576
+    .line 3588
     iget-object v7, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v8, Ljava/lang/StringBuilder;
@@ -4754,7 +4838,7 @@
 
     iget-object v9, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    .line 3577
+    .line 3589
     invoke-static {v9, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msensitiveEncode(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
@@ -4767,10 +4851,10 @@
 
     move-result-object v8
 
-    .line 3576
+    .line 3588
     invoke-static {v7, v8, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3580
+    .line 3592
     :cond_2
     return v0
 .end method
@@ -4780,10 +4864,10 @@
     .param p1, "number"    # Ljava/lang/String;
     .param p2, "pau"    # Ljava/lang/String;
 
-    .line 3648
+    .line 3660
     const/4 v0, 0x0
 
-    .line 3650
+    .line 3662
     .local v0, "changed":Z
     invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -4797,7 +4881,7 @@
 
     if-nez v1, :cond_1
 
-    .line 3651
+    .line 3663
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -4810,7 +4894,7 @@
 
     move-result-object v1
 
-    .line 3653
+    .line 3665
     .local v1, "curOI":Ljava/lang/String;
     invoke-virtual {v1, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
@@ -4818,7 +4902,7 @@
 
     if-nez v3, :cond_0
 
-    .line 3655
+    .line 3667
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v4, Ljava/lang/StringBuilder;
@@ -4833,7 +4917,7 @@
 
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    .line 3656
+    .line 3668
     invoke-static {v5, p1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msensitiveEncode(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
@@ -4846,12 +4930,12 @@
 
     move-result-object v4
 
-    .line 3655
+    .line 3667
     const/4 v5, 0x2
 
     invoke-static {v3, v4, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3658
+    .line 3670
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v3}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -4860,7 +4944,7 @@
 
     invoke-virtual {v3, v2, p1}, Landroid/telephony/ims/ImsCallProfile;->setCallExtra(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3659
+    .line 3671
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -4871,14 +4955,14 @@
 
     invoke-virtual {v2, v3, p1}, Landroid/telephony/ims/ImsCallProfile;->setCallExtra(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3660
+    .line 3672
     const/4 v0, 0x1
 
-    .line 3662
+    .line 3674
     :cond_0
     return v0
 
-    .line 3665
+    .line 3677
     .end local v1    # "curOI":Ljava/lang/String;
     :cond_1
     invoke-direct {p0, p2}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handlePauUpdate(Ljava/lang/String;)Z
@@ -4892,7 +4976,7 @@
     .locals 7
     .param p1, "pau"    # Ljava/lang/String;
 
-    .line 3584
+    .line 3596
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmShouldUpdateDisplayNameByPau(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -4903,29 +4987,29 @@
 
     if-nez v0, :cond_0
 
-    .line 3585
+    .line 3597
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v2, "updateDisplayNameFromPau() : MO call, should not update display-name by PAU"
 
     invoke-static {v0, v2, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3587
+    .line 3599
     const/4 v0, 0x0
 
     return v0
 
-    .line 3590
+    .line 3602
     :cond_0
     const/4 v0, 0x0
 
-    .line 3591
+    .line 3603
     .local v0, "changed":Z
     invoke-direct {p0, p1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->getDisplayNameFromPau(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 3592
+    .line 3604
     .local v2, "displayName":Ljava/lang/String;
     iget-object v3, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -4939,7 +5023,7 @@
 
     move-result-object v3
 
-    .line 3593
+    .line 3605
     .local v3, "currentDisplayName":Ljava/lang/String;
     invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -4947,7 +5031,7 @@
 
     if-nez v5, :cond_1
 
-    .line 3594
+    .line 3606
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -4958,14 +5042,14 @@
 
     invoke-virtual {v5, v6, v1}, Landroid/telephony/ims/ImsCallProfile;->setCallExtraInt(Ljava/lang/String;I)V
 
-    .line 3596
+    .line 3608
     invoke-static {v3, v2}, Landroid/telephony/PhoneNumberUtils;->compareLoosely(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v5
 
     if-nez v5, :cond_1
 
-    .line 3597
+    .line 3609
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -4974,7 +5058,7 @@
 
     invoke-virtual {v5, v4, v2}, Landroid/telephony/ims/ImsCallProfile;->setCallExtra(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 3598
+    .line 3610
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -4983,17 +5067,17 @@
 
     invoke-virtual {v4, v6, v1}, Landroid/telephony/ims/ImsCallProfile;->setCallExtraInt(Ljava/lang/String;I)V
 
-    .line 3600
+    .line 3612
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v5, "updateDisplayNameFromPau()"
 
     invoke-static {v4, v5, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3601
+    .line 3613
     const/4 v0, 0x1
 
-    .line 3604
+    .line 3616
     :cond_1
     return v0
 .end method
@@ -6053,7 +6137,7 @@
     .locals 8
     .param p1, "callMode"    # I
 
-    .line 3461
+    .line 3473
     const/16 v0, 0x17
 
     const/4 v1, 0x1
@@ -6077,7 +6161,7 @@
     :goto_0
     move v4, v1
 
-    .line 3463
+    .line 3475
     .local v4, "isMultipartyMode":Z
     :goto_1
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -6102,12 +6186,12 @@
 
     if-eqz v5, :cond_4
 
-    .line 3465
+    .line 3477
     const-string v5, "Set the merged member to be displayed as a conference call"
 
     invoke-static {v6, v5}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3466
+    .line 3478
     const/16 v5, 0x18
 
     if-eq p1, v5, :cond_3
@@ -6130,7 +6214,7 @@
     :goto_3
     or-int/2addr v4, v5
 
-    .line 3471
+    .line 3483
     :cond_4
     if-eq p1, v3, :cond_6
 
@@ -6138,7 +6222,7 @@
 
     goto :goto_4
 
-    .line 3474
+    .line 3486
     :cond_5
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6146,14 +6230,14 @@
 
     goto :goto_5
 
-    .line 3472
+    .line 3484
     :cond_6
     :goto_4
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsConferenceHost(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3477
+    .line 3489
     :goto_5
     sget-object v0, Lcom/mediatek/ims/OperatorUtils$OPID;->OP12:Lcom/mediatek/ims/OperatorUtils$OPID;
 
@@ -6177,12 +6261,12 @@
 
     if-eqz v0, :cond_7
 
-    .line 3479
+    .line 3491
     const-string v0, "VzW: set conference no constrain for HD icon"
 
     invoke-static {v6, v0}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3480
+    .line 3492
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmRemoteCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -6191,7 +6275,7 @@
 
     iput v2, v0, Landroid/telephony/ims/ImsCallProfile;->mRestrictCause:I
 
-    .line 3483
+    .line 3495
     :cond_7
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6199,18 +6283,18 @@
 
     move-result v0
 
-    .line 3484
+    .line 3496
     .local v0, "mptyState":Z
     const-string v3, "mpty"
 
-    .line 3486
+    .line 3498
     .local v3, "mptyExtra":Ljava/lang/String;
     if-ne v0, v4, :cond_8
 
-    .line 3487
+    .line 3499
     return v2
 
-    .line 3489
+    .line 3501
     :cond_8
     iget-object v5, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6225,7 +6309,7 @@
     :cond_9
     invoke-virtual {v5, v3, v2}, Landroid/telephony/ims/ImsCallProfile;->setCallExtraInt(Ljava/lang/String;I)V
 
-    .line 3490
+    .line 3502
     return v1
 .end method
 
@@ -6234,7 +6318,7 @@
     .param p1, "num"    # Ljava/lang/String;
     .param p2, "pau"    # Ljava/lang/String;
 
-    .line 3514
+    .line 3526
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->isMultiparty()Z
@@ -6245,27 +6329,27 @@
 
     if-eqz v0, :cond_0
 
-    .line 3515
+    .line 3527
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v2, "updateOIR() : ignore update OIR for mpty call: "
 
     invoke-static {v0, v2, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3516
+    .line 3528
     return-void
 
-    .line 3519
+    .line 3531
     :cond_0
     const/4 v0, 0x2
 
-    .line 3520
+    .line 3532
     .local v0, "oir":I
     invoke-direct {p0, p2}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->getDisplayNameFromPau(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 3521
+    .line 3533
     .local v2, "displayName":Ljava/lang/String;
     new-instance v3, Ljava/lang/String;
 
@@ -6273,7 +6357,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
 
-    .line 3523
+    .line 3535
     .local v3, "payPhoneName":Ljava/lang/String;
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6305,7 +6389,7 @@
 
     iget-object v6, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    .line 3524
+    .line 3536
     invoke-static {v6, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msensitiveEncode(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
@@ -6324,10 +6408,10 @@
 
     move-result-object v5
 
-    .line 3523
+    .line 3535
     invoke-static {v4, v5, v1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3526
+    .line 3538
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v1
@@ -6340,12 +6424,12 @@
 
     if-eqz v1, :cond_1
 
-    .line 3527
+    .line 3539
     const/4 v0, 0x1
 
     goto/16 :goto_0
 
-    .line 3528
+    .line 3540
     :cond_1
     invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -6353,7 +6437,7 @@
 
     if-nez v1, :cond_2
 
-    .line 3529
+    .line 3541
     invoke-virtual {v2}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
     move-result-object v1
@@ -6366,12 +6450,12 @@
 
     if-eqz v1, :cond_2
 
-    .line 3530
+    .line 3542
     const/4 v0, 0x4
 
     goto/16 :goto_0
 
-    .line 3531
+    .line 3543
     :cond_2
     invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -6387,7 +6471,7 @@
 
     move-result v4
 
-    .line 3532
+    .line 3544
     invoke-static {v1, v4}, Lcom/mediatek/ims/OperatorUtils;->isMatched(Lcom/mediatek/ims/OperatorUtils$OPID;I)Z
 
     move-result v1
@@ -6402,7 +6486,7 @@
 
     move-result v4
 
-    .line 3533
+    .line 3545
     invoke-static {v1, v4}, Lcom/mediatek/ims/OperatorUtils;->isMatched(Lcom/mediatek/ims/OperatorUtils$OPID;I)Z
 
     move-result v1
@@ -6417,7 +6501,7 @@
 
     move-result v4
 
-    .line 3534
+    .line 3546
     invoke-static {v1, v4}, Lcom/mediatek/ims/OperatorUtils;->isMatched(Lcom/mediatek/ims/OperatorUtils$OPID;I)Z
 
     move-result v1
@@ -6432,14 +6516,14 @@
 
     move-result v4
 
-    .line 3535
+    .line 3547
     invoke-static {v1, v4}, Lcom/mediatek/ims/OperatorUtils;->isMatched(Lcom/mediatek/ims/OperatorUtils$OPID;I)Z
 
     move-result v1
 
     if-eqz v1, :cond_5
 
-    .line 3536
+    .line 3548
     :cond_3
     invoke-virtual {v2}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
@@ -6453,7 +6537,7 @@
 
     if-nez v1, :cond_4
 
-    .line 3537
+    .line 3549
     invoke-virtual {v2}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
     move-result-object v1
@@ -6466,13 +6550,13 @@
 
     if-eqz v1, :cond_5
 
-    .line 3538
+    .line 3550
     :cond_4
     const/4 v0, 0x3
 
     goto :goto_0
 
-    .line 3539
+    .line 3551
     :cond_5
     invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -6492,12 +6576,12 @@
 
     if-eqz v1, :cond_6
 
-    .line 3540
+    .line 3552
     const/4 v0, 0x1
 
     goto :goto_0
 
-    .line 3541
+    .line 3553
     :cond_6
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -6519,10 +6603,10 @@
 
     if-eqz v1, :cond_7
 
-    .line 3543
+    .line 3555
     const/4 v0, 0x1
 
-    .line 3546
+    .line 3558
     :cond_7
     :goto_0
     iget-object v1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -6535,7 +6619,7 @@
 
     invoke-virtual {v1, v4, v0}, Landroid/telephony/ims/ImsCallProfile;->setCallExtraInt(Ljava/lang/String;I)V
 
-    .line 3547
+    .line 3559
     return-void
 .end method
 
@@ -6628,10 +6712,10 @@
     .locals 9
     .param p1, "pau"    # Ljava/lang/String;
 
-    .line 3621
+    .line 3633
     const/4 v0, 0x0
 
-    .line 3622
+    .line 3634
     .local v0, "changed":Z
     const-string v1, "verstat="
 
@@ -6639,7 +6723,7 @@
 
     move-result-object v1
 
-    .line 3624
+    .line 3636
     .local v1, "verstatField":Ljava/lang/String;
     invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -6647,7 +6731,7 @@
 
     if-nez v2, :cond_1
 
-    .line 3625
+    .line 3637
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v3, Ljava/lang/StringBuilder;
@@ -6672,7 +6756,7 @@
 
     invoke-static {v2, v3, v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3627
+    .line 3639
     iget-object v2, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -6683,7 +6767,7 @@
 
     move-result v2
 
-    .line 3628
+    .line 3640
     .local v2, "currentVerstat":I
     const-string v3, "[;@,]+"
 
@@ -6691,13 +6775,13 @@
 
     move-result-object v3
 
-    .line 3629
+    .line 3641
     .local v3, "split":[Ljava/lang/String;
     const/4 v5, 0x0
 
     aget-object v6, v3, v5
 
-    .line 3630
+    .line 3642
     .local v6, "value":Ljava/lang/String;
     const-string v7, "TN-Validation-Passed"
 
@@ -6713,7 +6797,7 @@
 
     if-eq v2, v7, :cond_0
 
-    .line 3632
+    .line 3644
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -6722,7 +6806,7 @@
 
     invoke-virtual {v4, v7}, Landroid/telephony/ims/ImsCallProfile;->setCallerNumberVerificationStatus(I)V
 
-    .line 3634
+    .line 3646
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -6731,12 +6815,12 @@
 
     invoke-virtual {v4, v8, v7}, Landroid/telephony/ims/ImsCallProfile;->setCallExtraInt(Ljava/lang/String;I)V
 
-    .line 3635
+    .line 3647
     const/4 v0, 0x1
 
     goto :goto_0
 
-    .line 3636
+    .line 3648
     :cond_0
     const-string v7, "TN-Validation-Failed"
 
@@ -6748,7 +6832,7 @@
 
     if-eq v2, v4, :cond_1
 
-    .line 3638
+    .line 3650
     iget-object v7, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -6757,7 +6841,7 @@
 
     invoke-virtual {v7, v4}, Landroid/telephony/ims/ImsCallProfile;->setCallerNumberVerificationStatus(I)V
 
-    .line 3640
+    .line 3652
     iget-object v4, p0, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v4}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -6766,10 +6850,10 @@
 
     invoke-virtual {v4, v8, v5}, Landroid/telephony/ims/ImsCallProfile;->setCallExtraInt(Ljava/lang/String;I)V
 
-    .line 3641
+    .line 3653
     const/4 v0, 0x1
 
-    .line 3644
+    .line 3656
     .end local v2    # "currentVerstat":I
     .end local v3    # "split":[Ljava/lang/String;
     .end local v6    # "value":Ljava/lang/String;
@@ -6850,7 +6934,7 @@
 
     sparse-switch v0, :sswitch_data_0
 
-    .line 3156
+    .line 3161
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v2, "handleMessage() : unknown messahe, ignore"
@@ -6859,9 +6943,9 @@
 
     invoke-static {v0, v2, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 3153
+    .line 3158
     :sswitch_0
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6871,10 +6955,10 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mhandleSrvccStateIndication(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
-    .line 3154
-    goto/16 :goto_21
+    .line 3159
+    goto/16 :goto_22
 
-    .line 3141
+    .line 3146
     :sswitch_1
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6884,19 +6968,19 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mhandleImsRegistrationInfo(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
-    .line 3142
-    goto/16 :goto_21
+    .line 3147
+    goto/16 :goto_22
 
-    .line 3150
+    .line 3155
     :sswitch_2
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCachedVideoRingtoneButtonInfo(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 3151
-    goto/16 :goto_21
+    .line 3156
+    goto/16 :goto_22
 
-    .line 3147
+    .line 3152
     :sswitch_3
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6906,10 +6990,10 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mhandleVideoRingtoneInfo(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
-    .line 3148
-    goto/16 :goto_21
+    .line 3153
+    goto/16 :goto_22
 
-    .line 3144
+    .line 3149
     :sswitch_4
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6919,10 +7003,10 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mhandleCachedTerminateReason(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/telephony/ims/ImsReasonInfo;)V
 
-    .line 3145
-    goto/16 :goto_21
+    .line 3150
+    goto/16 :goto_22
 
-    .line 3138
+    .line 3143
     :sswitch_5
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6932,10 +7016,10 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mhandleCallAdditionalInfo(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
-    .line 3139
-    goto/16 :goto_21
+    .line 3144
+    goto/16 :goto_22
 
-    .line 3135
+    .line 3140
     :sswitch_6
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6945,10 +7029,10 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mhandleCallRatIndication(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
-    .line 3136
-    goto/16 :goto_21
+    .line 3141
+    goto/16 :goto_22
 
-    .line 3132
+    .line 3137
     :sswitch_7
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -6958,10 +7042,10 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mhandleSipHeaderInfo(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
-    .line 3133
-    goto/16 :goto_21
+    .line 3138
+    goto/16 :goto_22
 
-    .line 3104
+    .line 3109
     :sswitch_8
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
@@ -6969,7 +7053,7 @@
 
     check-cast v5, Landroid/os/AsyncResult;
 
-    .line 3105
+    .line 3110
     .local v5, "ar":Landroid/os/AsyncResult;
     iget-object v0, v5, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
@@ -6977,7 +7061,7 @@
 
     check-cast v6, Lcom/android/internal/telephony/gsm/SuppServiceNotification;
 
-    .line 3106
+    .line 3111
     .local v6, "notification":Lcom/android/internal/telephony/gsm/SuppServiceNotification;
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7001,10 +7085,10 @@
 
     if-eq v0, v8, :cond_0
 
-    .line 3107
-    goto/16 :goto_21
+    .line 3112
+    goto/16 :goto_22
 
-    .line 3109
+    .line 3114
     :cond_0
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7012,7 +7096,7 @@
 
     invoke-static {v0, v8, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3111
+    .line 3116
     new-instance v13, Landroid/telephony/ims/ImsSuppServiceNotification;
 
     iget v14, v6, Lcom/android/internal/telephony/gsm/SuppServiceNotification;->notificationType:I
@@ -7037,7 +7121,7 @@
 
     invoke-direct/range {v13 .. v19}, Landroid/telephony/ims/ImsSuppServiceNotification;-><init>(IIIILjava/lang/String;[Ljava/lang/String;)V
 
-    .line 3114
+    .line 3119
     .local v13, "imsNotification":Landroid/telephony/ims/ImsSuppServiceNotification;
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7047,7 +7131,7 @@
 
     monitor-enter v8
 
-    .line 3115
+    .line 3120
     :try_start_0
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7057,7 +7141,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 3116
+    .line 3121
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmHandler(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/os/Handler;
@@ -7072,27 +7156,27 @@
 
     invoke-virtual {v0, v9, v10, v11}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 3125
+    .line 3130
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmCachedSuppServiceInfo(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
     goto :goto_0
 
-    .line 3127
+    .line 3132
     :cond_1
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmCachedSuppServiceInfo(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
-    .line 3129
+    .line 3134
     :goto_0
     monitor-exit v8
 
-    .line 3130
-    goto/16 :goto_21
+    .line 3135
+    goto/16 :goto_22
 
-    .line 3129
+    .line 3134
     :catchall_0
     move-exception v0
 
@@ -7102,7 +7186,7 @@
 
     throw v0
 
-    .line 3084
+    .line 3089
     .end local v5    # "ar":Landroid/os/AsyncResult;
     .end local v6    # "notification":Lcom/android/internal/telephony/gsm/SuppServiceNotification;
     .end local v13    # "imsNotification":Landroid/telephony/ims/ImsSuppServiceNotification;
@@ -7113,10 +7197,10 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleRttAudioIndication(Landroid/os/AsyncResult;)V
 
-    .line 3085
-    goto/16 :goto_21
+    .line 3090
+    goto/16 :goto_22
 
-    .line 3101
+    .line 3106
     :sswitch_a
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7126,10 +7210,10 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mhandleRedialEccIndication(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/AsyncResult;)V
 
-    .line 3102
-    goto/16 :goto_21
+    .line 3107
+    goto/16 :goto_22
 
-    .line 3087
+    .line 3092
     :sswitch_b
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7139,7 +7223,7 @@
 
     if-eqz v0, :cond_4
 
-    .line 3088
+    .line 3093
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsServiceCT(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ImsServiceCallTracker;
@@ -7156,7 +7240,7 @@
 
     move-result-object v0
 
-    .line 3089
+    .line 3094
     .local v0, "myCallInfo":Lcom/mediatek/ims/ImsCallInfo;
     if-eqz v0, :cond_3
 
@@ -7178,7 +7262,7 @@
 
     if-ne v5, v6, :cond_3
 
-    .line 3092
+    .line 3097
     :cond_2
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7190,7 +7274,7 @@
 
     goto :goto_1
 
-    .line 3094
+    .line 3099
     :cond_3
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7198,12 +7282,12 @@
 
     invoke-static {v5, v6, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3096
+    .line 3101
     .end local v0    # "myCallInfo":Lcom/mediatek/ims/ImsCallInfo;
     :goto_1
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 3097
+    .line 3102
     :cond_4
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7211,10 +7295,10 @@
 
     invoke-static {v0, v5, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3099
-    goto/16 :goto_21
+    .line 3104
+    goto/16 :goto_22
 
-    .line 3081
+    .line 3086
     :sswitch_c
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
@@ -7222,10 +7306,10 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleRttModifyRequestReceived(Landroid/os/AsyncResult;)V
 
-    .line 3082
-    goto/16 :goto_21
+    .line 3087
+    goto/16 :goto_22
 
-    .line 3078
+    .line 3083
     :sswitch_d
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
@@ -7233,10 +7317,10 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleRttModifyResponse(Landroid/os/AsyncResult;)V
 
-    .line 3079
-    goto/16 :goto_21
+    .line 3084
+    goto/16 :goto_22
 
-    .line 3075
+    .line 3080
     :sswitch_e
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
@@ -7244,16 +7328,16 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleRttTextReceived(Landroid/os/AsyncResult;)V
 
-    .line 3076
-    goto/16 :goto_21
+    .line 3081
+    goto/16 :goto_22
 
-    .line 3054
+    .line 3059
     :sswitch_f
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmRadioUnavailable(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3055
+    .line 3060
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmIsOnTerminated(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -7262,17 +7346,17 @@
 
     if-eqz v0, :cond_5
 
-    .line 3056
+    .line 3061
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v5, "handleMessage() : EVENT_RADIO_NOT_AVAILABLE, ignore"
 
     invoke-static {v0, v5, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3057
-    goto/16 :goto_21
+    .line 3062
+    goto/16 :goto_22
 
-    .line 3059
+    .line 3064
     :cond_5
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7282,12 +7366,12 @@
 
     if-eqz v0, :cond_6
 
-    .line 3060
+    .line 3065
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmHasPendingMo(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 3061
+    .line 3066
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     sget-object v5, Lcom/mediatek/ims/ImsCallSessionProxy$CallErrorState;->DIAL:Lcom/mediatek/ims/ImsCallSessionProxy$CallErrorState;
@@ -7296,7 +7380,7 @@
 
     goto :goto_2
 
-    .line 3063
+    .line 3068
     :cond_6
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7304,7 +7388,7 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmCallErrorState(Lcom/mediatek/ims/ImsCallSessionProxy;Lcom/mediatek/ims/ImsCallSessionProxy$CallErrorState;)V
 
-    .line 3065
+    .line 3070
     :goto_2
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7316,10 +7400,10 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionTerminated(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/telephony/ims/ImsReasonInfo;)V
 
-    .line 3067
-    goto/16 :goto_21
+    .line 3072
+    goto/16 :goto_22
 
-    .line 3038
+    .line 3043
     :sswitch_10
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
@@ -7327,10 +7411,10 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleEctResult(Landroid/os/AsyncResult;)V
 
-    .line 3039
-    goto/16 :goto_21
+    .line 3044
+    goto/16 :goto_22
 
-    .line 3033
+    .line 3038
     :sswitch_11
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7340,7 +7424,7 @@
 
     if-eqz v0, :cond_67
 
-    .line 3034
+    .line 3039
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -7353,15 +7437,15 @@
 
     invoke-virtual {v0, v5}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionTerminated(Landroid/telephony/ims/ImsReasonInfo;)V
 
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 3001
+    .line 3006
     :sswitch_12
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 3002
+    .line 3007
     .local v0, "ar":Landroid/os/AsyncResult;
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7371,31 +7455,31 @@
 
     if-eqz v5, :cond_67
 
-    .line 3003
+    .line 3008
     iget v5, v2, Landroid/os/Message;->arg1:I
 
     if-ne v5, v11, :cond_9
 
-    .line 3004
+    .line 3009
     if-eqz v0, :cond_8
 
     iget-object v5, v0, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     if-eqz v5, :cond_8
 
-    .line 3005
+    .line 3010
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v6, "EVENT_SEND_USSI_COMPLETE : callSessionInitiatedFailed"
 
     invoke-static {v5, v6, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3006
+    .line 3011
     new-instance v5, Landroid/telephony/ims/ImsReasonInfo;
 
     invoke-direct {v5}, Landroid/telephony/ims/ImsReasonInfo;-><init>()V
 
-    .line 3008
+    .line 3013
     .local v5, "reason":Landroid/telephony/ims/ImsReasonInfo;
     iget-object v6, v0, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
@@ -7403,7 +7487,7 @@
 
     if-eqz v6, :cond_7
 
-    .line 3009
+    .line 3014
     iget-object v6, v0, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     check-cast v6, Lcom/android/internal/telephony/CommandException;
@@ -7412,7 +7496,7 @@
 
     move-result-object v6
 
-    .line 3010
+    .line 3015
     .local v6, "err":Lcom/android/internal/telephony/CommandException$Error;
     iget-object v7, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7436,12 +7520,12 @@
 
     invoke-static {v7, v8, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3012
+    .line 3017
     sget-object v7, Lcom/android/internal/telephony/CommandException$Error;->FDN_CHECK_FAILURE:Lcom/android/internal/telephony/CommandException$Error;
 
     if-ne v6, v7, :cond_7
 
-    .line 3013
+    .line 3018
     new-instance v7, Landroid/telephony/ims/ImsReasonInfo;
 
     const/16 v8, 0xf1
@@ -7450,7 +7534,7 @@
 
     move-object v5, v7
 
-    .line 3017
+    .line 3022
     .end local v6    # "err":Lcom/android/internal/telephony/CommandException$Error;
     :cond_7
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -7461,11 +7545,11 @@
 
     invoke-virtual {v6, v5}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionInitiatedFailed(Landroid/telephony/ims/ImsReasonInfo;)V
 
-    .line 3018
+    .line 3023
     .end local v5    # "reason":Landroid/telephony/ims/ImsReasonInfo;
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 3019
+    .line 3024
     :cond_8
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7473,7 +7557,7 @@
 
     invoke-static {v5, v6, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 3020
+    .line 3025
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -7488,40 +7572,10 @@
 
     invoke-virtual {v5, v6}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionInitiated(Landroid/telephony/ims/ImsCallProfile;)V
 
-    .line 3021
-    iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
-
-    const-string v6, "EVENT_SEND_USSI_COMPLETE : callSessionTerminated"
-
-    invoke-static {v5, v6, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
-
-    .line 3022
-    iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
-
-    invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
-
-    move-result-object v5
-
-    new-instance v6, Landroid/telephony/ims/ImsReasonInfo;
-
-    invoke-direct {v6}, Landroid/telephony/ims/ImsReasonInfo;-><init>()V
-
-    invoke-virtual {v5, v6}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionTerminated(Landroid/telephony/ims/ImsReasonInfo;)V
-
-    goto/16 :goto_21
-
-    .line 3025
-    :cond_9
-    if-eqz v0, :cond_67
-
-    iget-object v5, v0, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
-
-    if-eqz v5, :cond_67
-
     .line 3026
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    const-string v6, "EVENT_SEND_USSI_COMPLETE : callSessionInitiatedFailed"
+    const-string v6, "EVENT_SEND_USSI_COMPLETE : callSessionTerminated"
 
     invoke-static {v5, v6, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
@@ -7536,11 +7590,41 @@
 
     invoke-direct {v6}, Landroid/telephony/ims/ImsReasonInfo;-><init>()V
 
+    invoke-virtual {v5, v6}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionTerminated(Landroid/telephony/ims/ImsReasonInfo;)V
+
+    goto/16 :goto_22
+
+    .line 3030
+    :cond_9
+    if-eqz v0, :cond_67
+
+    iget-object v5, v0, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
+
+    if-eqz v5, :cond_67
+
+    .line 3031
+    iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    const-string v6, "EVENT_SEND_USSI_COMPLETE : callSessionInitiatedFailed"
+
+    invoke-static {v5, v6, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
+
+    .line 3032
+    iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
+
+    move-result-object v5
+
+    new-instance v6, Landroid/telephony/ims/ImsReasonInfo;
+
+    invoke-direct {v6}, Landroid/telephony/ims/ImsReasonInfo;-><init>()V
+
     invoke-virtual {v5, v6}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionInitiatedFailed(Landroid/telephony/ims/ImsReasonInfo;)V
 
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2984
+    .line 2989
     .end local v0    # "ar":Landroid/os/AsyncResult;
     :sswitch_13
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -7551,7 +7635,7 @@
 
     if-eqz v0, :cond_b
 
-    .line 2987
+    .line 2992
     :try_start_1
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7561,7 +7645,7 @@
 
     iget-object v0, v0, Landroid/os/Message;->replyTo:Landroid/os/Messenger;
 
-    .line 2988
+    .line 2993
     .local v0, "dtmfMessenger":Landroid/os/Messenger;
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7585,10 +7669,10 @@
 
     invoke-static {v5, v6, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2989
+    .line 2994
     if-eqz v0, :cond_a
 
-    .line 2990
+    .line 2995
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmDtmfMsg(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/os/Message;
@@ -7599,16 +7683,16 @@
     :try_end_1
     .catch Landroid/os/RemoteException; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 2995
+    .line 3000
     .end local v0    # "dtmfMessenger":Landroid/os/Messenger;
     :cond_a
     goto :goto_3
 
-    .line 2992
+    .line 2997
     :catch_0
     move-exception v0
 
-    .line 2994
+    .line 2999
     .local v0, "e":Landroid/os/RemoteException;
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7616,7 +7700,7 @@
 
     invoke-static {v5, v6, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2997
+    .line 3002
     .end local v0    # "e":Landroid/os/RemoteException;
     :cond_b
     :goto_3
@@ -7624,10 +7708,10 @@
 
     invoke-static {v0, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmDtmfMsg(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/os/Message;)V
 
-    .line 2998
-    goto/16 :goto_21
+    .line 3003
+    goto/16 :goto_22
 
-    .line 2756
+    .line 2761
     :sswitch_14
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7637,27 +7721,27 @@
 
     if-eqz v0, :cond_c
 
-    .line 2757
+    .line 2762
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsRetrievingMergeFail(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 2761
+    .line 2766
     :cond_c
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mmergeFailed(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2762
-    goto/16 :goto_21
+    .line 2767
+    goto/16 :goto_22
 
-    .line 2719
+    .line 2724
     :sswitch_15
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 2721
+    .line 2726
     .local v0, "ar":Landroid/os/AsyncResult;
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7672,17 +7756,17 @@
 
     invoke-static {v5, v10, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogEventResult(Lcom/mediatek/ims/ImsCallSessionProxy;ZLjava/lang/String;)V
 
-    .line 2723
+    .line 2728
     iget-object v5, v0, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     if-eqz v5, :cond_e
 
-    .line 2724
+    .line 2729
     invoke-direct {v1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->retrieveMergeFail()V
 
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2727
+    .line 2732
     :cond_e
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7700,24 +7784,24 @@
 
     move-result-object v5
 
-    .line 2728
+    .line 2733
     .local v5, "myCallInfo":Lcom/mediatek/ims/ImsCallInfo;
     if-nez v5, :cond_f
 
-    .line 2729
+    .line 2734
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v7, "can\'t find this call callInfo"
 
     invoke-static {v6, v7, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2730
+    .line 2735
     invoke-direct {v1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->retrieveMergeFail()V
 
-    .line 2731
-    goto/16 :goto_21
+    .line 2736
+    goto/16 :goto_22
 
-    .line 2734
+    .line 2739
     :cond_f
     iget-object v7, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7735,37 +7819,37 @@
 
     move-result-object v7
 
-    .line 2735
+    .line 2740
     .local v7, "beMergedCallInfo":Lcom/mediatek/ims/ImsCallInfo;
     if-nez v7, :cond_10
 
-    .line 2736
+    .line 2741
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v8, "can\'t find this another call callInfo"
 
     invoke-static {v6, v8, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2737
+    .line 2742
     invoke-direct {v1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->retrieveMergeFail()V
 
-    .line 2738
-    goto/16 :goto_21
+    .line 2743
+    goto/16 :goto_22
 
-    .line 2740
+    .line 2745
     :cond_10
     iget-boolean v8, v5, Lcom/mediatek/ims/ImsCallInfo;->mIsConferenceHost:Z
 
     if-eqz v8, :cond_11
 
-    .line 2741
+    .line 2746
     iget-object v8, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v9, "handleMessage() : myCallI is conference, merge normal call"
 
     invoke-static {v8, v9, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2742
+    .line 2747
     iget-object v8, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v8}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmHandler(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/os/Handler;
@@ -7776,7 +7860,7 @@
 
     move-result-object v6
 
-    .line 2743
+    .line 2748
     .local v6, "result":Landroid/os/Message;
     iget-object v8, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7798,7 +7882,7 @@
 
     goto :goto_4
 
-    .line 2746
+    .line 2751
     .end local v6    # "result":Landroid/os/Message;
     :cond_11
     iget-object v8, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -7807,7 +7891,7 @@
 
     invoke-static {v8, v9, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2747
+    .line 2752
     iget-object v8, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v8}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmHandler(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/os/Handler;
@@ -7818,7 +7902,7 @@
 
     move-result-object v6
 
-    .line 2748
+    .line 2753
     .restart local v6    # "result":Landroid/os/Message;
     iget-object v8, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7828,22 +7912,22 @@
 
     iget-object v9, v7, Lcom/mediatek/ims/ImsCallInfo;->mCallId:Ljava/lang/String;
 
-    .line 2749
+    .line 2754
     invoke-static {v9}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v9
 
-    .line 2748
+    .line 2753
     invoke-interface {v8, v9, v5, v6}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->inviteParticipantsByCallId(ILcom/mediatek/ims/ImsCallInfo;Landroid/os/Message;)V
 
-    .line 2754
+    .line 2759
     .end local v5    # "myCallInfo":Lcom/mediatek/ims/ImsCallInfo;
     .end local v6    # "result":Landroid/os/Message;
     .end local v7    # "beMergedCallInfo":Lcom/mediatek/ims/ImsCallInfo;
     :goto_4
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2887
+    .line 2892
     .end local v0    # "ar":Landroid/os/AsyncResult;
     :sswitch_16
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -7852,10 +7936,10 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateImsReasonInfo(Landroid/os/AsyncResult;)V
 
-    .line 2888
-    goto/16 :goto_21
+    .line 2893
+    goto/16 :goto_22
 
-    .line 2807
+    .line 2812
     :sswitch_17
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
@@ -7863,7 +7947,7 @@
 
     check-cast v5, Landroid/os/AsyncResult;
 
-    .line 2809
+    .line 2814
     .local v5, "ar":Landroid/os/AsyncResult;
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7883,7 +7967,7 @@
 
     invoke-static {v0, v6, v8}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogEventResult(Lcom/mediatek/ims/ImsCallSessionProxy;ZLjava/lang/String;)V
 
-    .line 2812
+    .line 2817
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmIsOnTerminated(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -7892,10 +7976,10 @@
 
     if-ne v0, v11, :cond_13
 
-    .line 2813
-    goto/16 :goto_21
+    .line 2818
+    goto/16 :goto_22
 
-    .line 2816
+    .line 2821
     :cond_13
     iget-object v0, v5, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
@@ -7903,26 +7987,26 @@
 
     if-nez v0, :cond_14
 
-    .line 2817
+    .line 2822
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsAddRemoveParticipantsCommandOK(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 2818
+    .line 2823
     invoke-static {}, Lcom/mediatek/ims/ImsConferenceHandler;->getInstance()Lcom/mediatek/ims/DefaultConferenceHandler;
 
     move-result-object v0
 
     invoke-virtual {v0}, Lcom/mediatek/ims/DefaultConferenceHandler;->modifyParticipantComplete()V
 
-    .line 2819
+    .line 2824
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmRetryRemoveUri(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;)V
 
     goto :goto_6
 
-    .line 2821
+    .line 2826
     :cond_14
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7932,7 +8016,7 @@
 
     if-eqz v0, :cond_15
 
-    .line 2822
+    .line 2827
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmHandler(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/os/Handler;
@@ -7943,7 +8027,7 @@
 
     move-result-object v0
 
-    .line 2823
+    .line 2828
     .local v0, "result":Landroid/os/Message;
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7969,15 +8053,15 @@
 
     invoke-interface {v6, v8, v9, v0}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->removeParticipants(ILjava/lang/String;Landroid/os/Message;)V
 
-    .line 2824
+    .line 2829
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v6, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmRetryRemoveUri(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;)V
 
-    .line 2825
-    goto/16 :goto_21
+    .line 2830
+    goto/16 :goto_22
 
-    .line 2827
+    .line 2832
     .end local v0    # "result":Landroid/os/Message;
     :cond_15
     invoke-static {}, Lcom/mediatek/ims/ImsConferenceHandler;->getInstance()Lcom/mediatek/ims/DefaultConferenceHandler;
@@ -7986,7 +8070,7 @@
 
     invoke-virtual {v0}, Lcom/mediatek/ims/DefaultConferenceHandler;->modifyParticipantFailed()V
 
-    .line 2831
+    .line 2836
     :goto_6
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -7998,7 +8082,7 @@
 
     invoke-static {v0, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmPendingParticipantInfoIndex(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2832
+    .line 2837
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmPendingParticipantInfoIndex(Lcom/mediatek/ims/ImsCallSessionProxy;)I
@@ -8013,7 +8097,7 @@
 
     if-ge v0, v7, :cond_16
 
-    .line 2833
+    .line 2838
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmHandler(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/os/Handler;
@@ -8024,7 +8108,7 @@
 
     move-result-object v0
 
-    .line 2835
+    .line 2840
     .restart local v0    # "result":Landroid/os/Message;
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8058,11 +8142,11 @@
 
     invoke-interface {v6, v7, v8, v0}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->removeParticipants(ILjava/lang/String;Landroid/os/Message;)V
 
-    .line 2837
+    .line 2842
     .end local v0    # "result":Landroid/os/Message;
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2838
+    .line 2843
     :cond_16
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8072,7 +8156,7 @@
 
     if-eqz v0, :cond_18
 
-    .line 2840
+    .line 2845
     :try_start_2
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8082,7 +8166,7 @@
 
     if-nez v0, :cond_17
 
-    .line 2841
+    .line 2846
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -8097,7 +8181,7 @@
 
     goto :goto_7
 
-    .line 2843
+    .line 2848
     :cond_17
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8109,15 +8193,15 @@
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
 
-    .line 2847
+    .line 2852
     :goto_7
     goto :goto_8
 
-    .line 2845
+    .line 2850
     :catch_1
     move-exception v0
 
-    .line 2846
+    .line 2851
     .local v0, "e":Ljava/lang/RuntimeException;
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8125,7 +8209,7 @@
 
     invoke-static {v6, v7, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2849
+    .line 2854
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :cond_18
     :goto_8
@@ -8133,10 +8217,10 @@
 
     invoke-static {v0, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsAddRemoveParticipantsCommandOK(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 2851
-    goto/16 :goto_21
+    .line 2856
+    goto/16 :goto_22
 
-    .line 2764
+    .line 2769
     .end local v5    # "ar":Landroid/os/AsyncResult;
     :sswitch_18
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -8145,7 +8229,7 @@
 
     check-cast v5, Landroid/os/AsyncResult;
 
-    .line 2766
+    .line 2771
     .restart local v5    # "ar":Landroid/os/AsyncResult;
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8155,17 +8239,17 @@
 
     if-eqz v0, :cond_19
 
-    .line 2767
+    .line 2772
     iget-object v0, v5, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     if-eqz v0, :cond_67
 
-    .line 2768
+    .line 2773
     invoke-direct {v1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->retrieveMergeFail()V
 
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2771
+    .line 2776
     :cond_19
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8175,21 +8259,21 @@
 
     if-ne v0, v11, :cond_1a
 
-    .line 2772
-    goto/16 :goto_21
+    .line 2777
+    goto/16 :goto_22
 
-    .line 2775
+    .line 2780
     :cond_1a
     iget-object v0, v5, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     if-nez v0, :cond_1b
 
-    .line 2776
+    .line 2781
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsAddRemoveParticipantsCommandOK(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 2777
+    .line 2782
     invoke-static {}, Lcom/mediatek/ims/ImsConferenceHandler;->getInstance()Lcom/mediatek/ims/DefaultConferenceHandler;
 
     move-result-object v0
@@ -8198,7 +8282,7 @@
 
     goto :goto_9
 
-    .line 2779
+    .line 2784
     :cond_1b
     invoke-static {}, Lcom/mediatek/ims/ImsConferenceHandler;->getInstance()Lcom/mediatek/ims/DefaultConferenceHandler;
 
@@ -8206,7 +8290,7 @@
 
     invoke-virtual {v0}, Lcom/mediatek/ims/DefaultConferenceHandler;->modifyParticipantFailed()V
 
-    .line 2781
+    .line 2786
     :goto_9
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8218,7 +8302,7 @@
 
     invoke-static {v0, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmPendingParticipantInfoIndex(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2783
+    .line 2788
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmPendingParticipantInfoIndex(Lcom/mediatek/ims/ImsCallSessionProxy;)I
@@ -8233,7 +8317,7 @@
 
     if-ge v0, v7, :cond_1c
 
-    .line 2784
+    .line 2789
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmHandler(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/os/Handler;
@@ -8244,7 +8328,7 @@
 
     move-result-object v0
 
-    .line 2785
+    .line 2790
     .local v0, "result":Landroid/os/Message;
     invoke-static {}, Lcom/mediatek/ims/ImsConferenceHandler;->getInstance()Lcom/mediatek/ims/DefaultConferenceHandler;
 
@@ -8266,7 +8350,7 @@
 
     invoke-virtual {v6, v7}, Lcom/mediatek/ims/DefaultConferenceHandler;->tryAddParticipant(Ljava/lang/String;)V
 
-    .line 2787
+    .line 2792
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsRILAdapter(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ril/ImsCommandsInterface;
@@ -8299,11 +8383,11 @@
 
     invoke-interface {v6, v7, v8, v0}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->inviteParticipants(ILjava/lang/String;Landroid/os/Message;)V
 
-    .line 2790
+    .line 2795
     .end local v0    # "result":Landroid/os/Message;
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2791
+    .line 2796
     :cond_1c
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8313,7 +8397,7 @@
 
     if-eqz v0, :cond_1e
 
-    .line 2793
+    .line 2798
     :try_start_3
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8323,7 +8407,7 @@
 
     if-nez v0, :cond_1d
 
-    .line 2794
+    .line 2799
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -8338,7 +8422,7 @@
 
     goto :goto_a
 
-    .line 2796
+    .line 2801
     :cond_1d
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8350,15 +8434,15 @@
     :try_end_3
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_2
 
-    .line 2800
+    .line 2805
     :goto_a
     goto :goto_b
 
-    .line 2798
+    .line 2803
     :catch_2
     move-exception v0
 
-    .line 2799
+    .line 2804
     .local v0, "e":Ljava/lang/RuntimeException;
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8366,7 +8450,7 @@
 
     invoke-static {v6, v7, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2802
+    .line 2807
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :cond_1e
     :goto_b
@@ -8374,17 +8458,17 @@
 
     invoke-static {v0, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmIsAddRemoveParticipantsCommandOK(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 2805
-    goto/16 :goto_21
+    .line 2810
+    goto/16 :goto_22
 
-    .line 2705
+    .line 2710
     .end local v5    # "ar":Landroid/os/AsyncResult;
     :sswitch_19
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 2707
+    .line 2712
     .local v0, "ar":Landroid/os/AsyncResult;
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8399,7 +8483,7 @@
 
     invoke-static {v5, v10, v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogEventResult(Lcom/mediatek/ims/ImsCallSessionProxy;ZLjava/lang/String;)V
 
-    .line 2709
+    .line 2714
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -8408,24 +8492,24 @@
 
     if-eqz v5, :cond_67
 
-    .line 2710
+    .line 2715
     iget-object v5, v0, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     if-eqz v5, :cond_67
 
-    .line 2712
+    .line 2717
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v6, "handleMessage() : ConfCreated failed"
 
     invoke-static {v5, v6, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2714
+    .line 2719
     invoke-direct {v1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->retrieveMergeFail()V
 
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2690
+    .line 2695
     .end local v0    # "ar":Landroid/os/AsyncResult;
     :sswitch_1a
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -8434,7 +8518,7 @@
 
     check-cast v5, Landroid/os/AsyncResult;
 
-    .line 2692
+    .line 2697
     .restart local v5    # "ar":Landroid/os/AsyncResult;
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8449,7 +8533,7 @@
 
     invoke-static {v0, v10, v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogEventResult(Lcom/mediatek/ims/ImsCallSessionProxy;ZLjava/lang/String;)V
 
-    .line 2694
+    .line 2699
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -8458,12 +8542,12 @@
 
     if-eqz v0, :cond_67
 
-    .line 2695
+    .line 2700
     iget-object v0, v5, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     if-eqz v0, :cond_67
 
-    .line 2697
+    .line 2702
     :try_start_4
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8481,11 +8565,11 @@
 
     goto :goto_c
 
-    .line 2698
+    .line 2703
     :catch_3
     move-exception v0
 
-    .line 2699
+    .line 2704
     .local v0, "e":Ljava/lang/RuntimeException;
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8493,12 +8577,12 @@
 
     invoke-static {v6, v7, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2700
+    .line 2705
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :goto_c
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2658
+    .line 2663
     .end local v5    # "ar":Landroid/os/AsyncResult;
     :sswitch_1b
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -8507,7 +8591,7 @@
 
     check-cast v5, Landroid/os/AsyncResult;
 
-    .line 2660
+    .line 2665
     .restart local v5    # "ar":Landroid/os/AsyncResult;
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8525,7 +8609,7 @@
 
     invoke-static {v0, v11, v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogEventResult(Lcom/mediatek/ims/ImsCallSessionProxy;ZLjava/lang/String;)V
 
-    .line 2663
+    .line 2668
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -8534,19 +8618,19 @@
 
     if-eqz v0, :cond_67
 
-    .line 2664
+    .line 2669
     iget-object v0, v5, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     if-eqz v0, :cond_67
 
-    .line 2665
+    .line 2670
     new-instance v0, Landroid/telephony/ims/ImsReasonInfo;
 
     invoke-direct {v0}, Landroid/telephony/ims/ImsReasonInfo;-><init>()V
 
     move-object v6, v0
 
-    .line 2666
+    .line 2671
     .local v6, "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     iget-object v0, v5, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
@@ -8554,7 +8638,7 @@
 
     if-eqz v0, :cond_23
 
-    .line 2667
+    .line 2672
     iget-object v0, v5, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     check-cast v0, Lcom/android/internal/telephony/CommandException;
@@ -8563,20 +8647,20 @@
 
     move-result-object v0
 
-    .line 2668
+    .line 2673
     .local v0, "err":Lcom/android/internal/telephony/CommandException$Error;
     sget-object v7, Lcom/android/internal/telephony/CommandException$Error;->OEM_ERROR_1:Lcom/android/internal/telephony/CommandException$Error;
 
     if-ne v0, v7, :cond_22
 
-    .line 2669
+    .line 2674
     new-instance v7, Landroid/telephony/ims/ImsReasonInfo;
 
     const/16 v8, 0x94
 
     invoke-direct {v7, v8, v10}, Landroid/telephony/ims/ImsReasonInfo;-><init>(II)V
 
-    .line 2671
+    .line 2676
     .end local v6    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     .local v7, "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -8585,10 +8669,10 @@
 
     invoke-static {v6, v8, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2673
-    goto/16 :goto_21
+    .line 2678
+    goto/16 :goto_22
 
-    .line 2674
+    .line 2679
     .end local v7    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     .restart local v6    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     :cond_22
@@ -8596,22 +8680,22 @@
 
     if-ne v0, v7, :cond_23
 
-    .line 2675
+    .line 2680
     iget-object v7, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v8, "Call hold failed by call not exist"
 
     invoke-static {v7, v8, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2677
+    .line 2682
     iget-object v7, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-virtual {v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->callTerminated()V
 
-    .line 2678
-    goto/16 :goto_21
+    .line 2683
+    goto/16 :goto_22
 
-    .line 2682
+    .line 2687
     .end local v0    # "err":Lcom/android/internal/telephony/CommandException$Error;
     :cond_23
     :try_start_5
@@ -8625,14 +8709,14 @@
     :try_end_5
     .catch Ljava/lang/RuntimeException; {:try_start_5 .. :try_end_5} :catch_4
 
-    .line 2685
+    .line 2690
     goto :goto_e
 
-    .line 2683
+    .line 2688
     :catch_4
     move-exception v0
 
-    .line 2684
+    .line 2689
     .local v0, "e":Ljava/lang/RuntimeException;
     iget-object v7, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8640,13 +8724,13 @@
 
     invoke-static {v7, v8, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2686
+    .line 2691
     .end local v0    # "e":Ljava/lang/RuntimeException;
     .end local v6    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     :goto_e
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2655
+    .line 2660
     .end local v5    # "ar":Landroid/os/AsyncResult;
     :sswitch_1c
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -8655,10 +8739,10 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleDialResult(Landroid/os/AsyncResult;)V
 
-    .line 2656
-    goto/16 :goto_21
+    .line 2661
+    goto/16 :goto_22
 
-    .line 3069
+    .line 3074
     :sswitch_1d
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
@@ -8666,10 +8750,10 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleImsConferenceIndication(Landroid/os/AsyncResult;)V
 
-    .line 3070
-    goto/16 :goto_21
+    .line 3075
+    goto/16 :goto_22
 
-    .line 3072
+    .line 3077
     :sswitch_1e
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
@@ -8677,10 +8761,10 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleRttCapabilityIndication(Landroid/os/AsyncResult;)V
 
-    .line 3073
-    goto/16 :goto_21
+    .line 3078
+    goto/16 :goto_22
 
-    .line 3046
+    .line 3051
     :sswitch_1f
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8704,7 +8788,7 @@
 
     iget-object v6, v6, Lcom/mediatek/ims/ImsCallSessionProxy;->mMtkImsCallSessionProxy:Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
-    .line 3047
+    .line 3052
     invoke-virtual {v6}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->getServiceImpl()Lcom/mediatek/ims/internal/IMtkImsCallSession;
 
     move-result-object v6
@@ -8713,17 +8797,17 @@
 
     check-cast v7, Landroid/os/AsyncResult;
 
-    .line 3046
+    .line 3051
     invoke-interface {v0, v5, v6, v7}, Lcom/mediatek/ims/ext/OpImsCallSessionProxy;->handleDeviceSwitchResult(Ljava/lang/String;Lcom/mediatek/ims/internal/IMtkImsCallSession;Landroid/os/AsyncResult;)Z
 
     move-result v0
 
     if-eqz v0, :cond_24
 
-    .line 3048
-    goto/16 :goto_21
+    .line 3053
+    goto/16 :goto_22
 
-    .line 3051
+    .line 3056
     :cond_24
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
@@ -8731,30 +8815,30 @@
 
     invoke-direct {v1, v0}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleEctIndication(Landroid/os/AsyncResult;)V
 
-    .line 3052
-    goto/16 :goto_21
+    .line 3057
+    goto/16 :goto_22
 
-    .line 2933
+    .line 2938
     :sswitch_20
     iget-object v0, v2, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 2934
+    .line 2939
     .local v0, "ar":Landroid/os/AsyncResult;
     iget-object v5, v0, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v5, [Ljava/lang/String;
 
-    .line 2936
+    .line 2941
     .local v5, "videoCapabilityInfo":[Ljava/lang/String;
     const/4 v6, 0x0
 
-    .line 2937
+    .line 2942
     .local v6, "lVideoCapability":I
     const/4 v7, 0x0
 
-    .line 2938
+    .line 2943
     .local v7, "rVideoCapability":I
     if-eqz v5, :cond_67
 
@@ -8766,14 +8850,14 @@
 
     move-result-object v10
 
-    .line 2939
+    .line 2944
     invoke-virtual {v9, v10}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result v9
 
     if-eqz v9, :cond_67
 
-    .line 2940
+    .line 2945
     aget-object v9, v5, v11
 
     if-eqz v9, :cond_26
@@ -8782,24 +8866,24 @@
 
     const-string v10, ""
 
-    .line 2941
+    .line 2946
     invoke-virtual {v9, v10}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result v9
 
     if-nez v9, :cond_26
 
-    .line 2942
+    .line 2947
     aget-object v9, v5, v11
 
     invoke-static {v9}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v6
 
-    .line 2943
+    .line 2948
     if-ne v6, v11, :cond_25
 
-    .line 2944
+    .line 2949
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmLocalCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -8810,7 +8894,7 @@
 
     goto :goto_f
 
-    .line 2946
+    .line 2951
     :cond_25
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8820,7 +8904,7 @@
 
     iput v12, v9, Landroid/telephony/ims/ImsCallProfile;->mCallType:I
 
-    .line 2950
+    .line 2955
     :cond_26
     :goto_f
     aget-object v9, v5, v12
@@ -8831,24 +8915,24 @@
 
     const-string v10, ""
 
-    .line 2951
+    .line 2956
     invoke-virtual {v9, v10}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result v9
 
     if-nez v9, :cond_28
 
-    .line 2952
+    .line 2957
     aget-object v9, v5, v12
 
     invoke-static {v9}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v7
 
-    .line 2953
+    .line 2958
     if-ne v7, v11, :cond_27
 
-    .line 2954
+    .line 2959
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmRemoteCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -8859,7 +8943,7 @@
 
     goto :goto_10
 
-    .line 2956
+    .line 2961
     :cond_27
     iget-object v8, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8869,14 +8953,14 @@
 
     iput v12, v8, Landroid/telephony/ims/ImsCallProfile;->mCallType:I
 
-    .line 2960
+    .line 2965
     :cond_28
     :goto_10
     iget-object v8, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v8}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mcorrectRemoteVideoCapabilityForVideoConference(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2963
+    .line 2968
     sget-object v8, Lcom/mediatek/ims/OperatorUtils$OPID;->OP07:Lcom/mediatek/ims/OperatorUtils$OPID;
 
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -8885,12 +8969,12 @@
 
     move-result v9
 
-    .line 2964
+    .line 2969
     invoke-static {v8, v9}, Lcom/mediatek/ims/OperatorUtils;->isMatched(Lcom/mediatek/ims/OperatorUtils$OPID;I)Z
 
     move-result v8
 
-    .line 2966
+    .line 2971
     .local v8, "supportUpgradeWhenVoiceConf":Z
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8916,12 +9000,12 @@
 
     if-nez v8, :cond_29
 
-    .line 2968
+    .line 2973
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mremoveRemoteCallVideoCapability(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
 
-    .line 2971
+    .line 2976
     :cond_29
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -8935,7 +9019,7 @@
 
     invoke-static {v9, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmPreLocalVideoCapability(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2972
+    .line 2977
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -8948,12 +9032,12 @@
 
     invoke-static {v9, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmPreRemoteVideoCapability(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2974
+    .line 2979
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mcorrectVideoCapabilityForCallState(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
 
-    .line 2977
+    .line 2982
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v10, Ljava/lang/StringBuilder;
@@ -8986,16 +9070,16 @@
 
     invoke-static {v9, v10, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2980
+    .line 2985
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2981
+    .line 2986
     .end local v8    # "supportUpgradeWhenVoiceConf":Z
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2890
+    .line 2895
     .end local v0    # "ar":Landroid/os/AsyncResult;
     .end local v5    # "videoCapabilityInfo":[Ljava/lang/String;
     .end local v6    # "lVideoCapability":I
@@ -9005,13 +9089,13 @@
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 2891
+    .line 2896
     .restart local v0    # "ar":Landroid/os/AsyncResult;
     iget-object v6, v0, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v6, [Ljava/lang/String;
 
-    .line 2896
+    .line 2901
     .local v6, "callModeInfo":[Ljava/lang/String;
     iget-object v7, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -9021,7 +9105,7 @@
 
     invoke-virtual {v7, v6}, Lcom/mediatek/ims/ImsServiceCallTracker;->processCallModeChangeIndication([Ljava/lang/String;)V
 
-    .line 2898
+    .line 2903
     if-eqz v6, :cond_67
 
     aget-object v7, v6, v10
@@ -9038,10 +9122,10 @@
 
     if-eqz v7, :cond_67
 
-    .line 2900
+    .line 2905
     const/4 v7, 0x3
 
-    .line 2901
+    .line 2906
     .local v7, "videoState":I
     aget-object v13, v6, v11
 
@@ -9057,14 +9141,14 @@
 
     if-nez v13, :cond_2a
 
-    .line 2902
+    .line 2907
     aget-object v13, v6, v11
 
     invoke-static {v13}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v3
 
-    .line 2904
+    .line 2909
     :cond_2a
     aget-object v13, v6, v12
 
@@ -9080,14 +9164,14 @@
 
     if-nez v13, :cond_2b
 
-    .line 2905
+    .line 2910
     aget-object v13, v6, v12
 
     invoke-static {v13}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v7
 
-    .line 2909
+    .line 2914
     :cond_2b
     iget-object v13, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -9121,12 +9205,12 @@
 
     invoke-static {v13, v14, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2912
+    .line 2917
     invoke-direct {v1, v3, v7}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->isCallModeUpdated(II)Z
 
     move-result v12
 
-    .line 2913
+    .line 2918
     .local v12, "isCallModeChanged":Z
     array-length v13, v6
 
@@ -9134,7 +9218,7 @@
 
     aget-object v8, v6, v8
 
-    .line 2914
+    .line 2919
     invoke-direct {v1, v8}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handlePauUpdate(Ljava/lang/String;)Z
 
     move-result v8
@@ -9148,19 +9232,19 @@
     :cond_2c
     move v8, v10
 
-    .line 2916
+    .line 2921
     .local v8, "isCallDisplayUpdated":Z
     :goto_11
     if-ne v3, v5, :cond_2d
 
     move v10, v11
 
-    .line 2917
+    .line 2922
     .local v10, "shouldUpdateExtras":Z
     :cond_2d
     if-eqz v10, :cond_2e
 
-    .line 2918
+    .line 2923
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -9177,7 +9261,7 @@
 
     invoke-virtual {v5, v11, v13}, Landroid/telephony/ims/ImsCallProfile;->setCallExtra(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 2919
+    .line 2924
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v11, Ljava/lang/StringBuilder;
@@ -9206,7 +9290,7 @@
 
     invoke-static {v5, v11, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2922
+    .line 2927
     :cond_2e
     if-nez v12, :cond_2f
 
@@ -9214,16 +9298,16 @@
 
     if-eqz v10, :cond_30
 
-    .line 2923
+    .line 2928
     :cond_2f
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2924
+    .line 2929
     if-eqz v12, :cond_30
 
-    .line 2926
+    .line 2931
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v9, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -9234,17 +9318,17 @@
 
     invoke-static {v5, v9}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateCallStateForWifiOffload(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2929
+    .line 2934
     :cond_30
     invoke-direct {v1, v3}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->notifyMultipartyStateChanged(I)V
 
-    .line 2930
+    .line 2935
     .end local v7    # "videoState":I
     .end local v10    # "shouldUpdateExtras":Z
     .end local v12    # "isCallModeChanged":Z
-    goto/16 :goto_21
+    goto/16 :goto_22
 
-    .line 2853
+    .line 2858
     .end local v0    # "ar":Landroid/os/AsyncResult;
     .end local v6    # "callModeInfo":[Ljava/lang/String;
     .end local v8    # "isCallDisplayUpdated":Z
@@ -9253,17 +9337,17 @@
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 2855
+    .line 2860
     .restart local v0    # "ar":Landroid/os/AsyncResult;
     const/4 v5, 0x0
 
-    .line 2857
+    .line 2862
     .local v5, "sipCauseCode":I
     iget-object v6, v0, Landroid/os/AsyncResult;->exception:Ljava/lang/Throwable;
 
     if-eqz v6, :cond_31
 
-    .line 2858
+    .line 2863
     new-instance v6, Landroid/telephony/ims/ImsReasonInfo;
 
     invoke-direct {v6}, Landroid/telephony/ims/ImsReasonInfo;-><init>()V
@@ -9271,7 +9355,7 @@
     .local v6, "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     goto :goto_12
 
-    .line 2860
+    .line 2865
     .end local v6    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     :cond_31
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -9282,7 +9366,7 @@
 
     if-eqz v6, :cond_32
 
-    .line 2861
+    .line 2866
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v7, Ljava/lang/StringBuilder;
@@ -9311,7 +9395,7 @@
 
     invoke-static {v6, v7, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2863
+    .line 2868
     new-instance v6, Landroid/telephony/ims/ImsReasonInfo;
 
     iget-object v7, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -9325,7 +9409,7 @@
     .restart local v6    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     goto :goto_12
 
-    .line 2872
+    .line 2877
     .end local v6    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     :cond_32
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -9336,19 +9420,19 @@
 
     if-nez v6, :cond_33
 
-    .line 2873
+    .line 2878
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const-string v7, "handleMessage() : get disconnect cause from +CEER"
 
     invoke-static {v6, v7, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2875
+    .line 2880
     iget-object v6, v0, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v6, Lcom/android/internal/telephony/LastCallFailCause;
 
-    .line 2876
+    .line 2881
     .local v6, "failCause":Lcom/android/internal/telephony/LastCallFailCause;
     iget v7, v6, Lcom/android/internal/telephony/LastCallFailCause;->causeCode:I
 
@@ -9356,18 +9440,18 @@
 
     move-result v5
 
-    .line 2877
+    .line 2882
     new-instance v7, Landroid/telephony/ims/ImsReasonInfo;
 
     invoke-direct {v7, v5, v10}, Landroid/telephony/ims/ImsReasonInfo;-><init>(II)V
 
     move-object v6, v7
 
-    .line 2878
+    .line 2883
     .local v6, "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     goto :goto_12
 
-    .line 2879
+    .line 2884
     .end local v6    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     :cond_33
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -9376,24 +9460,24 @@
 
     invoke-static {v6, v7, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2880
+    .line 2885
     iget-object v6, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsReasonInfo(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsReasonInfo;
 
     move-result-object v6
 
-    .line 2884
+    .line 2889
     .restart local v6    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
     :goto_12
     iget-object v7, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v7, v6}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionTerminated(Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/telephony/ims/ImsReasonInfo;)V
 
-    .line 2885
-    goto/16 :goto_21
+    .line 2890
+    goto/16 :goto_22
 
-    .line 2649
+    .line 2654
     .end local v0    # "ar":Landroid/os/AsyncResult;
     .end local v5    # "sipCauseCode":I
     .end local v6    # "imsReasonInfo":Landroid/telephony/ims/ImsReasonInfo;
@@ -9402,7 +9486,7 @@
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 2650
+    .line 2655
     .restart local v0    # "ar":Landroid/os/AsyncResult;
     iget-object v5, v0, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
@@ -9410,8 +9494,8 @@
 
     invoke-direct {v1, v5}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleEconfIndication([Ljava/lang/String;)V
 
-    .line 2651
-    goto/16 :goto_21
+    .line 2656
+    goto/16 :goto_22
 
     .line 2239
     .end local v0    # "ar":Landroid/os/AsyncResult;
@@ -9609,7 +9693,7 @@
 
     invoke-static {v0, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmWrongEcpiCount(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    goto/16 :goto_21
+    goto/16 :goto_22
 
     .line 2264
     :cond_37
@@ -9618,7 +9702,7 @@
     invoke-virtual {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->close()V
 
     .line 2266
-    goto/16 :goto_21
+    goto/16 :goto_22
 
     .line 2268
     :cond_38
@@ -9683,7 +9767,7 @@
     invoke-virtual {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->close()V
 
     .line 2274
-    goto/16 :goto_21
+    goto/16 :goto_22
 
     .line 2277
     :cond_39
@@ -9751,7 +9835,7 @@
     packed-switch v7, :pswitch_data_0
 
     .line 2343
-    goto/16 :goto_21
+    goto/16 :goto_22
 
     .line 2286
     :pswitch_0
@@ -9996,7 +10080,7 @@
 
     invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mterminateConferenceSession(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    goto/16 :goto_21
+    goto/16 :goto_22
 
     .line 2283
     .end local v5    # "radioTech":Ljava/lang/String;
@@ -10206,93 +10290,93 @@
 
     sparse-switch v7, :sswitch_data_1
 
-    goto/16 :goto_20
+    goto/16 :goto_21
 
-    .line 2599
+    .line 2604
     :sswitch_25
     invoke-direct {v1}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->handleRttECCRedialEvent()V
 
-    goto/16 :goto_20
+    goto/16 :goto_21
 
-    .line 2590
+    .line 2595
     :sswitch_26
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msendCallEventWithRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2591
+    .line 2596
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mcorrectVideoCapabilityForCallState(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
 
     move-result v9
 
-    .line 2592
+    .line 2597
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v13}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateIsIbt(Lcom/mediatek/ims/ImsCallSessionProxy;[Ljava/lang/String;)I
 
-    .line 2593
+    .line 2598
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyRemoteResumed(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2594
+    .line 2599
     if-nez v5, :cond_45
 
     if-eqz v9, :cond_5f
 
-    .line 2595
+    .line 2600
     :cond_45
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    goto/16 :goto_20
+    goto/16 :goto_21
 
-    .line 2580
+    .line 2585
     :sswitch_27
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msendCallEventWithRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2581
+    .line 2586
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mcorrectVideoCapabilityForCallState(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
 
     move-result v9
 
-    .line 2582
+    .line 2587
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v13}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateIsIbt(Lcom/mediatek/ims/ImsCallSessionProxy;[Ljava/lang/String;)I
 
-    .line 2583
+    .line 2588
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyRemoteHeld(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2584
+    .line 2589
     if-nez v5, :cond_46
 
     if-eqz v9, :cond_5f
 
-    .line 2585
+    .line 2590
     :cond_46
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    goto/16 :goto_20
+    goto/16 :goto_21
 
-    .line 2566
+    .line 2571
     :sswitch_28
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msendCallEventWithRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2568
+    .line 2573
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsServiceCT(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ImsServiceCallTracker;
@@ -10301,7 +10385,7 @@
 
     sget-object v10, Lcom/mediatek/ims/ImsCallInfo$State;->HOLDING:Lcom/mediatek/ims/ImsCallInfo$State;
 
-    .line 2569
+    .line 2574
     invoke-virtual {v0, v10}, Lcom/mediatek/ims/ImsServiceCallTracker;->getCallInfo(Lcom/mediatek/ims/ImsCallInfo$State;)Lcom/mediatek/ims/ImsCallInfo;
 
     move-result-object v0
@@ -10315,7 +10399,7 @@
     :cond_47
     const/4 v10, 0x0
 
-    .line 2570
+    .line 2575
     .local v10, "hasHoldCall":Z
     :goto_19
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -10342,7 +10426,7 @@
 
     iget-object v11, v11, Lcom/mediatek/ims/ImsCallSessionProxy;->mMtkImsCallSessionProxy:Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
-    .line 2572
+    .line 2577
     invoke-virtual {v11}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->getServiceImpl()Lcom/mediatek/ims/internal/IMtkImsCallSession;
 
     move-result-object v11
@@ -10353,7 +10437,7 @@
 
     move-result-object v12
 
-    .line 2571
+    .line 2576
     invoke-interface {v0, v11, v12, v10}, Lcom/mediatek/ims/ext/OpImsCallSessionProxy;->handleCallStartFailed(Lcom/mediatek/ims/internal/IMtkImsCallSession;Ljava/lang/Object;Z)Z
 
     move-result v0
@@ -10362,33 +10446,33 @@
 
     if-ne v0, v11, :cond_48
 
-    .line 2573
-    goto/16 :goto_20
+    .line 2578
+    goto/16 :goto_21
 
-    .line 2576
+    .line 2581
     :cond_48
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->callTerminated()V
 
-    .line 2577
-    goto/16 :goto_20
+    .line 2582
+    goto/16 :goto_21
 
-    .line 2540
+    .line 2545
     .end local v10    # "hasHoldCall":Z
     :sswitch_29
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msendCallEventWithRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2541
+    .line 2546
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mcorrectVideoCapabilityForCallState(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
 
     move-result v9
 
-    .line 2543
+    .line 2548
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -10397,7 +10481,7 @@
 
     if-eqz v0, :cond_5f
 
-    .line 2544
+    .line 2549
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmState(Lcom/mediatek/ims/ImsCallSessionProxy;)I
@@ -10408,7 +10492,7 @@
 
     if-ne v0, v10, :cond_4a
 
-    .line 2545
+    .line 2550
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmNeedHideResumeEventDuringMerging(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -10429,14 +10513,14 @@
 
     move-result-object v10
 
-    .line 2546
+    .line 2551
     invoke-virtual {v0, v10}, Lcom/mediatek/ims/ImsServiceCallTracker;->isIgnoreUpdateStatus(Ljava/lang/String;)Z
 
     move-result v0
 
     if-nez v0, :cond_49
 
-    .line 2548
+    .line 2553
     :try_start_6
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -10454,14 +10538,14 @@
     :try_end_6
     .catch Ljava/lang/RuntimeException; {:try_start_6 .. :try_end_6} :catch_5
 
-    .line 2552
+    .line 2557
     goto :goto_1a
 
-    .line 2549
+    .line 2554
     :catch_5
     move-exception v0
 
-    .line 2550
+    .line 2555
     .local v0, "e":Ljava/lang/RuntimeException;
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -10471,7 +10555,7 @@
 
     invoke-static {v10, v11, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2555
+    .line 2560
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :cond_49
     :goto_1a
@@ -10483,7 +10567,7 @@
 
     if-eqz v0, :cond_5f
 
-    .line 2556
+    .line 2561
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmVTProvider(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/internal/ImsVTProvider;
@@ -10494,36 +10578,36 @@
 
     invoke-virtual {v0, v10}, Lcom/mediatek/ims/internal/ImsVTProvider;->onReceiveCallSessionEvent(I)V
 
-    goto/16 :goto_20
+    goto/16 :goto_21
 
-    .line 2559
+    .line 2564
     :cond_4a
     if-nez v5, :cond_4b
 
     if-eqz v9, :cond_5f
 
-    .line 2560
+    .line 2565
     :cond_4b
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    goto/16 :goto_20
+    goto/16 :goto_21
 
-    .line 2515
+    .line 2520
     :sswitch_2a
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v10, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msendCallEventWithRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2516
+    .line 2521
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mcorrectVideoCapabilityForCallState(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
 
     move-result v9
 
-    .line 2517
+    .line 2522
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -10540,7 +10624,7 @@
 
     if-eq v10, v0, :cond_5f
 
-    .line 2518
+    .line 2523
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmIsHideHoldEventDuringMerging(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -10563,7 +10647,7 @@
 
     move-result-object v0
 
-    .line 2520
+    .line 2525
     invoke-interface {v0}, Lcom/mediatek/ims/ext/OpImsCallSessionProxy;->isDeviceSwitching()Z
 
     move-result v0
@@ -10582,14 +10666,14 @@
 
     move-result-object v10
 
-    .line 2521
+    .line 2526
     invoke-virtual {v0, v10}, Lcom/mediatek/ims/ImsServiceCallTracker;->isIgnoreUpdateStatus(Ljava/lang/String;)Z
 
     move-result v0
 
     if-nez v0, :cond_4c
 
-    .line 2523
+    .line 2528
     :try_start_7
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -10609,11 +10693,11 @@
 
     goto :goto_1b
 
-    .line 2524
+    .line 2529
     :catch_6
     move-exception v0
 
-    .line 2525
+    .line 2530
     .restart local v0    # "e":Ljava/lang/RuntimeException;
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -10623,24 +10707,24 @@
 
     invoke-static {v10, v11, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2526
+    .line 2531
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :goto_1b
     goto :goto_1c
 
-    .line 2528
+    .line 2533
     :cond_4c
     if-nez v5, :cond_4d
 
     if-eqz v9, :cond_4e
 
-    .line 2529
+    .line 2534
     :cond_4d
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2532
+    .line 2537
     :cond_4e
     :goto_1c
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -10651,33 +10735,33 @@
 
     if-eqz v0, :cond_5f
 
-    .line 2534
+    .line 2539
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const/4 v11, 0x1
 
     invoke-static {v0, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmNeedHideResumeEventDuringMerging(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    goto/16 :goto_20
+    goto/16 :goto_21
 
-    .line 2504
+    .line 2509
     :sswitch_2b
     const/4 v0, 0x0
 
-    .line 2505
+    .line 2510
     .local v0, "videoIbt":I
     aget-object v10, v13, v12
 
     if-eqz v10, :cond_4f
 
-    .line 2506
+    .line 2511
     aget-object v10, v13, v12
 
     invoke-static {v10}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 2508
+    .line 2513
     :cond_4f
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -10703,54 +10787,70 @@
 
     invoke-static {v10, v11, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2509
+    .line 2514
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v10, v3, v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateIncomingVideoRingtone(Lcom/mediatek/ims/ImsCallSessionProxy;II)V
 
-    .line 2510
+    .line 2515
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2511
-    goto/16 :goto_20
+    .line 2516
+    goto/16 :goto_21
 
     .line 2447
     .end local v0    # "videoIbt":I
     :sswitch_2c
     iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    const/4 v11, 0x4
-
-    invoke-static {v10, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmState(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
-
-    .line 2448
-    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
-
-    invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
-
-    move-result-object v10
-
-    iget-object v10, v10, Landroid/telephony/ims/ImsCallProfile;->mMediaProfile:Landroid/telephony/ims/ImsStreamMediaProfile;
-
-    const/4 v11, 0x3
-
-    iput v11, v10, Landroid/telephony/ims/ImsStreamMediaProfile;->mAudioDirection:I
-
-    .line 2451
-    invoke-direct {v1, v3}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateMultipartyState(I)Z
-
-    .line 2453
-    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
-
     invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmState(Lcom/mediatek/ims/ImsCallSessionProxy;)I
 
     move-result v10
 
-    if-eq v10, v0, :cond_52
+    .line 2448
+    .local v10, "oldState":I
+    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    const/4 v12, 0x4
+
+    invoke-static {v11, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmState(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
+
+    .line 2449
+    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
+
+    move-result-object v11
+
+    iget-object v11, v11, Landroid/telephony/ims/ImsCallProfile;->mMediaProfile:Landroid/telephony/ims/ImsStreamMediaProfile;
+
+    const/4 v12, 0x3
+
+    iput v12, v11, Landroid/telephony/ims/ImsStreamMediaProfile;->mAudioDirection:I
+
+    .line 2452
+    invoke-direct {v1, v3}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateMultipartyState(I)Z
 
     .line 2454
+    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmState(Lcom/mediatek/ims/ImsCallSessionProxy;)I
+
+    move-result v11
+
+    if-eq v11, v0, :cond_52
+
+    iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmState(Lcom/mediatek/ims/ImsCallSessionProxy;)I
+
+    move-result v0
+
+    if-eq v10, v0, :cond_52
+
+    .line 2456
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
@@ -10759,7 +10859,7 @@
 
     if-eqz v0, :cond_51
 
-    .line 2459
+    .line 2461
     :try_start_8
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -10769,24 +10869,24 @@
 
     if-eqz v0, :cond_50
 
-    .line 2460
+    .line 2462
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmListener(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallSessionListener;
 
     move-result-object v0
 
-    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
+    invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
 
-    move-result-object v10
+    move-result-object v11
 
-    iget-object v10, v10, Landroid/telephony/ims/ImsCallProfile;->mMediaProfile:Landroid/telephony/ims/ImsStreamMediaProfile;
+    iget-object v11, v11, Landroid/telephony/ims/ImsCallProfile;->mMediaProfile:Landroid/telephony/ims/ImsStreamMediaProfile;
 
-    invoke-virtual {v0, v10}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionProgressing(Landroid/telephony/ims/ImsStreamMediaProfile;)V
+    invoke-virtual {v0, v11}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionProgressing(Landroid/telephony/ims/ImsStreamMediaProfile;)V
 
-    .line 2462
+    .line 2464
     :cond_50
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -10794,34 +10894,34 @@
 
     move-result-object v0
 
-    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
+    invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
 
-    move-result-object v10
+    move-result-object v11
 
-    invoke-virtual {v0, v10}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionInitiated(Landroid/telephony/ims/ImsCallProfile;)V
+    invoke-virtual {v0, v11}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionInitiated(Landroid/telephony/ims/ImsCallProfile;)V
     :try_end_8
     .catch Ljava/lang/RuntimeException; {:try_start_8 .. :try_end_8} :catch_7
 
-    .line 2466
+    .line 2468
     goto :goto_1d
 
-    .line 2463
+    .line 2465
     :catch_7
     move-exception v0
 
-    .line 2464
+    .line 2466
     .local v0, "e":Ljava/lang/RuntimeException;
-    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    const-string v11, "RuntimeException callSessionProgressing()/callSessionInitiated()"
+    const-string v12, "RuntimeException callSessionProgressing()/callSessionInitiated()"
 
-    const/4 v12, 0x5
+    const/4 v2, 0x5
 
-    invoke-static {v10, v11, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
+    invoke-static {v11, v12, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2468
+    .line 2470
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :cond_51
     :goto_1d
@@ -10831,8 +10931,42 @@
 
     invoke-static {v0, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmHasPendingMo(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 2471
+    goto :goto_1e
+
+    .line 2472
     :cond_52
+    iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v11, "ignore ECPI:6CallID= "
+
+    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+
+    invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallId(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v12, 0x5
+
+    invoke-static {v0, v2, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
+
+    .line 2476
+    :goto_1e
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmVTProvider(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/internal/ImsVTProvider;
@@ -10841,33 +10975,33 @@
 
     if-eqz v0, :cond_53
 
-    .line 2472
+    .line 2477
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmVTProvider(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/internal/ImsVTProvider;
 
     move-result-object v0
 
-    move/from16 v10, v20
+    move/from16 v2, v20
 
-    invoke-virtual {v0, v10}, Lcom/mediatek/ims/internal/ImsVTProvider;->onReceiveCallSessionEvent(I)V
+    invoke-virtual {v0, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->onReceiveCallSessionEvent(I)V
 
-    .line 2475
+    .line 2480
     :cond_53
     const/4 v0, 0x0
 
-    .line 2477
+    .line 2482
     .local v0, "notifyCallSessionUpdate":Z
-    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
+    invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
 
-    move-result-object v10
+    move-result-object v2
 
-    iget v10, v10, Landroid/telephony/ims/ImsCallProfile;->mCallType:I
+    iget v2, v2, Landroid/telephony/ims/ImsCallProfile;->mCallType:I
 
-    .line 2478
-    .local v10, "oldCallType":I
+    .line 2483
+    .local v2, "oldCallType":I
     iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v12, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -10878,12 +11012,12 @@
 
     invoke-static {v11, v3, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateCallType(Lcom/mediatek/ims/ImsCallSessionProxy;II)V
 
-    .line 2481
+    .line 2486
     iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v11, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msendCallEventWithRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2483
+    .line 2488
     iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -10892,12 +11026,12 @@
 
     iget v11, v11, Landroid/telephony/ims/ImsCallProfile;->mCallType:I
 
-    if-eq v11, v10, :cond_54
+    if-eq v11, v2, :cond_54
 
-    .line 2484
+    .line 2489
     const/4 v0, 0x1
 
-    .line 2487
+    .line 2492
     :cond_54
     iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -10907,7 +11041,7 @@
 
     if-eqz v11, :cond_55
 
-    .line 2488
+    .line 2493
     iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmVTProvider(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/internal/ImsVTProvider;
@@ -10922,24 +11056,24 @@
 
     iget v12, v12, Landroid/telephony/ims/ImsCallProfile;->mCallType:I
 
-    .line 2489
+    .line 2494
     invoke-static {v12}, Landroid/telephony/ims/ImsCallProfile;->getVideoStateFromCallType(I)I
 
     move-result v12
 
-    .line 2488
+    .line 2493
     invoke-virtual {v11, v12}, Lcom/mediatek/ims/internal/ImsVTProvider;->onUpdateProfile(I)V
 
-    .line 2492
+    .line 2497
     :cond_55
     if-eqz v0, :cond_56
 
-    .line 2493
+    .line 2498
     iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2497
+    .line 2502
     :cond_56
     iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -10951,46 +11085,47 @@
 
     invoke-static {v11, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateCallStateForWifiOffload(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2500
+    .line 2505
     iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mcheckAndSendRttBom(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2501
-    goto/16 :goto_20
+    .line 2506
+    goto/16 :goto_21
 
     .line 2411
     .end local v0    # "notifyCallSessionUpdate":Z
-    .end local v10    # "oldCallType":I
+    .end local v2    # "oldCallType":I
+    .end local v10    # "oldState":I
     :sswitch_2d
-    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    invoke-static {v10, v13}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateIsIbt(Lcom/mediatek/ims/ImsCallSessionProxy;[Ljava/lang/String;)I
+    invoke-static {v2, v13}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateIsIbt(Lcom/mediatek/ims/ImsCallSessionProxy;[Ljava/lang/String;)I
 
-    move-result v10
+    move-result v2
 
     .line 2413
-    .local v10, "isIbt":I
+    .local v2, "isIbt":I
     invoke-direct {v1, v3}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateMultipartyState(I)Z
 
     .line 2416
-    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    invoke-static {v11, v3, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateOutgoingVideoRingtone(Lcom/mediatek/ims/ImsCallSessionProxy;II)V
+    invoke-static {v10, v3, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateOutgoingVideoRingtone(Lcom/mediatek/ims/ImsCallSessionProxy;II)V
 
     .line 2420
-    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    invoke-static {v11, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msendCallEventWithRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
+    invoke-static {v10, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msendCallEventWithRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
     .line 2422
-    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmState(Lcom/mediatek/ims/ImsCallSessionProxy;)I
+    invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmState(Lcom/mediatek/ims/ImsCallSessionProxy;)I
 
-    move-result v11
+    move-result v10
 
-    if-eq v11, v0, :cond_58
+    if-eq v10, v0, :cond_58
 
     .line 2423
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -11016,20 +11151,20 @@
 
     move-result-object v0
 
-    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    invoke-static {v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
+    invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
 
-    move-result-object v11
+    move-result-object v10
 
-    iget-object v11, v11, Landroid/telephony/ims/ImsCallProfile;->mMediaProfile:Landroid/telephony/ims/ImsStreamMediaProfile;
+    iget-object v10, v10, Landroid/telephony/ims/ImsCallProfile;->mMediaProfile:Landroid/telephony/ims/ImsStreamMediaProfile;
 
-    invoke-virtual {v0, v11}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionProgressing(Landroid/telephony/ims/ImsStreamMediaProfile;)V
+    invoke-virtual {v0, v10}, Landroid/telephony/ims/ImsCallSessionListener;->callSessionProgressing(Landroid/telephony/ims/ImsStreamMediaProfile;)V
     :try_end_9
     .catch Ljava/lang/RuntimeException; {:try_start_9 .. :try_end_9} :catch_8
 
     .line 2429
-    goto :goto_1e
+    goto :goto_1f
 
     .line 2427
     :catch_8
@@ -11037,18 +11172,18 @@
 
     .line 2428
     .local v0, "e":Ljava/lang/RuntimeException;
-    iget-object v11, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    const-string v12, "RuntimeException callSessionRemoveParticipantsRequestFailed()"
+    const-string v11, "RuntimeException callSessionRemoveParticipantsRequestFailed()"
 
-    const/4 v2, 0x5
+    const/4 v12, 0x5
 
-    invoke-static {v11, v12, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
+    invoke-static {v10, v11, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
     .line 2431
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :cond_57
-    :goto_1e
+    :goto_1f
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const/4 v11, 0x0
@@ -11067,19 +11202,19 @@
     :cond_58
     const/16 v0, 0x9
 
-    aget-object v2, v13, v0
+    aget-object v10, v13, v0
 
-    if-eqz v2, :cond_5f
+    if-eqz v10, :cond_5f
 
-    aget-object v2, v13, v0
+    aget-object v10, v13, v0
 
     const-string v11, ""
 
-    invoke-virtual {v2, v11}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v11}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
-    move-result v2
+    move-result v10
 
-    if-nez v2, :cond_5f
+    if-nez v10, :cond_5f
 
     .line 2438
     aget-object v0, v13, v0
@@ -11091,27 +11226,27 @@
     .line 2439
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    new-instance v10, Ljava/lang/StringBuilder;
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
 
     const-string v11, "causeNum = "
 
-    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v2
+    move-result-object v10
 
-    invoke-virtual {v2, v15}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v15}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v2
+    move-result-object v10
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v10
 
     const/4 v12, 0x2
 
-    invoke-static {v0, v2, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
+    invoke-static {v0, v10, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
     .line 2440
     if-eqz v15, :cond_5f
@@ -11119,24 +11254,24 @@
     .line 2441
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
+    iget-object v10, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCachedCauseText(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/lang/String;
+    invoke-static {v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCachedCauseText(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v10
 
-    invoke-static {v0, v15, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyNotificationRingtone(Lcom/mediatek/ims/ImsCallSessionProxy;ILjava/lang/String;)V
+    invoke-static {v0, v15, v10}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyNotificationRingtone(Lcom/mediatek/ims/ImsCallSessionProxy;ILjava/lang/String;)V
 
-    goto/16 :goto_20
+    goto/16 :goto_21
 
     .line 2363
-    .end local v10    # "isIbt":I
+    .end local v2    # "isIbt":I
     :sswitch_2e
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    const/4 v11, 0x3
+    const/4 v12, 0x3
 
-    invoke-static {v0, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmState(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
+    invoke-static {v0, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmState(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
     .line 2364
     iget-object v0, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -11245,9 +11380,9 @@
     invoke-static {v2, v10, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
     .line 2384
-    const/4 v11, 0x3
+    const/4 v12, 0x3
 
-    if-ne v0, v11, :cond_5b
+    if-ne v0, v12, :cond_5b
 
     .line 2386
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -11290,7 +11425,7 @@
 
     invoke-virtual {v2, v10}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->notifyCallSessionRinging(Landroid/telephony/ims/ImsCallProfile;)V
 
-    goto :goto_1f
+    goto :goto_20
 
     .line 2394
     :cond_5c
@@ -11348,7 +11483,7 @@
     .line 2402
     .end local v2    # "extras":Landroid/os/Bundle;
     :cond_5d
-    :goto_1f
+    :goto_20
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const/4 v11, 0x1
@@ -11356,9 +11491,9 @@
     invoke-static {v2, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmEnableSendRttBom(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
     .line 2404
-    const/4 v2, 0x3
+    const/4 v12, 0x3
 
-    if-ne v0, v2, :cond_5e
+    if-ne v0, v12, :cond_5e
 
     .line 2405
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -11374,12 +11509,12 @@
     .line 2409
     nop
 
-    .line 2603
+    .line 2608
     .end local v0    # "mtVideoIbt":I
     .end local v8    # "serviceId":I
     :cond_5f
-    :goto_20
-    goto/16 :goto_21
+    :goto_21
+    goto/16 :goto_22
 
     .line 2345
     .end local v5    # "isCallDisplayUpdated":Z
@@ -11387,7 +11522,7 @@
     :cond_60
     const/16 v22, 0x8
 
-    .line 2603
+    .line 2608
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallId(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/lang/String;
@@ -11400,7 +11535,7 @@
 
     if-ne v7, v2, :cond_67
 
-    .line 2605
+    .line 2610
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     new-instance v5, Ljava/lang/StringBuilder;
@@ -11429,7 +11564,7 @@
 
     invoke-static {v2, v5, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 2607
+    .line 2612
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmImsServiceCT(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/ImsServiceCallTracker;
@@ -11446,21 +11581,21 @@
 
     invoke-virtual {v2, v13, v5, v8}, Lcom/mediatek/ims/ImsServiceCallTracker;->processCallInfoIndication([Ljava/lang/String;Lcom/mediatek/ims/ImsCallSessionProxy;Landroid/telephony/ims/ImsCallProfile;)V
 
-    .line 2608
+    .line 2613
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v2, v2, Lcom/mediatek/ims/ImsCallSessionProxy;->mMtkImsCallSessionProxy:Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     if-eqz v2, :cond_61
 
-    .line 2609
+    .line 2614
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v2, v2, Lcom/mediatek/ims/ImsCallSessionProxy;->mMtkImsCallSessionProxy:Lcom/mediatek/ims/MtkImsCallSessionProxy;
 
     invoke-virtual {v2}, Lcom/mediatek/ims/MtkImsCallSessionProxy;->notifyCallSessionCalling()V
 
-    .line 2612
+    .line 2617
     :cond_61
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -11470,12 +11605,12 @@
 
     aget-object v5, v13, v22
 
-    .line 2613
+    .line 2618
     invoke-direct {v1, v2, v5}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateCallDisplayFromNumberOrPau(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v0
 
-    .line 2614
+    .line 2619
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallNumber(Lcom/mediatek/ims/ImsCallSessionProxy;)Ljava/lang/String;
@@ -11486,14 +11621,14 @@
 
     invoke-direct {v1, v2, v5}, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->updateOIR(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 2617
+    .line 2622
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMdAutoSetupIms()Z
 
     move-result v2
 
     if-nez v2, :cond_62
 
-    .line 2618
+    .line 2623
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -11504,15 +11639,15 @@
 
     invoke-static {v2, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)Z
 
-    .line 2620
+    .line 2625
     :cond_62
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    const/4 v11, 0x3
+    const/4 v12, 0x3
 
-    invoke-static {v2, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmState(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
+    invoke-static {v2, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmState(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2621
+    .line 2626
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const/16 v19, 0x0
@@ -11521,12 +11656,12 @@
 
     invoke-static {v2, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;)V
 
-    .line 2623
+    .line 2628
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2, v7}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$msendCallEventWithRat(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2624
+    .line 2629
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmVTProvider(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/internal/ImsVTProvider;
@@ -11535,7 +11670,7 @@
 
     if-eqz v2, :cond_63
 
-    .line 2625
+    .line 2630
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmVTProviderUtil(Lcom/mediatek/ims/ImsCallSessionProxy;)Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -11554,7 +11689,7 @@
 
     move-result-object v8
 
-    .line 2626
+    .line 2631
     invoke-static {v8}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v8
@@ -11569,7 +11704,7 @@
 
     invoke-virtual {v2, v5, v8, v10, v11}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->bind(Lcom/mediatek/ims/internal/ImsVTProvider;IIZ)V
 
-    .line 2628
+    .line 2633
     :cond_63
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -11579,7 +11714,7 @@
 
     if-eqz v2, :cond_64
 
-    .line 2629
+    .line 2634
     invoke-static {}, Lcom/mediatek/ims/ImsConferenceHandler;->getInstance()Lcom/mediatek/ims/DefaultConferenceHandler;
 
     move-result-object v2
@@ -11608,7 +11743,7 @@
 
     invoke-virtual {v2, v5, v8, v10, v11}, Lcom/mediatek/ims/DefaultConferenceHandler;->startConference(Landroid/content/Context;Lcom/mediatek/ims/DefaultConferenceHandler$Listener;Ljava/lang/String;I)V
 
-    .line 2631
+    .line 2636
     invoke-static {}, Lcom/mediatek/ims/ImsConferenceHandler;->getInstance()Lcom/mediatek/ims/DefaultConferenceHandler;
 
     move-result-object v2
@@ -11621,14 +11756,14 @@
 
     invoke-virtual {v2, v5}, Lcom/mediatek/ims/DefaultConferenceHandler;->addLocalCache([Ljava/lang/String;)V
 
-    .line 2632
+    .line 2637
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const/4 v5, 0x0
 
     invoke-static {v2, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmOneKeyparticipants(Lcom/mediatek/ims/ImsCallSessionProxy;[Ljava/lang/String;)V
 
-    .line 2637
+    .line 2642
     :cond_64
     if-nez v0, :cond_65
 
@@ -11642,21 +11777,21 @@
 
     if-ne v2, v12, :cond_66
 
-    .line 2638
+    .line 2643
     :cond_65
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 2641
+    .line 2646
     :cond_66
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
-    const/4 v11, 0x3
+    const/4 v12, 0x3
 
-    invoke-static {v2, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateCallStateForWifiOffload(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
+    invoke-static {v2, v12}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateCallStateForWifiOffload(Lcom/mediatek/ims/ImsCallSessionProxy;I)V
 
-    .line 2642
+    .line 2647
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmHasPendingDisconnect(Lcom/mediatek/ims/ImsCallSessionProxy;)Z
@@ -11665,14 +11800,14 @@
 
     if-eqz v2, :cond_67
 
-    .line 2643
+    .line 2648
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     const/4 v11, 0x0
 
     invoke-static {v2, v11}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmHasPendingDisconnect(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 2644
+    .line 2649
     iget-object v2, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     iget-object v5, v1, Lcom/mediatek/ims/ImsCallSessionProxy$MyHandler;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
@@ -11683,7 +11818,7 @@
 
     invoke-virtual {v2, v5}, Lcom/mediatek/ims/ImsCallSessionProxy;->terminate(I)V
 
-    .line 3159
+    .line 3164
     .end local v0    # "isCallDisplayUpdated":Z
     .end local v6    # "ar":Landroid/os/AsyncResult;
     .end local v7    # "msgType":I
@@ -11692,7 +11827,7 @@
     .end local v14    # "isCallProfileUpdated":Z
     .end local v15    # "causeNum":I
     :cond_67
-    :goto_21
+    :goto_22
     return-void
 
     :sswitch_data_0

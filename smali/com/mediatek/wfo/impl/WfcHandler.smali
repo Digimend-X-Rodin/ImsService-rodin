@@ -178,6 +178,14 @@
     return-object p0
 .end method
 
+.method static bridge synthetic -$$Nest$fgetmScreenState(Lcom/mediatek/wfo/impl/WfcHandler;)I
+    .locals 0
+
+    iget p0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mScreenState:I
+
+    return p0
+.end method
+
 .method static bridge synthetic -$$Nest$fgetmWfcEccAid(Lcom/mediatek/wfo/impl/WfcHandler;)Ljava/lang/String;
     .locals 0
 
@@ -582,22 +590,22 @@
 .method private createWosExt()V
     .locals 3
 
-    .line 1140
+    .line 1134
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mWosExt:Lcom/mediatek/wfo/op/IWosExt;
 
     if-eqz v0, :cond_0
 
-    .line 1141
+    .line 1135
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mWosExt:Lcom/mediatek/wfo/op/IWosExt;
 
     invoke-interface {v0}, Lcom/mediatek/wfo/op/IWosExt;->dispose()V
 
-    .line 1142
+    .line 1136
     const/4 v0, 0x0
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mWosExt:Lcom/mediatek/wfo/op/IWosExt;
 
-    .line 1144
+    .line 1138
     :cond_0
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mContext:Landroid/content/Context;
 
@@ -605,7 +613,7 @@
 
     move-result-object v0
 
-    .line 1145
+    .line 1139
     .local v0, "wosFactory":Lcom/mediatek/wfo/op/OpWosCustomizationFactoryBase;
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mContext:Landroid/content/Context;
 
@@ -615,14 +623,14 @@
 
     iput-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mWosExt:Lcom/mediatek/wfo/op/IWosExt;
 
-    .line 1146
+    .line 1140
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mWosExt:Lcom/mediatek/wfo/op/IWosExt;
 
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mContext:Landroid/content/Context;
 
     invoke-interface {v1, v2}, Lcom/mediatek/wfo/op/IWosExt;->initialize(Landroid/content/Context;)V
 
-    .line 1147
+    .line 1141
     return-void
 .end method
 
@@ -672,7 +680,7 @@
     .param p1, "key"    # Ljava/lang/String;
     .param p2, "subId"    # I
 
-    .line 1168
+    .line 1162
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mContext:Landroid/content/Context;
 
     const-string v1, "carrier_config"
@@ -683,24 +691,24 @@
 
     check-cast v0, Landroid/telephony/CarrierConfigManager;
 
-    .line 1170
+    .line 1164
     .local v0, "configManager":Landroid/telephony/CarrierConfigManager;
     const/4 v1, 0x0
 
-    .line 1171
+    .line 1165
     .local v1, "b":Landroid/os/PersistableBundle;
     if-eqz v0, :cond_0
 
-    .line 1172
+    .line 1166
     invoke-virtual {v0, p2}, Landroid/telephony/CarrierConfigManager;->getConfigForSubId(I)Landroid/os/PersistableBundle;
 
     move-result-object v1
 
-    .line 1176
+    .line 1170
     :cond_0
     if-eqz v1, :cond_1
 
-    .line 1177
+    .line 1171
     invoke-virtual {v1, p1}, Landroid/os/PersistableBundle;->getBoolean(Ljava/lang/String;)Z
 
     move-result v2
@@ -708,14 +716,14 @@
     .local v2, "ret":Z
     goto :goto_0
 
-    .line 1180
+    .line 1174
     .end local v2    # "ret":Z
     :cond_1
     const-string v2, "getBooleanCarrierConfig: get from default config"
 
     invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1181
+    .line 1175
     invoke-static {}, Landroid/telephony/CarrierConfigManager;->getDefaultConfig()Landroid/os/PersistableBundle;
 
     move-result-object v2
@@ -724,7 +732,7 @@
 
     move-result v2
 
-    .line 1184
+    .line 1178
     .restart local v2    # "ret":Z
     :goto_0
     new-instance v3, Ljava/lang/StringBuilder;
@@ -767,7 +775,7 @@
 
     invoke-virtual {p0, v3}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1185
+    .line 1179
     return v2
 .end method
 
@@ -864,7 +872,7 @@
 .method private getMainCapabilityPhoneId()I
     .locals 3
 
-    .line 1113
+    .line 1107
     const-string v0, "persist.vendor.radio.simswitch"
 
     const/4 v1, 0x1
@@ -875,7 +883,7 @@
 
     sub-int/2addr v0, v1
 
-    .line 1115
+    .line 1109
     .local v0, "phoneId":I
     if-ltz v0, :cond_0
 
@@ -885,7 +893,7 @@
 
     if-lt v0, v1, :cond_1
 
-    .line 1116
+    .line 1110
     :cond_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -909,10 +917,10 @@
 
     invoke-static {v2, v1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1117
+    .line 1111
     const/4 v0, -0x1
 
-    .line 1119
+    .line 1113
     :cond_1
     return v0
 .end method
@@ -920,18 +928,18 @@
 .method private getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
     .locals 3
 
-    .line 1123
+    .line 1117
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WfcHandler;->getMainCapabilityPhoneId()I
 
     move-result v0
 
-    .line 1125
+    .line 1119
     .local v0, "phoneId":I
     const/4 v1, -0x1
 
     if-ne v0, v1, :cond_0
 
-    .line 1127
+    .line 1121
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
     const/4 v2, 0x0
@@ -940,7 +948,7 @@
 
     return-object v1
 
-    .line 1129
+    .line 1123
     :cond_0
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
@@ -953,12 +961,12 @@
     .locals 2
     .param p1, "slot"    # I
 
-    .line 1134
+    .line 1128
     invoke-static {p1}, Landroid/telephony/SubscriptionManager;->getSubId(I)[I
 
     move-result-object v0
 
-    .line 1135
+    .line 1129
     .local v0, "subId":[I
     if-eqz v0, :cond_0
 
@@ -1563,7 +1571,7 @@
     .locals 2
     .param p1, "state"    # I
 
-    .line 1047
+    .line 1041
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1584,14 +1592,14 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1049
+    .line 1043
     const/16 v0, 0x89a
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WfcHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v0
 
-    .line 1050
+    .line 1044
     .local v0, "result":Landroid/os/Message;
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WfcHandler;->getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
 
@@ -1599,7 +1607,7 @@
 
     invoke-virtual {v1, p1, v0}, Lcom/mediatek/wfo/ril/MwiRIL;->notifyEPDGScreenState(ILandroid/os/Message;)V
 
-    .line 1051
+    .line 1045
     return-void
 .end method
 
@@ -1609,7 +1617,7 @@
     .param p2, "stage"    # I
     .param p3, "ratType"    # I
 
-    .line 1054
+    .line 1048
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1650,22 +1658,22 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1055
+    .line 1049
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mListeners:Landroid/os/RemoteCallbackList;
 
     invoke-virtual {v0}, Landroid/os/RemoteCallbackList;->beginBroadcast()I
 
     move-result v0
 
-    .line 1056
+    .line 1050
     .local v0, "i":I
     :goto_0
     if-lez v0, :cond_0
 
-    .line 1057
+    .line 1051
     add-int/lit8 v0, v0, -0x1
 
-    .line 1059
+    .line 1053
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mListeners:Landroid/os/RemoteCallbackList;
 
@@ -1682,11 +1690,11 @@
 
     goto :goto_1
 
-    .line 1064
+    .line 1058
     :catch_0
     move-exception v1
 
-    .line 1065
+    .line 1059
     .local v1, "e":Ljava/lang/IllegalStateException;
     const-string v2, "onHandover: IllegalStateException occurs!"
 
@@ -1695,28 +1703,28 @@
     .end local v1    # "e":Ljava/lang/IllegalStateException;
     goto :goto_1
 
-    .line 1060
+    .line 1054
     :catch_1
     move-exception v1
 
-    .line 1063
+    .line 1057
     .local v1, "e":Landroid/os/RemoteException;
     const-string v2, "onHandover: RemoteException occurs!"
 
     invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1066
+    .line 1060
     .end local v1    # "e":Landroid/os/RemoteException;
     :goto_1
     goto :goto_0
 
-    .line 1068
+    .line 1062
     :cond_0
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mListeners:Landroid/os/RemoteCallbackList;
 
     invoke-virtual {v1}, Landroid/os/RemoteCallbackList;->finishBroadcast()V
 
-    .line 1069
+    .line 1063
     return-void
 .end method
 
@@ -1726,7 +1734,7 @@
     .param p2, "roveOut"    # Z
     .param p3, "rssi"    # I
 
-    .line 1072
+    .line 1066
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1767,22 +1775,22 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1073
+    .line 1067
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mListeners:Landroid/os/RemoteCallbackList;
 
     invoke-virtual {v0}, Landroid/os/RemoteCallbackList;->beginBroadcast()I
 
     move-result v0
 
-    .line 1074
+    .line 1068
     .local v0, "i":I
     :goto_0
     if-lez v0, :cond_0
 
-    .line 1075
+    .line 1069
     add-int/lit8 v0, v0, -0x1
 
-    .line 1077
+    .line 1071
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mListeners:Landroid/os/RemoteCallbackList;
 
@@ -1798,28 +1806,28 @@
 
     goto :goto_1
 
-    .line 1078
+    .line 1072
     :catch_0
     move-exception v1
 
-    .line 1079
+    .line 1073
     .local v1, "e":Landroid/os/RemoteException;
     const-string v2, "onRoveOut: RemoteException occurs!"
 
     invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1080
+    .line 1074
     .end local v1    # "e":Landroid/os/RemoteException;
     :goto_1
     goto :goto_0
 
-    .line 1082
+    .line 1076
     :cond_0
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mListeners:Landroid/os/RemoteCallbackList;
 
     invoke-virtual {v1}, Landroid/os/RemoteCallbackList;->finishBroadcast()V
 
-    .line 1083
+    .line 1077
     return-void
 .end method
 
@@ -1830,7 +1838,7 @@
     .param p3, "oosState"    # I
     .param p4, "simId"    # I
 
-    .line 1086
+    .line 1080
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1881,22 +1889,22 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1088
+    .line 1082
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mListeners:Landroid/os/RemoteCallbackList;
 
     invoke-virtual {v0}, Landroid/os/RemoteCallbackList;->beginBroadcast()I
 
     move-result v0
 
-    .line 1090
+    .line 1084
     .local v0, "i":I
     :goto_0
     if-lez v0, :cond_0
 
-    .line 1091
+    .line 1085
     add-int/lit8 v0, v0, -0x1
 
-    .line 1093
+    .line 1087
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mListeners:Landroid/os/RemoteCallbackList;
 
@@ -1908,7 +1916,7 @@
 
     invoke-interface {v1, p4, p3}, Lcom/mediatek/wfo/IWifiOffloadListener;->onWifiPdnOOSStateChanged(II)V
 
-    .line 1094
+    .line 1088
     const-string v1, "onWifiPdnOOSStateChanged"
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
@@ -1917,28 +1925,28 @@
 
     goto :goto_1
 
-    .line 1095
+    .line 1089
     :catch_0
     move-exception v1
 
-    .line 1096
+    .line 1090
     .local v1, "e":Landroid/os/RemoteException;
     const-string v2, "onRoveOut: RemoteException occurs!"
 
     invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1097
+    .line 1091
     .end local v1    # "e":Landroid/os/RemoteException;
     :goto_1
     goto :goto_0
 
-    .line 1099
+    .line 1093
     :cond_0
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mListeners:Landroid/os/RemoteCallbackList;
 
     invoke-virtual {v1}, Landroid/os/RemoteCallbackList;->finishBroadcast()V
 
-    .line 1100
+    .line 1094
     return-void
 .end method
 
@@ -4084,10 +4092,10 @@
 .method private updateWifiEnabled()V
     .locals 3
 
-    .line 1156
+    .line 1150
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mContext:Landroid/content/Context;
 
-    .line 1157
+    .line 1151
     const-string v1, "wifi"
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
@@ -4096,11 +4104,11 @@
 
     check-cast v0, Landroid/net/wifi/WifiManager;
 
-    .line 1158
+    .line 1152
     .local v0, "wifiMngr":Landroid/net/wifi/WifiManager;
     if-eqz v0, :cond_0
 
-    .line 1159
+    .line 1153
     invoke-virtual {v0}, Landroid/net/wifi/WifiManager;->isWifiEnabled()Z
 
     move-result v1
@@ -4109,7 +4117,7 @@
 
     goto :goto_0
 
-    .line 1161
+    .line 1155
     :cond_0
     const-string v1, "WfcHandler"
 
@@ -4117,12 +4125,12 @@
 
     invoke-static {v1, v2}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1162
+    .line 1156
     const/4 v1, 0x0
 
     iput-boolean v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mIsWifiEnabled:Z
 
-    .line 1164
+    .line 1158
     :goto_0
     const/16 v1, 0x7d0
 
@@ -4132,7 +4140,7 @@
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->sendMessage(Landroid/os/Message;)Z
 
-    .line 1165
+    .line 1159
     return-void
 .end method
 
@@ -4209,7 +4217,7 @@
 .method public getWfoInterface()Lcom/mediatek/wfo/IWifiOffloadService;
     .locals 1
 
-    .line 1103
+    .line 1097
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mWfoService:Lcom/mediatek/wfo/IWifiOffloadService;
 
     return-object v0
@@ -4424,14 +4432,14 @@
 .method public initWifiApmState()V
     .locals 4
 
-    .line 1189
+    .line 1183
     iget v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mWifiApmState:I
 
     const/4 v1, -0x1
 
     if-ne v0, v1, :cond_1
 
-    .line 1190
+    .line 1184
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mContext:Landroid/content/Context;
 
     invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
@@ -4446,7 +4454,7 @@
 
     move-result v0
 
-    .line 1192
+    .line 1186
     .local v0, "isApmEnhancementEnabled":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -4470,12 +4478,12 @@
 
     invoke-static {v3, v1}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1193
+    .line 1187
     const/4 v1, 0x1
 
     if-ne v0, v1, :cond_0
 
-    .line 1194
+    .line 1188
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mContext:Landroid/content/Context;
 
     invoke-virtual {v1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
@@ -4490,7 +4498,7 @@
 
     iput v1, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mWifiApmState:I
 
-    .line 1196
+    .line 1190
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -4513,7 +4521,7 @@
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 1197
+    .line 1191
     const/16 v1, 0x7d7
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->obtainMessage(I)Landroid/os/Message;
@@ -4524,11 +4532,11 @@
 
     goto :goto_0
 
-    .line 1199
+    .line 1193
     :cond_0
     iput v2, p0, Lcom/mediatek/wfo/impl/WfcHandler;->mWifiApmState:I
 
-    .line 1202
+    .line 1196
     .end local v0    # "isApmEnhancementEnabled":I
     :cond_1
     :goto_0
@@ -4539,7 +4547,7 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 1150
+    .line 1144
     sget-boolean v0, Lcom/mediatek/wfo/impl/WfcHandler;->USR_BUILD:Z
 
     if-eqz v0, :cond_0
@@ -4548,13 +4556,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 1151
+    .line 1145
     :cond_0
     const-string v0, "WfcHandler"
 
     invoke-static {v0, p1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1153
+    .line 1147
     :cond_1
     return-void
 .end method

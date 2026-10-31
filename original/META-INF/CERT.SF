@@ -1,10 +1,10 @@
 Signature-Version: 1.0
 Created-By: 1.0 (Android SignApk)
-SHA-256-Digest-Manifest: N5C664U65QHZgYMRivoqEkrjhLRJNVeo8ae7GFRRUmw=
+SHA-256-Digest-Manifest: lsLvyIOnckfityqcDo+peoyRL8RbHeckIl0TvRHLJPA=
 X-Android-APK-Signed: 2, 3
 
 Name: AndroidManifest.xml
-SHA-256-Digest: 0rEnv5tfZ7KqkcYwOsXCZIj2SlY5DXK2MSI8JewASAs=
+SHA-256-Digest: 0nzem3srdRauH6+gOoxNZl69RCxeIrpdE/GPlw8EDtg=
 
 Name: META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler
 SHA-256-Digest: mtzAhgWWbt+0H02kt4daMxSOhqxKfAGqpoJ3TAIFR3Q=
@@ -14,7 +14,7 @@ Name: META-INF/services/kotlinx.coroutines.internal.MainDispatcherFact
 SHA-256-Digest: CvpiKzNhVHqONkAL//lJVL9QOZGQGXeAZRDX9l7tM4E=
 
 Name: classes.dex
-SHA-256-Digest: uLBW1AjsA15K+LoFLlQE1cUC46Uq5mDMtUmluw507TI=
+SHA-256-Digest: wkjwmGSH9KFqYyCTDBonpBJ8cKO12Www4N7AGDYqAC4=
 
 Name: kotlin/annotation/annotation.kotlin_builtins
 SHA-256-Digest: ZGvoYrg+5vY8equl957iU5yOHLkUYGpE+qi5Nul8wxo=
