@@ -31,7 +31,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -42,7 +42,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 83
+    .line 84
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -61,7 +61,7 @@
 .method public final getEMPTY()Lkotlin/ranges/IntRange;
     .locals 1
 
-    .line 85
+    .line 86
     invoke-static {}, Lkotlin/ranges/IntRange;->access$getEMPTY$cp()Lkotlin/ranges/IntRange;
 
     move-result-object v0

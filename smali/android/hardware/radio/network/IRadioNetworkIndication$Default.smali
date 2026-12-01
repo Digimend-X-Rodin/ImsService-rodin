@@ -32,7 +32,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 86
+    .line 97
     const/4 v0, 0x0
 
     return-object v0
@@ -63,7 +63,10 @@
         }
     .end annotation
 
-    .line 30
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 31
     return-void
 .end method
 
@@ -77,7 +80,7 @@
         }
     .end annotation
 
-    .line 33
+    .line 34
     return-void
 .end method
 
@@ -91,7 +94,7 @@
         }
     .end annotation
 
-    .line 72
+    .line 73
     return-void
 .end method
 
@@ -105,7 +108,7 @@
         }
     .end annotation
 
-    .line 36
+    .line 37
     return-void
 .end method
 
@@ -119,7 +122,7 @@
         }
     .end annotation
 
-    .line 39
+    .line 40
     return-void
 .end method
 
@@ -133,7 +136,21 @@
         }
     .end annotation
 
-    .line 42
+    .line 43
+    return-void
+.end method
+
+.method public displayNetworkTypeChanged(II)V
+    .locals 0
+    .param p1, "type"    # I
+    .param p2, "dnt"    # I
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 80
     return-void
 .end method
 
@@ -147,14 +164,14 @@
         }
     .end annotation
 
-    .line 69
+    .line 70
     return-void
 .end method
 
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 82
+    .line 93
     const-string v0, ""
 
     return-object v0
@@ -163,7 +180,7 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 78
+    .line 89
     const/4 v0, 0x0
 
     return v0
@@ -178,7 +195,7 @@
         }
     .end annotation
 
-    .line 45
+    .line 46
     return-void
 .end method
 
@@ -192,7 +209,7 @@
         }
     .end annotation
 
-    .line 48
+    .line 49
     return-void
 .end method
 
@@ -205,7 +222,7 @@
         }
     .end annotation
 
-    .line 51
+    .line 52
     return-void
 .end method
 
@@ -221,7 +238,35 @@
         }
     .end annotation
 
-    .line 54
+    .line 55
+    return-void
+.end method
+
+.method public onNetworkSecurityEvents(I[Landroid/hardware/radio/network/NetworkSecurityEvent;)V
+    .locals 0
+    .param p1, "type"    # I
+    .param p2, "events"    # [Landroid/hardware/radio/network/NetworkSecurityEvent;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 86
+    return-void
+.end method
+
+.method public prioritizedScanModeChanged(IZ)V
+    .locals 0
+    .param p1, "type"    # I
+    .param p2, "prioritized"    # Z
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 83
     return-void
 .end method
 
@@ -239,7 +284,7 @@
         }
     .end annotation
 
-    .line 57
+    .line 58
     return-void
 .end method
 
@@ -253,7 +298,7 @@
         }
     .end annotation
 
-    .line 60
+    .line 61
     return-void
 .end method
 
@@ -267,7 +312,7 @@
         }
     .end annotation
 
-    .line 75
+    .line 76
     return-void
 .end method
 
@@ -281,7 +326,7 @@
         }
     .end annotation
 
-    .line 63
+    .line 64
     return-void
 .end method
 
@@ -295,6 +340,6 @@
         }
     .end annotation
 
-    .line 66
+    .line 67
     return-void
 .end method

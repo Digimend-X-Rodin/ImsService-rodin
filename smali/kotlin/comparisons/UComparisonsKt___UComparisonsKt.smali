@@ -64,7 +64,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -86,7 +86,7 @@
     .param p0, "a"    # S
     .param p1, "b"    # S
 
-    .line 52
+    .line 48
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -115,7 +115,7 @@
     .param p0, "a"    # I
     .param p1, "b"    # I
 
-    .line 25
+    .line 24
     invoke-static {p0, p1}, Ljava/lang/Integer;->compareUnsigned(II)I
 
     move-result v0
@@ -138,7 +138,7 @@
     .param p0, "a"    # B
     .param p1, "b"    # B
 
-    .line 43
+    .line 40
     and-int/lit16 v0, p0, 0xff
 
     and-int/lit16 v1, p1, 0xff
@@ -169,10 +169,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 101
+    .line 93
     move v0, p0
 
-    .line 102
+    .line 94
     .local v0, "max":I
     invoke-static {p1}, Lkotlin/UIntArray;->getSize-impl([I)I
 
@@ -197,7 +197,7 @@
 
     goto :goto_0
 
-    .line 103
+    .line 95
     :cond_0
     return v0
 .end method
@@ -211,10 +211,10 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 112
+    .line 104
     move-wide v0, p0
 
-    .line 113
+    .line 105
     .local v0, "max":J
     invoke-static {p2}, Lkotlin/ULongArray;->getSize-impl([J)I
 
@@ -239,7 +239,7 @@
 
     goto :goto_0
 
-    .line 114
+    .line 106
     :cond_0
     return-wide v0
 .end method
@@ -250,7 +250,7 @@
     .param p1, "b"    # S
     .param p2, "c"    # S
 
-    .line 92
+    .line 84
     invoke-static {p1, p2}, Lkotlin/comparisons/UComparisonsKt;->maxOf-5PvTz6A(SS)S
 
     move-result v0
@@ -268,7 +268,7 @@
     .param p1, "b"    # I
     .param p2, "c"    # I
 
-    .line 62
+    .line 57
     invoke-static {p1, p2}, Lkotlin/comparisons/UComparisonsKt;->maxOf-J1ME1BU(II)I
 
     move-result v0
@@ -289,10 +289,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 123
+    .line 115
     move v0, p0
 
-    .line 124
+    .line 116
     .local v0, "max":B
     invoke-static {p1}, Lkotlin/UByteArray;->getSize-impl([B)I
 
@@ -317,7 +317,7 @@
 
     goto :goto_0
 
-    .line 125
+    .line 117
     :cond_0
     return v0
 .end method
@@ -328,7 +328,7 @@
     .param p1, "b"    # B
     .param p2, "c"    # B
 
-    .line 82
+    .line 75
     invoke-static {p1, p2}, Lkotlin/comparisons/UComparisonsKt;->maxOf-Kr8caGY(BB)B
 
     move-result v0
@@ -345,7 +345,7 @@
     .param p0, "a"    # J
     .param p2, "b"    # J
 
-    .line 34
+    .line 32
     invoke-static {p0, p1, p2, p3}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
     move-result v0
@@ -369,7 +369,7 @@
     .param p2, "b"    # J
     .param p4, "c"    # J
 
-    .line 72
+    .line 66
     invoke-static {p2, p3, p4, p5}, Lkotlin/comparisons/UComparisonsKt;->maxOf-eb3DHEI(JJ)J
 
     move-result-wide v0
@@ -390,10 +390,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 134
+    .line 126
     move v0, p0
 
-    .line 135
+    .line 127
     .local v0, "max":S
     invoke-static {p1}, Lkotlin/UShortArray;->getSize-impl([S)I
 
@@ -418,7 +418,7 @@
 
     goto :goto_0
 
-    .line 136
+    .line 128
     :cond_0
     return v0
 .end method
@@ -428,7 +428,7 @@
     .param p0, "a"    # S
     .param p1, "b"    # S
 
-    .line 172
+    .line 160
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -457,7 +457,7 @@
     .param p0, "a"    # I
     .param p1, "b"    # I
 
-    .line 145
+    .line 136
     invoke-static {p0, p1}, Ljava/lang/Integer;->compareUnsigned(II)I
 
     move-result v0
@@ -480,7 +480,7 @@
     .param p0, "a"    # B
     .param p1, "b"    # B
 
-    .line 163
+    .line 152
     and-int/lit16 v0, p0, 0xff
 
     and-int/lit16 v1, p1, 0xff
@@ -511,10 +511,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 221
+    .line 205
     move v0, p0
 
-    .line 222
+    .line 206
     .local v0, "min":I
     invoke-static {p1}, Lkotlin/UIntArray;->getSize-impl([I)I
 
@@ -539,7 +539,7 @@
 
     goto :goto_0
 
-    .line 223
+    .line 207
     :cond_0
     return v0
 .end method
@@ -553,10 +553,10 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 232
+    .line 216
     move-wide v0, p0
 
-    .line 233
+    .line 217
     .local v0, "min":J
     invoke-static {p2}, Lkotlin/ULongArray;->getSize-impl([J)I
 
@@ -581,7 +581,7 @@
 
     goto :goto_0
 
-    .line 234
+    .line 218
     :cond_0
     return-wide v0
 .end method
@@ -592,7 +592,7 @@
     .param p1, "b"    # S
     .param p2, "c"    # S
 
-    .line 212
+    .line 196
     invoke-static {p1, p2}, Lkotlin/comparisons/UComparisonsKt;->minOf-5PvTz6A(SS)S
 
     move-result v0
@@ -610,7 +610,7 @@
     .param p1, "b"    # I
     .param p2, "c"    # I
 
-    .line 182
+    .line 169
     invoke-static {p1, p2}, Lkotlin/comparisons/UComparisonsKt;->minOf-J1ME1BU(II)I
 
     move-result v0
@@ -631,10 +631,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 243
+    .line 227
     move v0, p0
 
-    .line 244
+    .line 228
     .local v0, "min":B
     invoke-static {p1}, Lkotlin/UByteArray;->getSize-impl([B)I
 
@@ -659,7 +659,7 @@
 
     goto :goto_0
 
-    .line 245
+    .line 229
     :cond_0
     return v0
 .end method
@@ -670,7 +670,7 @@
     .param p1, "b"    # B
     .param p2, "c"    # B
 
-    .line 202
+    .line 187
     invoke-static {p1, p2}, Lkotlin/comparisons/UComparisonsKt;->minOf-Kr8caGY(BB)B
 
     move-result v0
@@ -687,7 +687,7 @@
     .param p0, "a"    # J
     .param p2, "b"    # J
 
-    .line 154
+    .line 144
     invoke-static {p0, p1, p2, p3}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
     move-result v0
@@ -711,7 +711,7 @@
     .param p2, "b"    # J
     .param p4, "c"    # J
 
-    .line 192
+    .line 178
     invoke-static {p2, p3, p4, p5}, Lkotlin/comparisons/UComparisonsKt;->minOf-eb3DHEI(JJ)J
 
     move-result-wide v0
@@ -732,10 +732,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 254
+    .line 238
     move v0, p0
 
-    .line 255
+    .line 239
     .local v0, "min":S
     invoke-static {p1}, Lkotlin/UShortArray;->getSize-impl([S)I
 
@@ -760,7 +760,7 @@
 
     goto :goto_0
 
-    .line 256
+    .line 240
     :cond_0
     return v0
 .end method

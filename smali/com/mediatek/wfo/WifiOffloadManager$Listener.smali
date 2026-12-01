@@ -18,7 +18,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    .line 46
+    .line 30
     invoke-direct {p0}, Lcom/mediatek/wfo/IWifiOffloadListener$Stub;-><init>()V
 
     return-void
@@ -26,29 +26,13 @@
 
 
 # virtual methods
-.method public onAllowWifiOff()V
-    .locals 0
-
-    .line 56
-    return-void
-.end method
-
 .method public onHandover(III)V
     .locals 0
     .param p1, "simIdx"    # I
     .param p2, "stage"    # I
     .param p3, "ratType"    # I
 
-    .line 48
-    return-void
-.end method
-
-.method public onRequestImsSwitch(IZ)V
-    .locals 0
-    .param p1, "simIdx"    # I
-    .param p2, "isImsOn"    # Z
-
-    .line 52
+    .line 32
     return-void
 .end method
 
@@ -58,7 +42,7 @@
     .param p2, "roveOut"    # Z
     .param p3, "rssi"    # I
 
-    .line 50
+    .line 34
     return-void
 .end method
 
@@ -67,7 +51,7 @@
     .param p1, "simIdx"    # I
     .param p2, "state"    # I
 
-    .line 58
+    .line 38
     return-void
 .end method
 
@@ -76,6 +60,6 @@
     .param p1, "simIdx"    # I
     .param p2, "oosState"    # I
 
-    .line 54
+    .line 36
     return-void
 .end method

@@ -50,7 +50,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -91,18 +91,18 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 60
+    .line 63
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 61
+    .line 64
     iput-object p1, p0, Lkotlin/SynchronizedLazyImpl;->initializer:Lkotlin/jvm/functions/Function0;
 
-    .line 64
+    .line 67
     sget-object v0, Lkotlin/UNINITIALIZED_VALUE;->INSTANCE:Lkotlin/UNINITIALIZED_VALUE;
 
     iput-object v0, p0, Lkotlin/SynchronizedLazyImpl;->_value:Ljava/lang/Object;
 
-    .line 68
+    .line 71
     if-nez p2, :cond_0
 
     move-object v0, p0
@@ -115,14 +115,14 @@
     :goto_0
     iput-object v0, p0, Lkotlin/SynchronizedLazyImpl;->lock:Ljava/lang/Object;
 
-    .line 60
+    .line 63
     return-void
 .end method
 
 .method public synthetic constructor <init>(Lkotlin/jvm/functions/Function0;Ljava/lang/Object;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
-    .line 60
+    .line 63
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_0
@@ -138,7 +138,7 @@
 .method private final writeReplace()Ljava/lang/Object;
     .locals 2
 
-    .line 95
+    .line 98
     new-instance v0, Lkotlin/InitializedLazyImpl;
 
     invoke-virtual {p0}, Lkotlin/SynchronizedLazyImpl;->getValue()Ljava/lang/Object;
@@ -160,19 +160,19 @@
         }
     .end annotation
 
-    .line 72
+    .line 75
     iget-object v0, p0, Lkotlin/SynchronizedLazyImpl;->_value:Ljava/lang/Object;
 
-    .line 73
+    .line 76
     .local v0, "_v1":Ljava/lang/Object;
     sget-object v1, Lkotlin/UNINITIALIZED_VALUE;->INSTANCE:Lkotlin/UNINITIALIZED_VALUE;
 
     if-eq v0, v1, :cond_0
 
-    .line 75
+    .line 78
     return-object v0
 
-    .line 78
+    .line 81
     :cond_0
     iget-object v1, p0, Lkotlin/SynchronizedLazyImpl;->lock:Ljava/lang/Object;
 
@@ -180,23 +180,23 @@
 
     const/4 v2, 0x0
 
-    .line 79
+    .line 82
     .local v2, "$i$a$-synchronized-SynchronizedLazyImpl$value$1":I
     :try_start_0
     iget-object v3, p0, Lkotlin/SynchronizedLazyImpl;->_value:Ljava/lang/Object;
 
-    .line 80
+    .line 83
     .local v3, "_v2":Ljava/lang/Object;
     sget-object v4, Lkotlin/UNINITIALIZED_VALUE;->INSTANCE:Lkotlin/UNINITIALIZED_VALUE;
 
     if-eq v3, v4, :cond_1
 
-    .line 81
+    .line 84
     move-object v4, v3
 
     goto :goto_0
 
-    .line 83
+    .line 86
     :cond_1
     iget-object v4, p0, Lkotlin/SynchronizedLazyImpl;->initializer:Lkotlin/jvm/functions/Function0;
 
@@ -206,26 +206,26 @@
 
     move-result-object v4
 
-    .line 84
+    .line 87
     .local v4, "typedValue":Ljava/lang/Object;
     iput-object v4, p0, Lkotlin/SynchronizedLazyImpl;->_value:Ljava/lang/Object;
 
-    .line 85
+    .line 88
     const/4 v5, 0x0
 
     iput-object v5, p0, Lkotlin/SynchronizedLazyImpl;->initializer:Lkotlin/jvm/functions/Function0;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 86
+    .line 89
     nop
 
-    .line 87
+    .line 90
     .end local v4    # "typedValue":Ljava/lang/Object;
     :goto_0
     nop
 
-    .line 78
+    .line 81
     .end local v2    # "$i$a$-synchronized-SynchronizedLazyImpl$value$1":I
     .end local v3    # "_v2":Ljava/lang/Object;
     monitor-exit v1
@@ -243,7 +243,7 @@
 .method public isInitialized()Z
     .locals 2
 
-    .line 91
+    .line 94
     iget-object v0, p0, Lkotlin/SynchronizedLazyImpl;->_value:Ljava/lang/Object;
 
     sget-object v1, Lkotlin/UNINITIALIZED_VALUE;->INSTANCE:Lkotlin/UNINITIALIZED_VALUE;
@@ -264,7 +264,7 @@
 .method public toString()Ljava/lang/String;
     .locals 1
 
-    .line 93
+    .line 96
     invoke-virtual {p0}, Lkotlin/SynchronizedLazyImpl;->isInitialized()Z
 
     move-result v0

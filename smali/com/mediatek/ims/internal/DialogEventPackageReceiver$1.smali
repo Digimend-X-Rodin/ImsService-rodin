@@ -31,7 +31,7 @@
         }
     .end annotation
 
-    .line 79
+    .line 71
     iput-object p1, p0, Lcom/mediatek/ims/internal/DialogEventPackageReceiver$1;->this$0:Lcom/mediatek/ims/internal/DialogEventPackageReceiver;
 
     invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
@@ -46,7 +46,7 @@
     .param p1, "context"    # Landroid/content/Context;
     .param p2, "intent"    # Landroid/content/Intent;
 
-    .line 82
+    .line 74
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
     move-result-object v0
@@ -57,34 +57,19 @@
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
-    .line 84
-    invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMdAutoSetupIms()Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    .line 85
-    iget-object v0, p0, Lcom/mediatek/ims/internal/DialogEventPackageReceiver$1;->this$0:Lcom/mediatek/ims/internal/DialogEventPackageReceiver;
-
-    invoke-static {v0, p2}, Lcom/mediatek/ims/internal/DialogEventPackageReceiver;->-$$Nest$mprocessDepIntent(Lcom/mediatek/ims/internal/DialogEventPackageReceiver;Landroid/content/Intent;)V
-
-    goto :goto_1
-
-    .line 87
-    :cond_0
+    .line 75
     nop
 
-    .line 88
+    .line 76
     const-string v0, "com.mediatek.intent.extra.DEP_CONTENT"
 
     invoke-virtual {p2, v0}, Landroid/content/Intent;->getParcelableArrayListExtra(Ljava/lang/String;)Ljava/util/ArrayList;
 
     move-result-object v0
 
-    .line 89
+    .line 77
     .local v0, "dialogList":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Landroid/telephony/ims/ImsExternalCallState;>;"
     invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -95,7 +80,7 @@
 
     move-result v2
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_0
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -103,7 +88,7 @@
 
     check-cast v2, Landroid/telephony/ims/ImsExternalCallState;
 
-    .line 90
+    .line 78
     .local v2, "dialog":Landroid/telephony/ims/ImsExternalCallState;
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -131,12 +116,12 @@
 
     invoke-static {v4, v3}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 91
+    .line 79
     .end local v2    # "dialog":Landroid/telephony/ims/ImsExternalCallState;
     goto :goto_0
 
-    .line 92
-    :cond_1
+    .line 80
+    :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/internal/DialogEventPackageReceiver$1;->this$0:Lcom/mediatek/ims/internal/DialogEventPackageReceiver;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/DialogEventPackageReceiver;->-$$Nest$fgetmListener(Lcom/mediatek/ims/internal/DialogEventPackageReceiver;)Lcom/mediatek/ims/internal/DialogEventPackageReceiver$Listener;
@@ -145,9 +130,8 @@
 
     invoke-interface {v1, v0}, Lcom/mediatek/ims/internal/DialogEventPackageReceiver$Listener;->onStateChanged(Ljava/util/List;)V
 
-    .line 95
+    .line 82
     .end local v0    # "dialogList":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Landroid/telephony/ims/ImsExternalCallState;>;"
-    :cond_2
-    :goto_1
+    :cond_1
     return-void
 .end method

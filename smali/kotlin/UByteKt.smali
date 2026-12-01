@@ -24,7 +24,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -36,7 +36,7 @@
     .locals 1
     .param p0, "$this$toUByte"    # B
 
-    .line 368
+    .line 366
     invoke-static {p0}, Lkotlin/UByte;->constructor-impl(B)B
 
     move-result v0
@@ -48,7 +48,7 @@
     .locals 1
     .param p0, "$this$toUByte"    # I
 
-    .line 392
+    .line 388
     int-to-byte v0, p0
 
     invoke-static {v0}, Lkotlin/UByte;->constructor-impl(B)B
@@ -62,7 +62,7 @@
     .locals 1
     .param p0, "$this$toUByte"    # J
 
-    .line 404
+    .line 399
     long-to-int v0, p0
 
     int-to-byte v0, v0
@@ -78,7 +78,7 @@
     .locals 1
     .param p0, "$this$toUByte"    # S
 
-    .line 380
+    .line 377
     int-to-byte v0, p0
 
     invoke-static {v0}, Lkotlin/UByte;->constructor-impl(B)B

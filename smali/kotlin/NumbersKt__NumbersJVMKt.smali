@@ -36,7 +36,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -57,7 +57,7 @@
     .locals 1
     .param p0, "$this$countLeadingZeroBits"    # I
 
-    .line 109
+    .line 111
     invoke-static {p0}, Ljava/lang/Integer;->numberOfLeadingZeros(I)I
 
     move-result v0
@@ -81,7 +81,7 @@
     .locals 1
     .param p0, "$this$countOneBits"    # I
 
-    .line 102
+    .line 104
     invoke-static {p0}, Ljava/lang/Integer;->bitCount(I)I
 
     move-result v0
@@ -105,7 +105,7 @@
     .locals 1
     .param p0, "$this$countTrailingZeroBits"    # I
 
-    .line 116
+    .line 118
     invoke-static {p0}, Ljava/lang/Integer;->numberOfTrailingZeros(I)I
 
     move-result v0
@@ -134,7 +134,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 70
+    .line 72
     invoke-static {p1, p2}, Ljava/lang/Double;->longBitsToDouble(J)D
 
     move-result-wide v0
@@ -151,7 +151,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 94
+    .line 96
     invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     move-result v0
@@ -160,21 +160,19 @@
 .end method
 
 .method private static final isFinite(D)Z
-    .locals 1
+    .locals 4
     .param p0, "$this$isFinite"    # D
 
-    .line 40
-    invoke-static {p0, p1}, Ljava/lang/Double;->isInfinite(D)Z
+    .line 42
+    invoke-static {p0, p1}, Ljava/lang/Math;->abs(D)D
 
-    move-result v0
+    move-result-wide v0
 
-    if-nez v0, :cond_0
+    const-wide v2, 0x7fefffffffffffffL    # Double.MAX_VALUE
 
-    invoke-static {p0, p1}, Ljava/lang/Double;->isNaN(D)Z
+    cmpg-double v0, v0, v2
 
-    move-result v0
-
-    if-nez v0, :cond_0
+    if-gtz v0, :cond_0
 
     const/4 v0, 0x1
 
@@ -188,21 +186,19 @@
 .end method
 
 .method private static final isFinite(F)Z
-    .locals 1
+    .locals 2
     .param p0, "$this$isFinite"    # F
 
-    .line 46
-    invoke-static {p0}, Ljava/lang/Float;->isInfinite(F)Z
+    .line 48
+    invoke-static {p0}, Ljava/lang/Math;->abs(F)F
 
     move-result v0
 
-    if-nez v0, :cond_0
+    const v1, 0x7f7fffff    # Float.MAX_VALUE
 
-    invoke-static {p0}, Ljava/lang/Float;->isNaN(F)Z
+    cmpg-float v0, v0, v1
 
-    move-result v0
-
-    if-nez v0, :cond_0
+    if-gtz v0, :cond_0
 
     const/4 v0, 0x1
 
@@ -219,7 +215,7 @@
     .locals 1
     .param p0, "$this$isInfinite"    # D
 
-    .line 28
+    .line 30
     invoke-static {p0, p1}, Ljava/lang/Double;->isInfinite(D)Z
 
     move-result v0
@@ -231,7 +227,7 @@
     .locals 1
     .param p0, "$this$isInfinite"    # F
 
-    .line 34
+    .line 36
     invoke-static {p0}, Ljava/lang/Float;->isInfinite(F)Z
 
     move-result v0
@@ -243,7 +239,7 @@
     .locals 1
     .param p0, "$this$isNaN"    # D
 
-    .line 15
+    .line 17
     invoke-static {p0, p1}, Ljava/lang/Double;->isNaN(D)Z
 
     move-result v0
@@ -255,7 +251,7 @@
     .locals 1
     .param p0, "$this$isNaN"    # F
 
-    .line 22
+    .line 24
     invoke-static {p0}, Ljava/lang/Float;->isNaN(F)Z
 
     move-result v0
@@ -268,7 +264,7 @@
     .param p0, "$this$rotateLeft"    # I
     .param p1, "bitCount"    # I
 
-    .line 147
+    .line 148
     invoke-static {p0, p1}, Ljava/lang/Integer;->rotateLeft(II)I
 
     move-result v0
@@ -281,7 +277,7 @@
     .param p0, "$this$rotateLeft"    # J
     .param p2, "bitCount"    # I
 
-    .line 216
+    .line 215
     invoke-static {p0, p1, p2}, Ljava/lang/Long;->rotateLeft(JI)J
 
     move-result-wide v0
@@ -307,7 +303,7 @@
     .param p0, "$this$rotateRight"    # J
     .param p2, "bitCount"    # I
 
-    .line 231
+    .line 229
     invoke-static {p0, p1, p2}, Ljava/lang/Long;->rotateRight(JI)J
 
     move-result-wide v0
@@ -319,7 +315,7 @@
     .locals 1
     .param p0, "$this$takeHighestOneBit"    # I
 
-    .line 124
+    .line 126
     invoke-static {p0}, Ljava/lang/Integer;->highestOneBit(I)I
 
     move-result v0
@@ -343,7 +339,7 @@
     .locals 1
     .param p0, "$this$takeLowestOneBit"    # I
 
-    .line 132
+    .line 134
     invoke-static {p0}, Ljava/lang/Integer;->lowestOneBit(I)I
 
     move-result v0
@@ -367,7 +363,7 @@
     .locals 1
     .param p0, "$this$toBits"    # F
 
-    .line 78
+    .line 80
     invoke-static {p0}, Ljava/lang/Float;->floatToIntBits(F)I
 
     move-result v0
@@ -379,7 +375,7 @@
     .locals 2
     .param p0, "$this$toBits"    # D
 
-    .line 54
+    .line 56
     invoke-static {p0, p1}, Ljava/lang/Double;->doubleToLongBits(D)J
 
     move-result-wide v0
@@ -391,7 +387,7 @@
     .locals 1
     .param p0, "$this$toRawBits"    # F
 
-    .line 87
+    .line 89
     invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
 
     move-result v0
@@ -403,7 +399,7 @@
     .locals 2
     .param p0, "$this$toRawBits"    # D
 
-    .line 63
+    .line 65
     invoke-static {p0, p1}, Ljava/lang/Double;->doubleToRawLongBits(D)J
 
     move-result-wide v0

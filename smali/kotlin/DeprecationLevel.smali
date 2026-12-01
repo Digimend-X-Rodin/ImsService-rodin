@@ -29,7 +29,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -68,7 +68,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 86
+    .line 88
     new-instance v0, Lkotlin/DeprecationLevel;
 
     const-string v1, "WARNING"
@@ -79,7 +79,7 @@
 
     sput-object v0, Lkotlin/DeprecationLevel;->WARNING:Lkotlin/DeprecationLevel;
 
-    .line 88
+    .line 90
     new-instance v0, Lkotlin/DeprecationLevel;
 
     const-string v1, "ERROR"
@@ -90,7 +90,7 @@
 
     sput-object v0, Lkotlin/DeprecationLevel;->ERROR:Lkotlin/DeprecationLevel;
 
-    .line 90
+    .line 92
     new-instance v0, Lkotlin/DeprecationLevel;
 
     const-string v1, "HIDDEN"
@@ -130,7 +130,7 @@
         }
     .end annotation
 
-    .line 84
+    .line 86
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     return-void
@@ -149,13 +149,11 @@
 
     sget-object v0, Lkotlin/DeprecationLevel;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 91
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/DeprecationLevel;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/DeprecationLevel;
 
@@ -163,7 +161,6 @@
 
     move-result-object v0
 
-    .line 91
     check-cast v0, Lkotlin/DeprecationLevel;
 
     return-object v0
@@ -178,7 +175,6 @@
 
     move-result-object v0
 
-    .line 91
     check-cast v0, [Lkotlin/DeprecationLevel;
 
     return-object v0

@@ -1,4 +1,4 @@
-.class Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
+.class final Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
 .super Ljava/lang/Object;
 .source "IMtkRadioExIms.java"
 
@@ -12,7 +12,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0xa
+    accessFlags = 0x1a
     name = "Proxy"
 .end annotation
 
@@ -30,23 +30,23 @@
     .locals 1
     .param p1, "remote"    # Landroid/os/IBinder;
 
-    .line 1067
+    .line 1062
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 1070
+    .line 1065
     const/4 v0, -0x1
 
     iput v0, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mCachedVersion:I
 
-    .line 1071
+    .line 1066
     const-string v0, "-1"
 
     iput-object v0, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mCachedHash:Ljava/lang/String;
 
-    .line 1068
+    .line 1063
     iput-object p1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    .line 1069
+    .line 1064
     return-void
 .end method
 
@@ -63,7 +63,7 @@
         }
     .end annotation
 
-    .line 1118
+    .line 1113
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -72,25 +72,25 @@
 
     move-result-object v0
 
-    .line 1120
+    .line 1115
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1121
+    .line 1116
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1122
+    .line 1117
     const/4 v1, 0x0
 
     invoke-virtual {v0, p2, v1}, Landroid/os/Parcel;->writeTypedObject(Landroid/os/Parcelable;I)V
 
-    .line 1123
+    .line 1118
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1124
+    .line 1119
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -105,27 +105,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1125
+    .line 1120
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1130
+    .line 1125
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1131
+    .line 1126
     nop
 
-    .line 1132
+    .line 1127
     return-void
 
-    .line 1126
+    .line 1121
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method acknowledgeLastIncomingCdmaSmsEx is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -138,7 +138,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1130
+    .line 1125
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -150,7 +150,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1131
+    .line 1126
     throw v1
 .end method
 
@@ -166,7 +166,7 @@
         }
     .end annotation
 
-    .line 1135
+    .line 1130
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -175,26 +175,26 @@
 
     move-result-object v0
 
-    .line 1137
+    .line 1132
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1138
+    .line 1133
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1139
+    .line 1134
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 1140
+    .line 1135
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1141
+    .line 1136
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1142
+    .line 1137
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -209,27 +209,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1143
+    .line 1138
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1148
+    .line 1143
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1149
+    .line 1144
     nop
 
-    .line 1150
+    .line 1145
     return-void
 
-    .line 1144
+    .line 1139
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method acknowledgeLastIncomingGsmSmsEx is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -243,7 +243,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1148
+    .line 1143
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -256,14 +256,14 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1149
+    .line 1144
     throw v1
 .end method
 
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 1074
+    .line 1069
     iget-object v0, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     return-object v0
@@ -279,7 +279,7 @@
         }
     .end annotation
 
-    .line 1292
+    .line 1287
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -288,20 +288,20 @@
 
     move-result-object v0
 
-    .line 1294
+    .line 1289
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1295
+    .line 1290
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1296
+    .line 1291
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1297
+    .line 1292
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -316,27 +316,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1298
+    .line 1293
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1303
+    .line 1298
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1304
+    .line 1299
     nop
 
-    .line 1305
+    .line 1300
     return-void
 
-    .line 1299
+    .line 1294
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method cancelUssi is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -348,7 +348,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1303
+    .line 1298
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -359,7 +359,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1304
+    .line 1299
     throw v1
 .end method
 
@@ -374,7 +374,7 @@
         }
     .end annotation
 
-    .line 1461
+    .line 1456
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -383,25 +383,25 @@
 
     move-result-object v0
 
-    .line 1463
+    .line 1458
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1464
+    .line 1459
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1465
+    .line 1460
     const/4 v1, 0x0
 
     invoke-virtual {v0, p2, v1}, Landroid/os/Parcel;->writeTypedObject(Landroid/os/Parcelable;I)V
 
-    .line 1466
+    .line 1461
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1467
+    .line 1462
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -416,27 +416,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1468
+    .line 1463
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1473
+    .line 1468
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1474
+    .line 1469
     nop
 
-    .line 1475
+    .line 1470
     return-void
 
-    .line 1469
+    .line 1464
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method conferenceDial is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -449,7 +449,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1473
+    .line 1468
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -461,7 +461,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1474
+    .line 1469
     throw v1
 .end method
 
@@ -477,7 +477,7 @@
         }
     .end annotation
 
-    .line 1478
+    .line 1473
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -486,26 +486,26 @@
 
     move-result-object v0
 
-    .line 1480
+    .line 1475
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1481
+    .line 1476
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1482
+    .line 1477
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1483
+    .line 1478
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1484
+    .line 1479
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1485
+    .line 1480
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -520,27 +520,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1486
+    .line 1481
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1491
+    .line 1486
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1492
+    .line 1487
     nop
 
-    .line 1493
+    .line 1488
     return-void
 
-    .line 1487
+    .line 1482
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method controlCall is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -554,7 +554,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1491
+    .line 1486
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -567,7 +567,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1492
+    .line 1487
     throw v1
 .end method
 
@@ -585,7 +585,7 @@
         }
     .end annotation
 
-    .line 1496
+    .line 1491
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -594,32 +594,32 @@
 
     move-result-object v0
 
-    .line 1498
+    .line 1493
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1499
+    .line 1494
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1500
+    .line 1495
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1501
+    .line 1496
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1502
+    .line 1497
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1503
+    .line 1498
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1504
+    .line 1499
     invoke-virtual {v0, p6}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1505
+    .line 1500
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -634,27 +634,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1506
+    .line 1501
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1511
+    .line 1506
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1512
+    .line 1507
     nop
 
-    .line 1513
+    .line 1508
     return-void
 
-    .line 1507
+    .line 1502
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method controlImsConferenceCallMember is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -670,7 +670,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1511
+    .line 1506
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -685,7 +685,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1512
+    .line 1507
     throw v1
 .end method
 
@@ -700,7 +700,7 @@
         }
     .end annotation
 
-    .line 1516
+    .line 1511
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -709,23 +709,23 @@
 
     move-result-object v0
 
-    .line 1518
+    .line 1513
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1519
+    .line 1514
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1520
+    .line 1515
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1521
+    .line 1516
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1522
+    .line 1517
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -740,27 +740,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1523
+    .line 1518
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1528
+    .line 1523
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1529
+    .line 1524
     nop
 
-    .line 1530
+    .line 1525
     return-void
 
-    .line 1524
+    .line 1519
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method dialWithSipUri is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -773,7 +773,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1528
+    .line 1523
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -785,7 +785,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1529
+    .line 1524
     throw v1
 .end method
 
@@ -801,7 +801,7 @@
         }
     .end annotation
 
-    .line 1533
+    .line 1528
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -810,26 +810,26 @@
 
     move-result-object v0
 
-    .line 1535
+    .line 1530
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1536
+    .line 1531
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1537
+    .line 1532
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1538
+    .line 1533
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1539
+    .line 1534
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1540
+    .line 1535
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -844,27 +844,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1541
+    .line 1536
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1546
+    .line 1541
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1547
+    .line 1542
     nop
 
-    .line 1548
+    .line 1543
     return-void
 
-    .line 1542
+    .line 1537
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method eccRedialApprove is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -878,7 +878,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1546
+    .line 1541
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -891,7 +891,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1547
+    .line 1542
     throw v1
 .end method
 
@@ -906,7 +906,7 @@
         }
     .end annotation
 
-    .line 1551
+    .line 1546
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -915,23 +915,23 @@
 
     move-result-object v0
 
-    .line 1553
+    .line 1548
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1554
+    .line 1549
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1555
+    .line 1550
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1556
+    .line 1551
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1557
+    .line 1552
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -946,27 +946,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1558
+    .line 1553
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1563
+    .line 1558
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1564
+    .line 1559
     nop
 
-    .line 1565
+    .line 1560
     return-void
 
-    .line 1559
+    .line 1554
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method forceReleaseCall is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -979,7 +979,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1563
+    .line 1558
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -991,7 +991,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1564
+    .line 1559
     throw v1
 .end method
 
@@ -1006,7 +1006,7 @@
         }
     .end annotation
 
-    .line 1358
+    .line 1353
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1015,23 +1015,23 @@
 
     move-result-object v0
 
-    .line 1360
+    .line 1355
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1361
+    .line 1356
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1362
+    .line 1357
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1363
+    .line 1358
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1364
+    .line 1359
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -1046,27 +1046,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1365
+    .line 1360
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1370
+    .line 1365
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1371
+    .line 1366
     nop
 
-    .line 1372
+    .line 1367
     return-void
 
-    .line 1366
+    .line 1361
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method getBarringCalls is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -1079,7 +1079,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1370
+    .line 1365
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -1091,7 +1091,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1371
+    .line 1366
     throw v1
 .end method
 
@@ -1107,7 +1107,7 @@
         }
     .end annotation
 
-    .line 1672
+    .line 1667
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1116,26 +1116,26 @@
 
     move-result-object v0
 
-    .line 1674
+    .line 1669
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1675
+    .line 1670
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1676
+    .line 1671
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1677
+    .line 1672
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1678
+    .line 1673
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1679
+    .line 1674
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -1150,27 +1150,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1680
+    .line 1675
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1685
+    .line 1680
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1686
+    .line 1681
     nop
 
-    .line 1687
+    .line 1682
     return-void
 
-    .line 1681
+    .line 1676
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method getImsCfgFeatureValue is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -1184,7 +1184,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1685
+    .line 1680
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -1197,7 +1197,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1686
+    .line 1681
     throw v1
 .end method
 
@@ -1212,7 +1212,7 @@
         }
     .end annotation
 
-    .line 1690
+    .line 1685
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1221,23 +1221,23 @@
 
     move-result-object v0
 
-    .line 1692
+    .line 1687
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1693
+    .line 1688
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1694
+    .line 1689
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1695
+    .line 1690
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1696
+    .line 1691
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -1252,27 +1252,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1697
+    .line 1692
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1702
+    .line 1697
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1703
+    .line 1698
     nop
 
-    .line 1704
+    .line 1699
     return-void
 
-    .line 1698
+    .line 1693
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method getImsCfgProvisionValue is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -1285,7 +1285,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1702
+    .line 1697
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -1297,7 +1297,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1703
+    .line 1698
     throw v1
 .end method
 
@@ -1312,7 +1312,7 @@
         }
     .end annotation
 
-    .line 1707
+    .line 1702
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1321,23 +1321,23 @@
 
     move-result-object v0
 
-    .line 1709
+    .line 1704
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1710
+    .line 1705
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1711
+    .line 1706
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1712
+    .line 1707
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1713
+    .line 1708
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -1352,27 +1352,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1714
+    .line 1709
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1719
+    .line 1714
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1720
+    .line 1715
     nop
 
-    .line 1721
+    .line 1716
     return-void
 
-    .line 1715
+    .line 1710
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method getImsCfgResourceCapValue is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -1385,7 +1385,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1719
+    .line 1714
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -1397,14 +1397,14 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1720
+    .line 1715
     throw v1
 .end method
 
-.method public getInterfaceDescriptor()Ljava/lang/String;
+.method public final getInterfaceDescriptor()Ljava/lang/String;
     .locals 1
 
-    .line 1078
+    .line 1073
     sget-object v0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     return-object v0
@@ -1420,7 +1420,7 @@
 
     monitor-enter p0
 
-    .line 2154
+    .line 2149
     :try_start_0
     const-string v0, "-1"
 
@@ -1432,7 +1432,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 2155
+    .line 2150
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1441,7 +1441,7 @@
 
     move-result-object v0
 
-    .line 2156
+    .line 2151
     .local v0, "data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
@@ -1449,14 +1449,14 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    .line 2158
+    .line 2153
     .local v1, "reply":Landroid/os/Parcel;
     :try_start_1
     sget-object v2, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 2159
+    .line 2154
     iget-object v2, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const v3, 0xfffffe
@@ -1467,11 +1467,11 @@
 
     move-result v2
 
-    .line 2160
+    .line 2155
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 2161
+    .line 2156
     invoke-virtual {v1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
@@ -1480,31 +1480,31 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2163
+    .line 2158
     .end local v2    # "_status":Z
     :try_start_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 2164
+    .line 2159
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2165
+    .line 2160
     goto :goto_0
 
-    .line 2163
+    .line 2158
     .end local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 2164
+    .line 2159
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2165
+    .line 2160
     throw v2
 
-    .line 2167
+    .line 2162
     .end local v0    # "data":Landroid/os/Parcel;
     .end local v1    # "reply":Landroid/os/Parcel;
     :cond_0
@@ -1517,7 +1517,7 @@
 
     return-object v0
 
-    .line 2153
+    .line 2148
     :catchall_1
     move-exception v0
 
@@ -1537,14 +1537,14 @@
         }
     .end annotation
 
-    .line 2137
+    .line 2132
     iget v0, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mCachedVersion:I
 
     const/4 v1, -0x1
 
     if-ne v0, v1, :cond_0
 
-    .line 2138
+    .line 2133
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1553,20 +1553,20 @@
 
     move-result-object v0
 
-    .line 2139
+    .line 2134
     .local v0, "data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 2141
+    .line 2136
     .local v1, "reply":Landroid/os/Parcel;
     :try_start_0
     sget-object v2, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 2142
+    .line 2137
     iget-object v2, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const v3, 0xffffff
@@ -1577,11 +1577,11 @@
 
     move-result v2
 
-    .line 2143
+    .line 2138
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 2144
+    .line 2139
     invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
@@ -1590,29 +1590,29 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2146
+    .line 2141
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 2147
+    .line 2142
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2148
+    .line 2143
     goto :goto_0
 
-    .line 2146
+    .line 2141
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 2147
+    .line 2142
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2148
+    .line 2143
     throw v2
 
-    .line 2150
+    .line 2145
     .end local v0    # "data":Landroid/os/Parcel;
     .end local v1    # "reply":Landroid/os/Parcel;
     :cond_0
@@ -1632,7 +1632,7 @@
         }
     .end annotation
 
-    .line 1724
+    .line 1719
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1641,20 +1641,20 @@
 
     move-result-object v0
 
-    .line 1726
+    .line 1721
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1727
+    .line 1722
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1728
+    .line 1723
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1729
+    .line 1724
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -1669,27 +1669,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1730
+    .line 1725
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1735
+    .line 1730
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1736
+    .line 1731
     nop
 
-    .line 1737
+    .line 1732
     return-void
 
-    .line 1731
+    .line 1726
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method getVoiceDomainPreference is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -1701,7 +1701,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1735
+    .line 1730
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -1712,7 +1712,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1736
+    .line 1731
     throw v1
 .end method
 
@@ -1727,7 +1727,7 @@
         }
     .end annotation
 
-    .line 1869
+    .line 1864
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1736,23 +1736,23 @@
 
     move-result-object v0
 
-    .line 1871
+    .line 1866
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1872
+    .line 1867
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1873
+    .line 1868
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1874
+    .line 1869
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1875
+    .line 1870
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -1767,27 +1767,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1876
+    .line 1871
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1881
+    .line 1876
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1882
+    .line 1877
     nop
 
-    .line 1883
+    .line 1878
     return-void
 
-    .line 1877
+    .line 1872
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method getWfcConfig is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -1800,7 +1800,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1881
+    .line 1876
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -1812,7 +1812,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1882
+    .line 1877
     throw v1
 .end method
 
@@ -1826,7 +1826,7 @@
         }
     .end annotation
 
-    .line 1308
+    .line 1303
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1835,20 +1835,20 @@
 
     move-result-object v0
 
-    .line 1310
+    .line 1305
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1311
+    .line 1306
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1312
+    .line 1307
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1313
+    .line 1308
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -1863,27 +1863,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1314
+    .line 1309
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1319
+    .line 1314
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1320
+    .line 1315
     nop
 
-    .line 1321
+    .line 1316
     return-void
 
-    .line 1315
+    .line 1310
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method getXcapStatus is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -1895,7 +1895,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1319
+    .line 1314
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -1906,7 +1906,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1320
+    .line 1315
     throw v1
 .end method
 
@@ -1923,7 +1923,7 @@
         }
     .end annotation
 
-    .line 1082
+    .line 1077
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -1932,29 +1932,29 @@
 
     move-result-object v0
 
-    .line 1084
+    .line 1079
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1085
+    .line 1080
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1086
+    .line 1081
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1087
+    .line 1082
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1088
+    .line 1083
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1089
+    .line 1084
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1090
+    .line 1085
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -1967,27 +1967,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1091
+    .line 1086
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1096
+    .line 1091
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1097
+    .line 1092
     nop
 
-    .line 1098
+    .line 1093
     return-void
 
-    .line 1092
+    .line 1087
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method imsBearerStateConfirm is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2002,7 +2002,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1096
+    .line 1091
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2016,7 +2016,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1097
+    .line 1092
     throw v1
 .end method
 
@@ -2032,7 +2032,7 @@
         }
     .end annotation
 
-    .line 1568
+    .line 1563
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2041,26 +2041,26 @@
 
     move-result-object v0
 
-    .line 1570
+    .line 1565
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1571
+    .line 1566
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1572
+    .line 1567
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1573
+    .line 1568
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1574
+    .line 1569
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1575
+    .line 1570
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2075,27 +2075,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1576
+    .line 1571
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1581
+    .line 1576
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1582
+    .line 1577
     nop
 
-    .line 1583
+    .line 1578
     return-void
 
-    .line 1577
+    .line 1572
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method imsEctCommand is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2109,7 +2109,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1581
+    .line 1576
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2122,7 +2122,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1582
+    .line 1577
     throw v1
 .end method
 
@@ -2137,7 +2137,7 @@
         }
     .end annotation
 
-    .line 1886
+    .line 1881
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2146,23 +2146,23 @@
 
     move-result-object v0
 
-    .line 1888
+    .line 1883
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1889
+    .line 1884
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1890
+    .line 1885
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1891
+    .line 1886
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1892
+    .line 1887
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2177,27 +2177,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1893
+    .line 1888
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1898
+    .line 1893
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1899
+    .line 1894
     nop
 
-    .line 1900
+    .line 1895
     return-void
 
-    .line 1894
+    .line 1889
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method notifyEPDGScreenState is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2210,7 +2210,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1898
+    .line 1893
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2222,7 +2222,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1899
+    .line 1894
     throw v1
 .end method
 
@@ -2238,7 +2238,7 @@
         }
     .end annotation
 
-    .line 1586
+    .line 1581
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2247,26 +2247,26 @@
 
     move-result-object v0
 
-    .line 1588
+    .line 1583
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1589
+    .line 1584
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1590
+    .line 1585
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1591
+    .line 1586
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 1592
+    .line 1587
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1593
+    .line 1588
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2281,27 +2281,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1594
+    .line 1589
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1599
+    .line 1594
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1600
+    .line 1595
     nop
 
-    .line 1601
+    .line 1596
     return-void
 
-    .line 1595
+    .line 1590
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method pullCall is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2315,7 +2315,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1599
+    .line 1594
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2328,7 +2328,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1600
+    .line 1595
     throw v1
 .end method
 
@@ -2342,7 +2342,7 @@
         }
     .end annotation
 
-    .line 1853
+    .line 1848
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2351,20 +2351,20 @@
 
     move-result-object v0
 
-    .line 1855
+    .line 1850
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1856
+    .line 1851
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1857
+    .line 1852
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1858
+    .line 1853
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2379,27 +2379,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1859
+    .line 1854
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1864
+    .line 1859
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1865
+    .line 1860
     nop
 
-    .line 1866
+    .line 1861
     return-void
 
-    .line 1860
+    .line 1855
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method querySsacStatus is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2411,7 +2411,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1864
+    .line 1859
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2422,7 +2422,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1865
+    .line 1860
     throw v1
 .end method
 
@@ -2436,7 +2436,7 @@
         }
     .end annotation
 
-    .line 1260
+    .line 1255
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2445,20 +2445,20 @@
 
     move-result-object v0
 
-    .line 1262
+    .line 1257
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1263
+    .line 1258
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1264
+    .line 1259
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1265
+    .line 1260
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2473,27 +2473,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1266
+    .line 1261
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1271
+    .line 1266
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1272
+    .line 1267
     nop
 
-    .line 1273
+    .line 1268
     return-void
 
-    .line 1267
+    .line 1262
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method queryVopsStatus is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2505,7 +2505,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1271
+    .line 1266
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2516,7 +2516,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1272
+    .line 1267
     throw v1
 .end method
 
@@ -2528,7 +2528,7 @@
         }
     .end annotation
 
-    .line 2068
+    .line 2063
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2537,14 +2537,14 @@
 
     move-result-object v0
 
-    .line 2070
+    .line 2065
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 2071
+    .line 2066
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2559,27 +2559,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2072
+    .line 2067
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 2077
+    .line 2072
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2078
+    .line 2073
     nop
 
-    .line 2079
+    .line 2074
     return-void
 
-    .line 2073
+    .line 2068
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method responseAcknowledgementMtk is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2589,7 +2589,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2077
+    .line 2072
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2598,7 +2598,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2078
+    .line 2073
     throw v1
 .end method
 
@@ -2614,7 +2614,7 @@
         }
     .end annotation
 
-    .line 1170
+    .line 1165
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2623,26 +2623,26 @@
 
     move-result-object v0
 
-    .line 1172
+    .line 1167
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1173
+    .line 1168
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1174
+    .line 1169
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1175
+    .line 1170
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1176
+    .line 1171
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1177
+    .line 1172
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2657,27 +2657,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1178
+    .line 1173
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1183
+    .line 1178
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1184
+    .line 1179
     nop
 
-    .line 1185
+    .line 1180
     return-void
 
-    .line 1179
+    .line 1174
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method rttModifyRequestResponse is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2691,7 +2691,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1183
+    .line 1178
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2704,7 +2704,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1184
+    .line 1179
     throw v1
 .end method
 
@@ -2719,7 +2719,7 @@
         }
     .end annotation
 
-    .line 1153
+    .line 1148
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2728,25 +2728,25 @@
 
     move-result-object v0
 
-    .line 1155
+    .line 1150
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1156
+    .line 1151
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1157
+    .line 1152
     const/4 v1, 0x0
 
     invoke-virtual {v0, p2, v1}, Landroid/os/Parcel;->writeTypedObject(Landroid/os/Parcelable;I)V
 
-    .line 1158
+    .line 1153
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1159
+    .line 1154
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2761,27 +2761,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1160
+    .line 1155
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1165
+    .line 1160
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1166
+    .line 1161
     nop
 
-    .line 1167
+    .line 1162
     return-void
 
-    .line 1161
+    .line 1156
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method sendImsSmsEx is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2794,7 +2794,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1165
+    .line 1160
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2806,7 +2806,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1166
+    .line 1161
     throw v1
 .end method
 
@@ -2822,7 +2822,7 @@
         }
     .end annotation
 
-    .line 1188
+    .line 1183
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2831,26 +2831,26 @@
 
     move-result-object v0
 
-    .line 1190
+    .line 1185
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1191
+    .line 1186
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1192
+    .line 1187
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1193
+    .line 1188
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1194
+    .line 1189
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1195
+    .line 1190
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2865,27 +2865,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1196
+    .line 1191
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1201
+    .line 1196
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1202
+    .line 1197
     nop
 
-    .line 1203
+    .line 1198
     return-void
 
-    .line 1197
+    .line 1192
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method sendRttModifyRequest is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -2899,7 +2899,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1201
+    .line 1196
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -2912,7 +2912,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1202
+    .line 1197
     throw v1
 .end method
 
@@ -2929,7 +2929,7 @@
         }
     .end annotation
 
-    .line 1206
+    .line 1201
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -2938,29 +2938,29 @@
 
     move-result-object v0
 
-    .line 1208
+    .line 1203
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1209
+    .line 1204
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1210
+    .line 1205
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1211
+    .line 1206
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1212
+    .line 1207
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1213
+    .line 1208
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1214
+    .line 1209
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -2975,27 +2975,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1215
+    .line 1210
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1220
+    .line 1215
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1221
+    .line 1216
     nop
 
-    .line 1222
+    .line 1217
     return-void
 
-    .line 1216
+    .line 1211
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method sendRttText is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3010,7 +3010,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1220
+    .line 1215
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3024,7 +3024,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1221
+    .line 1216
     throw v1
 .end method
 
@@ -3039,7 +3039,7 @@
         }
     .end annotation
 
-    .line 1324
+    .line 1319
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3048,23 +3048,23 @@
 
     move-result-object v0
 
-    .line 1326
+    .line 1321
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1327
+    .line 1322
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1328
+    .line 1323
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1329
+    .line 1324
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1330
+    .line 1325
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -3079,27 +3079,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1331
+    .line 1326
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1336
+    .line 1331
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1337
+    .line 1332
     nop
 
-    .line 1338
+    .line 1333
     return-void
 
-    .line 1332
+    .line 1327
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method sendUssi is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3112,7 +3112,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1336
+    .line 1331
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3124,7 +3124,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1337
+    .line 1332
     throw v1
 .end method
 
@@ -3139,7 +3139,7 @@
         }
     .end annotation
 
-    .line 1375
+    .line 1370
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3148,25 +3148,25 @@
 
     move-result-object v0
 
-    .line 1377
+    .line 1372
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1378
+    .line 1373
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1379
+    .line 1374
     const/4 v1, 0x0
 
     invoke-virtual {v0, p2, v1}, Landroid/os/Parcel;->writeTypedArray([Landroid/os/Parcelable;I)V
 
-    .line 1380
+    .line 1375
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1381
+    .line 1376
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -3181,27 +3181,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1382
+    .line 1377
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1387
+    .line 1382
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1388
+    .line 1383
     nop
 
-    .line 1389
+    .line 1384
     return-void
 
-    .line 1383
+    .line 1378
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setBarringCalls is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3214,7 +3214,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1387
+    .line 1382
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3226,7 +3226,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1388
+    .line 1383
     throw v1
 .end method
 
@@ -3241,7 +3241,7 @@
         }
     .end annotation
 
-    .line 1604
+    .line 1599
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3250,23 +3250,23 @@
 
     move-result-object v0
 
-    .line 1606
+    .line 1601
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1607
+    .line 1602
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1608
+    .line 1603
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
 
-    .line 1609
+    .line 1604
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1610
+    .line 1605
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -3281,27 +3281,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1611
+    .line 1606
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1616
+    .line 1611
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1617
+    .line 1612
     nop
 
-    .line 1618
+    .line 1613
     return-void
 
-    .line 1612
+    .line 1607
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setCallAdditionalInfo is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3314,7 +3314,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1616
+    .line 1611
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3326,7 +3326,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1617
+    .line 1612
     throw v1
 .end method
 
@@ -3341,7 +3341,7 @@
         }
     .end annotation
 
-    .line 1903
+    .line 1898
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3350,23 +3350,23 @@
 
     move-result-object v0
 
-    .line 1905
+    .line 1900
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1906
+    .line 1901
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1907
+    .line 1902
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1908
+    .line 1903
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1909
+    .line 1904
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -3381,27 +3381,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1910
+    .line 1905
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1915
+    .line 1910
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1916
+    .line 1911
     nop
 
-    .line 1917
+    .line 1912
     return-void
 
-    .line 1911
+    .line 1906
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setEmergencyAddressId is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3414,7 +3414,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1915
+    .line 1910
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3426,7 +3426,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1916
+    .line 1911
     throw v1
 .end method
 
@@ -3441,7 +3441,7 @@
         }
     .end annotation
 
-    .line 1101
+    .line 1096
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3450,23 +3450,23 @@
 
     move-result-object v0
 
-    .line 1103
+    .line 1098
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1104
+    .line 1099
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1105
+    .line 1100
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1106
+    .line 1101
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1107
+    .line 1102
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -3481,27 +3481,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1108
+    .line 1103
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1113
+    .line 1108
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1114
+    .line 1109
     nop
 
-    .line 1115
+    .line 1110
     return-void
 
-    .line 1109
+    .line 1104
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setImsBearerNotification is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3514,7 +3514,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1113
+    .line 1108
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3526,7 +3526,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1114
+    .line 1109
     throw v1
 .end method
 
@@ -3541,7 +3541,7 @@
         }
     .end annotation
 
-    .line 1621
+    .line 1616
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3550,23 +3550,23 @@
 
     move-result-object v0
 
-    .line 1623
+    .line 1618
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1624
+    .line 1619
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1625
+    .line 1620
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1626
+    .line 1621
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1627
+    .line 1622
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -3581,27 +3581,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1628
+    .line 1623
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1633
+    .line 1628
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1634
+    .line 1629
     nop
 
-    .line 1635
+    .line 1630
     return-void
 
-    .line 1629
+    .line 1624
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setImsCallMode is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3614,7 +3614,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1633
+    .line 1628
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3626,7 +3626,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1634
+    .line 1629
     throw v1
 .end method
 
@@ -3644,7 +3644,7 @@
         }
     .end annotation
 
-    .line 1740
+    .line 1735
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3653,32 +3653,32 @@
 
     move-result-object v0
 
-    .line 1742
+    .line 1737
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1743
+    .line 1738
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1744
+    .line 1739
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1745
+    .line 1740
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1746
+    .line 1741
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1747
+    .line 1742
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1748
+    .line 1743
     invoke-virtual {v0, p6}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1749
+    .line 1744
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -3693,27 +3693,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1750
+    .line 1745
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1755
+    .line 1750
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1756
+    .line 1751
     nop
 
-    .line 1757
+    .line 1752
     return-void
 
-    .line 1751
+    .line 1746
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setImsCfgFeatureValue is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3729,7 +3729,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1755
+    .line 1750
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3744,7 +3744,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1756
+    .line 1751
     throw v1
 .end method
 
@@ -3760,7 +3760,7 @@
         }
     .end annotation
 
-    .line 1760
+    .line 1755
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3769,26 +3769,26 @@
 
     move-result-object v0
 
-    .line 1762
+    .line 1757
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1763
+    .line 1758
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1764
+    .line 1759
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1765
+    .line 1760
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1766
+    .line 1761
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1767
+    .line 1762
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -3803,27 +3803,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1768
+    .line 1763
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1773
+    .line 1768
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1774
+    .line 1769
     nop
 
-    .line 1775
+    .line 1770
     return-void
 
-    .line 1769
+    .line 1764
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setImsCfgProvisionValue is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3837,7 +3837,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1773
+    .line 1768
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3850,7 +3850,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1774
+    .line 1769
     throw v1
 .end method
 
@@ -3864,7 +3864,7 @@
         }
     .end annotation
 
-    .line 1276
+    .line 1271
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3873,20 +3873,20 @@
 
     move-result-object v0
 
-    .line 1278
+    .line 1273
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1279
+    .line 1274
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1280
+    .line 1275
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1281
+    .line 1276
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -3901,27 +3901,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1282
+    .line 1277
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1287
+    .line 1282
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1288
+    .line 1283
     nop
 
-    .line 1289
+    .line 1284
     return-void
 
-    .line 1283
+    .line 1278
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setImsRegistrationReport is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -3933,7 +3933,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1287
+    .line 1282
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -3944,7 +3944,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1288
+    .line 1283
     throw v1
 .end method
 
@@ -3964,7 +3964,7 @@
         }
     .end annotation
 
-    .line 1778
+    .line 1773
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -3973,38 +3973,38 @@
 
     move-result-object v0
 
-    .line 1780
+    .line 1775
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1781
+    .line 1776
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1782
+    .line 1777
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 1783
+    .line 1778
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 1784
+    .line 1779
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 1785
+    .line 1780
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 1786
+    .line 1781
     invoke-virtual {v0, p6}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 1787
+    .line 1782
     invoke-virtual {v0, p7}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 1788
+    .line 1783
     invoke-virtual {v0, p8}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1789
+    .line 1784
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4019,27 +4019,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1790
+    .line 1785
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1795
+    .line 1790
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1796
+    .line 1791
     nop
 
-    .line 1797
+    .line 1792
     return-void
 
-    .line 1791
+    .line 1786
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setImscfg is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4057,7 +4057,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1795
+    .line 1790
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -4074,7 +4074,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1796
+    .line 1791
     throw v1
 .end method
 
@@ -4089,7 +4089,7 @@
         }
     .end annotation
 
-    .line 1920
+    .line 1915
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -4098,23 +4098,23 @@
 
     move-result-object v0
 
-    .line 1922
+    .line 1917
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1923
+    .line 1918
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1924
+    .line 1919
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
 
-    .line 1925
+    .line 1920
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1926
+    .line 1921
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4129,27 +4129,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1927
+    .line 1922
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1932
+    .line 1927
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1933
+    .line 1928
     nop
 
-    .line 1934
+    .line 1929
     return-void
 
-    .line 1928
+    .line 1923
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setLocationInfo is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4162,7 +4162,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1932
+    .line 1927
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -4174,7 +4174,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1933
+    .line 1928
     throw v1
 .end method
 
@@ -4191,7 +4191,7 @@
         }
     .end annotation
 
-    .line 1834
+    .line 1829
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -4200,29 +4200,29 @@
 
     move-result-object v0
 
-    .line 1836
+    .line 1831
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1837
+    .line 1832
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1838
+    .line 1833
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1839
+    .line 1834
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1840
+    .line 1835
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1841
+    .line 1836
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1842
+    .line 1837
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4237,27 +4237,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1843
+    .line 1838
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1848
+    .line 1843
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1849
+    .line 1844
     nop
 
-    .line 1850
+    .line 1845
     return-void
 
-    .line 1844
+    .line 1839
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setModemImsCfg is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4272,7 +4272,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1848
+    .line 1843
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -4286,7 +4286,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1849
+    .line 1844
     throw v1
 .end method
 
@@ -4306,7 +4306,7 @@
         }
     .end annotation
 
-    .line 1937
+    .line 1932
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -4315,38 +4315,38 @@
 
     move-result-object v0
 
-    .line 1939
+    .line 1934
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1940
+    .line 1935
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1941
+    .line 1936
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1942
+    .line 1937
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 1943
+    .line 1938
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1944
+    .line 1939
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1945
+    .line 1940
     invoke-virtual {v0, p6}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1946
+    .line 1941
     invoke-virtual {v0, p7}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1947
+    .line 1942
     invoke-virtual {v0, p8}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1948
+    .line 1943
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4361,27 +4361,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1949
+    .line 1944
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1954
+    .line 1949
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1955
+    .line 1950
     nop
 
-    .line 1956
+    .line 1951
     return-void
 
-    .line 1950
+    .line 1945
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setNattKeepAliveStatus is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4399,7 +4399,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1954
+    .line 1949
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -4416,7 +4416,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1955
+    .line 1950
     throw v1
 .end method
 
@@ -4430,7 +4430,7 @@
         }
     .end annotation
 
-    .line 2082
+    .line 2077
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -4439,20 +4439,20 @@
 
     move-result-object v0
 
-    .line 2084
+    .line 2079
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 2085
+    .line 2080
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStrongInterface(Landroid/os/IInterface;)V
 
-    .line 2086
+    .line 2081
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStrongInterface(Landroid/os/IInterface;)V
 
-    .line 2087
+    .line 2082
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4467,27 +4467,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2088
+    .line 2083
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 2093
+    .line 2088
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2094
+    .line 2089
     nop
 
-    .line 2095
+    .line 2090
     return-void
 
-    .line 2089
+    .line 2084
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setResponseFunctionsMtk is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4499,7 +4499,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2093
+    .line 2088
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -4510,7 +4510,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2094
+    .line 2089
     throw v1
 .end method
 
@@ -4524,7 +4524,7 @@
         }
     .end annotation
 
-    .line 2098
+    .line 2093
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -4533,20 +4533,20 @@
 
     move-result-object v0
 
-    .line 2100
+    .line 2095
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 2101
+    .line 2096
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStrongInterface(Landroid/os/IInterface;)V
 
-    .line 2102
+    .line 2097
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStrongInterface(Landroid/os/IInterface;)V
 
-    .line 2103
+    .line 2098
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4561,27 +4561,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2104
+    .line 2099
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 2109
+    .line 2104
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2110
+    .line 2105
     nop
 
-    .line 2111
+    .line 2106
     return-void
 
-    .line 2105
+    .line 2100
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setResponseFunctionsMwi is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4593,7 +4593,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2109
+    .line 2104
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -4604,7 +4604,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2110
+    .line 2105
     throw v1
 .end method
 
@@ -4619,7 +4619,7 @@
         }
     .end annotation
 
-    .line 1225
+    .line 1220
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -4628,23 +4628,23 @@
 
     move-result-object v0
 
-    .line 1227
+    .line 1222
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1228
+    .line 1223
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1229
+    .line 1224
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1230
+    .line 1225
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1231
+    .line 1226
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4659,27 +4659,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1232
+    .line 1227
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1237
+    .line 1232
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1238
+    .line 1233
     nop
 
-    .line 1239
+    .line 1234
     return-void
 
-    .line 1233
+    .line 1228
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setRttMode is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4692,7 +4692,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1237
+    .line 1232
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -4704,7 +4704,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1238
+    .line 1233
     throw v1
 .end method
 
@@ -4719,7 +4719,7 @@
         }
     .end annotation
 
-    .line 1638
+    .line 1633
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -4728,23 +4728,23 @@
 
     move-result-object v0
 
-    .line 1640
+    .line 1635
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1641
+    .line 1636
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1642
+    .line 1637
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
 
-    .line 1643
+    .line 1638
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1644
+    .line 1639
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4759,27 +4759,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1645
+    .line 1640
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1650
+    .line 1645
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1651
+    .line 1646
     nop
 
-    .line 1652
+    .line 1647
     return-void
 
-    .line 1646
+    .line 1641
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setSipHeader is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4792,7 +4792,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1650
+    .line 1645
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -4804,7 +4804,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1651
+    .line 1646
     throw v1
 .end method
 
@@ -4819,7 +4819,7 @@
         }
     .end annotation
 
-    .line 1655
+    .line 1650
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -4828,23 +4828,23 @@
 
     move-result-object v0
 
-    .line 1657
+    .line 1652
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1658
+    .line 1653
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1659
+    .line 1654
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
 
-    .line 1660
+    .line 1655
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1661
+    .line 1656
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4859,27 +4859,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1662
+    .line 1657
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1667
+    .line 1662
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1668
+    .line 1663
     nop
 
-    .line 1669
+    .line 1664
     return-void
 
-    .line 1663
+    .line 1658
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setSipHeaderReport is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4892,7 +4892,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1667
+    .line 1662
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -4904,7 +4904,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1668
+    .line 1663
     throw v1
 .end method
 
@@ -4919,7 +4919,7 @@
         }
     .end annotation
 
-    .line 1800
+    .line 1795
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -4928,23 +4928,23 @@
 
     move-result-object v0
 
-    .line 1802
+    .line 1797
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1803
+    .line 1798
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1804
+    .line 1799
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1805
+    .line 1800
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1806
+    .line 1801
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -4959,27 +4959,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1807
+    .line 1802
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1812
+    .line 1807
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1813
+    .line 1808
     nop
 
-    .line 1814
+    .line 1809
     return-void
 
-    .line 1808
+    .line 1803
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setVoiceDomainPreference is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -4992,7 +4992,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1812
+    .line 1807
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5004,7 +5004,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1813
+    .line 1808
     throw v1
 .end method
 
@@ -5021,7 +5021,7 @@
         }
     .end annotation
 
-    .line 1959
+    .line 1954
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5030,29 +5030,29 @@
 
     move-result-object v0
 
-    .line 1961
+    .line 1956
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1962
+    .line 1957
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1963
+    .line 1958
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1964
+    .line 1959
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1965
+    .line 1960
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1966
+    .line 1961
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1967
+    .line 1962
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -5067,27 +5067,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1968
+    .line 1963
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1973
+    .line 1968
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1974
+    .line 1969
     nop
 
-    .line 1975
+    .line 1970
     return-void
 
-    .line 1969
+    .line 1964
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setWfcConfig is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -5102,7 +5102,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1973
+    .line 1968
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5116,7 +5116,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1974
+    .line 1969
     throw v1
 .end method
 
@@ -5131,7 +5131,7 @@
         }
     .end annotation
 
-    .line 1817
+    .line 1812
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5140,23 +5140,23 @@
 
     move-result-object v0
 
-    .line 1819
+    .line 1814
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1820
+    .line 1815
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1821
+    .line 1816
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1822
+    .line 1817
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1823
+    .line 1818
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -5171,27 +5171,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1824
+    .line 1819
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1829
+    .line 1824
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1830
+    .line 1825
     nop
 
-    .line 1831
+    .line 1826
     return-void
 
-    .line 1825
+    .line 1820
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setWfcProfile is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -5204,7 +5204,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1829
+    .line 1824
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5216,7 +5216,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1830
+    .line 1825
     throw v1
 .end method
 
@@ -5231,7 +5231,7 @@
         }
     .end annotation
 
-    .line 1978
+    .line 1973
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5240,23 +5240,23 @@
 
     move-result-object v0
 
-    .line 1980
+    .line 1975
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1981
+    .line 1976
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1982
+    .line 1977
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
 
-    .line 1983
+    .line 1978
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1984
+    .line 1979
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -5271,27 +5271,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1985
+    .line 1980
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1990
+    .line 1985
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1991
+    .line 1986
     nop
 
-    .line 1992
+    .line 1987
     return-void
 
-    .line 1986
+    .line 1981
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setWifiAssociated is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -5304,7 +5304,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1990
+    .line 1985
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5316,7 +5316,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1991
+    .line 1986
     throw v1
 .end method
 
@@ -5333,7 +5333,7 @@
         }
     .end annotation
 
-    .line 1995
+    .line 1990
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5342,29 +5342,29 @@
 
     move-result-object v0
 
-    .line 1997
+    .line 1992
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1998
+    .line 1993
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1999
+    .line 1994
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 2000
+    .line 1995
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2001
+    .line 1996
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2002
+    .line 1997
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2003
+    .line 1998
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -5379,27 +5379,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2004
+    .line 1999
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 2009
+    .line 2004
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2010
+    .line 2005
     nop
 
-    .line 2011
+    .line 2006
     return-void
 
-    .line 2005
+    .line 2000
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setWifiEnabled is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -5414,7 +5414,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2009
+    .line 2004
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5428,7 +5428,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2010
+    .line 2005
     throw v1
 .end method
 
@@ -5443,7 +5443,7 @@
         }
     .end annotation
 
-    .line 2014
+    .line 2009
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5452,23 +5452,23 @@
 
     move-result-object v0
 
-    .line 2016
+    .line 2011
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 2017
+    .line 2012
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2018
+    .line 2013
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
 
-    .line 2019
+    .line 2014
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2020
+    .line 2015
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -5483,27 +5483,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2021
+    .line 2016
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 2026
+    .line 2021
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2027
+    .line 2022
     nop
 
-    .line 2028
+    .line 2023
     return-void
 
-    .line 2022
+    .line 2017
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setWifiIpAddress is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -5516,7 +5516,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2026
+    .line 2021
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5528,7 +5528,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2027
+    .line 2022
     throw v1
 .end method
 
@@ -5545,7 +5545,7 @@
         }
     .end annotation
 
-    .line 2031
+    .line 2026
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5554,29 +5554,29 @@
 
     move-result-object v0
 
-    .line 2033
+    .line 2028
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 2034
+    .line 2029
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2035
+    .line 2030
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2036
+    .line 2031
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2037
+    .line 2032
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2038
+    .line 2033
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2039
+    .line 2034
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -5591,27 +5591,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2040
+    .line 2035
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 2045
+    .line 2040
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2046
+    .line 2041
     nop
 
-    .line 2047
+    .line 2042
     return-void
 
-    .line 2041
+    .line 2036
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setWifiPingResult is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -5626,7 +5626,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2045
+    .line 2040
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5640,7 +5640,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2046
+    .line 2041
     throw v1
 .end method
 
@@ -5656,7 +5656,7 @@
         }
     .end annotation
 
-    .line 2050
+    .line 2045
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5665,26 +5665,26 @@
 
     move-result-object v0
 
-    .line 2052
+    .line 2047
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 2053
+    .line 2048
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2054
+    .line 2049
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2055
+    .line 2050
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2056
+    .line 2051
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2057
+    .line 2052
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -5699,27 +5699,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2058
+    .line 2053
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 2063
+    .line 2058
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2064
+    .line 2059
     nop
 
-    .line 2065
+    .line 2060
     return-void
 
-    .line 2059
+    .line 2054
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setWifiSignalLevel is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -5733,7 +5733,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2063
+    .line 2058
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5746,7 +5746,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2064
+    .line 2059
     throw v1
 .end method
 
@@ -5761,7 +5761,7 @@
         }
     .end annotation
 
-    .line 1341
+    .line 1336
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5770,23 +5770,23 @@
 
     move-result-object v0
 
-    .line 1343
+    .line 1338
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1344
+    .line 1339
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1345
+    .line 1340
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1346
+    .line 1341
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1347
+    .line 1342
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -5801,27 +5801,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1348
+    .line 1343
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1353
+    .line 1348
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1354
+    .line 1349
     nop
 
-    .line 1355
+    .line 1350
     return-void
 
-    .line 1349
+    .line 1344
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method setupXcapUserAgentString is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -5834,7 +5834,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1353
+    .line 1348
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5846,7 +5846,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1354
+    .line 1349
     throw v1
 .end method
 
@@ -5862,7 +5862,7 @@
         }
     .end annotation
 
-    .line 1242
+    .line 1237
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5871,26 +5871,26 @@
 
     move-result-object v0
 
-    .line 1244
+    .line 1239
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1245
+    .line 1240
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1246
+    .line 1241
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1247
+    .line 1242
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1248
+    .line 1243
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1249
+    .line 1244
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -5905,27 +5905,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1250
+    .line 1245
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1255
+    .line 1250
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1256
+    .line 1251
     nop
 
-    .line 1257
+    .line 1252
     return-void
 
-    .line 1251
+    .line 1246
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method toggleRttAudioIndication is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -5939,7 +5939,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1255
+    .line 1250
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -5952,7 +5952,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1256
+    .line 1251
     throw v1
 .end method
 
@@ -5968,7 +5968,7 @@
         }
     .end annotation
 
-    .line 1392
+    .line 1387
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -5977,26 +5977,26 @@
 
     move-result-object v0
 
-    .line 1394
+    .line 1389
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1395
+    .line 1390
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1396
+    .line 1391
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1397
+    .line 1392
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1398
+    .line 1393
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1399
+    .line 1394
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -6011,27 +6011,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1400
+    .line 1395
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1405
+    .line 1400
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1406
+    .line 1401
     nop
 
-    .line 1407
+    .line 1402
     return-void
 
-    .line 1401
+    .line 1396
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method videoCallAccept is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -6045,7 +6045,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1405
+    .line 1400
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -6058,7 +6058,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1406
+    .line 1401
     throw v1
 .end method
 
@@ -6073,7 +6073,7 @@
         }
     .end annotation
 
-    .line 1410
+    .line 1405
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -6082,23 +6082,23 @@
 
     move-result-object v0
 
-    .line 1412
+    .line 1407
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1413
+    .line 1408
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1414
+    .line 1409
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
 
-    .line 1415
+    .line 1410
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1416
+    .line 1411
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -6113,27 +6113,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1417
+    .line 1412
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1422
+    .line 1417
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1423
+    .line 1418
     nop
 
-    .line 1424
+    .line 1419
     return-void
 
-    .line 1418
+    .line 1413
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method videoRingtoneEventRequest is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -6146,7 +6146,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1422
+    .line 1417
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -6158,7 +6158,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1423
+    .line 1418
     throw v1
 .end method
 
@@ -6173,7 +6173,7 @@
         }
     .end annotation
 
-    .line 1427
+    .line 1422
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -6182,25 +6182,25 @@
 
     move-result-object v0
 
-    .line 1429
+    .line 1424
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1430
+    .line 1425
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1431
+    .line 1426
     const/4 v1, 0x0
 
     invoke-virtual {v0, p2, v1}, Landroid/os/Parcel;->writeTypedObject(Landroid/os/Parcelable;I)V
 
-    .line 1432
+    .line 1427
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1433
+    .line 1428
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -6215,27 +6215,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1434
+    .line 1429
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1439
+    .line 1434
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1440
+    .line 1435
     nop
 
-    .line 1441
+    .line 1436
     return-void
 
-    .line 1435
+    .line 1430
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method vtDial is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -6248,7 +6248,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1439
+    .line 1434
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -6260,7 +6260,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1440
+    .line 1435
     throw v1
 .end method
 
@@ -6275,7 +6275,7 @@
         }
     .end annotation
 
-    .line 1444
+    .line 1439
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -6284,23 +6284,23 @@
 
     move-result-object v0
 
-    .line 1446
+    .line 1441
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 1447
+    .line 1442
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1448
+    .line 1443
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 1449
+    .line 1444
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 1450
+    .line 1445
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -6315,27 +6315,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1451
+    .line 1446
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 1456
+    .line 1451
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1457
+    .line 1452
     nop
 
-    .line 1458
+    .line 1453
     return-void
 
-    .line 1452
+    .line 1447
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method vtDialWithSipUri is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -6348,7 +6348,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1456
+    .line 1451
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -6360,7 +6360,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 1457
+    .line 1452
     throw v1
 .end method
 
@@ -6381,7 +6381,7 @@
         }
     .end annotation
 
-    .line 2114
+    .line 2109
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -6390,43 +6390,43 @@
 
     move-result-object v0
 
-    .line 2116
+    .line 2111
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 2117
+    .line 2112
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2118
+    .line 2113
     const/4 v1, 0x0
 
     invoke-virtual {v0, p2, v1}, Landroid/os/Parcel;->writeTypedObject(Landroid/os/Parcelable;I)V
 
-    .line 2119
+    .line 2114
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2120
+    .line 2115
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
 
-    .line 2121
+    .line 2116
     invoke-virtual {v0, p5}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2122
+    .line 2117
     invoke-virtual {v0, p6}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 2123
+    .line 2118
     invoke-virtual {v0, p7}, Landroid/os/Parcel;->writeBoolean(Z)V
 
-    .line 2124
+    .line 2119
     invoke-virtual {v0, p8}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2125
+    .line 2120
     invoke-virtual {v0, p9}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 2126
+    .line 2121
     iget-object v1, p0, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -6441,27 +6441,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 2127
+    .line 2122
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 2132
+    .line 2127
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2133
+    .line 2128
     nop
 
-    .line 2134
+    .line 2129
     return-void
 
-    .line 2128
+    .line 2123
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method vtEmergencyDial is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -6480,7 +6480,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2132
+    .line 2127
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms$Stub$Proxy;
@@ -6498,6 +6498,6 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 2133
+    .line 2128
     throw v1
 .end method

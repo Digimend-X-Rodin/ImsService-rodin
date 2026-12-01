@@ -23,7 +23,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nDuration.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Duration.kt\nkotlin/time/Duration\n+ 2 _Strings.kt\nkotlin/text/StringsKt___StringsKt\n+ 3 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,1059:1\n38#1:1060\n38#1:1061\n38#1:1062\n38#1:1063\n38#1:1064\n501#1:1065\n518#1:1073\n170#2,6:1066\n1#3:1072\n*S KotlinDebug\n*F\n+ 1 Duration.kt\nkotlin/time/Duration\n*L\n39#1:1060\n40#1:1061\n275#1:1062\n295#1:1063\n479#1:1064\n728#1:1065\n819#1:1073\n770#1:1066,6\n*E\n"
+    value = "SMAP\nDuration.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Duration.kt\nkotlin/time/Duration\n+ 2 _Strings.kt\nkotlin/text/StringsKt___StringsKt\n+ 3 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,1062:1\n37#1:1063\n37#1:1064\n37#1:1065\n37#1:1066\n37#1:1067\n500#1:1068\n517#1:1076\n170#2,6:1069\n1#3:1075\n*S KotlinDebug\n*F\n+ 1 Duration.kt\nkotlin/time/Duration\n*L\n38#1:1063\n39#1:1064\n274#1:1065\n294#1:1066\n478#1:1067\n727#1:1068\n818#1:1076\n769#1:1069,6\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -174,7 +174,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -210,7 +210,7 @@
 
     sput-object v0, Lkotlin/time/Duration;->Companion:Lkotlin/time/Duration$Companion;
 
-    .line 56
+    .line 55
     const-wide/16 v0, 0x0
 
     invoke-static {v0, v1}, Lkotlin/time/Duration;->constructor-impl(J)J
@@ -219,7 +219,7 @@
 
     sput-wide v0, Lkotlin/time/Duration;->ZERO:J
 
-    .line 59
+    .line 58
     const-wide v0, 0x3fffffffffffffffL    # 1.9999999999999998
 
     invoke-static {v0, v1}, Lkotlin/time/DurationKt;->access$durationOfMillis(J)J
@@ -228,7 +228,7 @@
 
     sput-wide v0, Lkotlin/time/Duration;->INFINITE:J
 
-    .line 60
+    .line 59
     const-wide v0, -0x3fffffffffffffffL    # -2.0000000000000004
 
     invoke-static {v0, v1}, Lkotlin/time/DurationKt;->access$durationOfMillis(J)J
@@ -244,7 +244,7 @@
     .locals 0
     .param p1, "rawValue"    # J
 
-    .line 35
+    .line 34
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-wide p1, p0, Lkotlin/time/Duration;->rawValue:J
@@ -285,16 +285,16 @@
     .param p2, "thisMillis"    # J
     .param p4, "otherNanos"    # J
 
-    .line 312
+    .line 311
     invoke-static {p4, p5}, Lkotlin/time/DurationKt;->access$nanosToMillis(J)J
 
     move-result-wide v0
 
-    .line 313
+    .line 312
     .local v0, "otherMillis":J
     add-long v2, p2, v0
 
-    .line 314
+    .line 313
     .local v2, "resultMillis":J
     const-wide v4, -0x431bde82d7aL
 
@@ -315,14 +315,14 @@
     :cond_0
     if-eqz v5, :cond_1
 
-    .line 315
+    .line 314
     invoke-static {v0, v1}, Lkotlin/time/DurationKt;->access$millisToNanos(J)J
 
     move-result-wide v4
 
     sub-long v4, p4, v4
 
-    .line 316
+    .line 315
     .local v4, "otherNanoRemainder":J
     invoke-static {v2, v3}, Lkotlin/time/DurationKt;->access$millisToNanos(J)J
 
@@ -337,7 +337,7 @@
     .end local v4    # "otherNanoRemainder":J
     goto :goto_0
 
-    .line 318
+    .line 317
     :cond_1
     const-wide v4, -0x3fffffffffffffffL    # -2.0000000000000004
 
@@ -351,7 +351,7 @@
 
     move-result-wide v4
 
-    .line 314
+    .line 313
     :goto_0
     return-wide v4
 .end method
@@ -366,18 +366,18 @@
     .param p6, "unit"    # Ljava/lang/String;
     .param p7, "isoZeroes"    # Z
 
-    .line 766
+    .line 765
     invoke-virtual/range {p2 .. p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    .line 767
+    .line 766
     if-eqz p4, :cond_5
 
-    .line 768
+    .line 767
     const/16 v0, 0x2e
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 769
+    .line 768
     invoke-static/range {p4 .. p4}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object v0
@@ -390,7 +390,7 @@
 
     move-result-object v0
 
-    .line 770
+    .line 769
     .local v0, "fracString":Ljava/lang/String;
     move-object v3, v0
 
@@ -399,7 +399,7 @@
     .local v3, "$this$indexOfLast$iv":Ljava/lang/CharSequence;
     const/4 v4, 0x0
 
-    .line 1066
+    .line 1069
     .local v4, "$i$f$indexOfLast":I
     invoke-interface {v3}, Ljava/lang/CharSequence;->length()I
 
@@ -421,7 +421,7 @@
     .local v9, "index$iv":I
     add-int/2addr v5, v6
 
-    .line 1067
+    .line 1070
     invoke-interface {v3, v9}, Ljava/lang/CharSequence;->charAt(I)C
 
     move-result v10
@@ -429,7 +429,7 @@
     .local v10, "it":C
     const/4 v11, 0x0
 
-    .line 770
+    .line 769
     .local v11, "$i$a$-indexOfLast-Duration$appendFractional$nonZeroDigits$1":I
     if-eq v10, v1, :cond_1
 
@@ -440,37 +440,37 @@
     :cond_1
     move v10, v8
 
-    .line 1067
+    .line 1070
     .end local v10    # "it":C
     .end local v11    # "$i$a$-indexOfLast-Duration$appendFractional$nonZeroDigits$1":I
     :goto_0
     if-eqz v10, :cond_2
 
-    .line 1068
+    .line 1071
     move v6, v9
 
     goto :goto_1
 
-    .line 1066
+    .line 1069
     :cond_2
     if-gez v5, :cond_0
 
-    .line 1071
+    .line 1074
     .end local v9    # "index$iv":I
     :cond_3
     nop
 
-    .line 770
+    .line 769
     .end local v3    # "$this$indexOfLast$iv":Ljava/lang/CharSequence;
     .end local v4    # "$i$f$indexOfLast":I
     :goto_1
     add-int/2addr v6, v7
 
-    .line 771
+    .line 770
     .local v6, "nonZeroDigits":I
     nop
 
-    .line 772
+    .line 771
     const-string v1, "append(...)"
 
     const/4 v3, 0x3
@@ -491,7 +491,7 @@
 
     goto :goto_2
 
-    .line 773
+    .line 772
     :cond_4
     move-object v4, v0
 
@@ -514,17 +514,17 @@
     :goto_2
     goto :goto_3
 
-    .line 767
+    .line 766
     :cond_5
     move/from16 v2, p5
 
-    .line 776
+    .line 775
     :goto_3
     move-object/from16 v0, p6
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 777
+    .line 776
     return-void
 .end method
 
@@ -543,10 +543,10 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 475
+    .line 474
     xor-long v0, p0, p2
 
-    .line 476
+    .line 475
     .local v0, "compareBits":J
     const-wide/16 v2, 0x0
 
@@ -562,31 +562,31 @@
 
     goto :goto_1
 
-    .line 479
+    .line 478
     :cond_0
     const/4 v2, 0x0
 
-    .line 1064
+    .line 1067
     .local v2, "$i$f$getUnitDiscriminator-impl":I
     long-to-int v3, p0
 
     and-int/lit8 v2, v3, 0x1
 
-    .line 479
+    .line 478
     .end local v2    # "$i$f$getUnitDiscriminator-impl":I
     const/4 v3, 0x0
 
-    .line 1064
+    .line 1067
     .local v3, "$i$f$getUnitDiscriminator-impl":I
     long-to-int v4, p2
 
     and-int/lit8 v3, v4, 0x1
 
-    .line 479
+    .line 478
     .end local v3    # "$i$f$getUnitDiscriminator-impl":I
     sub-int/2addr v2, v3
 
-    .line 480
+    .line 479
     .local v2, "r":I
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isNegative-impl(J)Z
 
@@ -604,7 +604,7 @@
     :goto_0
     return v3
 
-    .line 477
+    .line 476
     .end local v2    # "r":I
     :cond_2
     :goto_1
@@ -619,14 +619,14 @@
     .locals 7
     .param p0, "rawValue"    # J
 
-    .line 44
+    .line 43
     invoke-static {}, Lkotlin/time/DurationJvmKt;->getDurationAssertionsEnabled()Z
 
     move-result v0
 
     if-eqz v0, :cond_7
 
-    .line 45
+    .line 44
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInNanos-impl(J)Z
 
     move-result v0
@@ -637,7 +637,7 @@
 
     if-eqz v0, :cond_2
 
-    .line 46
+    .line 45
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v3
@@ -693,7 +693,7 @@
 
     throw v0
 
-    .line 48
+    .line 47
     :cond_2
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
@@ -721,7 +721,7 @@
     :goto_1
     if-eqz v0, :cond_6
 
-    .line 49
+    .line 48
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v3
@@ -777,7 +777,7 @@
 
     throw v0
 
-    .line 48
+    .line 47
     :cond_6
     new-instance v0, Ljava/lang/AssertionError;
 
@@ -807,7 +807,7 @@
 
     throw v0
 
-    .line 49
+    .line 48
     :cond_7
     :goto_3
     return-wide p0
@@ -818,7 +818,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 444
+    .line 443
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getStorageUnit-impl(J)Lkotlin/time/DurationUnit;
 
     move-result-object v0
@@ -837,7 +837,7 @@
 
     check-cast v0, Lkotlin/time/DurationUnit;
 
-    .line 445
+    .line 444
     .local v0, "coarserUnit":Lkotlin/time/DurationUnit;
     invoke-static {p0, p1, v0}, Lkotlin/time/Duration;->toDouble-impl(JLkotlin/time/DurationUnit;)D
 
@@ -857,12 +857,12 @@
     .param p0, "arg0"    # J
     .param p2, "scale"    # D
 
-    .line 432
+    .line 431
     invoke-static {p2, p3}, Lkotlin/math/MathKt;->roundToInt(D)I
 
     move-result v0
 
-    .line 433
+    .line 432
     .local v0, "intScale":I
     int-to-double v1, v0
 
@@ -882,20 +882,20 @@
 
     if-eqz v0, :cond_1
 
-    .line 434
+    .line 433
     invoke-static {p0, p1, v0}, Lkotlin/time/Duration;->div-UwyO8pc(JI)J
 
     move-result-wide v1
 
     return-wide v1
 
-    .line 437
+    .line 436
     :cond_1
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getStorageUnit-impl(J)Lkotlin/time/DurationUnit;
 
     move-result-object v1
 
-    .line 438
+    .line 437
     .local v1, "unit":Lkotlin/time/DurationUnit;
     invoke-static {p0, p1, v1}, Lkotlin/time/Duration;->toDouble-impl(JLkotlin/time/DurationUnit;)D
 
@@ -903,7 +903,7 @@
 
     div-double/2addr v2, p2
 
-    .line 439
+    .line 438
     .local v2, "result":D
     invoke-static {v2, v3, v1}, Lkotlin/time/DurationKt;->toDuration(DLkotlin/time/DurationUnit;)J
 
@@ -917,13 +917,13 @@
     .param p0, "arg0"    # J
     .param p2, "scale"    # I
 
-    .line 402
+    .line 401
     if-nez p2, :cond_2
 
-    .line 403
+    .line 402
     nop
 
-    .line 404
+    .line 403
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isPositive-impl(J)Z
 
     move-result v0
@@ -934,7 +934,7 @@
 
     goto :goto_0
 
-    .line 405
+    .line 404
     :cond_0
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isNegative-impl(J)Z
 
@@ -944,11 +944,11 @@
 
     sget-wide v0, Lkotlin/time/Duration;->NEG_INFINITE:J
 
-    .line 403
+    .line 402
     :goto_0
     return-wide v0
 
-    .line 406
+    .line 405
     :cond_1
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -958,7 +958,7 @@
 
     throw v0
 
-    .line 409
+    .line 408
     :cond_2
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInNanos-impl(J)Z
 
@@ -966,7 +966,7 @@
 
     if-eqz v0, :cond_3
 
-    .line 410
+    .line 409
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v0
@@ -981,7 +981,7 @@
 
     return-wide v0
 
-    .line 412
+    .line 411
     :cond_3
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
 
@@ -989,7 +989,7 @@
 
     if-eqz v0, :cond_4
 
-    .line 413
+    .line 412
     invoke-static {p2}, Lkotlin/math/MathKt;->getSign(I)I
 
     move-result v0
@@ -1000,7 +1000,7 @@
 
     return-wide v0
 
-    .line 415
+    .line 414
     :cond_4
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
@@ -1010,7 +1010,7 @@
 
     div-long/2addr v0, v2
 
-    .line 417
+    .line 416
     .local v0, "result":J
     const-wide v2, -0x431bde82d7aL
 
@@ -1031,7 +1031,7 @@
     :cond_5
     if-eqz v3, :cond_6
 
-    .line 418
+    .line 417
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v2
@@ -1050,7 +1050,7 @@
 
     div-long/2addr v2, v4
 
-    .line 419
+    .line 418
     .local v2, "rem":J
     invoke-static {v0, v1}, Lkotlin/time/DurationKt;->access$millisToNanos(J)J
 
@@ -1064,7 +1064,7 @@
 
     return-wide v4
 
-    .line 421
+    .line 420
     .end local v2    # "rem":J
     :cond_6
     invoke-static {v0, v1}, Lkotlin/time/DurationKt;->access$durationOfMillis(J)J
@@ -1128,7 +1128,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 472
+    .line 471
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isNegative-impl(J)Z
 
     move-result v0
@@ -1158,7 +1158,7 @@
     .locals 4
     .param p0, "arg0"    # J
 
-    .line 554
+    .line 553
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
 
     move-result v0
@@ -1174,9 +1174,7 @@
 
     move-result-wide v0
 
-    const/16 v2, 0x18
-
-    int-to-long v2, v2
+    const-wide/16 v2, 0x18
 
     rem-long/2addr v0, v2
 
@@ -1190,7 +1188,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 629
+    .line 628
     sget-object v0, Lkotlin/time/DurationUnit;->DAYS:Lkotlin/time/DurationUnit;
 
     invoke-static {p0, p1, v0}, Lkotlin/time/Duration;->toLong-impl(JLkotlin/time/DurationUnit;)J
@@ -1204,7 +1202,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 637
+    .line 636
     sget-object v0, Lkotlin/time/DurationUnit;->HOURS:Lkotlin/time/DurationUnit;
 
     invoke-static {p0, p1, v0}, Lkotlin/time/Duration;->toLong-impl(JLkotlin/time/DurationUnit;)J
@@ -1218,7 +1216,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 675
+    .line 674
     sget-object v0, Lkotlin/time/DurationUnit;->MICROSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p0, p1, v0}, Lkotlin/time/Duration;->toLong-impl(JLkotlin/time/DurationUnit;)J
@@ -1232,7 +1230,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 662
+    .line 661
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInMillis-impl(J)Z
 
     move-result v0
@@ -1266,7 +1264,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 645
+    .line 644
     sget-object v0, Lkotlin/time/DurationUnit;->MINUTES:Lkotlin/time/DurationUnit;
 
     invoke-static {p0, p1, v0}, Lkotlin/time/Duration;->toLong-impl(JLkotlin/time/DurationUnit;)J
@@ -1280,16 +1278,16 @@
     .locals 4
     .param p0, "arg0"    # J
 
-    .line 688
+    .line 687
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v0
 
-    .line 689
+    .line 688
     .local v0, "value":J
     nop
 
-    .line 690
+    .line 689
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInNanos-impl(J)Z
 
     move-result v2
@@ -1300,7 +1298,7 @@
 
     goto :goto_0
 
-    .line 691
+    .line 690
     :cond_0
     const-wide v2, 0x8637bd05af6L
 
@@ -1312,7 +1310,7 @@
 
     goto :goto_0
 
-    .line 692
+    .line 691
     :cond_1
     const-wide v2, -0x8637bd05af6L
 
@@ -1324,13 +1322,13 @@
 
     goto :goto_0
 
-    .line 693
+    .line 692
     :cond_2
     invoke-static {v0, v1}, Lkotlin/time/DurationKt;->access$millisToNanos(J)J
 
     move-result-wide v2
 
-    .line 689
+    .line 688
     :goto_0
     return-wide v2
 .end method
@@ -1339,7 +1337,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 653
+    .line 652
     sget-object v0, Lkotlin/time/DurationUnit;->SECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p0, p1, v0}, Lkotlin/time/Duration;->toLong-impl(JLkotlin/time/DurationUnit;)J
@@ -1359,7 +1357,7 @@
     .locals 4
     .param p0, "arg0"    # J
 
-    .line 558
+    .line 557
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
 
     move-result v0
@@ -1375,9 +1373,7 @@
 
     move-result-wide v0
 
-    const/16 v2, 0x3c
-
-    int-to-long v2, v2
+    const-wide/16 v2, 0x3c
 
     rem-long/2addr v0, v2
 
@@ -1397,10 +1393,10 @@
     .locals 4
     .param p0, "arg0"    # J
 
-    .line 566
+    .line 565
     nop
 
-    .line 567
+    .line 566
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
 
     move-result v0
@@ -1411,7 +1407,7 @@
 
     goto :goto_0
 
-    .line 568
+    .line 567
     :cond_0
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInMillis-impl(J)Z
 
@@ -1423,9 +1419,7 @@
 
     move-result-wide v0
 
-    const/16 v2, 0x3e8
-
-    int-to-long v2, v2
+    const-wide/16 v2, 0x3e8
 
     rem-long/2addr v0, v2
 
@@ -1437,21 +1431,19 @@
 
     goto :goto_0
 
-    .line 569
+    .line 568
     :cond_1
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v0
 
-    const v2, 0x3b9aca00
-
-    int-to-long v2, v2
+    const-wide/32 v2, 0x3b9aca00
 
     rem-long/2addr v0, v2
 
     long-to-int v0, v0
 
-    .line 570
+    .line 569
     :goto_0
     return v0
 .end method
@@ -1466,7 +1458,7 @@
     .locals 4
     .param p0, "arg0"    # J
 
-    .line 562
+    .line 561
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
 
     move-result v0
@@ -1482,9 +1474,7 @@
 
     move-result-wide v0
 
-    const/16 v2, 0x3c
-
-    int-to-long v2, v2
+    const-wide/16 v2, 0x3c
 
     rem-long/2addr v0, v2
 
@@ -1498,7 +1488,7 @@
     .locals 1
     .param p0, "arg0"    # J
 
-    .line 41
+    .line 40
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInNanos-impl(J)Z
 
     move-result v0
@@ -1522,7 +1512,7 @@
 
     const/4 v0, 0x0
 
-    .line 38
+    .line 37
     .local v0, "$i$f$getUnitDiscriminator-impl":I
     long-to-int v1, p0
 
@@ -1535,7 +1525,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 37
+    .line 36
     const/4 v0, 0x1
 
     shr-long v0, p0, v0
@@ -1557,7 +1547,7 @@
     .locals 1
     .param p0, "arg0"    # J
 
-    .line 469
+    .line 468
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
 
     move-result v0
@@ -1571,10 +1561,10 @@
     .locals 3
     .param p0, "arg0"    # J
 
-    .line 40
+    .line 39
     const/4 v0, 0x0
 
-    .line 1061
+    .line 1064
     .local v0, "$i$f$getUnitDiscriminator-impl":I
     long-to-int v1, p0
 
@@ -1582,7 +1572,7 @@
 
     and-int/lit8 v0, v1, 0x1
 
-    .line 40
+    .line 39
     .end local v0    # "$i$f$getUnitDiscriminator-impl":I
     if-ne v0, v2, :cond_0
 
@@ -1599,10 +1589,10 @@
     .locals 3
     .param p0, "arg0"    # J
 
-    .line 39
+    .line 38
     const/4 v0, 0x0
 
-    .line 1060
+    .line 1063
     .local v0, "$i$f$getUnitDiscriminator-impl":I
     long-to-int v1, p0
 
@@ -1610,7 +1600,7 @@
 
     and-int/lit8 v0, v1, 0x1
 
-    .line 39
+    .line 38
     .end local v0    # "$i$f$getUnitDiscriminator-impl":I
     if-nez v0, :cond_0
 
@@ -1627,7 +1617,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 466
+    .line 465
     sget-wide v0, Lkotlin/time/Duration;->INFINITE:J
 
     cmp-long v0, p0, v0
@@ -1659,7 +1649,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 460
+    .line 459
     const-wide/16 v0, 0x0
 
     cmp-long v0, p0, v0
@@ -1681,7 +1671,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 463
+    .line 462
     const-wide/16 v0, 0x0
 
     cmp-long v0, p0, v0
@@ -1704,7 +1694,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 328
+    .line 327
     invoke-static {p2, p3}, Lkotlin/time/Duration;->unaryMinus-UwyO8pc(J)J
 
     move-result-wide v0
@@ -1721,17 +1711,17 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 284
+    .line 283
     nop
 
-    .line 285
+    .line 284
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    .line 286
+    .line 285
     invoke-static {p2, p3}, Lkotlin/time/Duration;->isFinite-impl(J)Z
 
     move-result v0
@@ -1748,7 +1738,7 @@
 
     goto :goto_0
 
-    .line 289
+    .line 288
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -1758,12 +1748,12 @@
 
     throw v0
 
-    .line 287
+    .line 286
     :cond_1
     :goto_0
     return-wide p0
 
-    .line 291
+    .line 290
     :cond_2
     invoke-static {p2, p3}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
 
@@ -1773,34 +1763,34 @@
 
     return-wide p2
 
-    .line 294
+    .line 293
     :cond_3
     nop
 
-    .line 295
+    .line 294
     const/4 v0, 0x0
 
-    .line 1063
+    .line 1066
     .local v0, "$i$f$getUnitDiscriminator-impl":I
     long-to-int v1, p0
 
     and-int/lit8 v0, v1, 0x1
 
-    .line 295
+    .line 294
     .end local v0    # "$i$f$getUnitDiscriminator-impl":I
     const/4 v1, 0x0
 
-    .line 1063
+    .line 1066
     .local v1, "$i$f$getUnitDiscriminator-impl":I
     long-to-int v2, p2
 
     and-int/lit8 v1, v2, 0x1
 
-    .line 295
+    .line 294
     .end local v1    # "$i$f$getUnitDiscriminator-impl":I
     if-ne v0, v1, :cond_5
 
-    .line 296
+    .line 295
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v0
@@ -1811,18 +1801,18 @@
 
     add-long/2addr v0, v2
 
-    .line 297
+    .line 296
     .local v0, "result":J
     nop
 
-    .line 298
+    .line 297
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInNanos-impl(J)Z
 
     move-result v2
 
     if-eqz v2, :cond_4
 
-    .line 299
+    .line 298
     invoke-static {v0, v1}, Lkotlin/time/DurationKt;->access$durationOfNanosNormalized(J)J
 
     move-result-wide v2
@@ -1831,7 +1821,7 @@
 
     goto :goto_1
 
-    .line 301
+    .line 300
     :cond_4
     invoke-static {v0, v1}, Lkotlin/time/DurationKt;->access$durationOfMillisNormalized(J)J
 
@@ -1842,7 +1832,7 @@
     .end local v0    # "result":J
     goto :goto_1
 
-    .line 304
+    .line 303
     :cond_5
     invoke-static {p0, p1}, Lkotlin/time/Duration;->isInMillis-impl(J)Z
 
@@ -1850,7 +1840,7 @@
 
     if-eqz v0, :cond_6
 
-    .line 305
+    .line 304
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v3
@@ -1875,7 +1865,7 @@
     .local v0, "arg0":J
     goto :goto_1
 
-    .line 307
+    .line 306
     .end local v0    # "arg0":J
     .restart local p0    # "arg0":J
     :cond_6
@@ -1895,7 +1885,7 @@
 
     move-result-wide v2
 
-    .line 294
+    .line 293
     :goto_1
     return-wide v2
 .end method
@@ -1905,12 +1895,12 @@
     .param p0, "arg0"    # J
     .param p2, "scale"    # D
 
-    .line 385
+    .line 384
     invoke-static {p2, p3}, Lkotlin/math/MathKt;->roundToInt(D)I
 
     move-result v0
 
-    .line 386
+    .line 385
     .local v0, "intScale":I
     int-to-double v1, v0
 
@@ -1928,20 +1918,20 @@
     :goto_0
     if-eqz v1, :cond_1
 
-    .line 387
+    .line 386
     invoke-static {p0, p1, v0}, Lkotlin/time/Duration;->times-UwyO8pc(JI)J
 
     move-result-wide v1
 
     return-wide v1
 
-    .line 390
+    .line 389
     :cond_1
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getStorageUnit-impl(J)Lkotlin/time/DurationUnit;
 
     move-result-object v1
 
-    .line 391
+    .line 390
     .local v1, "unit":Lkotlin/time/DurationUnit;
     invoke-static {p0, p1, v1}, Lkotlin/time/Duration;->toDouble-impl(JLkotlin/time/DurationUnit;)D
 
@@ -1949,7 +1939,7 @@
 
     mul-double/2addr v2, p2
 
-    .line 392
+    .line 391
     .local v2, "result":D
     invoke-static {v2, v3, v1}, Lkotlin/time/DurationKt;->toDuration(DLkotlin/time/DurationUnit;)J
 
@@ -1963,7 +1953,7 @@
     .param p0, "arg0"    # J
     .param p2, "scale"    # I
 
-    .line 337
+    .line 336
     move/from16 v0, p2
 
     invoke-static/range {p0 .. p1}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
@@ -1972,30 +1962,30 @@
 
     if-eqz v1, :cond_2
 
-    .line 338
+    .line 337
     nop
 
-    .line 339
+    .line 338
     if-eqz v0, :cond_1
 
-    .line 340
+    .line 339
     if-lez v0, :cond_0
 
     move-wide/from16 v1, p0
 
     goto :goto_0
 
-    .line 341
+    .line 340
     :cond_0
     invoke-static/range {p0 .. p1}, Lkotlin/time/Duration;->unaryMinus-UwyO8pc(J)J
 
     move-result-wide v1
 
-    .line 338
+    .line 337
     :goto_0
     return-wide v1
 
-    .line 339
+    .line 338
     :cond_1
     new-instance v1, Ljava/lang/IllegalArgumentException;
 
@@ -2005,7 +1995,7 @@
 
     throw v1
 
-    .line 344
+    .line 343
     :cond_2
     if-nez v0, :cond_3
 
@@ -2013,19 +2003,19 @@
 
     return-wide v1
 
-    .line 346
+    .line 345
     :cond_3
     invoke-static/range {p0 .. p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v1
 
-    .line 347
+    .line 346
     .local v1, "value":J
     int-to-long v3, v0
 
     mul-long/2addr v3, v1
 
-    .line 348
+    .line 347
     .local v3, "result":J
     invoke-static/range {p0 .. p1}, Lkotlin/time/Duration;->isInNanos-impl(J)Z
 
@@ -2033,7 +2023,7 @@
 
     if-eqz v5, :cond_9
 
-    .line 349
+    .line 348
     const-wide/32 v10, -0x7fffffff
 
     cmp-long v5, v10, v1
@@ -2053,7 +2043,7 @@
     :cond_4
     if-eqz v10, :cond_5
 
-    .line 351
+    .line 350
     invoke-static {v3, v4}, Lkotlin/time/DurationKt;->access$durationOfNanos(J)J
 
     move-result-wide v5
@@ -2062,7 +2052,7 @@
 
     goto/16 :goto_1
 
-    .line 353
+    .line 352
     :cond_5
     int-to-long v10, v0
 
@@ -2072,7 +2062,7 @@
 
     if-nez v5, :cond_6
 
-    .line 354
+    .line 353
     invoke-static {v3, v4}, Lkotlin/time/DurationKt;->access$durationOfNanosNormalized(J)J
 
     move-result-wide v5
@@ -2081,13 +2071,13 @@
 
     goto/16 :goto_1
 
-    .line 356
+    .line 355
     :cond_6
     invoke-static {v1, v2}, Lkotlin/time/DurationKt;->access$nanosToMillis(J)J
 
     move-result-wide v10
 
-    .line 357
+    .line 356
     .local v10, "millis":J
     invoke-static {v10, v11}, Lkotlin/time/DurationKt;->access$millisToNanos(J)J
 
@@ -2095,13 +2085,13 @@
 
     sub-long v12, v1, v12
 
-    .line 358
+    .line 357
     .local v12, "remNanos":J
     int-to-long v14, v0
 
     mul-long/2addr v14, v10
 
-    .line 359
+    .line 358
     .local v14, "resultMillis":J
     int-to-long v6, v0
 
@@ -2113,7 +2103,7 @@
 
     add-long/2addr v5, v14
 
-    .line 360
+    .line 359
     .local v5, "totalMillis":J
     int-to-long v8, v0
 
@@ -2131,7 +2121,7 @@
 
     if-ltz v7, :cond_7
 
-    .line 361
+    .line 360
     new-instance v7, Lkotlin/ranges/LongRange;
 
     move-wide/from16 v16, v1
@@ -2158,13 +2148,13 @@
 
     goto :goto_1
 
-    .line 360
+    .line 359
     .end local v16    # "value":J
     .restart local v1    # "value":J
     :cond_7
     move-wide/from16 v16, v1
 
-    .line 363
+    .line 362
     .end local v1    # "value":J
     .restart local v16    # "value":J
     invoke-static/range {v16 .. v17}, Lkotlin/math/MathKt;->getSign(J)I
@@ -2194,7 +2184,7 @@
     .end local v14    # "resultMillis":J
     goto :goto_1
 
-    .line 368
+    .line 367
     .end local v16    # "value":J
     .restart local v1    # "value":J
     :cond_9
@@ -2210,7 +2200,7 @@
 
     if-nez v1, :cond_a
 
-    .line 369
+    .line 368
     new-instance v1, Lkotlin/ranges/LongRange;
 
     const-wide v5, -0x3fffffffffffffffL    # -2.0000000000000004
@@ -2231,7 +2221,7 @@
 
     goto :goto_1
 
-    .line 371
+    .line 370
     :cond_a
     invoke-static/range {v16 .. v17}, Lkotlin/math/MathKt;->getSign(J)I
 
@@ -2252,7 +2242,7 @@
     :cond_b
     sget-wide v5, Lkotlin/time/Duration;->NEG_INFINITE:J
 
-    .line 348
+    .line 347
     :goto_1
     return-wide v5
 .end method
@@ -2281,7 +2271,7 @@
 
     const/4 v0, 0x0
 
-    .line 549
+    .line 548
     .local v0, "$i$f$toComponents-impl":I
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getInWholeSeconds-impl(J)J
 
@@ -2332,7 +2322,7 @@
 
     const/4 v0, 0x0
 
-    .line 534
+    .line 533
     .local v0, "$i$f$toComponents-impl":I
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getInWholeMinutes-impl(J)J
 
@@ -2393,7 +2383,7 @@
 
     const/4 v0, 0x0
 
-    .line 518
+    .line 517
     .local v0, "$i$f$toComponents-impl":I
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getInWholeHours-impl(J)J
 
@@ -2464,7 +2454,7 @@
 
     const/4 v0, 0x0
 
-    .line 501
+    .line 500
     .local v0, "$i$f$toComponents-impl":I
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getInWholeDays-impl(J)J
 
@@ -2526,10 +2516,10 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 583
+    .line 582
     nop
 
-    .line 584
+    .line 583
     sget-wide v0, Lkotlin/time/Duration;->INFINITE:J
 
     cmp-long v0, p0, v0
@@ -2540,7 +2530,7 @@
 
     goto :goto_0
 
-    .line 585
+    .line 584
     :cond_0
     sget-wide v0, Lkotlin/time/Duration;->NEG_INFINITE:J
 
@@ -2552,7 +2542,7 @@
 
     goto :goto_0
 
-    .line 588
+    .line 587
     :cond_1
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
@@ -2568,7 +2558,7 @@
 
     move-result-wide v0
 
-    .line 583
+    .line 582
     :goto_0
     return-wide v0
 .end method
@@ -2582,7 +2572,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 620
+    .line 619
     invoke-static {p0, p1, p2}, Lkotlin/time/Duration;->toLong-impl(JLkotlin/time/DurationUnit;)J
 
     move-result-wide v1
@@ -2604,7 +2594,7 @@
     .locals 22
     .param p0, "arg0"    # J
 
-    .line 816
+    .line 815
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -2614,7 +2604,7 @@
     .local v3, "$this$toIsoString_impl_u24lambda_u245":Ljava/lang/StringBuilder;
     const/4 v9, 0x0
 
-    .line 817
+    .line 816
     .local v9, "$i$a$-buildString-Duration$toIsoString$1":I
     invoke-static/range {p0 .. p1}, Lkotlin/time/Duration;->isNegative-impl(J)Z
 
@@ -2626,13 +2616,13 @@
 
     invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 818
+    .line 817
     :cond_0
     const-string v1, "PT"
 
     invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 819
+    .line 818
     invoke-static/range {p0 .. p1}, Lkotlin/time/Duration;->getAbsoluteValue-UwyO8pc(J)J
 
     move-result-wide v10
@@ -2640,7 +2630,7 @@
     .local v10, "arg0$iv":J
     const/4 v12, 0x0
 
-    .line 1073
+    .line 1076
     .local v12, "$i$f$toComponents-impl":I
     invoke-static {v10, v11}, Lkotlin/time/Duration;->getInWholeHours-impl(J)J
 
@@ -2668,14 +2658,14 @@
     .local v14, "hours":J
     const/16 v16, 0x0
 
-    .line 821
+    .line 820
     .local v16, "$i$a$-toComponents-impl-Duration$toIsoString$1$1":I
     nop
 
-    .line 820
+    .line 819
     nop
 
-    .line 822
+    .line 821
     .restart local v1    # "hours":J
     invoke-static/range {p0 .. p1}, Lkotlin/time/Duration;->isInfinite-impl(J)Z
 
@@ -2683,10 +2673,10 @@
 
     if-eqz v6, :cond_1
 
-    .line 824
+    .line 823
     const-wide v1, 0x9184e729fffL
 
-    .line 826
+    .line 825
     :cond_1
     const-wide/16 v6, 0x0
 
@@ -2708,7 +2698,7 @@
     :goto_0
     move/from16 v17, v6
 
-    .line 827
+    .line 826
     .local v17, "hasHours":Z
     if-nez v4, :cond_4
 
@@ -2728,7 +2718,7 @@
     :goto_2
     move/from16 v18, v6
 
-    .line 828
+    .line 827
     .local v18, "hasSeconds":Z
     if-nez v13, :cond_6
 
@@ -2745,11 +2735,11 @@
     :goto_3
     move/from16 v19, v7
 
-    .line 829
+    .line 828
     .local v19, "hasMinutes":Z
     if-eqz v17, :cond_7
 
-    .line 830
+    .line 829
     invoke-virtual {v3, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     move-result-object v6
@@ -2758,11 +2748,11 @@
 
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 832
+    .line 831
     :cond_7
     if-eqz v19, :cond_8
 
-    .line 833
+    .line 832
     invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v6
@@ -2771,7 +2761,7 @@
 
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 835
+    .line 834
     :cond_8
     if-nez v18, :cond_a
 
@@ -2786,7 +2776,7 @@
 
     goto :goto_5
 
-    .line 836
+    .line 835
     :cond_a
     :goto_4
     const-string v7, "S"
@@ -2803,11 +2793,11 @@
     .local v20, "hours":J
     invoke-static/range {v1 .. v8}, Lkotlin/time/Duration;->appendFractional-impl(JLjava/lang/StringBuilder;IIILjava/lang/String;Z)V
 
-    .line 838
+    .line 837
     :goto_5
     nop
 
-    .line 1073
+    .line 1076
     .end local v4    # "seconds":I
     .end local v5    # "nanoseconds":I
     .end local v13    # "minutes":I
@@ -2819,19 +2809,19 @@
     .end local v20    # "hours":J
     nop
 
-    .line 839
+    .line 838
     .end local v10    # "arg0$iv":J
     .end local v12    # "$i$f$toComponents-impl":I
     nop
 
-    .line 816
+    .line 815
     .end local v3    # "$this$toIsoString_impl_u24lambda_u245":Ljava/lang/StringBuilder;
     .end local v9    # "$i$a$-buildString-Duration$toIsoString$1":I
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    .line 839
+    .line 838
     return-object v0
 .end method
 
@@ -2844,10 +2834,10 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 603
+    .line 602
     nop
 
-    .line 604
+    .line 603
     sget-wide v0, Lkotlin/time/Duration;->INFINITE:J
 
     cmp-long v0, p0, v0
@@ -2858,7 +2848,7 @@
 
     goto :goto_0
 
-    .line 605
+    .line 604
     :cond_0
     sget-wide v0, Lkotlin/time/Duration;->NEG_INFINITE:J
 
@@ -2870,7 +2860,7 @@
 
     goto :goto_0
 
-    .line 606
+    .line 605
     :cond_1
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
@@ -2884,7 +2874,7 @@
 
     move-result-wide v0
 
-    .line 603
+    .line 602
     :goto_0
     return-wide v0
 .end method
@@ -2893,10 +2883,10 @@
     .locals 27
     .param p0, "arg0"    # J
 
-    .line 720
+    .line 719
     nop
 
-    .line 721
+    .line 720
     const-wide/16 v0, 0x0
 
     cmp-long v2, p0, v0
@@ -2907,7 +2897,7 @@
 
     goto/16 :goto_7
 
-    .line 722
+    .line 721
     :cond_0
     sget-wide v2, Lkotlin/time/Duration;->INFINITE:J
 
@@ -2919,7 +2909,7 @@
 
     goto/16 :goto_7
 
-    .line 723
+    .line 722
     :cond_1
     sget-wide v2, Lkotlin/time/Duration;->NEG_INFINITE:J
 
@@ -2931,13 +2921,13 @@
 
     goto/16 :goto_7
 
-    .line 725
+    .line 724
     :cond_2
     invoke-static/range {p0 .. p1}, Lkotlin/time/Duration;->isNegative-impl(J)Z
 
     move-result v2
 
-    .line 726
+    .line 725
     .local v2, "isNegative":Z
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -2948,7 +2938,7 @@
     .local v6, "$this$toString_impl_u24lambda_u241":Ljava/lang/StringBuilder;
     const/4 v12, 0x0
 
-    .line 727
+    .line 726
     .local v12, "$i$a$-buildString-Duration$toString$1":I
     if-eqz v2, :cond_3
 
@@ -2956,7 +2946,7 @@
 
     invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 728
+    .line 727
     :cond_3
     invoke-static/range {p0 .. p1}, Lkotlin/time/Duration;->getAbsoluteValue-UwyO8pc(J)J
 
@@ -2965,7 +2955,7 @@
     .local v13, "arg0$iv":J
     const/4 v15, 0x0
 
-    .line 1065
+    .line 1068
     .local v15, "$i$f$toComponents-impl":I
     invoke-static {v13, v14}, Lkotlin/time/Duration;->getInWholeDays-impl(J)J
 
@@ -2994,7 +2984,7 @@
     .local v9, "nanoseconds":I
     const/16 v17, 0x0
 
-    .line 729
+    .line 728
     .local v17, "$i$a$-toComponents-impl-Duration$toString$1$1":I
     cmp-long v0, v4, v0
 
@@ -3009,7 +2999,7 @@
     :cond_4
     move v0, v1
 
-    .line 730
+    .line 729
     .local v0, "hasDays":Z
     :goto_0
     if-eqz v7, :cond_5
@@ -3024,7 +3014,7 @@
     :goto_1
     move/from16 v18, v11
 
-    .line 731
+    .line 730
     .local v18, "hasHours":Z
     if-eqz v8, :cond_6
 
@@ -3038,7 +3028,7 @@
     :goto_2
     move/from16 v19, v11
 
-    .line 732
+    .line 731
     .local v19, "hasMinutes":Z
     if-nez v16, :cond_7
 
@@ -3047,16 +3037,16 @@
     :cond_7
     const/4 v1, 0x1
 
-    .line 733
+    .line 732
     .local v1, "hasSeconds":Z
     :cond_8
     const/4 v11, 0x0
 
-    .line 734
+    .line 733
     .local v11, "components":I
     if-eqz v0, :cond_9
 
-    .line 735
+    .line 734
     invoke-virtual {v6, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     move-result-object v10
@@ -3069,18 +3059,18 @@
 
     invoke-virtual {v10, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 736
+    .line 735
     add-int/lit8 v11, v11, 0x1
 
     goto :goto_3
 
-    .line 734
+    .line 733
     .end local v21    # "hasDays":Z
     .restart local v0    # "hasDays":Z
     :cond_9
     move/from16 v21, v0
 
-    .line 738
+    .line 737
     .end local v0    # "hasDays":Z
     .restart local v21    # "hasDays":Z
     :goto_3
@@ -3094,7 +3084,7 @@
 
     if-eqz v1, :cond_c
 
-    .line 739
+    .line 738
     :cond_a
     add-int/lit8 v10, v11, 0x1
 
@@ -3104,7 +3094,7 @@
 
     invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 740
+    .line 739
     :cond_b
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -3116,7 +3106,7 @@
 
     move v11, v10
 
-    .line 742
+    .line 741
     .end local v10    # "components":I
     .restart local v11    # "components":I
     :cond_c
@@ -3128,7 +3118,7 @@
 
     if-eqz v21, :cond_f
 
-    .line 743
+    .line 742
     :cond_d
     add-int/lit8 v0, v11, 0x1
 
@@ -3140,7 +3130,7 @@
 
     invoke-virtual {v6, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 744
+    .line 743
     :cond_e
     invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -3152,13 +3142,13 @@
 
     move v11, v0
 
-    .line 746
+    .line 745
     .end local v0    # "components":I
     .restart local v11    # "components":I
     :cond_f
     if-eqz v1, :cond_15
 
-    .line 747
+    .line 746
     add-int/lit8 v0, v11, 0x1
 
     .end local v11    # "components":I
@@ -3169,11 +3159,11 @@
 
     invoke-virtual {v6, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 748
+    .line 747
     :cond_10
     nop
 
-    .line 749
+    .line 748
     if-nez v16, :cond_14
 
     if-nez v21, :cond_14
@@ -3198,13 +3188,13 @@
 
     goto/16 :goto_4
 
-    .line 751
+    .line 750
     :cond_11
     const v10, 0xf4240
 
     if-lt v9, v10, :cond_12
 
-    .line 752
+    .line 751
     move v11, v7
 
     .end local v7    # "hours":I
@@ -3264,7 +3254,7 @@
 
     goto :goto_5
 
-    .line 753
+    .line 752
     .end local v20    # "hours":I
     .end local v22    # "days":J
     .end local v24    # "minutes":I
@@ -3306,7 +3296,7 @@
 
     if-lt v0, v4, :cond_13
 
-    .line 754
+    .line 753
     div-int/lit16 v7, v0, 0x3e8
 
     rem-int/lit16 v8, v0, 0x3e8
@@ -3325,7 +3315,7 @@
 
     goto :goto_5
 
-    .line 756
+    .line 755
     :cond_13
     invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -3339,7 +3329,7 @@
 
     goto :goto_5
 
-    .line 749
+    .line 748
     .end local v20    # "hours":I
     .end local v22    # "days":J
     .end local v24    # "minutes":I
@@ -3366,7 +3356,7 @@
 
     const/4 v1, 0x1
 
-    .line 750
+    .line 749
     .end local v1    # "hasSeconds":Z
     .end local v4    # "days":J
     .end local v7    # "hours":I
@@ -3397,7 +3387,7 @@
     .local v8, "nanoseconds":I
     invoke-static/range {v4 .. v11}, Lkotlin/time/Duration;->appendFractional-impl(JLjava/lang/StringBuilder;IIILjava/lang/String;Z)V
 
-    .line 759
+    .line 758
     .end local v8    # "nanoseconds":I
     .restart local v0    # "nanoseconds":I
     :goto_5
@@ -3405,7 +3395,7 @@
 
     goto :goto_6
 
-    .line 746
+    .line 745
     .end local v0    # "nanoseconds":I
     .end local v20    # "hours":I
     .end local v22    # "days":J
@@ -3434,7 +3424,7 @@
 
     const/4 v1, 0x1
 
-    .line 759
+    .line 758
     .end local v1    # "hasSeconds":Z
     .end local v4    # "days":J
     .end local v8    # "minutes":I
@@ -3461,11 +3451,11 @@
 
     invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 760
+    .line 759
     :cond_16
     nop
 
-    .line 1065
+    .line 1068
     .end local v0    # "nanoseconds":I
     .end local v7    # "seconds":I
     .end local v11    # "components":I
@@ -3479,19 +3469,19 @@
     .end local v26    # "hasSeconds":Z
     nop
 
-    .line 761
+    .line 760
     .end local v13    # "arg0$iv":J
     .end local v15    # "$i$f$toComponents-impl":I
     nop
 
-    .line 726
+    .line 725
     .end local v6    # "$this$toString_impl_u24lambda_u241":Ljava/lang/StringBuilder;
     .end local v12    # "$i$a$-buildString-Duration$toString$1":I
     invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    .line 763
+    .line 762
     .end local v2    # "isNegative":Z
     :goto_7
     return-object v0
@@ -3507,7 +3497,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 796
+    .line 795
     if-ltz p3, :cond_0
 
     const/4 v0, 0x1
@@ -3520,12 +3510,12 @@
     :goto_0
     if-eqz v0, :cond_2
 
-    .line 797
+    .line 796
     invoke-static {p0, p1, p2}, Lkotlin/time/Duration;->toDouble-impl(JLkotlin/time/DurationUnit;)D
 
     move-result-wide v0
 
-    .line 798
+    .line 797
     .local v0, "number":D
     invoke-static {v0, v1}, Ljava/lang/Double;->isInfinite(D)Z
 
@@ -3539,7 +3529,7 @@
 
     return-object v2
 
-    .line 799
+    .line 798
     :cond_1
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -3573,12 +3563,12 @@
 
     return-object v2
 
-    .line 1072
+    .line 1075
     .end local v0    # "number":D
     :cond_2
     const/4 v0, 0x0
 
-    .line 796
+    .line 795
     .local v0, "$i$a$-require-Duration$toString$2":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -3613,7 +3603,7 @@
 .method public static synthetic toString-impl$default(JLkotlin/time/DurationUnit;IILjava/lang/Object;)Ljava/lang/String;
     .locals 0
 
-    .line 795
+    .line 794
     and-int/lit8 p4, p4, 0x2
 
     if-eqz p4, :cond_0
@@ -3637,12 +3627,12 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 452
+    .line 451
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getStorageUnit-impl(J)Lkotlin/time/DurationUnit;
 
     move-result-object v0
 
-    .line 453
+    .line 452
     .local v0, "storageUnit":Lkotlin/time/DurationUnit;
     move-object v1, v0
 
@@ -3662,7 +3652,7 @@
 
     goto :goto_0
 
-    .line 454
+    .line 453
     :cond_0
     const-wide/16 v1, 0x1
 
@@ -3670,7 +3660,7 @@
 
     move-result-wide v1
 
-    .line 455
+    .line 454
     .local v1, "scale":J
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
@@ -3684,7 +3674,7 @@
 
     sub-long/2addr v3, v5
 
-    .line 456
+    .line 455
     .local v3, "result":J
     invoke-static {v3, v4, v0}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
 
@@ -3692,7 +3682,7 @@
 
     return-wide v5
 
-    .line 453
+    .line 452
     .end local v1    # "scale":J
     .end local v3    # "result":J
     :cond_1
@@ -3704,7 +3694,7 @@
     .locals 4
     .param p0, "arg0"    # J
 
-    .line 275
+    .line 274
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getValue-impl(J)J
 
     move-result-wide v0
@@ -3713,13 +3703,13 @@
 
     const/4 v2, 0x0
 
-    .line 1062
+    .line 1065
     .local v2, "$i$f$getUnitDiscriminator-impl":I
     long-to-int v3, p0
 
     and-int/lit8 v2, v3, 0x1
 
-    .line 275
+    .line 274
     .end local v2    # "$i$f$getUnitDiscriminator-impl":I
     invoke-static {v0, v1, v2}, Lkotlin/time/DurationKt;->access$durationOf(JI)J
 
@@ -3754,14 +3744,14 @@
     .locals 2
     .param p1, "other"    # J
 
-    .line 474
+    .line 473
     iget-wide v0, p0, Lkotlin/time/Duration;->rawValue:J
 
     invoke-static {v0, v1, p1, p2}, Lkotlin/time/Duration;->compareTo-LRDsOJo(JJ)I
 
     move-result v0
 
-    .line 481
+    .line 480
     return v0
 .end method
 
@@ -3792,14 +3782,14 @@
 .method public toString()Ljava/lang/String;
     .locals 2
 
-    .line 720
+    .line 719
     iget-wide v0, p0, Lkotlin/time/Duration;->rawValue:J
 
     invoke-static {v0, v1}, Lkotlin/time/Duration;->toString-impl(J)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 763
+    .line 762
     return-object v0
 .end method
 

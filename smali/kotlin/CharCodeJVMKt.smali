@@ -20,7 +20,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -32,7 +32,7 @@
     .locals 1
     .param p0, "code"    # S
 
-    .line 17
+    .line 16
     const v0, 0xffff
 
     and-int/2addr v0, p0

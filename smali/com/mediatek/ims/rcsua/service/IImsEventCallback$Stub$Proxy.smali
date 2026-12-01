@@ -1,4 +1,4 @@
-.class Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub$Proxy;
+.class final Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub$Proxy;
 .super Ljava/lang/Object;
 .source "IImsEventCallback.java"
 
@@ -12,7 +12,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0xa
+    accessFlags = 0x1a
     name = "Proxy"
 .end annotation
 
@@ -26,13 +26,13 @@
     .locals 0
     .param p1, "remote"    # Landroid/os/IBinder;
 
-    .line 111
+    .line 106
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 112
+    .line 107
     iput-object p1, p0, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    .line 113
+    .line 108
     return-void
 .end method
 
@@ -41,16 +41,16 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 116
+    .line 111
     iget-object v0, p0, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     return-object v0
 .end method
 
-.method public getInterfaceDescriptor()Ljava/lang/String;
+.method public final getInterfaceDescriptor()Ljava/lang/String;
     .locals 1
 
-    .line 120
+    .line 115
     const-string v0, "com.mediatek.ims.rcsua.service.IImsEventCallback"
 
     return-object v0
@@ -65,24 +65,24 @@
         }
     .end annotation
 
-    .line 148
+    .line 143
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 150
+    .line 145
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcsua.service.IImsEventCallback"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 151
+    .line 146
     const/4 v1, 0x0
 
     invoke-static {v0, p1, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
 
-    .line 152
+    .line 147
     iget-object v1, p0, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -95,22 +95,22 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 155
+    .line 150
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 156
+    .line 151
     nop
 
-    .line 157
+    .line 152
     return-void
 
-    .line 155
+    .line 150
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 156
+    .line 151
     throw v1
 .end method
 
@@ -123,24 +123,24 @@
         }
     .end annotation
 
-    .line 136
+    .line 131
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 138
+    .line 133
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcsua.service.IImsEventCallback"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 139
+    .line 134
     const/4 v1, 0x0
 
     invoke-static {v0, p1, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
 
-    .line 140
+    .line 135
     iget-object v1, p0, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -153,22 +153,22 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 143
+    .line 138
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 144
+    .line 139
     nop
 
-    .line 145
+    .line 140
     return-void
 
-    .line 143
+    .line 138
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 144
+    .line 139
     throw v1
 .end method
 
@@ -181,24 +181,24 @@
         }
     .end annotation
 
-    .line 124
+    .line 119
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 126
+    .line 121
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcsua.service.IImsEventCallback"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 127
+    .line 122
     const/4 v1, 0x0
 
     invoke-static {v0, p1, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
 
-    .line 128
+    .line 123
     iget-object v1, p0, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -209,22 +209,22 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 131
+    .line 126
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 132
+    .line 127
     nop
 
-    .line 133
+    .line 128
     return-void
 
-    .line 131
+    .line 126
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 132
+    .line 127
     throw v1
 .end method
 
@@ -237,22 +237,22 @@
         }
     .end annotation
 
-    .line 160
+    .line 155
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 162
+    .line 157
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcsua.service.IImsEventCallback"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 163
+    .line 158
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 164
+    .line 159
     iget-object v1, p0, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -265,21 +265,21 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 167
+    .line 162
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 168
+    .line 163
     nop
 
-    .line 169
+    .line 164
     return-void
 
-    .line 167
+    .line 162
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 168
+    .line 163
     throw v1
 .end method

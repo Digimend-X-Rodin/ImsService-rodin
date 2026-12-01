@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nIndent.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Indent.kt\nkotlin/text/StringsKt__IndentKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n+ 4 _Strings.kt\nkotlin/text/StringsKt___StringsKt\n*L\n1#1,129:1\n119#1,2:131\n121#1,4:146\n126#1,2:159\n119#1,2:168\n121#1,4:183\n126#1,2:190\n1#2:130\n1#2:156\n1#2:187\n1#2:211\n1577#3,11:133\n1872#3,2:144\n1874#3:157\n1588#3:158\n774#3:161\n865#3,2:162\n1557#3:164\n1628#3,3:165\n1577#3,11:170\n1872#3,2:181\n1874#3:188\n1588#3:189\n1577#3,11:198\n1872#3,2:209\n1874#3:212\n1588#3:213\n158#4,6:150\n158#4,6:192\n*S KotlinDebug\n*F\n+ 1 Indent.kt\nkotlin/text/StringsKt__IndentKt\n*L\n42#1:131,2\n42#1:146,4\n42#1:159,2\n83#1:168,2\n83#1:183,4\n83#1:190,2\n42#1:156\n83#1:187\n120#1:211\n42#1:133,11\n42#1:144,2\n42#1:157\n42#1:158\n79#1:161\n79#1:162,2\n80#1:164\n80#1:165,3\n83#1:170,11\n83#1:181,2\n83#1:188\n83#1:189\n120#1:198,11\n120#1:209,2\n120#1:212\n120#1:213\n43#1:150,6\n107#1:192,6\n*E\n"
+    value = "SMAP\nIndent.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Indent.kt\nkotlin/text/StringsKt__IndentKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n+ 4 _Strings.kt\nkotlin/text/StringsKt___StringsKt\n*L\n1#1,129:1\n119#1,2:131\n121#1,4:146\n126#1,2:159\n119#1,2:168\n121#1,4:183\n126#1,2:190\n1#2:130\n1#2:156\n1#2:187\n1#2:211\n1583#3,11:133\n1878#3,2:144\n1880#3:157\n1594#3:158\n774#3:161\n865#3,2:162\n1563#3:164\n1634#3,3:165\n1583#3,11:170\n1878#3,2:181\n1880#3:188\n1594#3:189\n1583#3,11:198\n1878#3,2:209\n1880#3:212\n1594#3:213\n158#4,6:150\n158#4,6:192\n*S KotlinDebug\n*F\n+ 1 Indent.kt\nkotlin/text/StringsKt__IndentKt\n*L\n42#1:131,2\n42#1:146,4\n42#1:159,2\n83#1:168,2\n83#1:183,4\n83#1:190,2\n42#1:156\n83#1:187\n120#1:211\n42#1:133,11\n42#1:144,2\n42#1:157\n42#1:158\n79#1:161\n79#1:162,2\n80#1:164\n80#1:165,3\n83#1:170,11\n83#1:181,2\n83#1:188\n83#1:189\n120#1:198,11\n120#1:209,2\n120#1:212\n120#1:213\n43#1:150,6\n107#1:192,6\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -39,7 +39,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -125,17 +125,17 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    new-instance v0, Lkotlin/text/StringsKt__IndentKt$$ExternalSyntheticLambda1;
+    new-instance v0, Lkotlin/text/StringsKt__IndentKt$$1;
 
-    invoke-direct {v0}, Lkotlin/text/StringsKt__IndentKt$$ExternalSyntheticLambda1;-><init>()V
+    invoke-direct {v0}, Lkotlin/text/StringsKt__IndentKt$$1;-><init>()V
 
     goto :goto_1
 
     .line 111
     :cond_1
-    new-instance v0, Lkotlin/text/StringsKt__IndentKt$$ExternalSyntheticLambda2;
+    new-instance v0, Lkotlin/text/StringsKt__IndentKt$$2;
 
-    invoke-direct {v0, p0}, Lkotlin/text/StringsKt__IndentKt$$ExternalSyntheticLambda2;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p0}, Lkotlin/text/StringsKt__IndentKt$$2;-><init>(Ljava/lang/String;)V
 
     .line 112
     :goto_1
@@ -291,9 +291,9 @@
     move-result-object v0
 
     .line 94
-    new-instance v1, Lkotlin/text/StringsKt__IndentKt$$ExternalSyntheticLambda0;
+    new-instance v1, Lkotlin/text/StringsKt__IndentKt$$0;
 
-    invoke-direct {v1, p1}, Lkotlin/text/StringsKt__IndentKt$$ExternalSyntheticLambda0;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, p1}, Lkotlin/text/StringsKt__IndentKt$$0;-><init>(Ljava/lang/String;)V
 
     invoke-static {v0, v1}, Lkotlin/sequences/SequencesKt;->map(Lkotlin/sequences/Sequence;Lkotlin/jvm/functions/Function1;)Lkotlin/sequences/Sequence;
 
@@ -494,7 +494,7 @@
 
     move-result v11
 
-    if-eqz v11, :cond_7
+    if-eqz v11, :cond_6
 
     invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -505,36 +505,12 @@
 
     .end local v9    # "index$iv$iv$iv":I
     .local v12, "index$iv$iv$iv":I
-    if-gez v9, :cond_1
-
-    const/4 v13, 0x3
-
-    const/4 v14, 0x0
-
-    const/4 v15, 0x1
-
-    invoke-static {v15, v13, v14}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v13
-
-    if-eqz v13, :cond_0
+    if-gez v9, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
-    :cond_0
-    new-instance v9, Ljava/lang/ArithmeticException;
-
-    const-string v10, "Index overflow has happened."
-
-    invoke-direct {v9, v10}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v9
-
     .local v9, "index$iv$iv":I
-    :cond_1
-    :goto_1
+    :cond_0
     move-object v13, v11
 
     .local v13, "element$iv$iv":Ljava/lang/Object;
@@ -558,7 +534,7 @@
 
     .line 121
     .local v16, "$i$a$-mapIndexedNotNull-StringsKt__IndentKt$reindent$1":I
-    if-eqz v17, :cond_2
+    if-eqz v17, :cond_1
 
     move/from16 v18, v0
 
@@ -567,14 +543,14 @@
     .end local v17    # "index":I
     .local v0, "index":I
     .local v18, "$i$f$reindent":I
-    if-ne v0, v1, :cond_3
+    if-ne v0, v1, :cond_2
 
-    goto :goto_2
+    goto :goto_1
 
     .end local v18    # "$i$f$reindent":I
     .local v0, "$i$f$reindent":I
     .restart local v17    # "index":I
-    :cond_2
+    :cond_1
     move/from16 v18, v0
 
     move/from16 v0, v17
@@ -582,7 +558,7 @@
     .end local v17    # "index":I
     .local v0, "index":I
     .restart local v18    # "$i$f$reindent":I
-    :goto_2
+    :goto_1
     move-object/from16 v17, v15
 
     check-cast v17, Ljava/lang/CharSequence;
@@ -591,7 +567,7 @@
 
     move-result v17
 
-    if-eqz v17, :cond_3
+    if-eqz v17, :cond_2
 
     .line 122
     const/16 v17, 0x0
@@ -602,10 +578,10 @@
 
     move-object/from16 v1, p2
 
-    goto :goto_3
+    goto :goto_2
 
     .line 124
-    :cond_3
+    :cond_2
     move/from16 v17, v0
 
     move-object/from16 v0, p3
@@ -620,7 +596,7 @@
 
     check-cast v0, Ljava/lang/String;
 
-    if-eqz v0, :cond_5
+    if-eqz v0, :cond_4
 
     move/from16 v19, v1
 
@@ -634,18 +610,18 @@
 
     check-cast v0, Ljava/lang/String;
 
-    if-nez v0, :cond_4
+    if-nez v0, :cond_3
 
-    goto :goto_3
+    goto :goto_2
 
-    :cond_4
+    :cond_3
     move-object v15, v0
 
-    goto :goto_3
+    goto :goto_2
 
     .end local v19    # "lastIndex":I
     .restart local v1    # "lastIndex":I
-    :cond_5
+    :cond_4
     move/from16 v19, v1
 
     move-object/from16 v1, p2
@@ -656,8 +632,8 @@
     .end local v16    # "$i$a$-mapIndexedNotNull-StringsKt__IndentKt$reindent$1":I
     .end local v17    # "index":I
     .restart local v19    # "lastIndex":I
-    :goto_3
-    if-eqz v15, :cond_6
+    :goto_2
+    if-eqz v15, :cond_5
 
     .line 211
     .local v15, "it$iv$iv":Ljava/lang/Object;
@@ -673,7 +649,7 @@
     .end local v13    # "element$iv$iv":Ljava/lang/Object;
     .end local v14    # "$i$a$-forEachIndexed-CollectionsKt___CollectionsKt$mapIndexedNotNullTo$1$iv$iv":I
     .end local v15    # "it$iv$iv":Ljava/lang/Object;
-    :cond_6
+    :cond_5
     move v9, v12
 
     move/from16 v0, v18
@@ -690,7 +666,7 @@
     .local v0, "$i$f$reindent":I
     .restart local v1    # "lastIndex":I
     .local v9, "index$iv$iv$iv":I
-    :cond_7
+    :cond_6
     move/from16 v18, v0
 
     .line 213

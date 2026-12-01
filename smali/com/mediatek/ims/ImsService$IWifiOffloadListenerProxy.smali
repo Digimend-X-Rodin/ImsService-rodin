@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 1812
+    .line 1653
     iput-object p1, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     invoke-direct {p0}, Lcom/mediatek/wfo/WifiOffloadManager$Listener;-><init>()V
@@ -54,7 +54,7 @@
     .param p2, "stage"    # I
     .param p3, "ratType"    # I
 
-    .line 1816
+    .line 1657
     iget-object v0, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -115,7 +115,7 @@
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/ImsService;->-$$Nest$mlog(Lcom/mediatek/ims/ImsService;Ljava/lang/String;)V
 
-    .line 1817
+    .line 1658
     const/4 v0, -0x1
 
     const/4 v1, 0x1
@@ -132,7 +132,7 @@
 
     if-nez v4, :cond_1
 
-    .line 1820
+    .line 1661
     iget-object v4, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     invoke-static {v4}, Lcom/mediatek/ims/ImsService;->-$$Nest$fgetmWfcHandoverToLteState(Lcom/mediatek/ims/ImsService;)[I
@@ -143,7 +143,7 @@
 
     if-ne v4, v0, :cond_0
 
-    .line 1821
+    .line 1662
     iget-object v4, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     invoke-static {v4}, Lcom/mediatek/ims/ImsService;->-$$Nest$fgetmWfcHandoverToLteState(Lcom/mediatek/ims/ImsService;)[I
@@ -152,7 +152,7 @@
 
     aput v1, v4, p1
 
-    .line 1823
+    .line 1664
     :cond_0
     iget-object v4, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
@@ -200,7 +200,7 @@
 
     invoke-static {v4, v2}, Lcom/mediatek/ims/ImsService;->-$$Nest$mlog(Lcom/mediatek/ims/ImsService;Ljava/lang/String;)V
 
-    .line 1827
+    .line 1668
     :cond_1
     if-eq p2, v0, :cond_2
 
@@ -209,7 +209,7 @@
     :cond_2
     if-ne p3, v1, :cond_3
 
-    .line 1830
+    .line 1671
     iget-object v1, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     invoke-static {v1}, Lcom/mediatek/ims/ImsService;->-$$Nest$fgetmWfcHandoverToLteState(Lcom/mediatek/ims/ImsService;)[I
@@ -218,17 +218,8 @@
 
     aput v0, v1, p1
 
-    .line 1832
+    .line 1673
     :cond_3
-    return-void
-.end method
-
-.method public onRequestImsSwitch(IZ)V
-    .locals 0
-    .param p1, "simIdx"    # I
-    .param p2, "isImsOn"    # Z
-
-    .line 1848
     return-void
 .end method
 
@@ -237,7 +228,7 @@
     .param p1, "simIdx"    # I
     .param p2, "state"    # I
 
-    .line 1836
+    .line 1677
     iget-object v0, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -270,7 +261,7 @@
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/ImsService;->-$$Nest$mlog(Lcom/mediatek/ims/ImsService;Ljava/lang/String;)V
 
-    .line 1837
+    .line 1678
     iget-object v0, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsService;->-$$Nest$fgetmWfcPdnState(Lcom/mediatek/ims/ImsService;)[I
@@ -289,7 +280,7 @@
     :goto_0
     aput v1, v0, p1
 
-    .line 1840
+    .line 1681
     iget-object v0, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsService;->-$$Nest$fgetmNotifyUseEireg(Lcom/mediatek/ims/ImsService;)[Z
@@ -316,7 +307,7 @@
 
     if-nez v0, :cond_1
 
-    .line 1841
+    .line 1682
     iget-object v0, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsService;->-$$Nest$fgetmHandler(Lcom/mediatek/ims/ImsService;)[Landroid/os/Handler;
@@ -331,7 +322,7 @@
 
     move-result-object v0
 
-    .line 1842
+    .line 1683
     .local v0, "msg":Landroid/os/Message;
     iget-object v1, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
@@ -345,7 +336,7 @@
 
     invoke-virtual {v1, v0, v2, v3}, Landroid/os/Handler;->sendMessageDelayed(Landroid/os/Message;J)Z
 
-    .line 1844
+    .line 1685
     .end local v0    # "msg":Landroid/os/Message;
     :cond_1
     return-void
@@ -356,7 +347,7 @@
     .param p1, "simId"    # I
     .param p2, "oosState"    # I
 
-    .line 1852
+    .line 1689
     iget-object v0, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -389,11 +380,11 @@
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/ImsService;->-$$Nest$mlog(Lcom/mediatek/ims/ImsService;Ljava/lang/String;)V
 
-    .line 1853
+    .line 1690
     iget-object v0, p0, Lcom/mediatek/ims/ImsService$IWifiOffloadListenerProxy;->this$0:Lcom/mediatek/ims/ImsService;
 
     invoke-static {v0, p1, p2}, Lcom/mediatek/ims/ImsService;->-$$Nest$mnotifyRegistrationOOSStateChanged(Lcom/mediatek/ims/ImsService;II)V
 
-    .line 1854
+    .line 1691
     return-void
 .end method

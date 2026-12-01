@@ -25,7 +25,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nUShortArray.kt\nKotlin\n*S Kotlin\n*F\n+ 1 UShortArray.kt\nkotlin/UShortArray\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,82:1\n1734#2,3:83\n*S KotlinDebug\n*F\n+ 1 UShortArray.kt\nkotlin/UShortArray\n*L\n58#1:83,3\n*E\n"
+    value = "SMAP\nUShortArray.kt\nKotlin\n*S Kotlin\n*F\n+ 1 UShortArray.kt\nkotlin/UShortArray\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,82:1\n1740#2,3:83\n*S KotlinDebug\n*F\n+ 1 UShortArray.kt\nkotlin/UShortArray\n*L\n58#1:83,3\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -84,7 +84,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -557,9 +557,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -667,9 +665,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -688,9 +684,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 

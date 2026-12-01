@@ -51,7 +51,10 @@
         }
     .end annotation
 
-    .line 30
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 31
     return-void
 .end method
 
@@ -64,7 +67,7 @@
         }
     .end annotation
 
-    .line 33
+    .line 34
     return-void
 .end method
 
@@ -77,14 +80,14 @@
         }
     .end annotation
 
-    .line 36
+    .line 37
     return-void
 .end method
 
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 108
+    .line 116
     const/4 v0, 0x0
 
     return-object v0
@@ -99,7 +102,10 @@
         }
     .end annotation
 
-    .line 40
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 42
     return-void
 .end method
 
@@ -112,7 +118,7 @@
         }
     .end annotation
 
-    .line 43
+    .line 45
     return-void
 .end method
 
@@ -126,7 +132,10 @@
         }
     .end annotation
 
-    .line 47
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 50
     return-void
 .end method
 
@@ -140,14 +149,14 @@
         }
     .end annotation
 
-    .line 50
+    .line 53
     return-void
 .end method
 
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 104
+    .line 112
     const-string v0, ""
 
     return-object v0
@@ -156,7 +165,7 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 100
+    .line 108
     const/4 v0, 0x0
 
     return v0
@@ -172,7 +181,7 @@
         }
     .end annotation
 
-    .line 53
+    .line 56
     return-void
 .end method
 
@@ -185,7 +194,7 @@
         }
     .end annotation
 
-    .line 56
+    .line 59
     return-void
 .end method
 
@@ -199,7 +208,10 @@
         }
     .end annotation
 
-    .line 60
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 64
     return-void
 .end method
 
@@ -213,7 +225,10 @@
         }
     .end annotation
 
-    .line 64
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 69
     return-void
 .end method
 
@@ -227,7 +242,7 @@
         }
     .end annotation
 
-    .line 67
+    .line 72
     return-void
 .end method
 
@@ -241,7 +256,7 @@
         }
     .end annotation
 
-    .line 70
+    .line 75
     return-void
 .end method
 
@@ -255,7 +270,7 @@
         }
     .end annotation
 
-    .line 73
+    .line 78
     return-void
 .end method
 
@@ -268,7 +283,10 @@
         }
     .end annotation
 
-    .line 77
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 83
     return-void
 .end method
 
@@ -281,7 +299,10 @@
         }
     .end annotation
 
-    .line 81
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 88
     return-void
 .end method
 
@@ -294,7 +315,7 @@
         }
     .end annotation
 
-    .line 84
+    .line 91
     return-void
 .end method
 
@@ -307,7 +328,7 @@
         }
     .end annotation
 
-    .line 87
+    .line 94
     return-void
 .end method
 
@@ -320,7 +341,7 @@
         }
     .end annotation
 
-    .line 90
+    .line 97
     return-void
 .end method
 
@@ -334,7 +355,10 @@
         }
     .end annotation
 
-    .line 94
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 102
     return-void
 .end method
 
@@ -348,6 +372,6 @@
         }
     .end annotation
 
-    .line 97
+    .line 105
     return-void
 .end method

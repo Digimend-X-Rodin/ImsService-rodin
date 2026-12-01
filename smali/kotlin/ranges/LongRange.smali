@@ -64,7 +64,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -89,7 +89,7 @@
 
     sput-object v0, Lkotlin/ranges/LongRange;->Companion:Lkotlin/ranges/LongRange$Companion;
 
-    .line 124
+    .line 125
     new-instance v0, Lkotlin/ranges/LongRange;
 
     const-wide/16 v1, 0x1
@@ -108,7 +108,7 @@
     .param p1, "start"    # J
     .param p3, "endInclusive"    # J
 
-    .line 92
+    .line 93
     const-wide/16 v5, 0x1
 
     move-object v0, p0
@@ -129,7 +129,7 @@
 .method public static final synthetic access$getEMPTY$cp()Lkotlin/ranges/LongRange;
     .locals 1
 
-    .line 92
+    .line 93
     sget-object v0, Lkotlin/ranges/LongRange;->EMPTY:Lkotlin/ranges/LongRange;
 
     return-object v0
@@ -150,7 +150,7 @@
     .locals 2
     .param p1, "value"    # J
 
-    .line 104
+    .line 105
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getFirst()J
 
     move-result-wide v0
@@ -182,7 +182,7 @@
     .locals 2
     .param p1, "value"    # Ljava/lang/Comparable;
 
-    .line 92
+    .line 93
     move-object v0, p1
 
     check-cast v0, Ljava/lang/Number;
@@ -202,7 +202,7 @@
     .locals 4
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 114
+    .line 115
     instance-of v0, p1, Lkotlin/ranges/LongRange;
 
     if-eqz v0, :cond_2
@@ -223,7 +223,7 @@
 
     if-nez v0, :cond_1
 
-    .line 115
+    .line 116
     :cond_0
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getFirst()J
 
@@ -272,7 +272,7 @@
 .method public bridge synthetic getEndExclusive()Ljava/lang/Comparable;
     .locals 1
 
-    .line 92
+    .line 93
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getEndExclusive()Ljava/lang/Long;
 
     move-result-object v0
@@ -285,7 +285,7 @@
 .method public getEndExclusive()Ljava/lang/Long;
     .locals 4
 
-    .line 100
+    .line 101
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getLast()J
 
     move-result-wide v0
@@ -296,7 +296,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 101
+    .line 102
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getLast()J
 
     move-result-wide v0
@@ -311,7 +311,7 @@
 
     return-object v0
 
-    .line 100
+    .line 101
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
 
@@ -329,7 +329,7 @@
 .method public bridge synthetic getEndInclusive()Ljava/lang/Comparable;
     .locals 1
 
-    .line 92
+    .line 93
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getEndInclusive()Ljava/lang/Long;
 
     move-result-object v0
@@ -342,7 +342,7 @@
 .method public getEndInclusive()Ljava/lang/Long;
     .locals 2
 
-    .line 94
+    .line 95
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getLast()J
 
     move-result-wide v0
@@ -357,7 +357,7 @@
 .method public bridge synthetic getStart()Ljava/lang/Comparable;
     .locals 1
 
-    .line 92
+    .line 93
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getStart()Ljava/lang/Long;
 
     move-result-object v0
@@ -370,7 +370,7 @@
 .method public getStart()Ljava/lang/Long;
     .locals 2
 
-    .line 93
+    .line 94
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getFirst()J
 
     move-result-wide v0
@@ -385,7 +385,7 @@
 .method public hashCode()I
     .locals 7
 
-    .line 118
+    .line 119
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->isEmpty()Z
 
     move-result v0
@@ -397,41 +397,39 @@
     goto :goto_0
 
     :cond_0
-    const/16 v0, 0x1f
+    invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getFirst()J
 
-    int-to-long v0, v0
+    move-result-wide v0
 
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getFirst()J
 
     move-result-wide v2
 
-    invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getFirst()J
+    const/16 v4, 0x20
 
-    move-result-wide v4
+    ushr-long/2addr v2, v4
 
-    const/16 v6, 0x20
+    xor-long/2addr v0, v2
 
-    ushr-long/2addr v4, v6
+    const-wide/16 v2, 0x1f
 
-    xor-long/2addr v2, v4
-
-    mul-long/2addr v0, v2
+    mul-long/2addr v2, v0
 
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getLast()J
 
-    move-result-wide v2
+    move-result-wide v0
 
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getLast()J
 
-    move-result-wide v4
+    move-result-wide v5
 
-    ushr-long/2addr v4, v6
+    ushr-long v4, v5, v4
 
-    xor-long/2addr v2, v4
+    xor-long/2addr v0, v4
 
-    add-long/2addr v0, v2
+    add-long/2addr v2, v0
 
-    long-to-int v0, v0
+    long-to-int v0, v2
 
     :goto_0
     return v0
@@ -440,7 +438,7 @@
 .method public isEmpty()Z
     .locals 4
 
-    .line 111
+    .line 112
     invoke-virtual {p0}, Lkotlin/ranges/LongRange;->getFirst()J
 
     move-result-wide v0
@@ -467,7 +465,7 @@
 .method public toString()Ljava/lang/String;
     .locals 3
 
-    .line 120
+    .line 121
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V

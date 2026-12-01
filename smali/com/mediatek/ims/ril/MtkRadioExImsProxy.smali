@@ -30,7 +30,7 @@
     .locals 1
     .param p0, "x$0"    # I
 
-    .line 630
+    .line 550
     new-array v0, p0, [Ljava/lang/String;
 
     return-object v0
@@ -49,7 +49,7 @@
         }
     .end annotation
 
-    .line 162
+    .line 156
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -58,7 +58,7 @@
 
     return-void
 
-    .line 164
+    .line 158
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -66,67 +66,28 @@
 
     if-eqz v0, :cond_1
 
-    .line 165
+    .line 159
     new-instance v0, Landroid/hardware/radio/messaging/CdmaSmsAck;
 
     invoke-direct {v0}, Landroid/hardware/radio/messaging/CdmaSmsAck;-><init>()V
 
-    .line 167
+    .line 161
     .local v0, "msg":Landroid/hardware/radio/messaging/CdmaSmsAck;
     iput-boolean p2, v0, Landroid/hardware/radio/messaging/CdmaSmsAck;->errorClass:Z
 
-    .line 168
+    .line 162
     iput p3, v0, Landroid/hardware/radio/messaging/CdmaSmsAck;->smsCauseCode:I
 
-    .line 169
+    .line 163
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v2, 0x1
 
     invoke-interface {v1, p1, v0, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->acknowledgeLastIncomingCdmaSmsEx(ILandroid/hardware/radio/messaging/CdmaSmsAck;I)V
 
-    .line 171
+    .line 166
     .end local v0    # "msg":Landroid/hardware/radio/messaging/CdmaSmsAck;
-    goto :goto_0
-
-    .line 172
     :cond_1
-    new-instance v0, Landroid/hardware/radio/V1_0/CdmaSmsAck;
-
-    invoke-direct {v0}, Landroid/hardware/radio/V1_0/CdmaSmsAck;-><init>()V
-
-    .line 174
-    .local v0, "msg":Landroid/hardware/radio/V1_0/CdmaSmsAck;
-    xor-int/lit8 v1, p2, 0x1
-
-    iput v1, v0, Landroid/hardware/radio/V1_0/CdmaSmsAck;->errorClass:I
-
-    .line 175
-    iput p3, v0, Landroid/hardware/radio/V1_0/CdmaSmsAck;->smsCauseCode:I
-
-    .line 176
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v2, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v1, v2}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    .line 177
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v1, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 178
-    invoke-interface {v1, p1, v0}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->acknowledgeLastIncomingCdmaSmsEx(ILandroid/hardware/radio/V1_0/CdmaSmsAck;)V
-
-    .line 181
-    .end local v0    # "msg":Landroid/hardware/radio/V1_0/CdmaSmsAck;
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -141,7 +102,7 @@
         }
     .end annotation
 
-    .line 199
+    .line 184
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -150,7 +111,7 @@
 
     return-void
 
-    .line 200
+    .line 185
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -158,38 +119,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 201
+    .line 186
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->acknowledgeLastIncomingGsmSmsEx(IZII)V
 
-    goto :goto_0
-
-    .line 203
+    .line 189
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 204
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 205
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->acknowledgeLastIncomingGsmSmsEx(IZI)V
-
-    .line 207
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -202,7 +140,7 @@
         }
     .end annotation
 
-    .line 429
+    .line 373
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -211,7 +149,7 @@
 
     return-void
 
-    .line 430
+    .line 374
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -219,38 +157,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 431
+    .line 375
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->cancelUssi(II)V
 
-    goto :goto_0
-
-    .line 432
+    .line 377
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 433
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 434
-    invoke-interface {v0, p1}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->cancelUssi(I)V
-
-    .line 436
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -270,7 +185,7 @@
 .end method
 
 .method public conferenceDial(I[Ljava/lang/String;IZ)V
-    .locals 5
+    .locals 3
     .param p1, "serial"    # I
     .param p2, "participants"    # [Ljava/lang/String;
     .param p3, "clirMode"    # I
@@ -281,7 +196,7 @@
         }
     .end annotation
 
-    .line 654
+    .line 574
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -290,7 +205,7 @@
 
     return-void
 
-    .line 656
+    .line 576
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -298,96 +213,31 @@
 
     if-eqz v0, :cond_1
 
-    .line 657
+    .line 577
     new-instance v0, Lvendor/mediatek/hardware/mtkradioex/voice/ConferenceDial;
 
     invoke-direct {v0}, Lvendor/mediatek/hardware/mtkradioex/voice/ConferenceDial;-><init>()V
 
-    .line 659
+    .line 579
     .local v0, "dialInfo":Lvendor/mediatek/hardware/mtkradioex/voice/ConferenceDial;
     iput p3, v0, Lvendor/mediatek/hardware/mtkradioex/voice/ConferenceDial;->clir:I
 
-    .line 660
+    .line 580
     iput-boolean p4, v0, Lvendor/mediatek/hardware/mtkradioex/voice/ConferenceDial;->isVideoCall:Z
 
-    .line 661
+    .line 581
     iput-object p2, v0, Lvendor/mediatek/hardware/mtkradioex/voice/ConferenceDial;->dialNumbers:[Ljava/lang/String;
 
-    .line 663
+    .line 583
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v2, 0x1
 
     invoke-interface {v1, p1, v0, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->conferenceDial(ILvendor/mediatek/hardware/mtkradioex/voice/ConferenceDial;I)V
 
+    .line 586
     .end local v0    # "dialInfo":Lvendor/mediatek/hardware/mtkradioex/voice/ConferenceDial;
-    goto :goto_1
-
-    .line 665
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_3
-
-    .line 666
-    new-instance v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/ConferenceDial;
-
-    invoke-direct {v0}, Lvendor/mediatek/hardware/mtkradioex/V3_0/ConferenceDial;-><init>()V
-
-    .line 668
-    .local v0, "dialInfo":Lvendor/mediatek/hardware/mtkradioex/V3_0/ConferenceDial;
-    iput p3, v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/ConferenceDial;->clir:I
-
-    .line 669
-    iput-boolean p4, v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/ConferenceDial;->isVideoCall:Z
-
-    .line 670
-    array-length v1, p2
-
-    const/4 v2, 0x0
-
-    :goto_0
-    if-ge v2, v1, :cond_2
-
-    aget-object v3, p2, v2
-
-    .line 671
-    .local v3, "dialNumber":Ljava/lang/String;
-    iget-object v4, v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/ConferenceDial;->dialNumbers:Ljava/util/ArrayList;
-
-    invoke-virtual {v4, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 670
-    .end local v3    # "dialNumber":Ljava/lang/String;
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    .line 678
-    :cond_2
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v1, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 679
-    invoke-interface {v1, p1, v0}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->conferenceDial(ILvendor/mediatek/hardware/mtkradioex/V3_0/ConferenceDial;)V
-
-    goto :goto_2
-
-    .line 665
-    .end local v0    # "dialInfo":Lvendor/mediatek/hardware/mtkradioex/V3_0/ConferenceDial;
-    :cond_3
-    :goto_1
-    nop
-
-    .line 681
-    :goto_2
     return-void
 .end method
 
@@ -402,7 +252,7 @@
         }
     .end annotation
 
-    .line 692
+    .line 597
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -411,7 +261,7 @@
 
     return-void
 
-    .line 694
+    .line 599
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -419,43 +269,20 @@
 
     if-eqz v0, :cond_1
 
-    .line 695
+    .line 600
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->controlCall(IIII)V
 
-    goto :goto_0
-
-    .line 697
+    .line 603
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 698
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 699
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->controlCall(III)V
-
-    .line 701
-    :cond_2
-    :goto_0
     return-void
 .end method
 
 .method public controlImsConferenceCallMember(IIILjava/lang/String;I)V
-    .locals 14
+    .locals 8
     .param p1, "serial"    # I
     .param p2, "controlType"    # I
     .param p3, "confCallId"    # I
@@ -467,7 +294,7 @@
         }
     .end annotation
 
-    .line 714
+    .line 616
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -476,7 +303,7 @@
 
     return-void
 
-    .line 716
+    .line 618
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -484,59 +311,68 @@
 
     if-eqz v0, :cond_1
 
-    .line 717
+    .line 619
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v7, 0x1
 
     move v2, p1
 
-    move/from16 v3, p2
+    move v3, p2
 
-    move/from16 v4, p3
+    move v4, p3
 
-    move-object/from16 v5, p4
+    move-object v5, p4
 
-    move/from16 v6, p5
+    move v6, p5
 
+    .end local p1    # "serial":I
+    .end local p2    # "controlType":I
+    .end local p3    # "confCallId":I
+    .end local p4    # "address":Ljava/lang/String;
+    .end local p5    # "callId":I
+    .local v2, "serial":I
+    .local v3, "controlType":I
+    .local v4, "confCallId":I
+    .local v5, "address":Ljava/lang/String;
+    .local v6, "callId":I
     invoke-interface/range {v1 .. v7}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->controlImsConferenceCallMember(IIILjava/lang/String;II)V
 
     goto :goto_0
 
-    .line 719
+    .line 618
+    .end local v2    # "serial":I
+    .end local v3    # "controlType":I
+    .end local v4    # "confCallId":I
+    .end local v5    # "address":Ljava/lang/String;
+    .end local v6    # "callId":I
+    .restart local p1    # "serial":I
+    .restart local p2    # "controlType":I
+    .restart local p3    # "confCallId":I
+    .restart local p4    # "address":Ljava/lang/String;
+    .restart local p5    # "callId":I
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
+    move v2, p1
 
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
+    move v3, p2
 
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
+    move v4, p3
 
-    move-result v0
+    move-object v5, p4
 
-    if-eqz v0, :cond_2
+    move v6, p5
 
-    .line 720
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    move-object v8, v0
-
-    check-cast v8, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 721
-    move v9, p1
-
-    move/from16 v10, p2
-
-    move/from16 v11, p3
-
-    move-object/from16 v12, p4
-
-    move/from16 v13, p5
-
-    invoke-interface/range {v8 .. v13}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->controlImsConferenceCallMember(IIILjava/lang/String;I)V
-
-    .line 723
-    :cond_2
+    .line 622
+    .end local p1    # "serial":I
+    .end local p2    # "controlType":I
+    .end local p3    # "confCallId":I
+    .end local p4    # "address":Ljava/lang/String;
+    .end local p5    # "callId":I
+    .restart local v2    # "serial":I
+    .restart local v3    # "controlType":I
+    .restart local v4    # "confCallId":I
+    .restart local v5    # "address":Ljava/lang/String;
+    .restart local v6    # "callId":I
     :goto_0
     return-void
 .end method
@@ -551,7 +387,7 @@
         }
     .end annotation
 
-    .line 733
+    .line 632
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -560,7 +396,7 @@
 
     return-void
 
-    .line 735
+    .line 634
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -568,38 +404,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 736
+    .line 635
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->dialWithSipUri(ILjava/lang/String;I)V
 
-    goto :goto_0
-
-    .line 738
+    .line 638
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 739
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 740
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->dialWithSipUri(ILjava/lang/String;)V
-
-    .line 742
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -614,7 +427,7 @@
         }
     .end annotation
 
-    .line 753
+    .line 649
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -623,7 +436,7 @@
 
     return-void
 
-    .line 755
+    .line 651
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -631,38 +444,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 756
+    .line 652
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->eccRedialApprove(IIII)V
 
-    goto :goto_0
-
-    .line 758
+    .line 655
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 759
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 760
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->eccRedialApprove(III)V
-
-    .line 762
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -676,7 +466,7 @@
         }
     .end annotation
 
-    .line 770
+    .line 663
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -685,7 +475,7 @@
 
     return-void
 
-    .line 772
+    .line 665
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -693,38 +483,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 773
+    .line 666
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->forceReleaseCall(III)V
 
-    goto :goto_0
-
-    .line 775
+    .line 669
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 776
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 777
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->forceReleaseCall(II)V
-
-    .line 779
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -747,7 +514,7 @@
         }
     .end annotation
 
-    .line 495
+    .line 427
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -756,7 +523,7 @@
 
     return-void
 
-    .line 496
+    .line 428
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -764,14 +531,14 @@
 
     if-eqz v0, :cond_1
 
-    .line 497
+    .line 429
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->getBarringCalls(III)V
 
-    .line 500
+    .line 432
     :cond_1
     return-void
 .end method
@@ -787,7 +554,7 @@
         }
     .end annotation
 
-    .line 929
+    .line 801
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -796,7 +563,7 @@
 
     return-void
 
-    .line 931
+    .line 803
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -804,38 +571,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 932
+    .line 804
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->getImsCfgFeatureValue(IIII)V
 
-    goto :goto_0
-
-    .line 934
+    .line 807
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 935
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 936
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->getImsCfgFeatureValue(III)V
-
-    .line 938
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -849,7 +593,7 @@
         }
     .end annotation
 
-    .line 948
+    .line 817
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -858,7 +602,7 @@
 
     return-void
 
-    .line 950
+    .line 819
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -866,38 +610,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 951
+    .line 820
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->getImsCfgProvisionValue(III)V
 
-    goto :goto_0
-
-    .line 953
+    .line 823
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 954
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 955
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->getImsCfgProvisionValue(II)V
-
-    .line 957
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -911,7 +632,7 @@
         }
     .end annotation
 
-    .line 967
+    .line 833
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -920,7 +641,7 @@
 
     return-void
 
-    .line 969
+    .line 835
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -928,38 +649,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 970
+    .line 836
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->getImsCfgResourceCapValue(III)V
 
-    goto :goto_0
-
-    .line 972
+    .line 839
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 973
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 974
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->getImsCfgResourceCapValue(II)V
-
-    .line 976
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -972,7 +670,7 @@
         }
     .end annotation
 
-    .line 988
+    .line 851
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -981,7 +679,7 @@
 
     return-void
 
-    .line 990
+    .line 853
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -989,38 +687,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 991
+    .line 854
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->getVoiceDomainPreference(II)V
 
-    goto :goto_0
-
-    .line 993
+    .line 857
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 994
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 995
-    invoke-interface {v0, p1}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->getVoiceDomainPreference(I)V
-
-    .line 997
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1033,7 +708,7 @@
         }
     .end annotation
 
-    .line 444
+    .line 385
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1042,7 +717,7 @@
 
     return-void
 
-    .line 445
+    .line 386
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1050,38 +725,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 446
+    .line 387
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->getXcapStatus(II)V
 
-    goto :goto_0
-
-    .line 447
+    .line 389
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 448
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 449
-    invoke-interface {v0, p1}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->getXcapStatus(I)V
-
-    .line 451
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1139,7 +791,7 @@
 
     goto :goto_0
 
-    .line 124
+    .line 121
     .end local v2    # "serial":I
     .end local v3    # "aid":I
     .end local v4    # "action":I
@@ -1157,6 +809,7 @@
 
     move v5, p4
 
+    .line 125
     .end local p1    # "serial":I
     .end local p2    # "aid":I
     .end local p3    # "action":I
@@ -1165,26 +818,6 @@
     .restart local v3    # "aid":I
     .restart local v4    # "action":I
     .restart local v5    # "status":I
-    iget-object p1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object p2, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {p1, p2}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_2
-
-    .line 125
-    iget-object p1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast p1, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 126
-    invoke-interface {p1, v2, v3, v4, v5}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->imsBearerStateConfirm(IIII)V
-
-    .line 128
-    :cond_2
     :goto_0
     return-void
 .end method
@@ -1200,7 +833,7 @@
         }
     .end annotation
 
-    .line 790
+    .line 680
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1209,7 +842,7 @@
 
     return-void
 
-    .line 792
+    .line 682
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1217,38 +850,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 793
+    .line 683
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->imsEctCommand(ILjava/lang/String;II)V
 
-    goto :goto_0
-
-    .line 795
+    .line 686
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 796
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 797
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->imsEctCommand(ILjava/lang/String;I)V
-
-    .line 799
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1256,10 +866,6 @@
     .locals 1
 
     .line 106
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    if-nez v0, :cond_0
-
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     if-nez v0, :cond_0
@@ -1286,7 +892,7 @@
         }
     .end annotation
 
-    .line 810
+    .line 697
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1295,7 +901,7 @@
 
     return-void
 
-    .line 812
+    .line 699
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1303,38 +909,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 813
+    .line 700
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->pullCall(ILjava/lang/String;ZI)V
 
-    goto :goto_0
-
-    .line 815
+    .line 703
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 816
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 817
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->pullCall(ILjava/lang/String;Z)V
-
-    .line 819
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1347,7 +930,7 @@
         }
     .end annotation
 
-    .line 1147
+    .line 983
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1356,7 +939,7 @@
 
     return-void
 
-    .line 1149
+    .line 985
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1364,38 +947,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 1150
+    .line 986
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->querySsacStatus(II)V
 
-    goto :goto_0
-
-    .line 1152
+    .line 989
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 1153
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 1154
-    invoke-interface {v0, p1}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->querySsacStatus(I)V
-
-    .line 1156
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1408,7 +968,7 @@
         }
     .end annotation
 
-    .line 391
+    .line 341
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1417,7 +977,7 @@
 
     return-void
 
-    .line 393
+    .line 343
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1425,50 +985,27 @@
 
     if-eqz v0, :cond_1
 
-    .line 394
+    .line 344
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->queryVopsStatus(II)V
 
-    goto :goto_0
-
-    .line 396
+    .line 347
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 397
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 398
-    invoke-interface {v0, p1}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->queryVopsStatus(I)V
-
-    .line 400
-    :cond_2
-    :goto_0
     return-void
 .end method
 
 .method public responseAcknowledgementMtk()V
-    .locals 2
+    .locals 1
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
         }
     .end annotation
 
-    .line 1166
+    .line 999
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1477,7 +1014,7 @@
 
     return-void
 
-    .line 1168
+    .line 1001
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1485,36 +1022,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 1169
+    .line 1002
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     invoke-interface {v0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->responseAcknowledgementMtk()V
 
-    goto :goto_0
-
-    .line 1170
+    .line 1004
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 1171
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 1172
-    invoke-interface {v0}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->responseAcknowledgementMtk()V
-
-    .line 1174
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1529,7 +1043,7 @@
         }
     .end annotation
 
-    .line 287
+    .line 252
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1538,7 +1052,7 @@
 
     return-void
 
-    .line 289
+    .line 254
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1546,38 +1060,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 290
+    .line 255
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->rttModifyRequestResponse(IIII)V
 
-    goto :goto_0
-
-    .line 292
+    .line 258
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 293
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 294
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->rttModifyRequestResponse(III)V
-
-    .line 296
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1595,7 +1086,7 @@
         }
     .end annotation
 
-    .line 229
+    .line 211
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1604,58 +1095,58 @@
 
     return-void
 
-    .line 230
+    .line 212
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
     move-result v0
 
-    const/4 v1, 0x1
-
     if-eqz v0, :cond_5
 
-    .line 231
+    .line 213
     new-instance v0, Landroid/hardware/radio/messaging/ImsSmsMessage;
 
     invoke-direct {v0}, Landroid/hardware/radio/messaging/ImsSmsMessage;-><init>()V
 
-    .line 233
+    .line 215
     .local v0, "msg":Landroid/hardware/radio/messaging/ImsSmsMessage;
+    const/4 v1, 0x1
+
     const/4 v2, 0x0
 
     if-eqz p3, :cond_1
 
-    .line 234
+    .line 216
     iput v2, v0, Landroid/hardware/radio/messaging/ImsSmsMessage;->tech:I
 
     goto :goto_0
 
-    .line 235
+    .line 217
     :cond_1
     if-eqz p4, :cond_4
 
-    .line 236
+    .line 218
     iput v1, v0, Landroid/hardware/radio/messaging/ImsSmsMessage;->tech:I
 
-    .line 241
+    .line 223
     :goto_0
     iput-boolean p5, v0, Landroid/hardware/radio/messaging/ImsSmsMessage;->retry:Z
 
-    .line 242
+    .line 224
     iput p6, v0, Landroid/hardware/radio/messaging/ImsSmsMessage;->messageRef:I
 
-    .line 243
+    .line 225
     if-eqz p3, :cond_2
 
-    .line 244
+    .line 226
     new-array v3, v2, [Landroid/hardware/radio/messaging/CdmaSmsMessage;
 
     iput-object v3, v0, Landroid/hardware/radio/messaging/ImsSmsMessage;->cdmaMessage:[Landroid/hardware/radio/messaging/CdmaSmsMessage;
 
-    .line 245
+    .line 227
     new-array v3, v1, [Landroid/hardware/radio/messaging/GsmSmsMessage;
 
-    .line 246
+    .line 228
     invoke-static {p2, p3}, Lcom/android/internal/telephony/RILUtils;->convertToHalGsmSmsMessageAidl(Ljava/lang/String;Ljava/lang/String;)Landroid/hardware/radio/messaging/GsmSmsMessage;
 
     move-result-object v4
@@ -1664,14 +1155,14 @@
 
     iput-object v3, v0, Landroid/hardware/radio/messaging/ImsSmsMessage;->gsmMessage:[Landroid/hardware/radio/messaging/GsmSmsMessage;
 
-    .line 248
+    .line 230
     :cond_2
     if-eqz p4, :cond_3
 
-    .line 249
+    .line 231
     new-array v3, v1, [Landroid/hardware/radio/messaging/CdmaSmsMessage;
 
-    .line 250
+    .line 232
     invoke-static {p4}, Lcom/android/internal/telephony/RILUtils;->convertToHalCdmaSmsMessageAidl([B)Landroid/hardware/radio/messaging/CdmaSmsMessage;
 
     move-result-object v4
@@ -1680,96 +1171,26 @@
 
     iput-object v3, v0, Landroid/hardware/radio/messaging/ImsSmsMessage;->cdmaMessage:[Landroid/hardware/radio/messaging/CdmaSmsMessage;
 
-    .line 251
+    .line 233
     new-array v2, v2, [Landroid/hardware/radio/messaging/GsmSmsMessage;
 
     iput-object v2, v0, Landroid/hardware/radio/messaging/ImsSmsMessage;->gsmMessage:[Landroid/hardware/radio/messaging/GsmSmsMessage;
 
-    .line 253
+    .line 235
     :cond_3
     iget-object v2, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     invoke-interface {v2, p1, v0, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->sendImsSmsEx(ILandroid/hardware/radio/messaging/ImsSmsMessage;I)V
 
-    .line 254
-    .end local v0    # "msg":Landroid/hardware/radio/messaging/ImsSmsMessage;
     goto :goto_1
 
-    .line 238
-    .restart local v0    # "msg":Landroid/hardware/radio/messaging/ImsSmsMessage;
+    .line 220
     :cond_4
     return-void
 
-    .line 255
+    .line 237
     .end local v0    # "msg":Landroid/hardware/radio/messaging/ImsSmsMessage;
     :cond_5
-    new-instance v0, Landroid/hardware/radio/V1_0/ImsSmsMessage;
-
-    invoke-direct {v0}, Landroid/hardware/radio/V1_0/ImsSmsMessage;-><init>()V
-
-    .line 257
-    .local v0, "msg":Landroid/hardware/radio/V1_0/ImsSmsMessage;
-    iput-boolean p5, v0, Landroid/hardware/radio/V1_0/ImsSmsMessage;->retry:Z
-
-    .line 258
-    iput p6, v0, Landroid/hardware/radio/V1_0/ImsSmsMessage;->messageRef:I
-
-    .line 259
-    if-eqz p3, :cond_6
-
-    .line 260
-    iput v1, v0, Landroid/hardware/radio/V1_0/ImsSmsMessage;->tech:I
-
-    .line 261
-    iget-object v1, v0, Landroid/hardware/radio/V1_0/ImsSmsMessage;->gsmMessage:Ljava/util/ArrayList;
-
-    invoke-static {p2, p3}, Lcom/android/internal/telephony/RILUtils;->convertToHalGsmSmsMessage(Ljava/lang/String;Ljava/lang/String;)Landroid/hardware/radio/V1_0/GsmSmsMessage;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 263
-    :cond_6
-    if-eqz p4, :cond_7
-
-    .line 264
-    const/4 v1, 0x2
-
-    iput v1, v0, Landroid/hardware/radio/V1_0/ImsSmsMessage;->tech:I
-
-    .line 265
-    iget-object v1, v0, Landroid/hardware/radio/V1_0/ImsSmsMessage;->cdmaMessage:Ljava/util/ArrayList;
-
-    invoke-static {p4}, Lcom/android/internal/telephony/RILUtils;->convertToHalCdmaSmsMessage([B)Landroid/hardware/radio/V1_0/CdmaSmsMessage;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 267
-    :cond_7
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v2, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v1, v2}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_8
-
-    .line 268
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v1, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 269
-    invoke-interface {v1, p1, v0}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->sendImsSmsEx(ILandroid/hardware/radio/V1_0/ImsSmsMessage;)V
-
-    .line 272
-    .end local v0    # "msg":Landroid/hardware/radio/V1_0/ImsSmsMessage;
-    :cond_8
     :goto_1
     return-void
 .end method
@@ -1785,7 +1206,7 @@
         }
     .end annotation
 
-    .line 308
+    .line 270
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1794,7 +1215,7 @@
 
     return-void
 
-    .line 309
+    .line 271
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1802,38 +1223,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 310
+    .line 272
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->sendRttModifyRequest(IIII)V
 
-    goto :goto_0
-
-    .line 312
+    .line 275
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 313
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 314
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->sendRttModifyRequest(III)V
-
-    .line 316
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1849,7 +1247,7 @@
         }
     .end annotation
 
-    .line 329
+    .line 288
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1858,7 +1256,7 @@
 
     return-void
 
-    .line 330
+    .line 289
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1866,7 +1264,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 331
+    .line 290
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v6, 0x1
@@ -1891,7 +1289,7 @@
 
     goto :goto_0
 
-    .line 333
+    .line 289
     .end local v2    # "serial":I
     .end local v3    # "callId":I
     .end local v4    # "lenOfString":I
@@ -1909,6 +1307,7 @@
 
     move-object v5, p4
 
+    .line 293
     .end local p1    # "serial":I
     .end local p2    # "callId":I
     .end local p3    # "lenOfString":I
@@ -1917,26 +1316,6 @@
     .restart local v3    # "callId":I
     .restart local v4    # "lenOfString":I
     .restart local v5    # "text":Ljava/lang/String;
-    iget-object p1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object p2, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {p1, p2}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_2
-
-    .line 334
-    iget-object p1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast p1, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 335
-    invoke-interface {p1, v2, v3, v4, v5}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->sendRttText(IIILjava/lang/String;)V
-
-    .line 337
-    :cond_2
     :goto_0
     return-void
 .end method
@@ -1951,7 +1330,7 @@
         }
     .end annotation
 
-    .line 460
+    .line 398
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -1960,7 +1339,7 @@
 
     return-void
 
-    .line 461
+    .line 399
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -1968,38 +1347,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 462
+    .line 400
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->sendUssi(ILjava/lang/String;I)V
 
-    goto :goto_0
-
-    .line 463
+    .line 402
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 464
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 465
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->sendUssi(ILjava/lang/String;)V
-
-    .line 467
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -2155,7 +1511,7 @@
         }
     .end annotation
 
-    .line 510
+    .line 442
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -2164,7 +1520,7 @@
 
     return-void
 
-    .line 511
+    .line 443
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -2172,12 +1528,12 @@
 
     if-eqz v0, :cond_3
 
-    .line 512
+    .line 444
     array-length v0, p2
 
     new-array v0, v0, [Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;
 
-    .line 515
+    .line 447
     .local v0, "bCalls":[Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;
     const/4 v1, 0x0
 
@@ -2187,14 +1543,14 @@
 
     if-ge v1, v2, :cond_2
 
-    .line 516
+    .line 448
     new-instance v2, Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;
 
     invoke-direct {v2}, Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;-><init>()V
 
     aput-object v2, v0, v1
 
-    .line 517
+    .line 449
     aget-object v2, v0, v1
 
     aget-object v3, p2, v1
@@ -2203,7 +1559,7 @@
 
     iput v3, v2, Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;->status:I
 
-    .line 518
+    .line 450
     aget-object v2, v0, v1
 
     aget-object v3, p2, v1
@@ -2212,7 +1568,7 @@
 
     iput v3, v2, Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;->serviceClass:I
 
-    .line 519
+    .line 451
     aget-object v2, v0, v1
 
     aget-object v3, p2, v1
@@ -2221,7 +1577,7 @@
 
     iput v3, v2, Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;->toa:I
 
-    .line 520
+    .line 452
     aget-object v2, v0, v1
 
     aget-object v3, p2, v1
@@ -2242,12 +1598,12 @@
     :goto_1
     iput-object v3, v2, Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;->number:Ljava/lang/String;
 
-    .line 515
+    .line 447
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 523
+    .line 455
     .end local v1    # "i":I
     :cond_2
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
@@ -2256,7 +1612,7 @@
 
     invoke-interface {v1, p1, v0, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setBarringCalls(I[Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;I)V
 
-    .line 526
+    .line 458
     .end local v0    # "bCalls":[Lvendor/mediatek/hardware/mtkradioex/ims/ImsBarringCall;
     :cond_3
     return-void
@@ -2280,7 +1636,7 @@
         }
     .end annotation
 
-    .line 832
+    .line 716
     .local p2, "info":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/String;>;"
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
@@ -2290,7 +1646,7 @@
 
     return-void
 
-    .line 834
+    .line 718
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -2298,12 +1654,12 @@
 
     if-eqz v0, :cond_1
 
-    .line 835
+    .line 719
     const/4 v0, 0x6
 
     new-array v0, v0, [Ljava/lang/String;
 
-    .line 836
+    .line 720
     .local v0, "data":[Ljava/lang/String;
     const/4 v1, 0x0
 
@@ -2315,7 +1671,7 @@
 
     aput-object v2, v0, v1
 
-    .line 837
+    .line 721
     const/4 v1, 0x1
 
     invoke-virtual {p2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -2326,7 +1682,7 @@
 
     aput-object v2, v0, v1
 
-    .line 838
+    .line 722
     const/4 v2, 0x2
 
     invoke-virtual {p2, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -2337,7 +1693,7 @@
 
     aput-object v3, v0, v2
 
-    .line 839
+    .line 723
     const/4 v2, 0x3
 
     invoke-virtual {p2, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -2348,7 +1704,7 @@
 
     aput-object v3, v0, v2
 
-    .line 840
+    .line 724
     const/4 v2, 0x4
 
     invoke-virtual {p2, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -2359,7 +1715,7 @@
 
     aput-object v3, v0, v2
 
-    .line 841
+    .line 725
     const/4 v2, 0x5
 
     invoke-virtual {p2, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -2370,43 +1726,14 @@
 
     aput-object v3, v0, v2
 
-    .line 843
+    .line 727
     iget-object v2, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     invoke-interface {v2, p1, v0, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setCallAdditionalInfo(I[Ljava/lang/String;I)V
 
+    .line 730
     .end local v0    # "data":[Ljava/lang/String;
-    goto :goto_0
-
-    .line 845
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 846
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 847
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setCallAdditionalInfo(ILjava/util/ArrayList;)V
-
-    goto :goto_1
-
-    .line 845
-    :cond_2
-    :goto_0
-    nop
-
-    .line 849
-    :goto_1
     return-void
 .end method
 
@@ -2420,7 +1747,7 @@
         }
     .end annotation
 
-    .line 138
+    .line 135
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -2429,7 +1756,7 @@
 
     return-void
 
-    .line 140
+    .line 137
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -2437,38 +1764,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 141
+    .line 138
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setImsBearerNotification(III)V
 
-    goto :goto_0
-
-    .line 143
+    .line 141
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 144
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 145
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setImsBearerNotification(II)V
-
-    .line 147
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -2482,7 +1786,7 @@
         }
     .end annotation
 
-    .line 859
+    .line 740
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -2491,7 +1795,7 @@
 
     return-void
 
-    .line 861
+    .line 742
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -2499,43 +1803,20 @@
 
     if-eqz v0, :cond_1
 
-    .line 862
+    .line 743
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setImsCallMode(III)V
 
-    goto :goto_0
-
-    .line 864
+    .line 746
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 865
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 866
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setImsCallMode(II)V
-
-    .line 868
-    :cond_2
-    :goto_0
     return-void
 .end method
 
 .method public setImsCfgFeatureValue(IIIII)V
-    .locals 14
+    .locals 8
     .param p1, "serial"    # I
     .param p2, "featureId"    # I
     .param p3, "network"    # I
@@ -2547,7 +1828,7 @@
         }
     .end annotation
 
-    .line 1013
+    .line 873
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -2556,7 +1837,7 @@
 
     return-void
 
-    .line 1014
+    .line 874
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -2564,59 +1845,68 @@
 
     if-eqz v0, :cond_1
 
-    .line 1015
+    .line 875
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v7, 0x1
 
     move v2, p1
 
-    move/from16 v3, p2
+    move v3, p2
 
-    move/from16 v4, p3
+    move v4, p3
 
-    move/from16 v5, p4
+    move v5, p4
 
-    move/from16 v6, p5
+    move v6, p5
 
+    .end local p1    # "serial":I
+    .end local p2    # "featureId":I
+    .end local p3    # "network":I
+    .end local p4    # "value":I
+    .end local p5    # "isLast":I
+    .local v2, "serial":I
+    .local v3, "featureId":I
+    .local v4, "network":I
+    .local v5, "value":I
+    .local v6, "isLast":I
     invoke-interface/range {v1 .. v7}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setImsCfgFeatureValue(IIIIII)V
 
     goto :goto_0
 
-    .line 1017
+    .line 874
+    .end local v2    # "serial":I
+    .end local v3    # "featureId":I
+    .end local v4    # "network":I
+    .end local v5    # "value":I
+    .end local v6    # "isLast":I
+    .restart local p1    # "serial":I
+    .restart local p2    # "featureId":I
+    .restart local p3    # "network":I
+    .restart local p4    # "value":I
+    .restart local p5    # "isLast":I
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
+    move v2, p1
 
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
+    move v3, p2
 
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
+    move v4, p3
 
-    move-result v0
+    move v5, p4
 
-    if-eqz v0, :cond_2
+    move v6, p5
 
-    .line 1018
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    move-object v8, v0
-
-    check-cast v8, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 1019
-    move v9, p1
-
-    move/from16 v10, p2
-
-    move/from16 v11, p3
-
-    move/from16 v12, p4
-
-    move/from16 v13, p5
-
-    invoke-interface/range {v8 .. v13}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setImsCfgFeatureValue(IIIII)V
-
-    .line 1022
-    :cond_2
+    .line 878
+    .end local p1    # "serial":I
+    .end local p2    # "featureId":I
+    .end local p3    # "network":I
+    .end local p4    # "value":I
+    .end local p5    # "isLast":I
+    .restart local v2    # "serial":I
+    .restart local v3    # "featureId":I
+    .restart local v4    # "network":I
+    .restart local v5    # "value":I
+    .restart local v6    # "isLast":I
     :goto_0
     return-void
 .end method
@@ -2632,7 +1922,7 @@
         }
     .end annotation
 
-    .line 1033
+    .line 889
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -2641,7 +1931,7 @@
 
     return-void
 
-    .line 1035
+    .line 891
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -2649,38 +1939,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 1036
+    .line 892
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setImsCfgProvisionValue(IILjava/lang/String;I)V
 
-    goto :goto_0
-
-    .line 1038
+    .line 895
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 1039
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 1040
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setImsCfgProvisionValue(IILjava/lang/String;)V
-
-    .line 1042
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -2693,7 +1960,7 @@
         }
     .end annotation
 
-    .line 409
+    .line 356
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -2702,7 +1969,7 @@
 
     return-void
 
-    .line 411
+    .line 358
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -2710,43 +1977,20 @@
 
     if-eqz v0, :cond_1
 
-    .line 412
+    .line 359
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setImsRegistrationReport(II)V
 
-    goto :goto_0
-
-    .line 414
+    .line 362
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 415
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 416
-    invoke-interface {v0, p1}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setImsRegistrationReport(I)V
-
-    .line 418
-    :cond_2
-    :goto_0
     return-void
 .end method
 
 .method public setImscfg(IZZZZZZ)V
-    .locals 19
+    .locals 10
     .param p1, "serial"    # I
     .param p2, "volteEnable"    # Z
     .param p3, "vilteEnable"    # Z
@@ -2760,87 +2004,46 @@
         }
     .end annotation
 
-    .line 1058
-    move-object/from16 v0, p0
+    .line 911
+    invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
-    invoke-virtual {v0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
+    move-result v0
 
-    move-result v1
-
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
     return-void
 
-    .line 1060
+    .line 913
     :cond_0
-    invoke-virtual {v0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
+    invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
-    .line 1061
-    iget-object v2, v0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
+    .line 914
+    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
-    const/4 v10, 0x1
+    const/4 v9, 0x1
 
-    move/from16 v3, p1
+    move v2, p1
 
-    move/from16 v4, p2
+    move v3, p2
 
-    move/from16 v5, p3
+    move v4, p3
 
-    move/from16 v6, p4
+    move v5, p4
 
-    move/from16 v7, p5
+    move v6, p5
 
-    move/from16 v8, p6
+    move/from16 v7, p6
 
-    move/from16 v9, p7
+    move/from16 v8, p7
 
-    invoke-interface/range {v2 .. v10}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setImscfg(IZZZZZZI)V
+    invoke-interface/range {v1 .. v9}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setImscfg(IZZZZZZI)V
 
-    goto :goto_0
-
-    .line 1064
+    .line 918
     :cond_1
-    iget-object v1, v0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v2, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v1, v2}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    .line 1065
-    iget-object v1, v0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    move-object v11, v1
-
-    check-cast v11, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 1066
-    move/from16 v12, p1
-
-    move/from16 v13, p2
-
-    move/from16 v14, p3
-
-    move/from16 v15, p4
-
-    move/from16 v16, p5
-
-    move/from16 v17, p6
-
-    move/from16 v18, p7
-
-    invoke-interface/range {v11 .. v18}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setImscfg(IZZZZZZ)V
-
-    .line 1073
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -2856,7 +2059,7 @@
         }
     .end annotation
 
-    .line 1127
+    .line 966
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -2865,7 +2068,7 @@
 
     return-void
 
-    .line 1129
+    .line 968
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -2873,7 +2076,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 1130
+    .line 969
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v6, 0x1
@@ -2898,7 +2101,7 @@
 
     goto :goto_0
 
-    .line 1132
+    .line 968
     .end local v2    # "serial":I
     .end local v3    # "keys":Ljava/lang/String;
     .end local v4    # "values":Ljava/lang/String;
@@ -2916,6 +2119,7 @@
 
     move v5, p4
 
+    .line 972
     .end local p1    # "serial":I
     .end local p2    # "keys":Ljava/lang/String;
     .end local p3    # "values":Ljava/lang/String;
@@ -2924,26 +2128,6 @@
     .restart local v3    # "keys":Ljava/lang/String;
     .restart local v4    # "values":Ljava/lang/String;
     .restart local v5    # "type":I
-    iget-object p1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object p2, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {p1, p2}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_2
-
-    .line 1133
-    iget-object p1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast p1, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 1134
-    invoke-interface {p1, v2, v3, v4, v5}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setModemImsCfg(ILjava/lang/String;Ljava/lang/String;I)V
-
-    .line 1136
-    :cond_2
     :goto_0
     return-void
 .end method
@@ -2958,7 +2142,7 @@
         }
     .end annotation
 
-    .line 350
+    .line 306
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -2967,7 +2151,7 @@
 
     return-void
 
-    .line 351
+    .line 307
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -2975,38 +2159,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 352
+    .line 308
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setRttMode(III)V
 
-    goto :goto_0
-
-    .line 354
+    .line 311
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 355
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 356
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setRttMode(II)V
-
-    .line 358
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -3028,7 +2189,7 @@
         }
     .end annotation
 
-    .line 878
+    .line 756
     .local p2, "arrListData":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/String;>;"
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
@@ -3038,7 +2199,7 @@
 
     return-void
 
-    .line 880
+    .line 758
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3046,12 +2207,12 @@
 
     if-eqz v0, :cond_1
 
-    .line 881
+    .line 759
     const/4 v0, 0x4
 
     new-array v0, v0, [Ljava/lang/String;
 
-    .line 882
+    .line 760
     .local v0, "data":[Ljava/lang/String;
     const/4 v1, 0x0
 
@@ -3063,7 +2224,7 @@
 
     aput-object v2, v0, v1
 
-    .line 883
+    .line 761
     const/4 v1, 0x1
 
     invoke-virtual {p2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -3074,7 +2235,7 @@
 
     aput-object v2, v0, v1
 
-    .line 884
+    .line 762
     const/4 v2, 0x2
 
     invoke-virtual {p2, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -3085,7 +2246,7 @@
 
     aput-object v3, v0, v2
 
-    .line 885
+    .line 763
     const/4 v2, 0x3
 
     invoke-virtual {p2, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -3096,43 +2257,14 @@
 
     aput-object v3, v0, v2
 
-    .line 887
+    .line 765
     iget-object v2, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     invoke-interface {v2, p1, v0, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setSipHeader(I[Ljava/lang/String;I)V
 
+    .line 768
     .end local v0    # "data":[Ljava/lang/String;
-    goto :goto_0
-
-    .line 889
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 890
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 891
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setSipHeader(ILjava/util/ArrayList;)V
-
-    goto :goto_1
-
-    .line 889
-    :cond_2
-    :goto_0
-    nop
-
-    .line 893
-    :goto_1
     return-void
 .end method
 
@@ -3154,7 +2286,7 @@
         }
     .end annotation
 
-    .line 903
+    .line 778
     .local p2, "arrListData":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/String;>;"
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
@@ -3164,7 +2296,7 @@
 
     return-void
 
-    .line 905
+    .line 780
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3172,12 +2304,12 @@
 
     if-eqz v0, :cond_1
 
-    .line 906
+    .line 781
     const/4 v0, 0x2
 
     new-array v0, v0, [Ljava/lang/String;
 
-    .line 907
+    .line 782
     .local v0, "data":[Ljava/lang/String;
     const/4 v1, 0x0
 
@@ -3189,7 +2321,7 @@
 
     aput-object v2, v0, v1
 
-    .line 908
+    .line 783
     const/4 v1, 0x1
 
     invoke-virtual {p2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -3200,43 +2332,14 @@
 
     aput-object v2, v0, v1
 
-    .line 910
+    .line 785
     iget-object v2, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     invoke-interface {v2, p1, v0, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setSipHeaderReport(I[Ljava/lang/String;I)V
 
+    .line 788
     .end local v0    # "data":[Ljava/lang/String;
-    goto :goto_0
-
-    .line 912
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 913
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 914
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setSipHeaderReport(ILjava/util/ArrayList;)V
-
-    goto :goto_1
-
-    .line 912
-    :cond_2
-    :goto_0
-    nop
-
-    .line 916
-    :goto_1
     return-void
 .end method
 
@@ -3250,7 +2353,7 @@
         }
     .end annotation
 
-    .line 1083
+    .line 928
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -3259,7 +2362,7 @@
 
     return-void
 
-    .line 1085
+    .line 930
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3267,38 +2370,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 1086
+    .line 931
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setVoiceDomainPreference(III)V
 
-    goto :goto_0
-
-    .line 1088
+    .line 934
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 1089
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 1090
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setVoiceDomainPreference(II)V
-
-    .line 1092
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -3312,7 +2392,7 @@
         }
     .end annotation
 
-    .line 1103
+    .line 945
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -3321,7 +2401,7 @@
 
     return-void
 
-    .line 1105
+    .line 947
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3329,38 +2409,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 1106
+    .line 948
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setWfcProfile(III)V
 
-    goto :goto_0
-
-    .line 1108
+    .line 951
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 1109
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 1110
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setWfcProfile(II)V
-
-    .line 1112
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -3374,7 +2431,7 @@
         }
     .end annotation
 
-    .line 477
+    .line 412
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -3383,7 +2440,7 @@
 
     return-void
 
-    .line 478
+    .line 413
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3391,38 +2448,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 479
+    .line 414
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->setupXcapUserAgentString(ILjava/lang/String;I)V
 
-    goto :goto_0
-
-    .line 481
+    .line 417
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 482
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 483
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setupXcapUserAgentString(ILjava/lang/String;)V
-
-    .line 485
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -3437,7 +2471,7 @@
         }
     .end annotation
 
-    .line 370
+    .line 323
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -3446,7 +2480,7 @@
 
     return-void
 
-    .line 371
+    .line 324
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3454,38 +2488,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 372
+    .line 325
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->toggleRttAudioIndication(IIII)V
 
-    goto :goto_0
-
-    .line 374
+    .line 328
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 375
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 376
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->toggleRttAudioIndication(III)V
-
-    .line 378
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -3500,7 +2511,7 @@
         }
     .end annotation
 
-    .line 539
+    .line 471
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -3509,7 +2520,7 @@
 
     return-void
 
-    .line 540
+    .line 472
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3517,38 +2528,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 541
+    .line 473
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->videoCallAccept(IIII)V
 
-    goto :goto_0
-
-    .line 543
+    .line 476
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 544
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 545
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->videoCallAccept(III)V
-
-    .line 547
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -3570,7 +2558,7 @@
         }
     .end annotation
 
-    .line 560
+    .line 489
     .local p2, "event":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/String;>;"
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
@@ -3580,7 +2568,7 @@
 
     return-void
 
-    .line 561
+    .line 490
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3588,16 +2576,16 @@
 
     if-eqz v0, :cond_2
 
-    .line 562
+    .line 491
     invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
 
     move-result v0
 
-    .line 563
+    .line 492
     .local v0, "length":I
     new-array v1, v0, [Ljava/lang/String;
 
-    .line 564
+    .line 493
     .local v1, "data":[Ljava/lang/String;
     const/4 v2, 0x0
 
@@ -3605,7 +2593,7 @@
     :goto_0
     if-ge v2, v0, :cond_1
 
-    .line 565
+    .line 494
     invoke-virtual {p2, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v3
@@ -3614,12 +2602,12 @@
 
     aput-object v3, v1, v2
 
-    .line 564
+    .line 493
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 568
+    .line 497
     .end local v2    # "i":I
     :cond_1
     iget-object v2, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
@@ -3628,39 +2616,10 @@
 
     invoke-interface {v2, p1, v1, v3}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->videoRingtoneEventRequest(I[Ljava/lang/String;I)V
 
+    .line 500
     .end local v0    # "length":I
     .end local v1    # "data":[Ljava/lang/String;
-    goto :goto_1
-
-    .line 570
     :cond_2
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_3
-
-    .line 571
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 572
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->videoRingtoneEventRequest(ILjava/util/ArrayList;)V
-
-    goto :goto_2
-
-    .line 570
-    :cond_3
-    :goto_1
-    nop
-
-    .line 574
-    :goto_2
     return-void
 .end method
 
@@ -3676,7 +2635,7 @@
         }
     .end annotation
 
-    .line 585
+    .line 511
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -3685,7 +2644,7 @@
 
     return-void
 
-    .line 586
+    .line 512
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3693,7 +2652,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 587
+    .line 513
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     invoke-static {p2, p3, p4}, Lcom/android/internal/telephony/RILUtils;->convertToHalDialAidl(Ljava/lang/String;ILcom/android/internal/telephony/UUSInfo;)Landroid/hardware/radio/voice/Dial;
@@ -3704,35 +2663,8 @@
 
     invoke-interface {v0, p1, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->vtDial(ILandroid/hardware/radio/voice/Dial;I)V
 
-    goto :goto_0
-
-    .line 589
+    .line 516
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 590
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 591
-    invoke-static {p2, p3, p4}, Lcom/android/internal/telephony/RILUtils;->convertToHalDial(Ljava/lang/String;ILcom/android/internal/telephony/UUSInfo;)Landroid/hardware/radio/V1_0/Dial;
-
-    move-result-object v1
-
-    invoke-interface {v0, p1, v1}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->vtDial(ILandroid/hardware/radio/V1_0/Dial;)V
-
-    .line 593
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -3746,7 +2678,7 @@
         }
     .end annotation
 
-    .line 603
+    .line 526
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -3755,7 +2687,7 @@
 
     return-void
 
-    .line 604
+    .line 527
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3763,38 +2695,15 @@
 
     if-eqz v0, :cond_1
 
-    .line 605
+    .line 528
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;->vtDialWithSipUri(ILjava/lang/String;I)V
 
-    goto :goto_0
-
-    .line 607
+    .line 531
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 608
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 609
-    invoke-interface {v0, p1, p2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->vtDialWithSipUri(ILjava/lang/String;)V
-
-    .line 611
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -3811,7 +2720,7 @@
         }
     .end annotation
 
-    .line 624
+    .line 544
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isEmpty()Z
 
     move-result v0
@@ -3820,7 +2729,7 @@
 
     return-void
 
-    .line 625
+    .line 545
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->isAidl()Z
 
@@ -3828,10 +2737,10 @@
 
     if-eqz v0, :cond_2
 
-    .line 626
+    .line 546
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsProxy;->mImsProxyMtk:Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExIms;
 
-    .line 627
+    .line 547
     move/from16 v11, p4
 
     move-object/from16 v12, p5
@@ -3840,19 +2749,19 @@
 
     move-result-object v3
 
-    .line 628
+    .line 548
     invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyServiceCategories()I
 
     move-result v4
 
-    .line 629
+    .line 549
     invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
 
     move-result-object v2
 
     if-eqz v2, :cond_1
 
-    .line 630
+    .line 550
     invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
 
     move-result-object v2
@@ -3861,9 +2770,9 @@
 
     move-result-object v2
 
-    new-instance v5, Lcom/mediatek/ims/ril/MtkRadioExImsProxy$$ExternalSyntheticLambda0;
+    new-instance v5, Lcom/mediatek/ims/ril/MtkRadioExImsProxy$$0;
 
-    invoke-direct {v5}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy$$ExternalSyntheticLambda0;-><init>()V
+    invoke-direct {v5}, Lcom/mediatek/ims/ril/MtkRadioExImsProxy$$0;-><init>()V
 
     invoke-interface {v2, v5}, Ljava/util/stream/Stream;->toArray(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
 
@@ -3875,24 +2784,24 @@
 
     goto :goto_0
 
-    .line 631
+    .line 551
     :cond_1
     const/4 v2, 0x0
 
     move-object v5, v2
 
-    .line 632
+    .line 552
     :goto_0
     invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyCallRouting()I
 
     move-result v6
 
-    .line 634
+    .line 554
     invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->isEmergencyCallTesting()Z
 
     move-result v8
 
-    .line 626
+    .line 546
     const/4 v7, 0x0
 
     const/4 v9, 0x3
@@ -3905,7 +2814,7 @@
 
     goto :goto_1
 
-    .line 639
+    .line 559
     :cond_2
     move/from16 v11, p4
 
@@ -3917,7 +2826,7 @@
 
     invoke-static {v1, v2}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 641
+    .line 561
     :goto_1
     return-void
 .end method

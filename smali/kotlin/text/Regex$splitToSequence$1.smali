@@ -46,7 +46,7 @@
     k = 0x3
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -56,25 +56,46 @@
     c = "kotlin.text.Regex$splitToSequence$1"
     f = "Regex.kt"
     i = {
+        0x0,
+        0x0,
         0x1,
         0x1,
-        0x1
+        0x1,
+        0x1,
+        0x2,
+        0x2,
+        0x2,
+        0x2
     }
     l = {
-        0x113,
-        0x11b,
-        0x11f
+        0x118,
+        0x120,
+        0x124
     }
     m = "invokeSuspend"
     n = {
         "$this$sequence",
         "matcher",
+        "$this$sequence",
+        "matcher",
+        "nextStart",
+        "splitCount",
+        "$this$sequence",
+        "matcher",
+        "nextStart",
         "splitCount"
     }
     s = {
         "L$0",
         "L$1",
-        "I$0"
+        "L$0",
+        "L$1",
+        "I$0",
+        "I$1",
+        "L$0",
+        "L$1",
+        "I$0",
+        "I$1"
     }
 .end annotation
 
@@ -85,6 +106,8 @@
 .field final synthetic $limit:I
 
 .field I$0:I
+
+.field I$1:I
 
 .field private synthetic L$0:Ljava/lang/Object;
 
@@ -204,30 +227,52 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 10
+    .locals 11
+    .param p1, "$result"    # Ljava/lang/Object;
 
+    iget-object v0, p0, Lkotlin/text/Regex$splitToSequence$1;->L$0:Ljava/lang/Object;
+
+    check-cast v0, Lkotlin/sequences/SequenceScope;
+
+    .local v0, "$this$sequence":Lkotlin/sequences/SequenceScope;
     invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    .line 272
-    iget v1, p0, Lkotlin/text/Regex$splitToSequence$1;->label:I
+    .line 277
+    iget v2, p0, Lkotlin/text/Regex$splitToSequence$1;->label:I
 
-    const/4 v2, 0x1
+    const/4 v3, 0x1
 
-    packed-switch v1, :pswitch_data_0
+    packed-switch v2, :pswitch_data_0
 
-    new-instance p1, Ljava/lang/IllegalStateException;
+    new-instance v1, Ljava/lang/IllegalStateException;
 
-    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+    const-string v2, "call to \'resume\' before \'invoke\' with coroutine"
 
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw p1
+    throw v1
 
-    .local p1, "$result":Ljava/lang/Object;
     :pswitch_0
+    iget v1, p0, Lkotlin/text/Regex$splitToSequence$1;->I$1:I
+
+    .local v1, "splitCount":I
+    iget v2, p0, Lkotlin/text/Regex$splitToSequence$1;->I$0:I
+
+    .local v2, "nextStart":I
+    iget-object v3, p0, Lkotlin/text/Regex$splitToSequence$1;->L$1:Ljava/lang/Object;
+
+    check-cast v3, Ljava/util/regex/Matcher;
+
+    .local v3, "matcher":Ljava/util/regex/Matcher;
     invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    move v6, v2
+
+    move v2, v1
+
+    move-object v1, v0
 
     move-object v0, p1
 
@@ -235,86 +280,22 @@
 
     goto/16 :goto_3
 
-    :pswitch_1
-    iget v1, p0, Lkotlin/text/Regex$splitToSequence$1;->I$0:I
-
-    .local v1, "splitCount":I
-    iget-object v3, p0, Lkotlin/text/Regex$splitToSequence$1;->L$1:Ljava/lang/Object;
-
-    check-cast v3, Ljava/util/regex/Matcher;
-
-    .local v3, "matcher":Ljava/util/regex/Matcher;
-    iget-object v4, p0, Lkotlin/text/Regex$splitToSequence$1;->L$0:Ljava/lang/Object;
-
-    check-cast v4, Lkotlin/sequences/SequenceScope;
-
-    .local v4, "$this$sequence":Lkotlin/sequences/SequenceScope;
-    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
-
-    move-object v5, v4
-
-    move-object v4, v3
-
-    move-object v3, v0
-
-    move-object v0, p1
-
-    move-object p1, p0
-
-    goto :goto_1
-
     .end local v1    # "splitCount":I
+    .end local v2    # "nextStart":I
     .end local v3    # "matcher":Ljava/util/regex/Matcher;
-    .end local v4    # "$this$sequence":Lkotlin/sequences/SequenceScope;
-    :pswitch_2
-    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+    :pswitch_1
+    iget v2, p0, Lkotlin/text/Regex$splitToSequence$1;->I$1:I
 
-    goto/16 :goto_5
+    .local v2, "splitCount":I
+    iget v4, p0, Lkotlin/text/Regex$splitToSequence$1;->I$0:I
 
-    .end local p1    # "$result":Ljava/lang/Object;
-    :pswitch_3
-    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
-
-    .restart local p1    # "$result":Ljava/lang/Object;
-    iget-object v1, p0, Lkotlin/text/Regex$splitToSequence$1;->L$0:Ljava/lang/Object;
-
-    check-cast v1, Lkotlin/sequences/SequenceScope;
-
-    .line 273
-    .local v1, "$this$sequence":Lkotlin/sequences/SequenceScope;
-    iget-object v3, p0, Lkotlin/text/Regex$splitToSequence$1;->this$0:Lkotlin/text/Regex;
-
-    invoke-static {v3}, Lkotlin/text/Regex;->access$getNativePattern$p(Lkotlin/text/Regex;)Ljava/util/regex/Pattern;
-
-    move-result-object v3
-
-    iget-object v4, p0, Lkotlin/text/Regex$splitToSequence$1;->$input:Ljava/lang/CharSequence;
-
-    invoke-virtual {v3, v4}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
-
-    move-result-object v3
-
-    .line 274
-    .restart local v3    # "matcher":Ljava/util/regex/Matcher;
-    iget v4, p0, Lkotlin/text/Regex$splitToSequence$1;->$limit:I
-
-    if-eq v4, v2, :cond_5
-
-    invoke-virtual {v3}, Ljava/util/regex/Matcher;->find()Z
-
-    move-result v4
-
-    if-nez v4, :cond_0
-
-    goto/16 :goto_4
-
-    .line 279
-    :cond_0
-    const/4 v4, 0x0
-
-    .line 280
     .local v4, "nextStart":I
-    const/4 v5, 0x0
+    iget-object v5, p0, Lkotlin/text/Regex$splitToSequence$1;->L$1:Ljava/lang/Object;
+
+    check-cast v5, Ljava/util/regex/Matcher;
+
+    .local v5, "matcher":Ljava/util/regex/Matcher;
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
 
     move v6, v4
 
@@ -326,18 +307,85 @@
 
     move-object p1, p0
 
-    .line 283
-    .end local v1    # "$this$sequence":Lkotlin/sequences/SequenceScope;
+    goto :goto_1
+
+    .end local v2    # "splitCount":I
+    .end local v4    # "nextStart":I
+    .end local v5    # "matcher":Ljava/util/regex/Matcher;
+    :pswitch_2
+    iget-object v1, p0, Lkotlin/text/Regex$splitToSequence$1;->L$1:Ljava/lang/Object;
+
+    check-cast v1, Ljava/util/regex/Matcher;
+
+    .local v1, "matcher":Ljava/util/regex/Matcher;
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    goto/16 :goto_5
+
+    .end local v1    # "matcher":Ljava/util/regex/Matcher;
+    :pswitch_3
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 278
+    iget-object v2, p0, Lkotlin/text/Regex$splitToSequence$1;->this$0:Lkotlin/text/Regex;
+
+    invoke-static {v2}, Lkotlin/text/Regex;->access$getNativePattern$p(Lkotlin/text/Regex;)Ljava/util/regex/Pattern;
+
+    move-result-object v2
+
+    iget-object v4, p0, Lkotlin/text/Regex$splitToSequence$1;->$input:Ljava/lang/CharSequence;
+
+    invoke-virtual {v2, v4}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v2
+
+    .line 279
+    .local v2, "matcher":Ljava/util/regex/Matcher;
+    iget v4, p0, Lkotlin/text/Regex$splitToSequence$1;->$limit:I
+
+    if-eq v4, v3, :cond_5
+
+    invoke-virtual {v2}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v4
+
+    if-nez v4, :cond_0
+
+    goto/16 :goto_4
+
+    .line 284
+    :cond_0
+    const/4 v4, 0x0
+
+    .line 285
+    .restart local v4    # "nextStart":I
+    const/4 v5, 0x0
+
+    move v6, v4
+
+    move-object v4, v2
+
+    move-object v2, v1
+
+    move-object v1, v0
+
+    move-object v0, p1
+
+    move-object p1, p0
+
+    .line 288
+    .end local v2    # "matcher":Ljava/util/regex/Matcher;
     .end local p0    # "this":Lkotlin/text/Regex$splitToSequence$1;
     .local v0, "$result":Ljava/lang/Object;
-    .local v4, "$this$sequence":Lkotlin/sequences/SequenceScope;
+    .local v1, "$this$sequence":Lkotlin/sequences/SequenceScope;
+    .local v4, "matcher":Ljava/util/regex/Matcher;
     .local v5, "splitCount":I
     .local v6, "nextStart":I
     .local p1, "this":Lkotlin/text/Regex$splitToSequence$1;
     :goto_0
     iget-object v7, p1, Lkotlin/text/Regex$splitToSequence$1;->$input:Ljava/lang/CharSequence;
 
-    invoke-virtual {v3}, Ljava/util/regex/Matcher;->start()I
+    invoke-virtual {v4}, Ljava/util/regex/Matcher;->start()I
 
     move-result v8
 
@@ -347,65 +395,62 @@
 
     invoke-virtual {v7}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v7
 
-    .end local v6    # "nextStart":I
-    move-object v7, p1
+    move-object v8, p1
 
-    check-cast v7, Lkotlin/coroutines/Continuation;
+    check-cast v8, Lkotlin/coroutines/Continuation;
 
-    iput-object v4, p1, Lkotlin/text/Regex$splitToSequence$1;->L$0:Ljava/lang/Object;
+    iput-object v1, p1, Lkotlin/text/Regex$splitToSequence$1;->L$0:Ljava/lang/Object;
 
-    iput-object v3, p1, Lkotlin/text/Regex$splitToSequence$1;->L$1:Ljava/lang/Object;
+    iput-object v4, p1, Lkotlin/text/Regex$splitToSequence$1;->L$1:Ljava/lang/Object;
 
-    iput v5, p1, Lkotlin/text/Regex$splitToSequence$1;->I$0:I
+    iput v6, p1, Lkotlin/text/Regex$splitToSequence$1;->I$0:I
 
-    const/4 v8, 0x2
+    iput v5, p1, Lkotlin/text/Regex$splitToSequence$1;->I$1:I
 
-    iput v8, p1, Lkotlin/text/Regex$splitToSequence$1;->label:I
+    const/4 v9, 0x2
 
-    invoke-virtual {v4, v6, v7}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    iput v9, p1, Lkotlin/text/Regex$splitToSequence$1;->label:I
 
-    move-result-object v6
+    invoke-virtual {v1, v7, v8}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
-    if-ne v6, v1, :cond_1
+    move-result-object v7
 
-    .line 272
-    return-object v1
+    if-ne v7, v2, :cond_1
 
-    .line 283
+    .line 277
+    return-object v2
+
+    .line 288
     :cond_1
-    move-object v9, v3
+    move-object v10, v4
 
-    move-object v3, v1
+    move-object v4, v2
 
-    move v1, v5
+    move v2, v5
 
-    move-object v5, v4
+    move-object v5, v10
 
-    move-object v4, v9
-
-    .line 284
-    .end local v3    # "matcher":Ljava/util/regex/Matcher;
-    .local v1, "splitCount":I
-    .local v4, "matcher":Ljava/util/regex/Matcher;
-    .local v5, "$this$sequence":Lkotlin/sequences/SequenceScope;
+    .line 289
+    .end local v4    # "matcher":Ljava/util/regex/Matcher;
+    .local v2, "splitCount":I
+    .local v5, "matcher":Ljava/util/regex/Matcher;
     :goto_1
-    invoke-virtual {v4}, Ljava/util/regex/Matcher;->end()I
+    invoke-virtual {v5}, Ljava/util/regex/Matcher;->end()I
 
     move-result v6
 
-    .line 285
-    .restart local v6    # "nextStart":I
-    add-int/2addr v1, v2
+    .line 290
+    add-int/2addr v2, v3
 
     iget v7, p1, Lkotlin/text/Regex$splitToSequence$1;->$limit:I
 
-    sub-int/2addr v7, v2
+    sub-int/2addr v7, v3
 
-    if-eq v1, v7, :cond_3
+    if-eq v2, v7, :cond_3
 
-    invoke-virtual {v4}, Ljava/util/regex/Matcher;->find()Z
+    invoke-virtual {v5}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v7
 
@@ -414,108 +459,134 @@
     goto :goto_2
 
     :cond_2
-    move-object v9, v5
+    move-object v10, v5
 
-    move v5, v1
+    move v5, v2
 
-    move-object v1, v3
+    move-object v2, v4
 
-    move-object v3, v4
-
-    move-object v4, v9
+    move-object v4, v10
 
     goto :goto_0
 
-    .line 287
-    .end local v1    # "splitCount":I
-    .end local v4    # "matcher":Ljava/util/regex/Matcher;
+    .line 292
     :cond_3
     :goto_2
-    nop
+    iget-object v3, p1, Lkotlin/text/Regex$splitToSequence$1;->$input:Ljava/lang/CharSequence;
 
-    .end local v5    # "$this$sequence":Lkotlin/sequences/SequenceScope;
-    iget-object v1, p1, Lkotlin/text/Regex$splitToSequence$1;->$input:Ljava/lang/CharSequence;
+    iget-object v7, p1, Lkotlin/text/Regex$splitToSequence$1;->$input:Ljava/lang/CharSequence;
 
-    iget-object v2, p1, Lkotlin/text/Regex$splitToSequence$1;->$input:Ljava/lang/CharSequence;
+    invoke-interface {v7}, Ljava/lang/CharSequence;->length()I
 
-    invoke-interface {v2}, Ljava/lang/CharSequence;->length()I
+    move-result v7
 
-    move-result v2
+    invoke-interface {v3, v6, v7}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
 
-    invoke-interface {v1, v6, v2}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    .end local v6    # "nextStart":I
-    move-object v2, p1
-
-    check-cast v2, Lkotlin/coroutines/Continuation;
-
-    const/4 v4, 0x0
-
-    iput-object v4, p1, Lkotlin/text/Regex$splitToSequence$1;->L$0:Ljava/lang/Object;
-
-    iput-object v4, p1, Lkotlin/text/Regex$splitToSequence$1;->L$1:Ljava/lang/Object;
-
-    const/4 v4, 0x3
-
-    iput v4, p1, Lkotlin/text/Regex$splitToSequence$1;->label:I
-
-    invoke-virtual {v5, v1, v2}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    if-ne v1, v3, :cond_4
-
-    .line 272
-    return-object v3
-
-    .line 288
-    :cond_4
-    :goto_3
-    sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
-
-    return-object v1
-
-    .line 275
-    .end local v0    # "$result":Ljava/lang/Object;
-    .local v1, "$this$sequence":Lkotlin/sequences/SequenceScope;
-    .restart local p0    # "this":Lkotlin/text/Regex$splitToSequence$1;
-    .local p1, "$result":Ljava/lang/Object;
-    :cond_5
-    :goto_4
-    iget-object v3, p0, Lkotlin/text/Regex$splitToSequence$1;->$input:Ljava/lang/CharSequence;
+    move-result-object v3
 
     invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v3
 
-    move-object v4, p0
+    move-object v7, p1
 
-    check-cast v4, Lkotlin/coroutines/Continuation;
+    check-cast v7, Lkotlin/coroutines/Continuation;
 
-    iput v2, p0, Lkotlin/text/Regex$splitToSequence$1;->label:I
+    invoke-static {v1}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v1, v3, v4}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    move-result-object v8
 
-    move-result-object v1
+    iput-object v8, p1, Lkotlin/text/Regex$splitToSequence$1;->L$0:Ljava/lang/Object;
 
+    invoke-static {v5}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    iput-object v8, p1, Lkotlin/text/Regex$splitToSequence$1;->L$1:Ljava/lang/Object;
+
+    iput v6, p1, Lkotlin/text/Regex$splitToSequence$1;->I$0:I
+
+    iput v2, p1, Lkotlin/text/Regex$splitToSequence$1;->I$1:I
+
+    const/4 v8, 0x3
+
+    iput v8, p1, Lkotlin/text/Regex$splitToSequence$1;->label:I
+
+    invoke-virtual {v1, v3, v7}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    if-ne v3, v4, :cond_4
+
+    .line 277
+    return-object v4
+
+    .line 292
+    :cond_4
+    move-object v3, v5
+
+    .line 293
+    .end local v5    # "matcher":Ljava/util/regex/Matcher;
+    .restart local v3    # "matcher":Ljava/util/regex/Matcher;
+    :goto_3
+    sget-object v4, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object v4
+
+    .line 280
     .end local v1    # "$this$sequence":Lkotlin/sequences/SequenceScope;
-    if-ne v1, v0, :cond_6
+    .end local v3    # "matcher":Ljava/util/regex/Matcher;
+    .end local v6    # "nextStart":I
+    .local v0, "$this$sequence":Lkotlin/sequences/SequenceScope;
+    .local v2, "matcher":Ljava/util/regex/Matcher;
+    .restart local p0    # "this":Lkotlin/text/Regex$splitToSequence$1;
+    .local p1, "$result":Ljava/lang/Object;
+    :cond_5
+    :goto_4
+    iget-object v4, p0, Lkotlin/text/Regex$splitToSequence$1;->$input:Ljava/lang/CharSequence;
 
-    .line 272
-    return-object v0
+    invoke-virtual {v4}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    .line 276
+    move-result-object v4
+
+    move-object v5, p0
+
+    check-cast v5, Lkotlin/coroutines/Continuation;
+
+    invoke-static {v0}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    iput-object v6, p0, Lkotlin/text/Regex$splitToSequence$1;->L$0:Ljava/lang/Object;
+
+    invoke-static {v2}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    iput-object v6, p0, Lkotlin/text/Regex$splitToSequence$1;->L$1:Ljava/lang/Object;
+
+    iput v3, p0, Lkotlin/text/Regex$splitToSequence$1;->label:I
+
+    invoke-virtual {v0, v4, v5}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    if-ne v3, v1, :cond_6
+
+    .line 277
+    return-object v1
+
+    .line 280
     :cond_6
-    :goto_5
-    sget-object v0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+    move-object v1, v2
 
-    return-object v0
+    .line 281
+    .end local v2    # "matcher":Ljava/util/regex/Matcher;
+    .local v1, "matcher":Ljava/util/regex/Matcher;
+    :goto_5
+    sget-object v2, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object v2
 
     nop
 

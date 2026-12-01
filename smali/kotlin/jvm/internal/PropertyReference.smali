@@ -97,7 +97,7 @@
     move v1, v2
 
     :cond_1
-    iput-boolean v1, v3, Lkotlin/jvm/internal/PropertyReference;->syntheticJavaProperty:Z
+    iput-boolean v1, p0, Lkotlin/jvm/internal/PropertyReference;->syntheticJavaProperty:Z
 
     .line 34
     return-void

@@ -53,7 +53,7 @@
 .end method
 
 .method public getFacilityLockForApp(ILjava/lang/String;Ljava/lang/String;ILjava/lang/String;)V
-    .locals 8
+    .locals 7
     .param p1, "serial"    # I
     .param p2, "facility"    # Ljava/lang/String;
     .param p3, "password"    # Ljava/lang/String;
@@ -65,7 +65,7 @@
         }
     .end annotation
 
-    .line 112
+    .line 110
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioSimProxy;->isEmpty()Z
 
     move-result v0
@@ -74,7 +74,7 @@
 
     return-void
 
-    .line 113
+    .line 111
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioSimProxy;->isAidl()Z
 
@@ -82,7 +82,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 114
+    .line 112
     iget-object v1, p0, Lcom/mediatek/ims/ril/RadioSimProxy;->mSimProxy:Landroid/hardware/radio/sim/IRadioSim;
 
     move v2, p1
@@ -109,7 +109,7 @@
 
     goto :goto_0
 
-    .line 116
+    .line 111
     .end local v2    # "serial":I
     .end local v3    # "facility":Ljava/lang/String;
     .end local v4    # "password":Ljava/lang/String;
@@ -131,6 +131,7 @@
 
     move-object v6, p5
 
+    .line 114
     .end local p1    # "serial":I
     .end local p2    # "facility":Ljava/lang/String;
     .end local p3    # "password":Ljava/lang/String;
@@ -141,43 +142,6 @@
     .restart local v4    # "password":Ljava/lang/String;
     .restart local v5    # "serviceClass":I
     .restart local v6    # "appId":Ljava/lang/String;
-    move-object v7, v6
-
-    move v6, v5
-
-    move-object v5, v4
-
-    move-object v4, v3
-
-    move v3, v2
-
-    .end local v2    # "serial":I
-    .local v3, "serial":I
-    .local v4, "facility":Ljava/lang/String;
-    .local v5, "password":Ljava/lang/String;
-    .local v6, "serviceClass":I
-    .local v7, "appId":Ljava/lang/String;
-    iget-object v2, p0, Lcom/mediatek/ims/ril/RadioSimProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface/range {v2 .. v7}, Landroid/hardware/radio/V1_0/IRadio;->getFacilityLockForApp(ILjava/lang/String;Ljava/lang/String;ILjava/lang/String;)V
-
-    move v2, v3
-
-    move-object v3, v4
-
-    move-object v4, v5
-
-    move v5, v6
-
-    move-object v6, v7
-
-    .line 118
-    .end local v7    # "appId":Ljava/lang/String;
-    .restart local v2    # "serial":I
-    .local v3, "facility":Ljava/lang/String;
-    .local v4, "password":Ljava/lang/String;
-    .local v5, "serviceClass":I
-    .local v6, "appId":Ljava/lang/String;
     :goto_0
     return-void
 .end method
@@ -186,10 +150,6 @@
     .locals 1
 
     .line 84
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioSimProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    if-nez v0, :cond_0
-
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioSimProxy;->mSimProxy:Landroid/hardware/radio/sim/IRadioSim;
 
     if-nez v0, :cond_0
@@ -235,16 +195,8 @@
 
     invoke-interface {v0}, Landroid/hardware/radio/sim/IRadioSim;->responseAcknowledgement()V
 
-    goto :goto_0
-
     .line 97
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioSimProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0}, Landroid/hardware/radio/V1_0/IRadio;->responseAcknowledgement()V
-
-    .line 99
-    :goto_0
     return-void
 .end method
 
@@ -322,7 +274,7 @@
 .end method
 
 .method public setFacilityLockForApp(ILjava/lang/String;ZLjava/lang/String;ILjava/lang/String;)V
-    .locals 9
+    .locals 8
     .param p1, "serial"    # I
     .param p2, "facility"    # Ljava/lang/String;
     .param p3, "lockState"    # Z
@@ -335,7 +287,7 @@
         }
     .end annotation
 
-    .line 132
+    .line 128
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioSimProxy;->isEmpty()Z
 
     move-result v0
@@ -344,7 +296,7 @@
 
     return-void
 
-    .line 133
+    .line 129
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioSimProxy;->isAidl()Z
 
@@ -352,7 +304,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 134
+    .line 130
     iget-object v1, p0, Lcom/mediatek/ims/ril/RadioSimProxy;->mSimProxy:Landroid/hardware/radio/sim/IRadioSim;
 
     move v2, p1
@@ -383,7 +335,7 @@
 
     goto :goto_0
 
-    .line 137
+    .line 129
     .end local v2    # "serial":I
     .end local v3    # "facility":Ljava/lang/String;
     .end local v4    # "lockState":Z
@@ -409,6 +361,7 @@
 
     move-object v7, p6
 
+    .line 133
     .end local p1    # "serial":I
     .end local p2    # "facility":Ljava/lang/String;
     .end local p3    # "lockState":Z
@@ -421,49 +374,6 @@
     .restart local v5    # "password":Ljava/lang/String;
     .restart local v6    # "serviceClass":I
     .restart local v7    # "appId":Ljava/lang/String;
-    move-object v8, v7
-
-    move v7, v6
-
-    move-object v6, v5
-
-    move v5, v4
-
-    move-object v4, v3
-
-    move v3, v2
-
-    .end local v2    # "serial":I
-    .local v3, "serial":I
-    .local v4, "facility":Ljava/lang/String;
-    .local v5, "lockState":Z
-    .local v6, "password":Ljava/lang/String;
-    .local v7, "serviceClass":I
-    .local v8, "appId":Ljava/lang/String;
-    iget-object v2, p0, Lcom/mediatek/ims/ril/RadioSimProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface/range {v2 .. v8}, Landroid/hardware/radio/V1_0/IRadio;->setFacilityLockForApp(ILjava/lang/String;ZLjava/lang/String;ILjava/lang/String;)V
-
-    move v2, v3
-
-    move-object v3, v4
-
-    move v4, v5
-
-    move-object v5, v6
-
-    move v6, v7
-
-    move-object v7, v8
-
-    .line 140
-    .end local v8    # "appId":Ljava/lang/String;
-    .restart local v2    # "serial":I
-    .local v3, "facility":Ljava/lang/String;
-    .local v4, "lockState":Z
-    .local v5, "password":Ljava/lang/String;
-    .local v6, "serviceClass":I
-    .local v7, "appId":Ljava/lang/String;
     :goto_0
     return-void
 .end method

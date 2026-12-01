@@ -1,4 +1,4 @@
-.class Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub$Proxy;
+.class final Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub$Proxy;
 .super Ljava/lang/Object;
 .source "IMtkCapabilityExchangeEventListener.java"
 
@@ -12,7 +12,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0xa
+    accessFlags = 0x1a
     name = "Proxy"
 .end annotation
 
@@ -26,13 +26,13 @@
     .locals 0
     .param p1, "remote"    # Landroid/os/IBinder;
 
-    .line 117
+    .line 112
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 118
+    .line 113
     iput-object p1, p0, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    .line 119
+    .line 114
     return-void
 .end method
 
@@ -41,16 +41,16 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 122
+    .line 117
     iget-object v0, p0, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     return-object v0
 .end method
 
-.method public getInterfaceDescriptor()Ljava/lang/String;
+.method public final getInterfaceDescriptor()Ljava/lang/String;
     .locals 1
 
-    .line 126
+    .line 121
     const-string v0, "com.mediatek.ims.rcs.aidl.IMtkCapabilityExchangeEventListener"
 
     return-object v0
@@ -65,24 +65,24 @@
         }
     .end annotation
 
-    .line 153
+    .line 148
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 155
+    .line 150
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcs.aidl.IMtkCapabilityExchangeEventListener"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 156
+    .line 151
     const/4 v1, 0x0
 
     invoke-static {v0, p1, v1}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
 
-    .line 157
+    .line 152
     iget-object v1, p0, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -95,22 +95,22 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 160
+    .line 155
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 161
+    .line 156
     nop
 
-    .line 162
+    .line 157
     return-void
 
-    .line 160
+    .line 155
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 161
+    .line 156
     throw v1
 .end method
 
@@ -136,31 +136,31 @@
         }
     .end annotation
 
-    .line 165
+    .line 160
     .local p2, "remoteCapabilities":Ljava/util/List;, "Ljava/util/List<Ljava/lang/String;>;"
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 167
+    .line 162
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcs.aidl.IMtkCapabilityExchangeEventListener"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 168
+    .line 163
     const/4 v1, 0x0
 
     invoke-static {v0, p1, v1}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
 
-    .line 169
+    .line 164
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
 
-    .line 170
+    .line 165
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeStrongInterface(Landroid/os/IInterface;)V
 
-    .line 171
+    .line 166
     iget-object v1, p0, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -173,22 +173,22 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 174
+    .line 169
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 175
+    .line 170
     nop
 
-    .line 176
+    .line 171
     return-void
 
-    .line 174
+    .line 169
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 175
+    .line 170
     throw v1
 .end method
 
@@ -201,22 +201,22 @@
         }
     .end annotation
 
-    .line 130
+    .line 125
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 132
+    .line 127
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcs.aidl.IMtkCapabilityExchangeEventListener"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 133
+    .line 128
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 134
+    .line 129
     iget-object v1, p0, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -227,22 +227,22 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 137
+    .line 132
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 138
+    .line 133
     nop
 
-    .line 139
+    .line 134
     return-void
 
-    .line 137
+    .line 132
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 138
+    .line 133
     throw v1
 .end method
 
@@ -254,19 +254,19 @@
         }
     .end annotation
 
-    .line 142
+    .line 137
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 144
+    .line 139
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcs.aidl.IMtkCapabilityExchangeEventListener"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 145
+    .line 140
     iget-object v1, p0, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -279,21 +279,21 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 148
+    .line 143
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 149
+    .line 144
     nop
 
-    .line 150
+    .line 145
     return-void
 
-    .line 148
+    .line 143
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 149
+    .line 144
     throw v1
 .end method

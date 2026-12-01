@@ -189,11 +189,15 @@
 
     .line 1062
     .local v1, "callback":Lcom/mediatek/ims/rcs/UaServiceManager$AcsEventCallback;
+    nop
+
+    .line 1065
+    iget-object v2, p0, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5;->this$1:Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;
+
+    .line 1062
     if-eqz p1, :cond_0
 
     .line 1063
-    iget-object v2, p0, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5;->this$1:Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;
-
     invoke-static {v2}, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;->-$$Nest$fgetmPhoneId(Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;)I
 
     move-result v2
@@ -204,8 +208,6 @@
 
     .line 1065
     :cond_0
-    iget-object v2, p0, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5;->this$1:Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;
-
     invoke-static {v2}, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;->-$$Nest$fgetmPhoneId(Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;)I
 
     move-result v2
@@ -289,9 +291,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$ExternalSyntheticLambda1;
+    new-instance v1, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$1;
 
-    invoke-direct {v1, p0, p1, p2}, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$ExternalSyntheticLambda1;-><init>(Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5;ZI)V
+    invoke-direct {v1, p0, p1, p2}, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$1;-><init>(Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5;ZI)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -354,9 +356,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$ExternalSyntheticLambda0;
+    new-instance v1, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$0;
 
-    invoke-direct {v1, p0, p1, p2}, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$ExternalSyntheticLambda0;-><init>(Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5;ILjava/lang/String;)V
+    invoke-direct {v1, p0, p1, p2}, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$0;-><init>(Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5;ILjava/lang/String;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -418,9 +420,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$ExternalSyntheticLambda2;
+    new-instance v1, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$2;
 
-    invoke-direct {v1, p0, p1}, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$ExternalSyntheticLambda2;-><init>(Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5;Z)V
+    invoke-direct {v1, p0, p1}, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5$$2;-><init>(Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext$5;Z)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

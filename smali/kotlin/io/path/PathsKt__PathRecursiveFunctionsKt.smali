@@ -11,7 +11,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nPathRecursiveFunctions.kt\nKotlin\n*S Kotlin\n*F\n+ 1 PathRecursiveFunctions.kt\nkotlin/io/path/PathsKt__PathRecursiveFunctionsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,530:1\n376#1,2:534\n384#1:536\n384#1:537\n378#1,4:538\n376#1,2:542\n384#1:544\n378#1,4:545\n384#1:549\n376#1,6:550\n376#1,2:556\n384#1:558\n378#1,4:559\n1#2:531\n1863#3,2:532\n*S KotlinDebug\n*F\n+ 1 PathRecursiveFunctions.kt\nkotlin/io/path/PathsKt__PathRecursiveFunctionsKt\n*L\n392#1:534,2\n407#1:536\n410#1:537\n392#1:538,4\n418#1:542,2\n419#1:544\n418#1:545,4\n430#1:549\n438#1:550,6\n461#1:556,2\n462#1:558\n461#1:559,4\n314#1:532,2\n*E\n"
+    value = "SMAP\nPathRecursiveFunctions.kt\nKotlin\n*S Kotlin\n*F\n+ 1 PathRecursiveFunctions.kt\nkotlin/io/path/PathsKt__PathRecursiveFunctionsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,532:1\n378#1,2:536\n386#1:538\n386#1:539\n380#1,4:540\n378#1,2:544\n386#1:546\n380#1,4:547\n386#1:551\n378#1,6:552\n378#1,2:558\n386#1:560\n380#1,4:561\n1#2:533\n1869#3,2:534\n*S KotlinDebug\n*F\n+ 1 PathRecursiveFunctions.kt\nkotlin/io/path/PathsKt__PathRecursiveFunctionsKt\n*L\n394#1:536,2\n409#1:538\n412#1:539\n394#1:540,4\n420#1:544,2\n421#1:546\n420#1:547,4\n432#1:551\n440#1:552,6\n463#1:558,2\n464#1:560\n463#1:561,4\n314#1:534,2\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -83,7 +83,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -194,12 +194,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 489
+    .line 491
     invoke-static {p0}, Lkotlin/io/path/PathsKt;->getName(Ljava/nio/file/Path;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 490
+    .line 492
     .local v0, "fileName":Ljava/lang/String;
     invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
@@ -276,7 +276,7 @@
 
     goto :goto_0
 
-    .line 491
+    .line 493
     :cond_0
     new-instance v1, Lkotlin/io/path/IllegalFileNameException;
 
@@ -284,7 +284,7 @@
 
     throw v1
 
-    .line 492
+    .line 494
     :goto_1
     return-void
 
@@ -304,7 +304,7 @@
     .param p0, "$this$checkNotSameAs"    # Ljava/nio/file/Path;
     .param p1, "parent"    # Ljava/nio/file/Path;
 
-    .line 519
+    .line 521
     invoke-static {p0}, Ljava/nio/file/Files;->isSymbolicLink(Ljava/nio/file/Path;)Z
 
     move-result v0
@@ -319,7 +319,7 @@
 
     goto :goto_0
 
-    .line 520
+    .line 522
     :cond_0
     new-instance v0, Ljava/nio/file/FileSystemLoopException;
 
@@ -331,7 +331,7 @@
 
     throw v0
 
-    .line 521
+    .line 523
     :cond_1
     :goto_0
     return-void
@@ -353,11 +353,11 @@
 
     const/4 v0, 0x0
 
-    .line 376
+    .line 378
     .local v0, "$i$f$collectIfThrows":I
     nop
 
-    .line 377
+    .line 379
     :try_start_0
     invoke-interface {p1}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
     :try_end_0
@@ -365,15 +365,15 @@
 
     goto :goto_0
 
-    .line 378
+    .line 380
     :catch_0
     move-exception v1
 
-    .line 379
+    .line 381
     .local v1, "exception":Ljava/lang/Exception;
     invoke-virtual {p0, v1}, Lkotlin/io/path/ExceptionsCollector;->collect(Ljava/lang/Exception;)V
 
-    .line 381
+    .line 383
     .end local v1    # "exception":Ljava/lang/Exception;
     :goto_0
     return-void
@@ -584,7 +584,7 @@
 
     if-eqz v8, :cond_5
 
-    .line 531
+    .line 533
     .local v8, "it":Ljava/nio/file/Path;
     const/4 v9, 0x0
 
@@ -678,7 +678,7 @@
 
     .line 234
     .local v1, "stack":Ljava/util/ArrayList;
-    new-instance v3, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda2;
+    new-instance v3, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$2;
 
     move-object v4, p1
 
@@ -688,7 +688,7 @@
 
     move-object v3, p0
 
-    invoke-direct/range {v0 .. v6}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda2;-><init>(Ljava/util/ArrayList;Lkotlin/jvm/functions/Function3;Ljava/nio/file/Path;Ljava/nio/file/Path;Ljava/nio/file/Path;Lkotlin/jvm/functions/Function3;)V
+    invoke-direct/range {v0 .. v6}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$2;-><init>(Ljava/util/ArrayList;Lkotlin/jvm/functions/Function3;Ljava/nio/file/Path;Ljava/nio/file/Path;Ljava/nio/file/Path;Lkotlin/jvm/functions/Function3;)V
 
     move-object v8, v1
 
@@ -778,9 +778,9 @@
     if-eqz p4, :cond_0
 
     .line 81
-    new-instance v0, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda1;
+    new-instance v0, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$1;
 
-    invoke-direct {v0, p3}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda1;-><init>(Z)V
+    invoke-direct {v0, p3}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$1;-><init>(Z)V
 
     invoke-static {p0, p1, p2, p3, v0}, Lkotlin/io/path/PathsKt;->copyToRecursively(Ljava/nio/file/Path;Ljava/nio/file/Path;Lkotlin/jvm/functions/Function3;ZLkotlin/jvm/functions/Function3;)Ljava/nio/file/Path;
 
@@ -1000,9 +1000,9 @@
     if-eqz p5, :cond_1
 
     .line 163
-    new-instance p4, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda0;
+    new-instance p4, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$0;
 
-    invoke-direct {p4, p3}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda0;-><init>(Z)V
+    invoke-direct {p4, p3}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$0;-><init>(Z)V
 
     .line 157
     :cond_1
@@ -1318,7 +1318,7 @@
     invoke-static {p6, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 235
-    new-instance v1, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda3;
+    new-instance v1, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$3;
 
     move-object v2, p0
 
@@ -1344,7 +1344,7 @@
     .local v5, "$target":Ljava/nio/file/Path;
     .local v6, "$normalizedTarget":Ljava/nio/file/Path;
     .local v7, "$onError":Lkotlin/jvm/functions/Function3;
-    invoke-direct/range {v1 .. v7}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda3;-><init>(Ljava/util/ArrayList;Lkotlin/jvm/functions/Function3;Ljava/nio/file/Path;Ljava/nio/file/Path;Ljava/nio/file/Path;Lkotlin/jvm/functions/Function3;)V
+    invoke-direct/range {v1 .. v7}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$3;-><init>(Ljava/util/ArrayList;Lkotlin/jvm/functions/Function3;Ljava/nio/file/Path;Ljava/nio/file/Path;Ljava/nio/file/Path;Lkotlin/jvm/functions/Function3;)V
 
     move-object p1, v2
 
@@ -1423,9 +1423,9 @@
     invoke-interface {p6, p0}, Lkotlin/io/path/FileVisitorBuilder;->onVisitFileFailed(Lkotlin/jvm/functions/Function2;)V
 
     .line 242
-    new-instance p0, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda4;
+    new-instance p0, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$4;
 
-    invoke-direct/range {p0 .. p5}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$ExternalSyntheticLambda4;-><init>(Ljava/util/ArrayList;Lkotlin/jvm/functions/Function3;Ljava/nio/file/Path;Ljava/nio/file/Path;Ljava/nio/file/Path;)V
+    invoke-direct/range {p0 .. p5}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt$$4;-><init>(Ljava/util/ArrayList;Lkotlin/jvm/functions/Function3;Ljava/nio/file/Path;Ljava/nio/file/Path;Ljava/nio/file/Path;)V
 
     invoke-interface {p6, p0}, Lkotlin/io/path/FileVisitorBuilder;->onPostVisitDirectory(Lkotlin/jvm/functions/Function2;)V
 
@@ -1605,7 +1605,7 @@
     .local v4, "$this$forEach$iv":Ljava/lang/Iterable;
     const/4 v5, 0x0
 
-    .line 532
+    .line 534
     .local v5, "$i$f$forEach":I
     invoke-interface {v4}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1642,7 +1642,7 @@
 
     invoke-static {v10, v11}, Lkotlin/ExceptionsKt;->addSuppressed(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
-    .line 532
+    .line 534
     .end local v8    # "it":Ljava/lang/Exception;
     .end local v9    # "$i$a$-forEach-PathsKt__PathRecursiveFunctionsKt$deleteRecursively$1$1":I
     nop
@@ -1650,7 +1650,7 @@
     .end local v7    # "element$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 533
+    .line 535
     :cond_0
     nop
 
@@ -1672,7 +1672,7 @@
 .end method
 
 .method private static final deleteRecursivelyImpl$PathsKt__PathRecursiveFunctionsKt(Ljava/nio/file/Path;)Ljava/util/List;
-    .locals 12
+    .locals 11
     .param p0, "$this$deleteRecursivelyImpl"    # Ljava/nio/file/Path;
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1698,93 +1698,110 @@
 
     .line 354
     .local v0, "collector":Lkotlin/io/path/ExceptionsCollector;
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    .local v1, "useInsecure":Z
-    const/4 v1, 0x1
+    .local v2, "useInsecure":Z
+    const/4 v2, 0x1
 
     .line 357
-    invoke-interface {p0}, Ljava/nio/file/Path;->getParent()Ljava/nio/file/Path;
+    invoke-interface {p0}, Ljava/nio/file/Path;->getFileName()Ljava/nio/file/Path;
 
-    move-result-object v2
+    move-result-object v4
 
-    if-eqz v2, :cond_2
+    if-eqz v4, :cond_3
 
-    .local v2, "parent":Ljava/nio/file/Path;
-    const/4 v4, 0x0
+    .local v4, "fileName":Ljava/nio/file/Path;
+    const/4 v5, 0x0
 
     .line 358
-    .local v4, "$i$a$-let-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1":I
-    :try_start_0
-    invoke-static {v2}, Ljava/nio/file/Files;->newDirectoryStream(Ljava/nio/file/Path;)Ljava/nio/file/DirectoryStream;
+    .local v5, "$i$a$-let-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1":I
+    invoke-interface {p0}, Ljava/nio/file/Path;->getParent()Ljava/nio/file/Path;
 
-    move-result-object v5
+    move-result-object v6
+
+    if-nez v6, :cond_0
+
+    .line 359
+    invoke-interface {p0}, Ljava/nio/file/Path;->getFileSystem()Ljava/nio/file/FileSystem;
+
+    move-result-object v6
+
+    const-string v7, ""
+
+    new-array v1, v1, [Ljava/lang/String;
+
+    invoke-virtual {v6, v7, v1}, Ljava/nio/file/FileSystem;->getPath(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+
+    move-result-object v6
+
+    .line 358
+    :cond_0
+    nop
+
+    .line 360
+    .local v6, "parent":Ljava/nio/file/Path;
+    :try_start_0
+    invoke-static {v6}, Ljava/nio/file/Files;->newDirectoryStream(Ljava/nio/file/Path;)Ljava/nio/file/DirectoryStream;
+
+    move-result-object v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_0
 
     :catchall_0
-    move-exception v5
+    move-exception v1
 
-    move-object v5, v3
-
-    .line 359
-    .local v5, "directoryStream":Ljava/nio/file/DirectoryStream;
-    :goto_0
-    if-eqz v5, :cond_1
-
-    move-object v6, v5
-
-    check-cast v6, Ljava/io/Closeable;
-
-    :try_start_1
-    move-object v7, v6
-
-    check-cast v7, Ljava/nio/file/DirectoryStream;
-
-    .local v7, "stream":Ljava/nio/file/DirectoryStream;
-    const/4 v8, 0x0
-
-    .line 360
-    .local v8, "$i$a$-use-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1$1":I
-    instance-of v9, v7, Ljava/nio/file/SecureDirectoryStream;
-
-    if-eqz v9, :cond_0
+    move-object v1, v3
 
     .line 361
-    const/4 v1, 0x0
+    .local v1, "directoryStream":Ljava/nio/file/DirectoryStream;
+    :goto_0
+    if-eqz v1, :cond_2
+
+    move-object v7, v1
+
+    check-cast v7, Ljava/io/Closeable;
+
+    :try_start_1
+    move-object v8, v7
+
+    check-cast v8, Ljava/nio/file/DirectoryStream;
+
+    .local v8, "stream":Ljava/nio/file/DirectoryStream;
+    const/4 v9, 0x0
 
     .line 362
-    invoke-virtual {v0, v2}, Lkotlin/io/path/ExceptionsCollector;->setPath(Ljava/nio/file/Path;)V
+    .local v9, "$i$a$-use-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1$1":I
+    instance-of v10, v8, Ljava/nio/file/SecureDirectoryStream;
+
+    if-eqz v10, :cond_1
 
     .line 363
-    move-object v9, v7
+    const/4 v2, 0x0
 
-    check-cast v9, Ljava/nio/file/SecureDirectoryStream;
-
-    invoke-interface {p0}, Ljava/nio/file/Path;->getFileName()Ljava/nio/file/Path;
-
-    move-result-object v10
-
-    const-string v11, "getFileName(...)"
-
-    invoke-static {v10, v11}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-static {v9, v10, v3, v0}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt;->handleEntry$PathsKt__PathRecursiveFunctionsKt(Ljava/nio/file/SecureDirectoryStream;Ljava/nio/file/Path;Ljava/nio/file/Path;Lkotlin/io/path/ExceptionsCollector;)V
+    .line 364
+    invoke-virtual {v0, v6}, Lkotlin/io/path/ExceptionsCollector;->setPath(Ljava/nio/file/Path;)V
 
     .line 365
-    :cond_0
+    move-object v10, v8
+
+    check-cast v10, Ljava/nio/file/SecureDirectoryStream;
+
+    invoke-static {v10, v4, v3, v0}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt;->handleEntry$PathsKt__PathRecursiveFunctionsKt(Ljava/nio/file/SecureDirectoryStream;Ljava/nio/file/Path;Ljava/nio/file/Path;Lkotlin/io/path/ExceptionsCollector;)V
+
+    .line 367
+    :cond_1
     nop
 
-    .end local v7    # "stream":Ljava/nio/file/DirectoryStream;
-    .end local v8    # "$i$a$-use-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1$1":I
-    sget-object v7, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+    .end local v8    # "stream":Ljava/nio/file/DirectoryStream;
+    .end local v9    # "$i$a$-use-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1$1":I
+    sget-object v8, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    .line 359
-    invoke-static {v6, v3}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    .line 361
+    invoke-static {v7, v3}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     goto :goto_1
 
@@ -1792,10 +1809,11 @@
     move-exception v3
 
     .end local v0    # "collector":Lkotlin/io/path/ExceptionsCollector;
-    .end local v1    # "useInsecure":Z
-    .end local v2    # "parent":Ljava/nio/file/Path;
-    .end local v4    # "$i$a$-let-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1":I
-    .end local v5    # "directoryStream":Ljava/nio/file/DirectoryStream;
+    .end local v1    # "directoryStream":Ljava/nio/file/DirectoryStream;
+    .end local v2    # "useInsecure":Z
+    .end local v4    # "fileName":Ljava/nio/file/Path;
+    .end local v5    # "$i$a$-let-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1":I
+    .end local v6    # "parent":Ljava/nio/file/Path;
     .end local p0    # "$this$deleteRecursivelyImpl":Ljava/nio/file/Path;
     :try_start_2
     throw v3
@@ -1803,43 +1821,45 @@
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
     .restart local v0    # "collector":Lkotlin/io/path/ExceptionsCollector;
-    .restart local v1    # "useInsecure":Z
-    .restart local v2    # "parent":Ljava/nio/file/Path;
-    .restart local v4    # "$i$a$-let-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1":I
-    .restart local v5    # "directoryStream":Ljava/nio/file/DirectoryStream;
+    .restart local v1    # "directoryStream":Ljava/nio/file/DirectoryStream;
+    .restart local v2    # "useInsecure":Z
+    .restart local v4    # "fileName":Ljava/nio/file/Path;
+    .restart local v5    # "$i$a$-let-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1":I
+    .restart local v6    # "parent":Ljava/nio/file/Path;
     .restart local p0    # "$this$deleteRecursivelyImpl":Ljava/nio/file/Path;
     :catchall_2
-    move-exception v7
+    move-exception v8
 
-    invoke-static {v6, v3}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v7, v3}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    throw v7
+    throw v8
 
-    .line 365
-    :cond_1
+    .line 367
+    :cond_2
     :goto_1
     nop
 
     .line 357
-    .end local v2    # "parent":Ljava/nio/file/Path;
-    .end local v4    # "$i$a$-let-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1":I
-    .end local v5    # "directoryStream":Ljava/nio/file/DirectoryStream;
+    .end local v1    # "directoryStream":Ljava/nio/file/DirectoryStream;
+    .end local v4    # "fileName":Ljava/nio/file/Path;
+    .end local v5    # "$i$a$-let-PathsKt__PathRecursiveFunctionsKt$deleteRecursivelyImpl$1":I
+    .end local v6    # "parent":Ljava/nio/file/Path;
     nop
 
-    .line 368
-    :cond_2
-    if-eqz v1, :cond_3
+    .line 370
+    :cond_3
+    if-eqz v2, :cond_4
 
-    .line 369
+    .line 371
     invoke-static {p0, v3, v0}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt;->insecureHandleEntry$PathsKt__PathRecursiveFunctionsKt(Ljava/nio/file/Path;Ljava/nio/file/Path;Lkotlin/io/path/ExceptionsCollector;)V
 
-    .line 372
-    :cond_3
+    .line 374
+    :cond_4
     invoke-virtual {v0}, Lkotlin/io/path/ExceptionsCollector;->getCollectedExceptions()Ljava/util/List;
 
-    move-result-object v2
+    move-result-object v1
 
-    return-object v2
+    return-object v1
 .end method
 
 .method private static final enterDirectory$PathsKt__PathRecursiveFunctionsKt(Ljava/nio/file/SecureDirectoryStream;Ljava/nio/file/Path;Lkotlin/io/path/ExceptionsCollector;)V
@@ -1859,28 +1879,28 @@
         }
     .end annotation
 
-    .line 418
+    .line 420
     const/4 v0, 0x0
 
-    .line 542
+    .line 544
     .local v0, "$i$f$collectIfThrows":I
     nop
 
-    .line 543
+    .line 545
     const/4 v1, 0x0
 
-    .line 421
+    .line 423
     .local v1, "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$enterDirectory$1":I
     nop
 
-    .line 419
+    .line 421
     const/4 v2, 0x0
 
-    .line 544
+    .line 546
     .local v2, "$i$f$tryIgnoreNoSuchFileException":I
     const/4 v3, 0x0
 
-    .line 420
+    .line 422
     .local v3, "$i$a$-tryIgnoreNoSuchFileException-PathsKt__PathRecursiveFunctionsKt$enterDirectory$1$1":I
     const/4 v4, 0x1
 
@@ -1902,11 +1922,11 @@
     .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 544
+    .line 546
     .end local v3    # "$i$a$-tryIgnoreNoSuchFileException-PathsKt__PathRecursiveFunctionsKt$enterDirectory$1$1":I
     goto :goto_0
 
-    .line 545
+    .line 547
     .end local v1    # "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$enterDirectory$1":I
     .end local v2    # "$i$f$tryIgnoreNoSuchFileException":I
     :catch_0
@@ -1914,7 +1934,7 @@
 
     goto :goto_2
 
-    .line 544
+    .line 546
     .restart local v1    # "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$enterDirectory$1":I
     .restart local v2    # "$i$f$tryIgnoreNoSuchFileException":I
     :catch_1
@@ -1922,21 +1942,21 @@
 
     move-object v4, v5
 
-    .line 419
+    .line 421
     .end local v2    # "$i$f$tryIgnoreNoSuchFileException":I
     :goto_0
     nop
 
-    .line 421
+    .line 423
     if-eqz v4, :cond_1
 
-    .line 419
+    .line 421
     :try_start_1
     check-cast v4, Ljava/io/Closeable;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 421
+    .line 423
     :try_start_2
     move-object v2, v4
 
@@ -1945,7 +1965,7 @@
     .local v2, "directoryStream":Ljava/nio/file/SecureDirectoryStream;
     const/4 v3, 0x0
 
-    .line 422
+    .line 424
     .local v3, "$i$a$-use-PathsKt__PathRecursiveFunctionsKt$enterDirectory$1$2":I
     invoke-interface {v2}, Ljava/nio/file/SecureDirectoryStream;->iterator()Ljava/util/Iterator;
 
@@ -1968,7 +1988,7 @@
 
     check-cast v7, Ljava/nio/file/Path;
 
-    .line 423
+    .line 425
     .local v7, "entry":Ljava/nio/file/Path;
     invoke-interface {v7}, Ljava/nio/file/Path;->getFileName()Ljava/nio/file/Path;
 
@@ -1987,7 +2007,7 @@
     .end local v7    # "entry":Ljava/nio/file/Path;
     goto :goto_1
 
-    .line 425
+    .line 427
     :cond_0
     nop
 
@@ -1997,7 +2017,7 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 421
+    .line 423
     :try_start_3
     invoke-static {v4, v5}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
     :try_end_3
@@ -2037,7 +2057,7 @@
     :try_end_5
     .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_0
 
-    .line 546
+    .line 548
     .restart local v0    # "$i$f$collectIfThrows":I
     .local v1, "exception$iv":Ljava/lang/Exception;
     .restart local p0    # "$this$enterDirectory":Ljava/nio/file/SecureDirectoryStream;
@@ -2048,21 +2068,21 @@
 
     goto :goto_4
 
-    .line 426
+    .line 428
     .local v1, "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$enterDirectory$1":I
     :cond_1
     :goto_3
     nop
 
-    .line 543
+    .line 545
     .end local v1    # "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$enterDirectory$1":I
     nop
 
-    .line 548
+    .line 550
     :goto_4
     nop
 
-    .line 427
+    .line 429
     .end local v0    # "$i$f$collectIfThrows":I
     return-void
 .end method
@@ -2086,24 +2106,24 @@
         }
     .end annotation
 
-    .line 390
+    .line 392
     invoke-virtual {p3, p1}, Lkotlin/io/path/ExceptionsCollector;->enterEntry(Ljava/nio/file/Path;)V
 
-    .line 392
+    .line 394
     const/4 v0, 0x0
 
-    .line 534
+    .line 536
     .local v0, "$i$f$collectIfThrows":I
     nop
 
-    .line 535
+    .line 537
     const/4 v1, 0x0
 
-    .line 393
+    .line 395
     .local v1, "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$handleEntry$1":I
     if-eqz p2, :cond_0
 
-    .line 395
+    .line 397
     :try_start_0
     invoke-virtual {p3}, Lkotlin/io/path/ExceptionsCollector;->getPath()Ljava/nio/file/Path;
 
@@ -2111,14 +2131,14 @@
 
     invoke-static {v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
 
-    .line 396
+    .line 398
     .local v2, "entry":Ljava/nio/file/Path;
     invoke-static {v2}, Lkotlin/io/path/PathsKt;->checkFileName(Ljava/nio/file/Path;)V
 
-    .line 397
+    .line 399
     invoke-static {v2, p2}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt;->checkNotSameAs$PathsKt__PathRecursiveFunctionsKt(Ljava/nio/file/Path;Ljava/nio/file/Path;)V
 
-    .line 399
+    .line 401
     .end local v2    # "entry":Ljava/nio/file/Path;
     :cond_0
     const/4 v2, 0x1
@@ -2137,16 +2157,16 @@
 
     if-eqz v2, :cond_1
 
-    .line 400
+    .line 402
     invoke-virtual {p3}, Lkotlin/io/path/ExceptionsCollector;->getTotalExceptions()I
 
     move-result v2
 
-    .line 402
+    .line 404
     .local v2, "preEnterTotalExceptions":I
     invoke-static {p0, p1, p3}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt;->enterDirectory$PathsKt__PathRecursiveFunctionsKt(Ljava/nio/file/SecureDirectoryStream;Ljava/nio/file/Path;Lkotlin/io/path/ExceptionsCollector;)V
 
-    .line 406
+    .line 408
     invoke-virtual {p3}, Lkotlin/io/path/ExceptionsCollector;->getTotalExceptions()I
 
     move-result v3
@@ -2155,14 +2175,14 @@
 
     if-ne v2, v3, :cond_2
 
-    .line 407
+    .line 409
     const/4 v3, 0x0
 
-    .line 536
+    .line 538
     .local v3, "$i$f$tryIgnoreNoSuchFileException":I
     const/4 v4, 0x0
 
-    .line 407
+    .line 409
     .local v4, "$i$a$-tryIgnoreNoSuchFileException-PathsKt__PathRecursiveFunctionsKt$handleEntry$1$1":I
     :try_start_1
     invoke-interface {p0, p1}, Ljava/nio/file/SecureDirectoryStream;->deleteDirectory(Ljava/lang/Object;)V
@@ -2173,7 +2193,7 @@
     .catch Ljava/nio/file/NoSuchFileException; {:try_start_1 .. :try_end_1} :catch_0
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_2
 
-    .line 536
+    .line 538
     goto :goto_0
 
     :catch_0
@@ -2183,15 +2203,15 @@
     .end local v3    # "$i$f$tryIgnoreNoSuchFileException":I
     goto :goto_0
 
-    .line 410
+    .line 412
     :cond_1
     const/4 v2, 0x0
 
-    .line 537
+    .line 539
     .local v2, "$i$f$tryIgnoreNoSuchFileException":I
     const/4 v3, 0x0
 
-    .line 410
+    .line 412
     .local v3, "$i$a$-tryIgnoreNoSuchFileException-PathsKt__PathRecursiveFunctionsKt$handleEntry$1$2":I
     :try_start_2
     invoke-interface {p0, p1}, Ljava/nio/file/SecureDirectoryStream;->deleteFile(Ljava/lang/Object;)V
@@ -2202,40 +2222,40 @@
     .catch Ljava/nio/file/NoSuchFileException; {:try_start_2 .. :try_end_2} :catch_1
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
 
-    .line 537
+    .line 539
     goto :goto_0
 
     :catch_1
     move-exception v3
 
-    .line 412
+    .line 414
     .end local v2    # "$i$f$tryIgnoreNoSuchFileException":I
     :cond_2
     :goto_0
     nop
 
-    .line 535
+    .line 537
     .end local v1    # "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$handleEntry$1":I
     goto :goto_1
 
-    .line 538
+    .line 540
     :catch_2
     move-exception v1
 
-    .line 539
+    .line 541
     .local v1, "exception$iv":Ljava/lang/Exception;
     invoke-virtual {p3, v1}, Lkotlin/io/path/ExceptionsCollector;->collect(Ljava/lang/Exception;)V
 
-    .line 541
+    .line 543
     .end local v1    # "exception$iv":Ljava/lang/Exception;
     :goto_1
     nop
 
-    .line 414
+    .line 416
     .end local v0    # "$i$f$collectIfThrows":I
     invoke-virtual {p3, p1}, Lkotlin/io/path/ExceptionsCollector;->exitEntry(Ljava/nio/file/Path;)V
 
-    .line 415
+    .line 417
     return-void
 .end method
 
@@ -2244,28 +2264,28 @@
     .param p0, "path"    # Ljava/nio/file/Path;
     .param p1, "collector"    # Lkotlin/io/path/ExceptionsCollector;
 
-    .line 461
+    .line 463
     const/4 v0, 0x0
 
-    .line 556
+    .line 558
     .local v0, "$i$f$collectIfThrows":I
     nop
 
-    .line 557
+    .line 559
     const/4 v1, 0x0
 
-    .line 464
+    .line 466
     .local v1, "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$insecureEnterDirectory$1":I
     nop
 
-    .line 462
+    .line 464
     const/4 v2, 0x0
 
-    .line 558
+    .line 560
     .local v2, "$i$f$tryIgnoreNoSuchFileException":I
     const/4 v3, 0x0
 
-    .line 463
+    .line 465
     .local v3, "$i$a$-tryIgnoreNoSuchFileException-PathsKt__PathRecursiveFunctionsKt$insecureEnterDirectory$1$1":I
     const/4 v4, 0x0
 
@@ -2277,11 +2297,11 @@
     .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 558
+    .line 560
     .end local v3    # "$i$a$-tryIgnoreNoSuchFileException-PathsKt__PathRecursiveFunctionsKt$insecureEnterDirectory$1$1":I
     goto :goto_0
 
-    .line 559
+    .line 561
     .end local v1    # "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$insecureEnterDirectory$1":I
     .end local v2    # "$i$f$tryIgnoreNoSuchFileException":I
     :catch_0
@@ -2289,7 +2309,7 @@
 
     goto :goto_2
 
-    .line 558
+    .line 560
     .restart local v1    # "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$insecureEnterDirectory$1":I
     .restart local v2    # "$i$f$tryIgnoreNoSuchFileException":I
     :catch_1
@@ -2297,21 +2317,21 @@
 
     move-object v5, v4
 
-    .line 462
+    .line 464
     .end local v2    # "$i$f$tryIgnoreNoSuchFileException":I
     :goto_0
     nop
 
-    .line 464
+    .line 466
     if-eqz v5, :cond_1
 
-    .line 462
+    .line 464
     :try_start_1
     check-cast v5, Ljava/io/Closeable;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 464
+    .line 466
     :try_start_2
     move-object v2, v5
 
@@ -2320,7 +2340,7 @@
     .local v2, "directoryStream":Ljava/nio/file/DirectoryStream;
     const/4 v3, 0x0
 
-    .line 465
+    .line 467
     .local v3, "$i$a$-use-PathsKt__PathRecursiveFunctionsKt$insecureEnterDirectory$1$2":I
     invoke-interface {v2}, Ljava/nio/file/DirectoryStream;->iterator()Ljava/util/Iterator;
 
@@ -2343,7 +2363,7 @@
 
     check-cast v7, Ljava/nio/file/Path;
 
-    .line 466
+    .line 468
     .local v7, "entry":Ljava/nio/file/Path;
     invoke-static {v7}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
 
@@ -2352,7 +2372,7 @@
     .end local v7    # "entry":Ljava/nio/file/Path;
     goto :goto_1
 
-    .line 468
+    .line 470
     :cond_0
     nop
 
@@ -2362,7 +2382,7 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 464
+    .line 466
     :try_start_3
     invoke-static {v5, v4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
     :try_end_3
@@ -2399,7 +2419,7 @@
     :try_end_5
     .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_0
 
-    .line 560
+    .line 562
     .restart local v0    # "$i$f$collectIfThrows":I
     .local v1, "exception$iv":Ljava/lang/Exception;
     .restart local p0    # "path":Ljava/nio/file/Path;
@@ -2409,21 +2429,21 @@
 
     goto :goto_4
 
-    .line 469
+    .line 471
     .local v1, "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$insecureEnterDirectory$1":I
     :cond_1
     :goto_3
     nop
 
-    .line 557
+    .line 559
     .end local v1    # "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$insecureEnterDirectory$1":I
     nop
 
-    .line 562
+    .line 564
     :goto_4
     nop
 
-    .line 470
+    .line 472
     .end local v0    # "$i$f$collectIfThrows":I
     return-void
 .end method
@@ -2434,28 +2454,28 @@
     .param p1, "parent"    # Ljava/nio/file/Path;
     .param p2, "collector"    # Lkotlin/io/path/ExceptionsCollector;
 
-    .line 438
+    .line 440
     const/4 v0, 0x0
 
-    .line 550
+    .line 552
     .local v0, "$i$f$collectIfThrows":I
     nop
 
-    .line 551
+    .line 553
     const/4 v1, 0x0
 
-    .line 439
+    .line 441
     .local v1, "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$insecureHandleEntry$1":I
     if-eqz p1, :cond_0
 
-    .line 441
+    .line 443
     :try_start_0
     invoke-static {p0}, Lkotlin/io/path/PathsKt;->checkFileName(Ljava/nio/file/Path;)V
 
-    .line 442
+    .line 444
     invoke-static {p0, p1}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt;->checkNotSameAs$PathsKt__PathRecursiveFunctionsKt(Ljava/nio/file/Path;Ljava/nio/file/Path;)V
 
-    .line 444
+    .line 446
     :cond_0
     const/4 v2, 0x1
 
@@ -2479,57 +2499,57 @@
 
     if-eqz v2, :cond_1
 
-    .line 445
+    .line 447
     invoke-virtual {p2}, Lkotlin/io/path/ExceptionsCollector;->getTotalExceptions()I
 
     move-result v2
 
-    .line 447
+    .line 449
     .local v2, "preEnterTotalExceptions":I
     invoke-static {p0, p2}, Lkotlin/io/path/PathsKt__PathRecursiveFunctionsKt;->insecureEnterDirectory$PathsKt__PathRecursiveFunctionsKt(Ljava/nio/file/Path;Lkotlin/io/path/ExceptionsCollector;)V
 
-    .line 451
+    .line 453
     invoke-virtual {p2}, Lkotlin/io/path/ExceptionsCollector;->getTotalExceptions()I
 
     move-result v3
 
     if-ne v2, v3, :cond_2
 
-    .line 452
+    .line 454
     invoke-static {p0}, Ljava/nio/file/Files;->deleteIfExists(Ljava/nio/file/Path;)Z
 
     goto :goto_0
 
-    .line 455
+    .line 457
     .end local v2    # "preEnterTotalExceptions":I
     :cond_1
     invoke-static {p0}, Ljava/nio/file/Files;->deleteIfExists(Ljava/nio/file/Path;)Z
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 457
+    .line 459
     :cond_2
     :goto_0
     nop
 
-    .line 551
+    .line 553
     .end local v1    # "$i$a$-collectIfThrows-PathsKt__PathRecursiveFunctionsKt$insecureHandleEntry$1":I
     goto :goto_1
 
-    .line 552
+    .line 554
     :catch_0
     move-exception v1
 
-    .line 553
+    .line 555
     .local v1, "exception$iv":Ljava/lang/Exception;
     invoke-virtual {p2, v1}, Lkotlin/io/path/ExceptionsCollector;->collect(Ljava/lang/Exception;)V
 
-    .line 555
+    .line 557
     .end local v1    # "exception$iv":Ljava/lang/Exception;
     :goto_1
     nop
 
-    .line 458
+    .line 460
     .end local v0    # "$i$f$collectIfThrows":I
     return-void
 .end method
@@ -2552,14 +2572,14 @@
         }
     .end annotation
 
-    .line 430
+    .line 432
     const/4 v0, 0x0
 
-    .line 549
+    .line 551
     .local v0, "$i$f$tryIgnoreNoSuchFileException":I
     const/4 v1, 0x0
 
-    .line 431
+    .line 433
     .local v1, "$i$a$-tryIgnoreNoSuchFileException-PathsKt__PathRecursiveFunctionsKt$isDirectory$1":I
     :try_start_0
     const-class v2, Ljava/nio/file/attribute/BasicFileAttributeView;
@@ -2593,7 +2613,7 @@
     :try_end_0
     .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 549
+    .line 551
     goto :goto_0
 
     :catch_0
@@ -2604,7 +2624,7 @@
 
     move-object v1, v2
 
-    .line 430
+    .line 432
     .end local v0    # "$i$f$tryIgnoreNoSuchFileException":I
     .end local v1    # "<unused var>$iv":Ljava/nio/file/NoSuchFileException;
     :goto_0
@@ -2616,11 +2636,11 @@
 
     goto :goto_1
 
-    .line 432
+    .line 434
     :cond_0
     const/4 v0, 0x0
 
-    .line 430
+    .line 432
     :goto_1
     return v0
 .end method
@@ -2733,7 +2753,7 @@
 
     const/4 v0, 0x0
 
-    .line 384
+    .line 386
     .local v0, "$i$f$tryIgnoreNoSuchFileException":I
     :try_start_0
     invoke-interface {p0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;

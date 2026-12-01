@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 337
+    .line 335
     iput-object p1, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$NetworkAvailableCallback;->this$0:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-direct {p0}, Landroid/net/ConnectivityManager$NetworkCallback;-><init>()V
@@ -52,7 +52,7 @@
     .locals 6
     .param p1, "network"    # Landroid/net/Network;
 
-    .line 340
+    .line 338
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -75,10 +75,10 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 342
+    .line 340
     if-eqz p1, :cond_3
 
-    .line 343
+    .line 341
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$NetworkAvailableCallback;->this$0:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->-$$Nest$fgetmConnectivityManager(Lcom/mediatek/ims/internal/ImsVTProviderUtil;)Landroid/net/ConnectivityManager;
@@ -89,34 +89,34 @@
 
     move-result-object v0
 
-    .line 345
+    .line 343
     .local v0, "linkProp":Landroid/net/LinkProperties;
     if-eqz v0, :cond_2
 
-    .line 346
+    .line 344
     invoke-virtual {v0}, Landroid/net/LinkProperties;->getInterfaceName()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 347
+    .line 345
     .local v2, "ifName":Ljava/lang/String;
     invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 348
+    .line 346
     .local v3, "netId":Ljava/lang/String;
     if-nez v3, :cond_0
 
-    .line 349
+    .line 347
     const-string v4, "NetworkAvailableCallback.onAvailable: network id is null"
 
     invoke-static {v1, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 350
+    .line 348
     return-void
 
-    .line 352
+    .line 350
     :cond_0
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -154,14 +154,14 @@
 
     invoke-static {v1, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 355
+    .line 353
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->isVideoCallOnByPlatform()Z
 
     move-result v1
 
     if-eqz v1, :cond_1
 
-    .line 356
+    .line 354
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
 
     move-result-object v1
@@ -174,30 +174,30 @@
 
     invoke-static {v4, v1, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->nUpdateNetworkTable(ZILjava/lang/String;)I
 
-    .line 359
+    .line 357
     .end local v2    # "ifName":Ljava/lang/String;
     .end local v3    # "netId":Ljava/lang/String;
     :cond_1
     goto :goto_0
 
-    .line 360
+    .line 358
     :cond_2
     const-string v2, "NetworkAvailableCallback.onAvailable: linkProp = null"
 
     invoke-static {v1, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 363
+    .line 361
     .end local v0    # "linkProp":Landroid/net/LinkProperties;
     :goto_0
     goto :goto_1
 
-    .line 364
+    .line 362
     :cond_3
     const-string v0, "NetworkAvailableCallback.onAvailable: network = null"
 
     invoke-static {v1, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 366
+    .line 364
     :goto_1
     return-void
 .end method
@@ -206,7 +206,7 @@
     .locals 4
     .param p1, "network"    # Landroid/net/Network;
 
-    .line 370
+    .line 368
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -229,27 +229,27 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 372
+    .line 370
     if-eqz p1, :cond_2
 
-    .line 373
+    .line 371
     invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    .line 374
+    .line 372
     .local v0, "netId":Ljava/lang/String;
     if-nez v0, :cond_0
 
-    .line 375
+    .line 373
     const-string v2, "NetworkAvailableCallback.onLost: network id is null"
 
     invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 376
+    .line 374
     return-void
 
-    .line 379
+    .line 377
     :cond_0
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->isVideoCallOnByPlatform()Z
 
@@ -257,7 +257,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 380
+    .line 378
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
 
     move-result-object v1
@@ -272,18 +272,18 @@
 
     invoke-static {v3, v1, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->nUpdateNetworkTable(ZILjava/lang/String;)I
 
-    .line 383
+    .line 381
     .end local v0    # "netId":Ljava/lang/String;
     :cond_1
     goto :goto_0
 
-    .line 384
+    .line 382
     :cond_2
     const-string v0, "NetworkAvailableCallback.onLost: network = null"
 
     invoke-static {v1, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 386
+    .line 384
     :goto_0
     return-void
 .end method

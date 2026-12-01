@@ -66,7 +66,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -91,7 +91,7 @@
 
     sput-object v0, Lkotlin/ranges/ULongRange;->Companion:Lkotlin/ranges/ULongRange$Companion;
 
-    .line 52
+    .line 51
     new-instance v2, Lkotlin/ranges/ULongRange;
 
     const-wide/16 v5, 0x0
@@ -112,7 +112,7 @@
     .param p1, "start"    # J
     .param p3, "endInclusive"    # J
 
-    .line 20
+    .line 19
     const-wide/16 v5, 0x1
 
     const/4 v7, 0x0
@@ -184,7 +184,7 @@
     .locals 2
     .param p1, "value"    # J
 
-    .line 32
+    .line 31
     invoke-virtual {p0}, Lkotlin/ranges/ULongRange;->getFirst-s-VKNKU()J
 
     move-result-wide v0
@@ -220,7 +220,7 @@
     .locals 4
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 42
+    .line 41
     instance-of v0, p1, Lkotlin/ranges/ULongRange;
 
     if-eqz v0, :cond_2
@@ -241,7 +241,7 @@
 
     if-nez v0, :cond_1
 
-    .line 43
+    .line 42
     :cond_0
     invoke-virtual {p0}, Lkotlin/ranges/ULongRange;->getFirst-s-VKNKU()J
 
@@ -303,9 +303,9 @@
 .end method
 
 .method public getEndExclusive-s-VKNKU()J
-    .locals 6
+    .locals 4
 
-    .line 28
+    .line 27
     invoke-virtual {p0}, Lkotlin/ranges/ULongRange;->getLast-s-VKNKU()J
 
     move-result-wide v0
@@ -316,18 +316,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 29
+    .line 28
     invoke-virtual {p0}, Lkotlin/ranges/ULongRange;->getLast-s-VKNKU()J
 
     move-result-wide v0
 
-    const/4 v2, 0x1
-
-    int-to-long v2, v2
-
-    const-wide v4, 0xffffffffL
-
-    and-long/2addr v2, v4
+    const-wide/16 v2, 0x1
 
     invoke-static {v2, v3}, Lkotlin/ULong;->constructor-impl(J)J
 
@@ -341,7 +335,7 @@
 
     return-wide v0
 
-    .line 28
+    .line 27
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
 
@@ -374,7 +368,7 @@
 .method public getEndInclusive-s-VKNKU()J
     .locals 2
 
-    .line 22
+    .line 21
     invoke-virtual {p0}, Lkotlin/ranges/ULongRange;->getLast-s-VKNKU()J
 
     move-result-wide v0
@@ -400,7 +394,7 @@
 .method public getStart-s-VKNKU()J
     .locals 2
 
-    .line 21
+    .line 20
     invoke-virtual {p0}, Lkotlin/ranges/ULongRange;->getFirst-s-VKNKU()J
 
     move-result-wide v0
@@ -411,7 +405,7 @@
 .method public hashCode()I
     .locals 7
 
-    .line 46
+    .line 45
     invoke-virtual {p0}, Lkotlin/ranges/ULongRange;->isEmpty()Z
 
     move-result v0
@@ -480,7 +474,7 @@
 .method public isEmpty()Z
     .locals 4
 
-    .line 39
+    .line 38
     invoke-virtual {p0}, Lkotlin/ranges/ULongRange;->getFirst-s-VKNKU()J
 
     move-result-wide v0
@@ -509,7 +503,7 @@
 .method public toString()Ljava/lang/String;
     .locals 3
 
-    .line 48
+    .line 47
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V

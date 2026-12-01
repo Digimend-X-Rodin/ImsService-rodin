@@ -26,7 +26,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\n_ArraysJvm.kt\nKotlin\n*S Kotlin\n*F\n+ 1 _ArraysJvm.kt\nkotlin/collections/ArraysKt___ArraysJvmKt$asList$6\n+ 2 _Arrays.kt\nkotlin/collections/ArraysKt___ArraysKt\n*L\n1#1,3105:1\n12627#2,2:3106\n1754#2,6:3108\n1862#2,6:3114\n*S KotlinDebug\n*F\n+ 1 _ArraysJvm.kt\nkotlin/collections/ArraysKt___ArraysJvmKt$asList$6\n*L\n213#1:3106,2\n215#1:3108,6\n216#1:3114,6\n*E\n"
+    value = "SMAP\n_ArraysJvm.kt\nKotlin\n*S Kotlin\n*F\n+ 1 _ArraysJvm.kt\nkotlin/collections/ArraysKt___ArraysJvmKt$asList$6\n+ 2 _Arrays.kt\nkotlin/collections/ArraysKt___ArraysKt\n*L\n1#1,3051:1\n12697#2,2:3052\n1754#2,6:3054\n1862#2,6:3060\n*S KotlinDebug\n*F\n+ 1 _ArraysJvm.kt\nkotlin/collections/ArraysKt___ArraysJvmKt$asList$6\n*L\n213#1:3052,2\n215#1:3054,6\n216#1:3060,6\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -57,7 +57,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -93,7 +93,7 @@
     .local v0, "$this$any$iv":[D
     const/4 v1, 0x0
 
-    .line 3106
+    .line 3052
     .local v1, "$i$f$any":I
     array-length v2, v0
 
@@ -135,7 +135,7 @@
     :cond_0
     move v7, v3
 
-    .line 3106
+    .line 3052
     .end local v7    # "it":D
     .end local v9    # "$i$a$-any-ArraysKt___ArraysJvmKt$asList$6$contains$1":I
     :goto_1
@@ -151,7 +151,7 @@
 
     goto :goto_0
 
-    .line 3107
+    .line 3053
     :cond_2
     nop
 
@@ -240,7 +240,7 @@
     .local v0, "$this$indexOfFirst$iv":[D
     const/4 v1, 0x0
 
-    .line 3108
+    .line 3054
     .local v1, "$i$f$indexOfFirst":I
     const/4 v2, 0x0
 
@@ -250,7 +250,7 @@
     :goto_0
     if-ge v2, v3, :cond_2
 
-    .line 3109
+    .line 3055
     aget-wide v4, v0, v2
 
     .local v4, "it":D
@@ -277,22 +277,22 @@
     :cond_0
     const/4 v7, 0x0
 
-    .line 3109
+    .line 3055
     .end local v4    # "it":D
     .end local v6    # "$i$a$-indexOfFirst-ArraysKt___ArraysJvmKt$asList$6$indexOf$1":I
     :goto_1
     if-eqz v7, :cond_1
 
-    .line 3110
+    .line 3056
     goto :goto_2
 
-    .line 3108
+    .line 3054
     :cond_1
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 3113
+    .line 3059
     .end local v2    # "index$iv":I
     :cond_2
     const/4 v2, -0x1
@@ -364,7 +364,7 @@
     .local v0, "$this$indexOfLast$iv":[D
     const/4 v1, 0x0
 
-    .line 3114
+    .line 3060
     .local v1, "$i$f$indexOfLast":I
     array-length v2, v0
 
@@ -380,7 +380,7 @@
     .local v4, "index$iv":I
     add-int/2addr v2, v3
 
-    .line 3115
+    .line 3061
     aget-wide v5, v0, v4
 
     .local v5, "it":D
@@ -407,22 +407,22 @@
     :cond_1
     const/4 v8, 0x0
 
-    .line 3115
+    .line 3061
     .end local v5    # "it":D
     .end local v7    # "$i$a$-indexOfLast-ArraysKt___ArraysJvmKt$asList$6$lastIndexOf$1":I
     :goto_0
     if-eqz v8, :cond_2
 
-    .line 3116
+    .line 3062
     move v3, v4
 
     goto :goto_1
 
-    .line 3114
+    .line 3060
     :cond_2
     if-gez v2, :cond_0
 
-    .line 3119
+    .line 3065
     .end local v4    # "index$iv":I
     :cond_3
     nop

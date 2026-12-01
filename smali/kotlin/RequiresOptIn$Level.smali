@@ -37,7 +37,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -72,7 +72,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 108
+    .line 110
     new-instance v0, Lkotlin/RequiresOptIn$Level;
 
     const-string v1, "WARNING"
@@ -83,7 +83,7 @@
 
     sput-object v0, Lkotlin/RequiresOptIn$Level;->WARNING:Lkotlin/RequiresOptIn$Level;
 
-    .line 111
+    .line 113
     new-instance v0, Lkotlin/RequiresOptIn$Level;
 
     const-string v1, "ERROR"
@@ -123,7 +123,7 @@
         }
     .end annotation
 
-    .line 106
+    .line 108
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     return-void
@@ -142,13 +142,11 @@
 
     sget-object v0, Lkotlin/RequiresOptIn$Level;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 112
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/RequiresOptIn$Level;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/RequiresOptIn$Level;
 
@@ -156,7 +154,6 @@
 
     move-result-object v0
 
-    .line 112
     check-cast v0, Lkotlin/RequiresOptIn$Level;
 
     return-object v0
@@ -171,7 +168,6 @@
 
     move-result-object v0
 
-    .line 112
     check-cast v0, [Lkotlin/RequiresOptIn$Level;
 
     return-object v0

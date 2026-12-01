@@ -24,7 +24,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -46,7 +46,7 @@
 
     const/4 v0, 0x0
 
-    .line 31
+    .line 34
     .local v0, "$i$f$enumEntries":I
     new-instance v1, Lkotlin/NotImplementedError;
 
@@ -78,7 +78,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 39
+    .line 42
     new-instance v0, Lkotlin/enums/EnumEntriesList;
 
     invoke-interface {p0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
@@ -111,7 +111,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 43
+    .line 46
     new-instance v0, Lkotlin/enums/EnumEntriesList;
 
     invoke-direct {v0, p0}, Lkotlin/enums/EnumEntriesList;-><init>([Ljava/lang/Enum;)V

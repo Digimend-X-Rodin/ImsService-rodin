@@ -42,7 +42,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -101,21 +101,21 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 584
+    .line 617
     invoke-direct {p0}, Lkotlin/collections/AbstractIterator;-><init>()V
 
     iput-object p1, p0, Lkotlin/sequences/DistinctIterator;->source:Ljava/util/Iterator;
 
     iput-object p2, p0, Lkotlin/sequences/DistinctIterator;->keySelector:Lkotlin/jvm/functions/Function1;
 
-    .line 585
+    .line 618
     new-instance v0, Ljava/util/HashSet;
 
     invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
 
     iput-object v0, p0, Lkotlin/sequences/DistinctIterator;->observed:Ljava/util/HashSet;
 
-    .line 584
+    .line 617
     return-void
 .end method
 
@@ -124,7 +124,7 @@
 .method protected computeNext()V
     .locals 3
 
-    .line 588
+    .line 621
     nop
 
     :cond_0
@@ -136,14 +136,14 @@
 
     if-eqz v0, :cond_1
 
-    .line 589
+    .line 622
     iget-object v0, p0, Lkotlin/sequences/DistinctIterator;->source:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v0
 
-    .line 590
+    .line 623
     .local v0, "next":Ljava/lang/Object;
     iget-object v1, p0, Lkotlin/sequences/DistinctIterator;->keySelector:Lkotlin/jvm/functions/Function1;
 
@@ -151,7 +151,7 @@
 
     move-result-object v1
 
-    .line 592
+    .line 625
     .local v1, "key":Ljava/lang/Object;
     iget-object v2, p0, Lkotlin/sequences/DistinctIterator;->observed:Ljava/util/HashSet;
 
@@ -161,18 +161,18 @@
 
     if-eqz v2, :cond_0
 
-    .line 593
+    .line 626
     invoke-virtual {p0, v0}, Lkotlin/sequences/DistinctIterator;->setNext(Ljava/lang/Object;)V
 
-    .line 594
+    .line 627
     return-void
 
-    .line 598
+    .line 631
     .end local v0    # "next":Ljava/lang/Object;
     .end local v1    # "key":Ljava/lang/Object;
     :cond_1
     invoke-virtual {p0}, Lkotlin/sequences/DistinctIterator;->done()V
 
-    .line 599
+    .line 632
     return-void
 .end method

@@ -4,16 +4,14 @@ usesFramework:
   ids:
   - 1
 sdkInfo:
-  minSdkVersion: 36
-  targetSdkVersion: 36
+  minSdkVersion: 37
+  targetSdkVersion: 37
 versionInfo:
-  versionCode: 36
-  versionName: 16
+  versionCode: 37
+  versionName: 17
 resourcesInfo:
-  packageId: 127
+  packageId: 0
+  packageName: 
 doNotCompress:
 - arsc
 - dex
-- png
-- META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler
-- META-INF/services/kotlinx.coroutines.internal.MainDispatcherFactory

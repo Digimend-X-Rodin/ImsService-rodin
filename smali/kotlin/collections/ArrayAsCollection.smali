@@ -21,7 +21,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nCollections.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Collections.kt\nkotlin/collections/ArrayAsCollection\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,526:1\n1734#2,3:527\n*S KotlinDebug\n*F\n+ 1 Collections.kt\nkotlin/collections/ArrayAsCollection\n*L\n62#1:527,3\n*E\n"
+    value = "SMAP\nCollections.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Collections.kt\nkotlin/collections/ArrayAsCollection\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,527:1\n1740#2,3:528\n*S KotlinDebug\n*F\n+ 1 Collections.kt\nkotlin/collections/ArrayAsCollection\n*L\n65#1:528,3\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -61,7 +61,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -95,7 +95,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 58
+    .line 61
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lkotlin/collections/ArrayAsCollection;->values:[Ljava/lang/Object;
@@ -159,7 +159,7 @@
     .locals 1
     .param p1, "element"    # Ljava/lang/Object;
 
-    .line 61
+    .line 64
     iget-object v0, p0, Lkotlin/collections/ArrayAsCollection;->values:[Ljava/lang/Object;
 
     invoke-static {v0, p1}, Lkotlin/collections/ArraysKt;->contains([Ljava/lang/Object;Ljava/lang/Object;)Z
@@ -176,9 +176,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -186,7 +184,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 62
+    .line 65
     move-object v0, p1
 
     check-cast v0, Ljava/lang/Iterable;
@@ -194,7 +192,7 @@
     .local v0, "$this$all$iv":Ljava/lang/Iterable;
     const/4 v1, 0x0
 
-    .line 527
+    .line 528
     .local v1, "$i$f$all":I
     move-object v2, v0
 
@@ -210,7 +208,7 @@
 
     goto :goto_0
 
-    .line 528
+    .line 529
     :cond_0
     invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -233,13 +231,13 @@
     .local v5, "it":Ljava/lang/Object;
     const/4 v6, 0x0
 
-    .line 62
+    .line 65
     .local v6, "$i$a$-all-ArrayAsCollection$containsAll$1":I
     invoke-virtual {p0, v5}, Lkotlin/collections/ArrayAsCollection;->contains(Ljava/lang/Object;)Z
 
     move-result v5
 
-    .line 528
+    .line 529
     .end local v5    # "it":Ljava/lang/Object;
     .end local v6    # "$i$a$-all-ArrayAsCollection$containsAll$1":I
     if-nez v5, :cond_1
@@ -248,12 +246,12 @@
 
     goto :goto_0
 
-    .line 529
+    .line 530
     .end local v4    # "element$iv":Ljava/lang/Object;
     :cond_2
     nop
 
-    .line 62
+    .line 65
     .end local v0    # "$this$all$iv":Ljava/lang/Iterable;
     .end local v1    # "$i$f$all":I
     :goto_0
@@ -263,7 +261,7 @@
 .method public getSize()I
     .locals 1
 
-    .line 59
+    .line 62
     iget-object v0, p0, Lkotlin/collections/ArrayAsCollection;->values:[Ljava/lang/Object;
 
     array-length v0, v0
@@ -279,7 +277,7 @@
         }
     .end annotation
 
-    .line 58
+    .line 61
     iget-object v0, p0, Lkotlin/collections/ArrayAsCollection;->values:[Ljava/lang/Object;
 
     return-object v0
@@ -288,7 +286,7 @@
 .method public isEmpty()Z
     .locals 1
 
-    .line 60
+    .line 63
     iget-object v0, p0, Lkotlin/collections/ArrayAsCollection;->values:[Ljava/lang/Object;
 
     array-length v0, v0
@@ -309,7 +307,7 @@
 .method public final isVarargs()Z
     .locals 1
 
-    .line 58
+    .line 61
     iget-boolean v0, p0, Lkotlin/collections/ArrayAsCollection;->isVarargs:Z
 
     return v0
@@ -325,7 +323,7 @@
         }
     .end annotation
 
-    .line 63
+    .line 66
     iget-object v0, p0, Lkotlin/collections/ArrayAsCollection;->values:[Ljava/lang/Object;
 
     invoke-static {v0}, Lkotlin/jvm/internal/ArrayIteratorKt;->iterator([Ljava/lang/Object;)Ljava/util/Iterator;
@@ -353,9 +351,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -374,9 +370,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -392,7 +386,7 @@
 .method public final bridge size()I
     .locals 1
 
-    .line 58
+    .line 61
     invoke-virtual {p0}, Lkotlin/collections/ArrayAsCollection;->getSize()I
 
     move-result v0
@@ -403,7 +397,7 @@
 .method public final toArray()[Ljava/lang/Object;
     .locals 2
 
-    .line 65
+    .line 68
     iget-object v0, p0, Lkotlin/collections/ArrayAsCollection;->values:[Ljava/lang/Object;
 
     iget-boolean v1, p0, Lkotlin/collections/ArrayAsCollection;->isVarargs:Z

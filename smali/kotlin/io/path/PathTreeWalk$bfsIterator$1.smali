@@ -50,7 +50,7 @@
     k = 0x3
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -66,6 +66,13 @@
         0x0,
         0x0,
         0x0,
+        0x0,
+        0x0,
+        0x1,
+        0x1,
+        0x1,
+        0x1,
+        0x1,
         0x1,
         0x1,
         0x1
@@ -81,10 +88,17 @@
         "entriesReader",
         "pathNode",
         "this_$iv",
+        "$this$yieldIfNeeded$iv",
         "path$iv",
+        "$i$f$yieldIfNeeded",
         "$this$iterator",
         "queue",
-        "entriesReader"
+        "entriesReader",
+        "pathNode",
+        "this_$iv",
+        "$this$yieldIfNeeded$iv",
+        "path$iv",
+        "$i$f$yieldIfNeeded"
     }
     s = {
         "L$0",
@@ -93,14 +107,23 @@
         "L$3",
         "L$4",
         "L$5",
+        "L$6",
+        "I$0",
         "L$0",
         "L$1",
-        "L$2"
+        "L$2",
+        "L$3",
+        "L$4",
+        "L$5",
+        "L$6",
+        "I$0"
     }
 .end annotation
 
 
 # instance fields
+.field I$0:I
+
 .field private synthetic L$0:Ljava/lang/Object;
 
 .field L$1:Ljava/lang/Object;
@@ -112,6 +135,8 @@
 .field L$4:Ljava/lang/Object;
 
 .field L$5:Ljava/lang/Object;
+
+.field L$6:Ljava/lang/Object;
 
 .field label:I
 
@@ -217,131 +242,145 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 13
+    .locals 16
+    .param p1, "$result"    # Ljava/lang/Object;
 
-    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+    move-object/from16 v0, p0
 
-    move-result-object v0
-
-    .line 92
-    iget v1, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->label:I
-
-    const/4 v2, 0x0
-
-    packed-switch v1, :pswitch_data_0
-
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
-
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-
-    .local p1, "$result":Ljava/lang/Object;
-    :pswitch_0
-    const/4 v1, 0x0
-
-    .local v1, "$i$f$yieldIfNeeded":I
-    iget-object v3, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$2:Ljava/lang/Object;
-
-    check-cast v3, Lkotlin/io/path/DirectoryEntriesReader;
-
-    .local v3, "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    iget-object v4, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$1:Ljava/lang/Object;
-
-    check-cast v4, Lkotlin/collections/ArrayDeque;
-
-    .local v4, "queue":Lkotlin/collections/ArrayDeque;
-    iget-object v5, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$0:Ljava/lang/Object;
-
-    check-cast v5, Lkotlin/sequences/SequenceScope;
-
-    .local v5, "$this$iterator":Lkotlin/sequences/SequenceScope;
-    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
-
-    move-object v6, v5
-
-    move-object v5, v4
-
-    move-object v4, v3
-
-    move-object v3, v0
-
-    move-object v0, p1
-
-    move-object p1, p0
-
-    goto/16 :goto_2
-
-    .end local v1    # "$i$f$yieldIfNeeded":I
-    .end local v3    # "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    .end local v4    # "queue":Lkotlin/collections/ArrayDeque;
-    .end local v5    # "$this$iterator":Lkotlin/sequences/SequenceScope;
-    :pswitch_1
-    const/4 v1, 0x0
-
-    .restart local v1    # "$i$f$yieldIfNeeded":I
-    iget-object v3, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$5:Ljava/lang/Object;
-
-    check-cast v3, Ljava/nio/file/Path;
-
-    .local v3, "path$iv":Ljava/nio/file/Path;
-    iget-object v4, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$4:Ljava/lang/Object;
-
-    check-cast v4, Lkotlin/io/path/PathTreeWalk;
-
-    .local v4, "this_$iv":Lkotlin/io/path/PathTreeWalk;
-    iget-object v5, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$3:Ljava/lang/Object;
-
-    check-cast v5, Lkotlin/io/path/PathNode;
-
-    .local v5, "pathNode":Lkotlin/io/path/PathNode;
-    iget-object v6, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$2:Ljava/lang/Object;
-
-    check-cast v6, Lkotlin/io/path/DirectoryEntriesReader;
-
-    .local v6, "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    iget-object v7, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$1:Ljava/lang/Object;
-
-    check-cast v7, Lkotlin/collections/ArrayDeque;
-
-    .local v7, "queue":Lkotlin/collections/ArrayDeque;
-    iget-object v8, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$0:Ljava/lang/Object;
-
-    check-cast v8, Lkotlin/sequences/SequenceScope;
-
-    .local v8, "$this$iterator":Lkotlin/sequences/SequenceScope;
-    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
-
-    move v9, v1
-
-    move-object v1, v0
-
-    move-object v0, p1
-
-    move-object p1, p0
-
-    goto/16 :goto_1
-
-    .end local v1    # "$i$f$yieldIfNeeded":I
-    .end local v3    # "path$iv":Ljava/nio/file/Path;
-    .end local v4    # "this_$iv":Lkotlin/io/path/PathTreeWalk;
-    .end local v5    # "pathNode":Lkotlin/io/path/PathNode;
-    .end local v6    # "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    .end local v7    # "queue":Lkotlin/collections/ArrayDeque;
-    .end local v8    # "$this$iterator":Lkotlin/sequences/SequenceScope;
-    .end local p1    # "$result":Ljava/lang/Object;
-    :pswitch_2
-    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
-
-    .restart local p1    # "$result":Ljava/lang/Object;
-    iget-object v1, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$0:Ljava/lang/Object;
+    iget-object v1, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$0:Ljava/lang/Object;
 
     check-cast v1, Lkotlin/sequences/SequenceScope;
 
-    .line 94
     .local v1, "$this$iterator":Lkotlin/sequences/SequenceScope;
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    move-result-object v2
+
+    .line 92
+    iget v3, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->label:I
+
+    packed-switch v3, :pswitch_data_0
+
+    new-instance v2, Ljava/lang/IllegalStateException;
+
+    const-string v3, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {v2, v3}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v2
+
+    :pswitch_0
+    iget v3, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->I$0:I
+
+    .local v3, "$i$f$yieldIfNeeded":I
+    iget-object v4, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$6:Ljava/lang/Object;
+
+    check-cast v4, Ljava/nio/file/Path;
+
+    .local v4, "path$iv":Ljava/nio/file/Path;
+    iget-object v5, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$5:Ljava/lang/Object;
+
+    check-cast v5, Lkotlin/sequences/SequenceScope;
+
+    .local v5, "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
+    iget-object v6, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$4:Ljava/lang/Object;
+
+    check-cast v6, Lkotlin/io/path/PathTreeWalk;
+
+    .local v6, "this_$iv":Lkotlin/io/path/PathTreeWalk;
+    iget-object v7, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$3:Ljava/lang/Object;
+
+    check-cast v7, Lkotlin/io/path/PathNode;
+
+    .local v7, "pathNode":Lkotlin/io/path/PathNode;
+    iget-object v8, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$2:Ljava/lang/Object;
+
+    check-cast v8, Lkotlin/io/path/DirectoryEntriesReader;
+
+    .local v8, "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
+    iget-object v9, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$1:Ljava/lang/Object;
+
+    check-cast v9, Lkotlin/collections/ArrayDeque;
+
+    .local v9, "queue":Lkotlin/collections/ArrayDeque;
+    invoke-static/range {p1 .. p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    move-object v10, v4
+
+    move-object v4, v2
+
+    move-object v2, v1
+
+    move-object/from16 v1, p1
+
+    goto/16 :goto_2
+
+    .end local v3    # "$i$f$yieldIfNeeded":I
+    .end local v4    # "path$iv":Ljava/nio/file/Path;
+    .end local v5    # "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
+    .end local v6    # "this_$iv":Lkotlin/io/path/PathTreeWalk;
+    .end local v7    # "pathNode":Lkotlin/io/path/PathNode;
+    .end local v8    # "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
+    .end local v9    # "queue":Lkotlin/collections/ArrayDeque;
+    :pswitch_1
+    iget v3, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->I$0:I
+
+    .restart local v3    # "$i$f$yieldIfNeeded":I
+    iget-object v4, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$6:Ljava/lang/Object;
+
+    check-cast v4, Ljava/nio/file/Path;
+
+    .restart local v4    # "path$iv":Ljava/nio/file/Path;
+    iget-object v5, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$5:Ljava/lang/Object;
+
+    check-cast v5, Lkotlin/sequences/SequenceScope;
+
+    .restart local v5    # "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
+    iget-object v6, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$4:Ljava/lang/Object;
+
+    check-cast v6, Lkotlin/io/path/PathTreeWalk;
+
+    .restart local v6    # "this_$iv":Lkotlin/io/path/PathTreeWalk;
+    iget-object v7, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$3:Ljava/lang/Object;
+
+    check-cast v7, Lkotlin/io/path/PathNode;
+
+    .restart local v7    # "pathNode":Lkotlin/io/path/PathNode;
+    iget-object v8, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$2:Ljava/lang/Object;
+
+    check-cast v8, Lkotlin/io/path/DirectoryEntriesReader;
+
+    .restart local v8    # "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
+    iget-object v9, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$1:Ljava/lang/Object;
+
+    check-cast v9, Lkotlin/collections/ArrayDeque;
+
+    .restart local v9    # "queue":Lkotlin/collections/ArrayDeque;
+    invoke-static/range {p1 .. p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    move-object v10, v4
+
+    move v4, v3
+
+    move-object v3, v2
+
+    move-object v2, v1
+
+    move-object/from16 v1, p1
+
+    goto/16 :goto_1
+
+    .end local v3    # "$i$f$yieldIfNeeded":I
+    .end local v4    # "path$iv":Ljava/nio/file/Path;
+    .end local v5    # "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
+    .end local v6    # "this_$iv":Lkotlin/io/path/PathTreeWalk;
+    .end local v7    # "pathNode":Lkotlin/io/path/PathNode;
+    .end local v8    # "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
+    .end local v9    # "queue":Lkotlin/collections/ArrayDeque;
+    :pswitch_2
+    invoke-static/range {p1 .. p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 94
     new-instance v3, Lkotlin/collections/ArrayDeque;
 
     invoke-direct {v3}, Lkotlin/collections/ArrayDeque;-><init>()V
@@ -350,7 +389,7 @@
     .local v3, "queue":Lkotlin/collections/ArrayDeque;
     new-instance v4, Lkotlin/io/path/DirectoryEntriesReader;
 
-    iget-object v5, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
+    iget-object v5, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
 
     invoke-static {v5}, Lkotlin/io/path/PathTreeWalk;->access$getFollowLinks(Lkotlin/io/path/PathTreeWalk;)Z
 
@@ -362,19 +401,19 @@
     .local v4, "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
     new-instance v5, Lkotlin/io/path/PathNode;
 
-    iget-object v6, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
+    iget-object v6, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
 
     invoke-static {v6}, Lkotlin/io/path/PathTreeWalk;->access$getStart$p(Lkotlin/io/path/PathTreeWalk;)Ljava/nio/file/Path;
 
     move-result-object v6
 
-    iget-object v7, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
+    iget-object v7, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
 
     invoke-static {v7}, Lkotlin/io/path/PathTreeWalk;->access$getStart$p(Lkotlin/io/path/PathTreeWalk;)Ljava/nio/file/Path;
 
     move-result-object v7
 
-    iget-object v8, p0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
+    iget-object v8, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
 
     invoke-static {v8}, Lkotlin/io/path/PathTreeWalk;->access$getLinkOptions(Lkotlin/io/path/PathTreeWalk;)[Ljava/nio/file/LinkOption;
 
@@ -384,70 +423,76 @@
 
     move-result-object v7
 
-    invoke-direct {v5, v6, v7, v2}, Lkotlin/io/path/PathNode;-><init>(Ljava/nio/file/Path;Ljava/lang/Object;Lkotlin/io/path/PathNode;)V
+    const/4 v8, 0x0
+
+    invoke-direct {v5, v6, v7, v8}, Lkotlin/io/path/PathNode;-><init>(Ljava/nio/file/Path;Ljava/lang/Object;Lkotlin/io/path/PathNode;)V
 
     invoke-virtual {v3, v5}, Lkotlin/collections/ArrayDeque;->addLast(Ljava/lang/Object;)V
 
-    move-object v5, v4
+    move-object v9, v3
 
-    move-object v4, v3
+    move-object v8, v4
 
-    move-object v3, v5
+    move-object v3, v2
 
-    move-object v5, v1
+    move-object v2, v1
 
-    move-object v1, v0
-
-    move-object v0, p1
-
-    move-object p1, p0
+    move-object/from16 v1, p1
 
     .line 99
-    .end local v1    # "$this$iterator":Lkotlin/sequences/SequenceScope;
+    .end local v3    # "queue":Lkotlin/collections/ArrayDeque;
+    .end local v4    # "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
     .end local p0    # "this":Lkotlin/io/path/PathTreeWalk$bfsIterator$1;
-    .local v0, "$result":Ljava/lang/Object;
-    .local v3, "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    .local v4, "queue":Lkotlin/collections/ArrayDeque;
-    .local v5, "$this$iterator":Lkotlin/sequences/SequenceScope;
-    .local p1, "this":Lkotlin/io/path/PathTreeWalk$bfsIterator$1;
+    .end local p1    # "$result":Ljava/lang/Object;
+    .local v0, "this":Lkotlin/io/path/PathTreeWalk$bfsIterator$1;
+    .local v1, "$result":Ljava/lang/Object;
+    .local v2, "$this$iterator":Lkotlin/sequences/SequenceScope;
+    .restart local v8    # "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
+    .restart local v9    # "queue":Lkotlin/collections/ArrayDeque;
     :cond_0
     :goto_0
-    move-object v6, v4
+    move-object v4, v9
 
-    check-cast v6, Ljava/util/Collection;
+    check-cast v4, Ljava/util/Collection;
 
-    invoke-interface {v6}, Ljava/util/Collection;->isEmpty()Z
+    invoke-interface {v4}, Ljava/util/Collection;->isEmpty()Z
 
-    move-result v6
+    move-result v4
 
-    if-nez v6, :cond_7
+    if-nez v4, :cond_7
 
     .line 100
-    invoke-virtual {v4}, Lkotlin/collections/ArrayDeque;->removeFirst()Ljava/lang/Object;
+    invoke-virtual {v9}, Lkotlin/collections/ArrayDeque;->removeFirst()Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v4
 
-    check-cast v6, Lkotlin/io/path/PathNode;
+    move-object v7, v4
+
+    check-cast v7, Lkotlin/io/path/PathNode;
 
     .line 101
-    .local v6, "pathNode":Lkotlin/io/path/PathNode;
-    iget-object v7, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
+    .restart local v7    # "pathNode":Lkotlin/io/path/PathNode;
+    iget-object v6, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->this$0:Lkotlin/io/path/PathTreeWalk;
 
-    .local v7, "this_$iv":Lkotlin/io/path/PathTreeWalk;
-    move-object v8, v5
+    .restart local v6    # "this_$iv":Lkotlin/io/path/PathTreeWalk;
+    move-object v4, v2
 
-    .local v8, "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
-    const/4 v9, 0x0
+    .local v4, "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
+    move-object v5, v4
+
+    .end local v4    # "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
+    .restart local v5    # "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
+    const/4 v4, 0x0
 
     .line 181
-    .local v9, "$i$f$yieldIfNeeded":I
-    invoke-virtual {v6}, Lkotlin/io/path/PathNode;->getPath()Ljava/nio/file/Path;
+    .local v4, "$i$f$yieldIfNeeded":I
+    invoke-virtual {v7}, Lkotlin/io/path/PathNode;->getPath()Ljava/nio/file/Path;
 
     move-result-object v10
 
     .line 182
     .local v10, "path$iv":Ljava/nio/file/Path;
-    invoke-virtual {v6}, Lkotlin/io/path/PathNode;->getParent()Lkotlin/io/path/PathNode;
+    invoke-virtual {v7}, Lkotlin/io/path/PathNode;->getParent()Lkotlin/io/path/PathNode;
 
     move-result-object v11
 
@@ -458,7 +503,7 @@
 
     .line 186
     :cond_1
-    invoke-static {v7}, Lkotlin/io/path/PathTreeWalk;->access$getLinkOptions(Lkotlin/io/path/PathTreeWalk;)[Ljava/nio/file/LinkOption;
+    invoke-static {v6}, Lkotlin/io/path/PathTreeWalk;->access$getLinkOptions(Lkotlin/io/path/PathTreeWalk;)[Ljava/nio/file/LinkOption;
 
     move-result-object v11
 
@@ -487,259 +532,221 @@
     if-eqz v11, :cond_5
 
     .line 187
-    invoke-static {v6}, Lkotlin/io/path/PathTreeWalkKt;->access$createsCycle(Lkotlin/io/path/PathNode;)Z
+    invoke-static {v7}, Lkotlin/io/path/PathTreeWalkKt;->access$createsCycle(Lkotlin/io/path/PathNode;)Z
 
     move-result v11
 
     if-nez v11, :cond_4
 
     .line 190
-    invoke-static {v7}, Lkotlin/io/path/PathTreeWalk;->access$getIncludeDirectories(Lkotlin/io/path/PathTreeWalk;)Z
+    invoke-static {v6}, Lkotlin/io/path/PathTreeWalk;->access$getIncludeDirectories(Lkotlin/io/path/PathTreeWalk;)Z
 
     move-result v11
 
     if-eqz v11, :cond_3
 
     .line 191
-    move-object v11, p1
+    move-object v11, v0
 
     check-cast v11, Lkotlin/coroutines/Continuation;
 
-    iput-object v5, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$0:Ljava/lang/Object;
+    iput-object v2, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$0:Ljava/lang/Object;
 
-    iput-object v4, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$1:Ljava/lang/Object;
+    iput-object v9, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$1:Ljava/lang/Object;
 
-    iput-object v3, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$2:Ljava/lang/Object;
+    iput-object v8, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$2:Ljava/lang/Object;
 
-    iput-object v6, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$3:Ljava/lang/Object;
+    iput-object v7, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$3:Ljava/lang/Object;
 
-    iput-object v7, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$4:Ljava/lang/Object;
+    iput-object v6, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$4:Ljava/lang/Object;
 
-    iput-object v10, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$5:Ljava/lang/Object;
+    invoke-static {v5}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
-    iput v12, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->label:I
+    move-result-object v13
 
-    invoke-virtual {v8, v10, v11}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    iput-object v13, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$5:Ljava/lang/Object;
 
-    move-result-object v8
+    iput-object v10, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$6:Ljava/lang/Object;
 
-    .end local v8    # "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
-    if-ne v8, v1, :cond_2
+    iput v4, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->I$0:I
+
+    iput v12, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->label:I
+
+    invoke-virtual {v5, v10, v11}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object v11
+
+    if-ne v11, v3, :cond_2
 
     .line 92
-    return-object v1
-
-    .line 191
-    :cond_2
-    move-object v8, v7
-
-    move-object v7, v4
-
-    move-object v4, v8
-
-    move-object v8, v5
-
-    move-object v5, v6
-
-    move-object v6, v3
-
-    move-object v3, v10
+    return-object v3
 
     .line 193
-    .end local v10    # "path$iv":Ljava/nio/file/Path;
-    .local v3, "path$iv":Ljava/nio/file/Path;
-    .local v4, "this_$iv":Lkotlin/io/path/PathTreeWalk;
-    .local v5, "pathNode":Lkotlin/io/path/PathNode;
-    .local v6, "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    .local v7, "queue":Lkotlin/collections/ArrayDeque;
-    .local v8, "$this$iterator":Lkotlin/sequences/SequenceScope;
+    :cond_2
     :goto_1
-    move-object v10, v7
+    nop
 
-    move-object v7, v4
-
-    move-object v4, v10
-
-    move-object v10, v3
-
-    move-object v3, v6
-
-    move-object v6, v5
-
-    move-object v5, v8
-
-    .end local v8    # "$this$iterator":Lkotlin/sequences/SequenceScope;
-    .local v3, "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    .local v4, "queue":Lkotlin/collections/ArrayDeque;
-    .local v5, "$this$iterator":Lkotlin/sequences/SequenceScope;
-    .local v6, "pathNode":Lkotlin/io/path/PathNode;
-    .local v7, "this_$iv":Lkotlin/io/path/PathTreeWalk;
-    .restart local v10    # "path$iv":Ljava/nio/file/Path;
     :cond_3
-    invoke-static {v7}, Lkotlin/io/path/PathTreeWalk;->access$getLinkOptions(Lkotlin/io/path/PathTreeWalk;)[Ljava/nio/file/LinkOption;
+    invoke-static {v6}, Lkotlin/io/path/PathTreeWalk;->access$getLinkOptions(Lkotlin/io/path/PathTreeWalk;)[Ljava/nio/file/LinkOption;
 
-    move-result-object v8
+    move-result-object v11
 
-    .end local v7    # "this_$iv":Lkotlin/io/path/PathTreeWalk;
-    .end local v10    # "path$iv":Ljava/nio/file/Path;
-    array-length v7, v8
+    array-length v12, v11
 
-    invoke-static {v8, v7}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+    invoke-static {v11, v12}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v11
 
-    check-cast v7, [Ljava/nio/file/LinkOption;
+    check-cast v11, [Ljava/nio/file/LinkOption;
 
-    array-length v8, v7
+    array-length v12, v11
 
-    invoke-static {v7, v8}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+    invoke-static {v11, v12}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v11
 
-    check-cast v7, [Ljava/nio/file/LinkOption;
+    check-cast v11, [Ljava/nio/file/LinkOption;
 
-    invoke-static {v10, v7}, Ljava/nio/file/Files;->isDirectory(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+    invoke-static {v10, v11}, Ljava/nio/file/Files;->isDirectory(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
 
-    move-result v7
+    move-result v11
 
-    if-eqz v7, :cond_0
+    if-eqz v11, :cond_0
 
     .line 194
-    invoke-virtual {v3, v6}, Lkotlin/io/path/DirectoryEntriesReader;->readEntries(Lkotlin/io/path/PathNode;)Ljava/util/List;
+    invoke-virtual {v8, v7}, Lkotlin/io/path/DirectoryEntriesReader;->readEntries(Lkotlin/io/path/PathNode;)Ljava/util/List;
 
-    move-result-object v6
+    move-result-object v11
 
-    .local v6, "entries":Ljava/util/List;
-    const/4 v7, 0x0
+    .local v11, "entries":Ljava/util/List;
+    const/4 v12, 0x0
 
     .line 102
-    .local v7, "$i$a$-yieldIfNeeded-PathTreeWalk$bfsIterator$1$1":I
-    move-object v8, v6
+    .local v12, "$i$a$-yieldIfNeeded-PathTreeWalk$bfsIterator$1$1":I
+    move-object v13, v11
 
-    check-cast v8, Ljava/util/Collection;
+    check-cast v13, Ljava/util/Collection;
 
-    invoke-virtual {v4, v8}, Lkotlin/collections/ArrayDeque;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v9, v13}, Lkotlin/collections/ArrayDeque;->addAll(Ljava/util/Collection;)Z
 
     .line 103
     nop
 
     .line 194
-    .end local v6    # "entries":Ljava/util/List;
-    .end local v7    # "$i$a$-yieldIfNeeded-PathTreeWalk$bfsIterator$1$1":I
+    .end local v11    # "entries":Ljava/util/List;
+    .end local v12    # "$i$a$-yieldIfNeeded-PathTreeWalk$bfsIterator$1$1":I
     goto/16 :goto_0
 
     .line 188
-    .local v6, "pathNode":Lkotlin/io/path/PathNode;
-    .local v7, "this_$iv":Lkotlin/io/path/PathTreeWalk;
-    .restart local v10    # "path$iv":Ljava/nio/file/Path;
     :cond_4
-    new-instance v1, Ljava/nio/file/FileSystemLoopException;
+    new-instance v3, Ljava/nio/file/FileSystemLoopException;
 
     invoke-virtual {v10}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v11
 
-    invoke-direct {v1, v2}, Ljava/nio/file/FileSystemLoopException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v11}, Ljava/nio/file/FileSystemLoopException;-><init>(Ljava/lang/String;)V
 
-    throw v1
+    throw v3
 
     .line 196
-    .end local v6    # "pathNode":Lkotlin/io/path/PathNode;
-    .end local v7    # "this_$iv":Lkotlin/io/path/PathTreeWalk;
-    .local v8, "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
     :cond_5
-    new-array v6, v12, [Ljava/nio/file/LinkOption;
+    new-array v11, v12, [Ljava/nio/file/LinkOption;
 
-    const/4 v7, 0x0
+    const/4 v13, 0x0
 
-    sget-object v11, Ljava/nio/file/LinkOption;->NOFOLLOW_LINKS:Ljava/nio/file/LinkOption;
+    sget-object v14, Ljava/nio/file/LinkOption;->NOFOLLOW_LINKS:Ljava/nio/file/LinkOption;
 
-    aput-object v11, v6, v7
+    aput-object v14, v11, v13
 
-    invoke-static {v6, v12}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+    invoke-static {v11, v12}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v11
 
-    check-cast v6, [Ljava/nio/file/LinkOption;
+    check-cast v11, [Ljava/nio/file/LinkOption;
 
-    invoke-static {v10, v6}, Ljava/nio/file/Files;->exists(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+    invoke-static {v10, v11}, Ljava/nio/file/Files;->exists(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
 
-    move-result v6
+    move-result v11
 
-    if-eqz v6, :cond_0
+    if-eqz v11, :cond_0
 
     .line 197
-    move-object v6, p1
+    move-object v11, v0
 
-    check-cast v6, Lkotlin/coroutines/Continuation;
+    check-cast v11, Lkotlin/coroutines/Continuation;
 
-    iput-object v5, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$0:Ljava/lang/Object;
+    iput-object v2, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$0:Ljava/lang/Object;
 
-    iput-object v4, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$1:Ljava/lang/Object;
+    iput-object v9, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$1:Ljava/lang/Object;
 
-    iput-object v3, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$2:Ljava/lang/Object;
+    iput-object v8, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$2:Ljava/lang/Object;
 
-    iput-object v2, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$3:Ljava/lang/Object;
+    invoke-static {v7}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
-    iput-object v2, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$4:Ljava/lang/Object;
+    move-result-object v12
 
-    iput-object v2, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$5:Ljava/lang/Object;
+    iput-object v12, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$3:Ljava/lang/Object;
 
-    const/4 v7, 0x2
+    invoke-static {v6}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
-    iput v7, p1, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->label:I
+    move-result-object v12
 
-    invoke-virtual {v8, v10, v6}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    iput-object v12, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$4:Ljava/lang/Object;
 
-    move-result-object v6
+    invoke-static {v5}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .end local v8    # "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
-    .end local v10    # "path$iv":Ljava/nio/file/Path;
-    if-ne v6, v1, :cond_6
+    move-result-object v12
+
+    iput-object v12, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$5:Ljava/lang/Object;
+
+    invoke-static {v10}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v12
+
+    iput-object v12, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->L$6:Ljava/lang/Object;
+
+    iput v4, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->I$0:I
+
+    const/4 v12, 0x2
+
+    iput v12, v0, Lkotlin/io/path/PathTreeWalk$bfsIterator$1;->label:I
+
+    invoke-virtual {v5, v10, v11}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object v11
+
+    if-ne v11, v3, :cond_6
 
     .line 92
-    return-object v1
+    return-object v3
 
     .line 197
     :cond_6
-    move-object v6, v5
-
-    move-object v5, v4
+    move v15, v4
 
     move-object v4, v3
 
-    move-object v3, v1
-
-    move v1, v9
+    move v3, v15
 
     .line 199
-    .end local v3    # "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    .end local v9    # "$i$f$yieldIfNeeded":I
-    .local v1, "$i$f$yieldIfNeeded":I
-    .local v4, "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    .local v5, "queue":Lkotlin/collections/ArrayDeque;
-    .local v6, "$this$iterator":Lkotlin/sequences/SequenceScope;
+    .end local v4    # "$i$f$yieldIfNeeded":I
+    .local v3, "$i$f$yieldIfNeeded":I
     :goto_2
-    move-object v1, v3
-
     move-object v3, v4
-
-    move-object v4, v5
-
-    move-object v5, v6
 
     goto/16 :goto_0
 
     .line 105
-    .end local v1    # "$i$f$yieldIfNeeded":I
-    .end local v6    # "$this$iterator":Lkotlin/sequences/SequenceScope;
-    .restart local v3    # "entriesReader":Lkotlin/io/path/DirectoryEntriesReader;
-    .local v4, "queue":Lkotlin/collections/ArrayDeque;
-    .local v5, "$this$iterator":Lkotlin/sequences/SequenceScope;
+    .end local v3    # "$i$f$yieldIfNeeded":I
+    .end local v5    # "$this$yieldIfNeeded$iv":Lkotlin/sequences/SequenceScope;
+    .end local v6    # "this_$iv":Lkotlin/io/path/PathTreeWalk;
+    .end local v7    # "pathNode":Lkotlin/io/path/PathNode;
+    .end local v10    # "path$iv":Ljava/nio/file/Path;
     :cond_7
-    sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+    sget-object v3, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
 
-    return-object v1
+    return-object v3
 
     nop
 

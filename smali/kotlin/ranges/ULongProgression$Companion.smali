@@ -36,7 +36,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -47,7 +47,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 106
+    .line 104
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -69,7 +69,7 @@
     .param p3, "rangeEnd"    # J
     .param p5, "step"    # J
 
-    .line 115
+    .line 113
     new-instance v0, Lkotlin/ranges/ULongProgression;
 
     const/4 v7, 0x0

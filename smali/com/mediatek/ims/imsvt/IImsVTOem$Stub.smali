@@ -97,7 +97,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 3
+    .locals 2
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -109,63 +109,51 @@
     .end annotation
 
     .line 53
-    const-string v0, "com.mediatek.ims.imsvt.IImsVTOem"
+    const/4 v0, 0x1
+
+    if-lt p1, v0, :cond_0
+
+    const v1, 0xffffff
+
+    if-gt p1, v1, :cond_0
 
     .line 54
-    .local v0, "descriptor":Ljava/lang/String;
-    const/4 v1, 0x1
+    const-string v1, "com.mediatek.ims.imsvt.IImsVTOem"
 
-    if-lt p1, v1, :cond_0
+    invoke-virtual {p2, v1}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    const v2, 0xffffff
-
-    if-gt p1, v2, :cond_0
-
-    .line 55
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 57
+    .line 56
     :cond_0
-    const v2, 0x5f4e5446
-
-    if-ne p1, v2, :cond_1
-
-    .line 58
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 59
-    return v1
-
-    .line 61
-    :cond_1
     packed-switch p1, :pswitch_data_0
 
-    .line 73
+    .line 68
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
-    move-result v1
+    move-result v0
 
-    return v1
+    return v0
 
-    .line 66
+    .line 61
     :pswitch_0
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v2
+    move-result v1
 
-    .line 67
-    .local v2, "_arg0":I
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/imsvt/IImsVTOem$Stub;->setFps(I)V
+    .line 62
+    .local v1, "_arg0":I
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/imsvt/IImsVTOem$Stub;->setFps(I)V
 
-    .line 68
+    .line 63
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 69
+    .line 64
     nop
 
-    .line 76
-    .end local v2    # "_arg0":I
-    return v1
+    .line 71
+    .end local v1    # "_arg0":I
+    return v0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

@@ -54,7 +54,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -110,9 +110,9 @@
     :cond_2
     const-wide v0, 0x41dfffffffc00000L    # 2.147483647E9
 
-    cmpg-double v0, p0, v0
+    cmpg-double v2, p0, v0
 
-    if-gtz v0, :cond_3
+    if-gtz v2, :cond_3
 
     double-to-int v0, p0
 
@@ -124,25 +124,23 @@
 
     .line 94
     :cond_3
-    const v0, 0x7fffffff
+    sub-double v0, p0, v0
 
-    int-to-double v1, v0
-
-    sub-double v1, p0, v1
-
-    double-to-int v1, v1
-
-    invoke-static {v1}, Lkotlin/UInt;->constructor-impl(I)I
-
-    move-result v1
+    double-to-int v0, v0
 
     invoke-static {v0}, Lkotlin/UInt;->constructor-impl(I)I
 
     move-result v0
 
-    add-int/2addr v1, v0
+    const v1, 0x7fffffff
 
     invoke-static {v1}, Lkotlin/UInt;->constructor-impl(I)I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    invoke-static {v0}, Lkotlin/UInt;->constructor-impl(I)I
 
     move-result v1
 
@@ -352,9 +350,7 @@
 
     int-to-double v2, v2
 
-    const/4 v4, 0x2
-
-    int-to-double v4, v4
+    const-wide/high16 v4, 0x4000000000000000L    # 2.0
 
     mul-double/2addr v2, v4
 
@@ -682,9 +678,7 @@
 
     long-to-double v0, v0
 
-    const/16 v2, 0x800
-
-    int-to-double v2, v2
+    const-wide/high16 v2, 0x40a0000000000000L    # 2048.0
 
     mul-double/2addr v0, v2
 

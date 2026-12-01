@@ -109,7 +109,7 @@
 .method static constructor <clinit>()V
     .locals 5
 
-    .line 111
+    .line 109
     sget-object v0, Landroid/os/Build;->TYPE:Ljava/lang/String;
 
     const-string v1, "eng"
@@ -124,7 +124,7 @@
 
     if-nez v0, :cond_1
 
-    .line 112
+    .line 110
     const-string v0, "persist.vendor.log.tel_dbg"
 
     invoke-static {v0, v1}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
@@ -147,7 +147,7 @@
     :goto_1
     sput-boolean v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->DEBUG:Z
 
-    .line 124
+    .line 122
     new-instance v0, Ljava/util/HashMap;
 
     const/4 v3, 0x2
@@ -156,17 +156,34 @@
 
     sput-object v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->REG_TECH_TO_NET_TYPE:Ljava/util/Map;
 
-    .line 127
+    .line 125
     sget-object v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->REG_TECH_TO_NET_TYPE:Ljava/util/Map;
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
-    .line 128
+    .line 126
     const/16 v4, 0xd
 
     invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    .line 125
+    invoke-interface {v0, v1, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 127
+    sget-object v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->REG_TECH_TO_NET_TYPE:Ljava/util/Map;
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    .line 128
+    const/16 v2, 0x12
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
 
@@ -174,23 +191,6 @@
     invoke-interface {v0, v1, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 129
-    sget-object v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->REG_TECH_TO_NET_TYPE:Ljava/util/Map;
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    .line 130
-    const/16 v2, 0x12
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    .line 129
-    invoke-interface {v0, v1, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 131
     sget-object v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->REG_TECH_TO_NET_TYPE:Ljava/util/Map;
 
     const/4 v1, 0x3
@@ -199,32 +199,32 @@
 
     move-result-object v1
 
-    .line 132
+    .line 130
     const/16 v4, 0x14
 
     invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
 
-    .line 131
+    .line 129
     invoke-interface {v0, v1, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 133
+    .line 131
     sget-object v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->REG_TECH_TO_NET_TYPE:Ljava/util/Map;
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
-    .line 134
+    .line 132
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    .line 133
+    .line 131
     invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 135
+    .line 133
     return-void
 .end method
 
@@ -232,28 +232,28 @@
     .locals 5
     .param p1, "slotId"    # I
 
-    .line 229
+    .line 227
     invoke-direct {p0}, Landroid/telephony/ims/feature/MmTelFeature;-><init>()V
 
-    .line 115
+    .line 113
     const/4 v0, 0x0
 
     iput-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
-    .line 166
+    .line 164
     new-instance v1, Lcom/mediatek/ims/feature/MtkMmTelFeature$1;
 
     invoke-direct {v1, p0}, Lcom/mediatek/ims/feature/MtkMmTelFeature$1;-><init>(Lcom/mediatek/ims/feature/MtkMmTelFeature;)V
 
     iput-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceCallback:Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;
 
-    .line 230
+    .line 228
     iput p1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
 
-    .line 232
+    .line 230
     const/4 v1, 0x0
 
-    .line 233
+    .line 231
     .local v1, "retry":I
     :goto_0
     iget-object v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
@@ -264,20 +264,20 @@
 
     if-ge v1, v2, :cond_1
 
-    .line 234
+    .line 232
     invoke-static {v0}, Lcom/mediatek/ims/ImsService;->getInstance(Landroid/content/Context;)Lcom/mediatek/ims/ImsService;
 
     move-result-object v2
 
     iput-object v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
-    .line 236
+    .line 234
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-nez v2, :cond_0
 
-    .line 237
+    .line 235
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -298,23 +298,23 @@
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 238
+    .line 236
     const-wide/16 v2, 0x1388
 
     invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 239
+    .line 237
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_1
 
-    .line 241
+    .line 239
     :catch_0
     move-exception v2
 
-    .line 242
+    .line 240
     .local v2, "er":Ljava/lang/InterruptedException;
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -336,26 +336,26 @@
 
     invoke-direct {p0, v3}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->loge(Ljava/lang/String;)V
 
-    .line 243
+    .line 241
     .end local v2    # "er":Ljava/lang/InterruptedException;
     :cond_0
     :goto_1
     goto :goto_0
 
-    .line 245
+    .line 243
     :cond_1
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v0, :cond_2
 
-    .line 246
+    .line 244
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     iget-object v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceCallback:Lcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;
 
     invoke-virtual {v0, p1, v2}, Lcom/mediatek/ims/ImsService;->setMmTelFeatureCallback(ILcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;)V
 
-    .line 247
+    .line 245
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -388,17 +388,17 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 248
+    .line 246
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mContext:Landroid/content/Context;
 
     invoke-virtual {p0, v0, p1}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->initialize(Landroid/content/Context;I)V
 
-    .line 249
+    .line 247
     const/4 v0, 0x2
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->setFeatureState(I)V
 
-    .line 251
+    .line 249
     :cond_2
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -428,145 +428,8 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 252
+    .line 250
     return-void
-.end method
-
-.method private convertCapabilities([I)Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;
-    .locals 6
-    .param p1, "enabledFeatures"    # [I
-
-    .line 322
-    array-length v0, p1
-
-    new-array v0, v0, [Z
-
-    .line 323
-    .local v0, "featuresEnabled":[Z
-    const/4 v1, 0x0
-
-    .line 324
-    .local v1, "i":I
-    :goto_0
-    const/4 v2, 0x0
-
-    const/4 v3, 0x5
-
-    const/4 v4, 0x1
-
-    if-gt v1, v3, :cond_2
-
-    array-length v5, p1
-
-    if-ge v1, v5, :cond_2
-
-    .line 325
-    aget v3, p1, v1
-
-    if-ne v3, v1, :cond_0
-
-    .line 326
-    aput-boolean v4, v0, v1
-
-    goto :goto_1
-
-    .line 327
-    :cond_0
-    aget v3, p1, v1
-
-    const/4 v4, -0x1
-
-    if-ne v3, v4, :cond_1
-
-    .line 329
-    aput-boolean v2, v0, v1
-
-    .line 324
-    :cond_1
-    :goto_1
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    .line 332
-    .end local v1    # "i":I
-    :cond_2
-    new-instance v1, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;
-
-    invoke-direct {v1}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;-><init>()V
-
-    .line 333
-    .local v1, "capabilities":Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;
-    aget-boolean v2, v0, v2
-
-    const/4 v5, 0x2
-
-    if-nez v2, :cond_3
-
-    aget-boolean v2, v0, v5
-
-    if-eqz v2, :cond_4
-
-    .line 336
-    :cond_3
-    invoke-virtual {v1, v4}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
-
-    .line 338
-    :cond_4
-    aget-boolean v2, v0, v4
-
-    if-nez v2, :cond_5
-
-    const/4 v2, 0x3
-
-    aget-boolean v2, v0, v2
-
-    if-eqz v2, :cond_6
-
-    .line 341
-    :cond_5
-    invoke-virtual {v1, v5}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
-
-    .line 343
-    :cond_6
-    const/4 v2, 0x4
-
-    aget-boolean v4, v0, v2
-
-    if-nez v4, :cond_7
-
-    aget-boolean v3, v0, v3
-
-    if-eqz v3, :cond_8
-
-    .line 346
-    :cond_7
-    invoke-virtual {v1, v2}, Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;->addCapabilities(I)V
-
-    .line 348
-    :cond_8
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "convertCapabilities - capabilities: "
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-direct {p0, v2}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
-
-    .line 349
-    return-object v1
 .end method
 
 .method private convertCapability(II)I
@@ -574,127 +437,127 @@
     .param p1, "capability"    # I
     .param p2, "radioTech"    # I
 
-    .line 353
+    .line 351
     const/4 v0, -0x1
 
-    .line 354
+    .line 352
     .local v0, "capConverted":I
     if-nez p2, :cond_0
 
-    .line 355
+    .line 353
     sparse-switch p1, :sswitch_data_0
 
     goto :goto_0
 
-    .line 367
+    .line 365
     :sswitch_0
     const/16 v0, 0x9
 
     goto :goto_0
 
-    .line 363
+    .line 361
     :sswitch_1
     const/4 v0, 0x4
 
-    .line 364
+    .line 362
     goto :goto_0
 
-    .line 360
+    .line 358
     :sswitch_2
     const/4 v0, 0x1
 
-    .line 361
+    .line 359
     goto :goto_0
 
-    .line 357
+    .line 355
     :sswitch_3
     const/4 v0, 0x0
 
-    .line 358
+    .line 356
     nop
 
-    .line 368
+    .line 366
     :goto_0
     goto :goto_4
 
-    .line 370
+    .line 368
     :cond_0
     const/4 v1, 0x1
 
     if-ne p2, v1, :cond_1
 
-    .line 371
+    .line 369
     packed-switch p1, :pswitch_data_0
 
     :pswitch_0
     goto :goto_1
 
-    .line 379
+    .line 377
     :pswitch_1
     const/4 v0, 0x5
 
-    .line 380
+    .line 378
     goto :goto_1
 
-    .line 376
+    .line 374
     :pswitch_2
     const/4 v0, 0x3
 
-    .line 377
+    .line 375
     goto :goto_1
 
-    .line 373
+    .line 371
     :pswitch_3
     const/4 v0, 0x2
 
-    .line 374
+    .line 372
     nop
 
-    .line 383
+    .line 381
     :goto_1
     goto :goto_4
 
-    .line 385
+    .line 383
     :cond_1
     const/4 v2, 0x3
 
     if-ne p2, v2, :cond_2
 
-    .line 386
+    .line 384
     packed-switch p1, :pswitch_data_1
 
     goto :goto_2
 
-    .line 391
+    .line 389
     :pswitch_4
     const/4 v0, 0x7
 
-    .line 392
+    .line 390
     goto :goto_2
 
-    .line 388
+    .line 386
     :pswitch_5
     const/4 v0, 0x6
 
-    .line 389
+    .line 387
     nop
 
-    .line 395
+    .line 393
     :goto_2
     goto :goto_4
 
-    .line 397
+    .line 395
     :cond_2
     const/4 v2, 0x2
 
     if-ne p2, v2, :cond_4
 
-    .line 398
+    .line 396
     packed-switch p1, :pswitch_data_2
 
     goto :goto_3
 
-    .line 400
+    .line 398
     :pswitch_6
     const-string v2, "ro.vendor.vodata_support"
 
@@ -706,15 +569,15 @@
 
     if-ne v2, v1, :cond_3
 
-    .line 401
+    .line 399
     const/16 v0, 0x8
 
-    .line 403
+    .line 401
     :cond_3
     :goto_3
     goto :goto_4
 
-    .line 406
+    .line 404
     :cond_4
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -746,7 +609,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->loge(Ljava/lang/String;)V
 
-    .line 408
+    .line 406
     :goto_4
     return v0
 
@@ -784,16 +647,16 @@
 .method private getConfigExInterface()Lcom/mediatek/ims/internal/IMtkImsConfig;
     .locals 3
 
-    .line 784
+    .line 782
     const/4 v0, 0x0
 
-    .line 785
+    .line 783
     .local v0, "configExInterface":Lcom/mediatek/ims/internal/IMtkImsConfig;
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v1, :cond_0
 
-    .line 786
+    .line 784
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     iget v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
@@ -802,7 +665,7 @@
 
     move-result-object v0
 
-    .line 788
+    .line 786
     :cond_0
     return-object v0
 .end method
@@ -810,7 +673,7 @@
 .method private getSmsFormat()Ljava/lang/String;
     .locals 1
 
-    .line 803
+    .line 801
     invoke-virtual {p0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->getSmsImplementation()Landroid/telephony/ims/stub/ImsSmsImplBase;
 
     move-result-object v0
@@ -826,7 +689,7 @@
     .locals 2
     .param p1, "msg"    # Ljava/lang/String;
 
-    .line 843
+    .line 841
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -861,7 +724,7 @@
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 844
+    .line 842
     return-void
 .end method
 
@@ -869,7 +732,7 @@
     .locals 2
     .param p1, "msg"    # Ljava/lang/String;
 
-    .line 851
+    .line 849
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -904,7 +767,7 @@
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 852
+    .line 850
     return-void
 .end method
 
@@ -912,7 +775,7 @@
     .locals 2
     .param p1, "msg"    # Ljava/lang/String;
 
-    .line 847
+    .line 845
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -947,7 +810,7 @@
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 848
+    .line 846
     return-void
 .end method
 
@@ -958,56 +821,56 @@
     .param p1, "request"    # Landroid/telephony/ims/feature/CapabilityChangeRequest;
     .param p2, "c"    # Landroid/telephony/ims/feature/ImsFeature$CapabilityCallbackProxy;
 
-    .line 470
+    .line 468
     move-object/from16 v1, p0
 
     if-nez p1, :cond_0
 
-    .line 471
+    .line 469
     return-void
 
-    .line 474
+    .line 472
     :cond_0
     :try_start_0
     invoke-direct {v1}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->getConfigExInterface()Lcom/mediatek/ims/internal/IMtkImsConfig;
 
     move-result-object v0
 
-    .line 475
+    .line 473
     .local v0, "imsConfig":Lcom/mediatek/ims/internal/IMtkImsConfig;
     if-nez v0, :cond_1
 
-    .line 476
+    .line 474
     const-string v2, "changeEnabledCapabilities, error, imsConfig is null!"
 
     invoke-direct {v1, v2}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->loge(Ljava/lang/String;)V
 
-    .line 477
+    .line 475
     return-void
 
-    .line 479
+    .line 477
     :cond_1
     const/16 v2, 0xa
 
     new-array v3, v2, [I
 
-    .line 480
+    .line 478
     .local v3, "feature":[I
     new-array v4, v2, [I
 
-    .line 481
+    .line 479
     .local v4, "network":[I
     new-array v5, v2, [I
 
-    .line 482
+    .line 480
     .local v5, "value":[I
     const/4 v6, 0x0
 
-    .line 483
+    .line 481
     .local v6, "count":I
     const/4 v7, -0x1
 
-    .line 485
+    .line 483
     .local v7, "callComposerIndex":I
     invoke-virtual/range {p1 .. p1}, Landroid/telephony/ims/feature/CapabilityChangeRequest;->getCapabilitiesToDisable()Ljava/util/List;
 
@@ -1044,7 +907,7 @@
 
     check-cast v9, Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;
 
-    .line 486
+    .line 484
     .local v9, "cap":Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;
     invoke-virtual {v9}, Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;->getCapability()I
 
@@ -1058,7 +921,7 @@
 
     move-result v2
 
-    .line 487
+    .line 485
     .local v2, "capConverted":I
     if-eq v2, v15, :cond_7
 
@@ -1070,7 +933,7 @@
 
     goto :goto_1
 
-    .line 496
+    .line 494
     :cond_2
     sget-object v12, Lcom/mediatek/ims/feature/MtkMmTelFeature;->REG_TECH_TO_NET_TYPE:Ljava/util/Map;
 
@@ -1082,14 +945,14 @@
 
     move-result-object v14
 
-    .line 497
+    .line 495
     const/16 v18, -0x1
 
     invoke-static/range {v18 .. v18}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v15
 
-    .line 496
+    .line 494
     invoke-interface {v12, v14, v15}, Ljava/util/Map;->getOrDefault(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v12
@@ -1100,13 +963,13 @@
 
     move-result v12
 
-    .line 498
+    .line 496
     .local v12, "radioTechConverted":I
     sget-boolean v14, Lcom/mediatek/ims/feature/MtkMmTelFeature;->DEBUG:Z
 
     if-eqz v14, :cond_3
 
-    .line 499
+    .line 497
     new-instance v14, Ljava/lang/StringBuilder;
 
     invoke-direct {v14}, Ljava/lang/StringBuilder;-><init>()V
@@ -1141,49 +1004,49 @@
 
     invoke-direct {v1, v14}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 503
+    .line 501
     :cond_3
     const/16 v14, 0xa
 
     if-lt v6, v14, :cond_4
 
-    .line 504
+    .line 502
     invoke-direct {v1, v11}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->loge(Ljava/lang/String;)V
 
-    .line 505
+    .line 503
     goto :goto_2
 
-    .line 508
+    .line 506
     :cond_4
     const/16 v14, 0x9
 
     if-ne v2, v14, :cond_6
 
-    .line 509
+    .line 507
     const/4 v14, -0x1
 
     if-eq v7, v14, :cond_5
 
-    .line 510
+    .line 508
     goto :goto_2
 
-    .line 512
+    .line 510
     :cond_5
     move v7, v6
 
-    .line 516
+    .line 514
     :cond_6
     aput v2, v3, v6
 
-    .line 517
+    .line 515
     aput v12, v4, v6
 
-    .line 518
+    .line 516
     const/4 v10, 0x0
 
     aput v10, v5, v6
 
-    .line 519
+    .line 517
     nop
 
     .end local v2    # "capConverted":I
@@ -1191,12 +1054,12 @@
     .end local v12    # "radioTechConverted":I
     add-int/lit8 v6, v6, 0x1
 
-    .line 520
+    .line 518
     const/16 v2, 0xa
 
     goto/16 :goto_0
 
-    .line 490
+    .line 488
     .restart local v2    # "capConverted":I
     .restart local v9    # "cap":Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;
     :cond_7
@@ -1205,7 +1068,7 @@
 
     if-eqz v10, :cond_8
 
-    .line 491
+    .line 489
     new-instance v10, Ljava/lang/StringBuilder;
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
@@ -1224,7 +1087,7 @@
 
     invoke-direct {v1, v10}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 485
+    .line 483
     .end local v2    # "capConverted":I
     .end local v9    # "cap":Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;
     :cond_8
@@ -1232,7 +1095,7 @@
 
     goto/16 :goto_0
 
-    .line 522
+    .line 520
     :cond_9
     :goto_2
     invoke-virtual/range {p1 .. p1}, Landroid/telephony/ims/feature/CapabilityChangeRequest;->getCapabilitiesToEnable()Ljava/util/List;
@@ -1257,7 +1120,7 @@
 
     check-cast v8, Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;
 
-    .line 523
+    .line 521
     .local v8, "cap":Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;
     invoke-virtual {v8}, Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;->getCapability()I
 
@@ -1271,7 +1134,7 @@
 
     move-result v12
 
-    .line 524
+    .line 522
     .local v12, "capConverted":I
     const/4 v14, 0x4
 
@@ -1291,7 +1154,7 @@
 
     goto :goto_4
 
-    .line 533
+    .line 531
     :cond_b
     sget-object v14, Lcom/mediatek/ims/feature/MtkMmTelFeature;->REG_TECH_TO_NET_TYPE:Ljava/util/Map;
 
@@ -1303,7 +1166,7 @@
 
     move-result-object v15
 
-    .line 534
+    .line 532
     const/16 v18, -0x1
 
     const/16 v20, 0x1
@@ -1312,7 +1175,7 @@
 
     move-result-object v9
 
-    .line 533
+    .line 531
     invoke-interface {v14, v15, v9}, Ljava/util/Map;->getOrDefault(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v9
@@ -1323,13 +1186,13 @@
 
     move-result v9
 
-    .line 535
+    .line 533
     .local v9, "radioTechConverted":I
     sget-boolean v14, Lcom/mediatek/ims/feature/MtkMmTelFeature;->DEBUG:Z
 
     if-eqz v14, :cond_c
 
-    .line 536
+    .line 534
     new-instance v14, Ljava/lang/StringBuilder;
 
     invoke-direct {v14}, Ljava/lang/StringBuilder;-><init>()V
@@ -1364,7 +1227,7 @@
 
     invoke-direct {v1, v14}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 540
+    .line 538
     :cond_c
     const/16 v14, 0x9
 
@@ -1374,35 +1237,35 @@
 
     if-eq v7, v15, :cond_d
 
-    .line 542
+    .line 540
     aput v20, v5, v7
 
-    .line 543
+    .line 541
     goto :goto_5
 
-    .line 546
+    .line 544
     :cond_d
     const/16 v15, 0xa
 
     if-lt v6, v15, :cond_e
 
-    .line 547
+    .line 545
     invoke-direct {v1, v11}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->loge(Ljava/lang/String;)V
 
-    .line 548
+    .line 546
     goto :goto_5
 
-    .line 550
+    .line 548
     :cond_e
     aput v12, v3, v6
 
-    .line 551
+    .line 549
     aput v9, v4, v6
 
-    .line 552
+    .line 550
     aput v20, v5, v6
 
-    .line 553
+    .line 551
     nop
 
     .end local v8    # "cap":Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;
@@ -1410,10 +1273,10 @@
     .end local v12    # "capConverted":I
     add-int/lit8 v6, v6, 0x1
 
-    .line 554
+    .line 552
     goto/16 :goto_3
 
-    .line 524
+    .line 522
     .restart local v8    # "cap":Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;
     .restart local v12    # "capConverted":I
     :cond_f
@@ -1421,13 +1284,13 @@
 
     const/16 v15, 0xa
 
-    .line 527
+    .line 525
     :goto_4
     sget-boolean v9, Lcom/mediatek/ims/feature/MtkMmTelFeature;->DEBUG:Z
 
     if-eqz v9, :cond_a
 
-    .line 528
+    .line 526
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
@@ -1448,36 +1311,36 @@
 
     goto/16 :goto_3
 
-    .line 522
+    .line 520
     .end local v8    # "cap":Landroid/telephony/ims/feature/CapabilityChangeRequest$CapabilityPair;
     .end local v12    # "capConverted":I
     :cond_10
     const/16 v20, 0x1
 
-    .line 555
+    .line 553
     :goto_5
     if-lez v6, :cond_18
 
-    .line 556
+    .line 554
     new-instance v2, Ljava/util/concurrent/CountDownLatch;
 
     move/from16 v8, v20
 
     invoke-direct {v2, v8}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
 
-    .line 557
+    .line 555
     .local v2, "latch":Ljava/util/concurrent/CountDownLatch;
     new-array v8, v6, [I
 
-    .line 558
+    .line 556
     .local v8, "featureSet":[I
     new-array v9, v6, [I
 
-    .line 559
+    .line 557
     .local v9, "networkSet":[I
     new-array v10, v6, [I
 
-    .line 560
+    .line 558
     .local v10, "valueSet":[I
     const/4 v11, 0x0
 
@@ -1485,32 +1348,32 @@
     :goto_6
     if-ge v11, v6, :cond_11
 
-    .line 561
+    .line 559
     aget v12, v3, v11
 
     aput v12, v8, v11
 
-    .line 562
+    .line 560
     aget v12, v4, v11
 
     aput v12, v9, v11
 
-    .line 563
+    .line 561
     aget v12, v5, v11
 
     aput v12, v10, v11
 
-    .line 560
+    .line 558
     add-int/lit8 v11, v11, 0x1
 
     goto :goto_6
 
-    .line 567
+    .line 565
     .end local v11    # "i":I
     :cond_11
     add-int/lit8 v11, v6, -0x1
 
-    .line 568
+    .line 566
     .local v11, "lastIndex":I
     aget v12, v8, v11
 
@@ -1533,7 +1396,7 @@
 
     goto/16 :goto_a
 
-    .line 570
+    .line 568
     :cond_13
     :goto_7
     add-int/lit8 v12, v11, -0x1
@@ -1542,7 +1405,7 @@
     :goto_8
     if-ltz v12, :cond_17
 
-    .line 571
+    .line 569
     aget v14, v8, v12
 
     if-gt v14, v13, :cond_16
@@ -1553,48 +1416,48 @@
 
     if-le v14, v15, :cond_15
 
-    .line 573
+    .line 571
     aget v13, v8, v11
 
-    .line 574
+    .line 572
     .local v13, "tempFeature":I
     aget v14, v9, v11
 
-    .line 575
+    .line 573
     .local v14, "tempNetwork":I
     aget v15, v10, v11
 
-    .line 576
+    .line 574
     .local v15, "tempValue":I
     aget v16, v8, v12
 
     aput v16, v8, v11
 
-    .line 577
+    .line 575
     aget v16, v9, v12
 
     aput v16, v9, v11
 
-    .line 578
+    .line 576
     aget v16, v10, v12
 
     aput v16, v10, v11
 
-    .line 579
+    .line 577
     aput v13, v8, v12
 
-    .line 580
+    .line 578
     aput v14, v9, v12
 
-    .line 581
+    .line 579
     aput v15, v10, v12
 
-    .line 582
+    .line 580
     sget-boolean v16, Lcom/mediatek/ims/feature/MtkMmTelFeature;->DEBUG:Z
 
     if-eqz v16, :cond_14
 
-    .line 583
+    .line 581
     move-object/from16 v16, v3
 
     .end local v3    # "feature":[I
@@ -1633,7 +1496,7 @@
 
     goto :goto_a
 
-    .line 582
+    .line 580
     .end local v16    # "feature":[I
     .end local v17    # "network":[I
     .restart local v3    # "feature":[I
@@ -1649,7 +1512,7 @@
     .restart local v17    # "network":[I
     goto :goto_a
 
-    .line 571
+    .line 569
     .end local v13    # "tempFeature":I
     .end local v14    # "tempNetwork":I
     .end local v15    # "tempValue":I
@@ -1671,7 +1534,7 @@
 
     const/4 v15, -0x1
 
-    .line 570
+    .line 568
     .end local v3    # "feature":[I
     .end local v4    # "network":[I
     .restart local v16    # "feature":[I
@@ -1694,7 +1557,7 @@
 
     move-object/from16 v17, v4
 
-    .line 591
+    .line 589
     .end local v3    # "feature":[I
     .end local v4    # "network":[I
     .end local v12    # "i":I
@@ -1711,7 +1574,7 @@
 
     invoke-interface {v0, v8, v9, v10, v3}, Lcom/mediatek/ims/internal/IMtkImsConfig;->setMultiFeatureValues([I[I[ILcom/android/ims/ImsConfigListener;)V
 
-    .line 594
+    .line 592
     sget-object v3, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
     const-wide/16 v12, 0x7d0
@@ -1723,7 +1586,7 @@
 
     goto :goto_b
 
-    .line 555
+    .line 553
     .end local v2    # "latch":Ljava/util/concurrent/CountDownLatch;
     .end local v8    # "featureSet":[I
     .end local v9    # "networkSet":[I
@@ -1738,7 +1601,7 @@
 
     move-object/from16 v17, v4
 
-    .line 598
+    .line 596
     .end local v0    # "imsConfig":Lcom/mediatek/ims/internal/IMtkImsConfig;
     .end local v3    # "feature":[I
     .end local v4    # "network":[I
@@ -1748,11 +1611,11 @@
     :goto_b
     goto :goto_c
 
-    .line 596
+    .line 594
     :catch_0
     move-exception v0
 
-    .line 597
+    .line 595
     .local v0, "e":Ljava/lang/Exception;
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -1778,7 +1641,7 @@
 
     invoke-direct {v1, v2}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 599
+    .line 597
     .end local v0    # "e":Ljava/lang/Exception;
     :goto_c
     return-void
@@ -1787,12 +1650,12 @@
 .method public close()V
     .locals 3
 
-    .line 836
+    .line 834
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v0, :cond_0
 
-    .line 837
+    .line 835
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     iget v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
@@ -1801,12 +1664,12 @@
 
     invoke-virtual {v0, v1, v2}, Lcom/mediatek/ims/ImsService;->setMmTelFeatureCallback(ILcom/mediatek/ims/ImsService$IMtkMmTelFeatureCallback;)V
 
-    .line 838
+    .line 836
     const-string v0, "Unregister callback from ImsService"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->logi(Ljava/lang/String;)V
 
-    .line 840
+    .line 838
     :cond_0
     return-void
 .end method
@@ -1816,7 +1679,7 @@
     .param p1, "callSessionType"    # I
     .param p2, "callType"    # I
 
-    .line 621
+    .line 619
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1847,16 +1710,16 @@
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 623
+    .line 621
     const/4 v0, 0x0
 
-    .line 624
+    .line 622
     .local v0, "profile":Landroid/telephony/ims/ImsCallProfile;
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v1, :cond_0
 
-    .line 625
+    .line 623
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     iget v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
@@ -1865,7 +1728,7 @@
 
     move-result-object v0
 
-    .line 627
+    .line 625
     :cond_0
     return-object v0
 .end method
@@ -1874,21 +1737,21 @@
     .locals 4
     .param p1, "profile"    # Landroid/telephony/ims/ImsCallProfile;
 
-    .line 639
+    .line 637
     const-string v0, "createCallSession"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 641
+    .line 639
     const/4 v0, 0x0
 
-    .line 642
+    .line 640
     .local v0, "callSessionProxy":Lcom/mediatek/ims/ImsCallSessionProxy;
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v1, :cond_0
 
-    .line 643
+    .line 641
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     iget v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
@@ -1899,7 +1762,7 @@
 
     move-result-object v0
 
-    .line 645
+    .line 643
     :cond_0
     return-object v0
 .end method
@@ -1908,17 +1771,17 @@
     .locals 1
     .param p1, "slotId"    # I
 
-    .line 830
+    .line 828
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v0, :cond_0
 
-    .line 831
+    .line 829
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/ImsService;->disableIms(I)V
 
-    .line 833
+    .line 831
     :cond_0
     return-void
 .end method
@@ -1927,17 +1790,17 @@
     .locals 1
     .param p1, "slotId"    # I
 
-    .line 820
+    .line 818
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v0, :cond_0
 
-    .line 821
+    .line 819
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/ImsService;->enableIms(I)V
 
-    .line 823
+    .line 821
     :cond_0
     return-void
 .end method
@@ -1945,16 +1808,16 @@
 .method public getConfigInterface()Lcom/android/ims/internal/IImsConfig;
     .locals 3
 
-    .line 773
+    .line 771
     const/4 v0, 0x0
 
-    .line 774
+    .line 772
     .local v0, "configInterface":Lcom/android/ims/internal/IImsConfig;
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v1, :cond_0
 
-    .line 775
+    .line 773
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     iget v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
@@ -1963,7 +1826,7 @@
 
     move-result-object v0
 
-    .line 777
+    .line 775
     :cond_0
     return-object v0
 .end method
@@ -1971,27 +1834,27 @@
 .method public getEcbm()Landroid/telephony/ims/stub/ImsEcbmImplBase;
     .locals 3
 
-    .line 718
+    .line 716
     sget-boolean v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->DEBUG:Z
 
     if-eqz v0, :cond_0
 
-    .line 719
+    .line 717
     const-string v0, "getEcbm"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 721
+    .line 719
     :cond_0
     const/4 v0, 0x0
 
-    .line 722
+    .line 720
     .local v0, "ecbm":Landroid/telephony/ims/stub/ImsEcbmImplBase;
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v1, :cond_1
 
-    .line 723
+    .line 721
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     iget v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
@@ -2000,7 +1863,7 @@
 
     move-result-object v0
 
-    .line 725
+    .line 723
     :cond_1
     return-object v0
 .end method
@@ -2013,34 +1876,34 @@
         }
     .end annotation
 
-    .line 680
+    .line 678
     sget-boolean v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->DEBUG:Z
 
     if-eqz v0, :cond_0
 
-    .line 681
+    .line 679
     const-string v0, "getEcbmInterface"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 683
+    .line 681
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->getEcbm()Landroid/telephony/ims/stub/ImsEcbmImplBase;
 
     move-result-object v0
 
-    .line 684
+    .line 682
     .local v0, "ecbm":Landroid/telephony/ims/stub/ImsEcbmImplBase;
     if-eqz v0, :cond_1
 
-    .line 685
+    .line 683
     invoke-virtual {v0}, Landroid/telephony/ims/stub/ImsEcbmImplBase;->getImsEcbm()Lcom/android/ims/internal/IImsEcbm;
 
     move-result-object v1
 
     return-object v1
 
-    .line 687
+    .line 685
     :cond_1
     const/4 v1, 0x0
 
@@ -2050,27 +1913,27 @@
 .method public getMultiEndpoint()Landroid/telephony/ims/stub/ImsMultiEndpointImplBase;
     .locals 3
 
-    .line 734
+    .line 732
     sget-boolean v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->DEBUG:Z
 
     if-eqz v0, :cond_0
 
-    .line 735
+    .line 733
     const-string v0, "getMultiEndpoint"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 737
+    .line 735
     :cond_0
     const/4 v0, 0x0
 
-    .line 738
+    .line 736
     .local v0, "multiendpoint":Landroid/telephony/ims/stub/ImsMultiEndpointImplBase;
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     if-eqz v1, :cond_1
 
-    .line 739
+    .line 737
     iget-object v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mImsServiceImpl:Lcom/mediatek/ims/ImsService;
 
     iget v2, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
@@ -2079,7 +1942,7 @@
 
     move-result-object v0
 
-    .line 741
+    .line 739
     :cond_1
     return-object v0
 .end method
@@ -2092,34 +1955,34 @@
         }
     .end annotation
 
-    .line 694
+    .line 692
     sget-boolean v0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->DEBUG:Z
 
     if-eqz v0, :cond_0
 
-    .line 695
+    .line 693
     const-string v0, "getMultiEndpointInterface"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 697
+    .line 695
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->getMultiEndpoint()Landroid/telephony/ims/stub/ImsMultiEndpointImplBase;
 
     move-result-object v0
 
-    .line 698
+    .line 696
     .local v0, "multiendpoint":Landroid/telephony/ims/stub/ImsMultiEndpointImplBase;
     if-eqz v0, :cond_1
 
-    .line 699
+    .line 697
     invoke-virtual {v0}, Landroid/telephony/ims/stub/ImsMultiEndpointImplBase;->getIImsMultiEndpoint()Lcom/android/ims/internal/IImsMultiEndpoint;
 
     move-result-object v1
 
     return-object v1
 
-    .line 701
+    .line 699
     :cond_1
     const/4 v1, 0x0
 
@@ -2129,7 +1992,7 @@
 .method public getSmsImplementation()Landroid/telephony/ims/stub/ImsSmsImplBase;
     .locals 3
 
-    .line 799
+    .line 797
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mContext:Landroid/content/Context;
 
     iget v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
@@ -2146,7 +2009,7 @@
 .method public getUt()Landroid/telephony/ims/stub/ImsUtImplBase;
     .locals 3
 
-    .line 709
+    .line 707
     iget-object v0, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mContext:Landroid/content/Context;
 
     iget v1, p0, Lcom/mediatek/ims/feature/MtkMmTelFeature;->mSlotId:I
@@ -2157,7 +2020,7 @@
 
     move-result-object v0
 
-    .line 710
+    .line 708
     .local v0, "inst":Landroid/telephony/ims/stub/ImsUtImplBase;
     return-object v0
 .end method
@@ -2170,12 +2033,12 @@
         }
     .end annotation
 
-    .line 672
+    .line 670
     invoke-virtual {p0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->getUt()Landroid/telephony/ims/stub/ImsUtImplBase;
 
     move-result-object v0
 
-    .line 673
+    .line 671
     .local v0, "utImpl":Landroid/telephony/ims/stub/ImsUtImplBase;
     if-eqz v0, :cond_0
 
@@ -2196,20 +2059,20 @@
     .locals 3
     .param p1, "c"    # Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;
 
-    .line 307
+    .line 305
     :try_start_0
     invoke-super {p0, p1}, Landroid/telephony/ims/feature/MmTelFeature;->notifyCapabilitiesStatusChanged(Landroid/telephony/ims/feature/MmTelFeature$MmTelCapabilities;)V
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 310
+    .line 308
     goto :goto_0
 
-    .line 308
+    .line 306
     :catch_0
     move-exception v0
 
-    .line 309
+    .line 307
     .local v0, "e":Ljava/lang/IllegalStateException;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -2235,7 +2098,7 @@
 
     invoke-direct {p0, v1}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->loge(Ljava/lang/String;)V
 
-    .line 311
+    .line 309
     .end local v0    # "e":Ljava/lang/IllegalStateException;
     :goto_0
     return-void
@@ -2244,19 +2107,19 @@
 .method public onFeatureReady()V
     .locals 1
 
-    .line 816
+    .line 814
     const-string v0, "onFeatureReady called!"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 817
+    .line 815
     return-void
 .end method
 
 .method public onFeatureRemoved()V
     .locals 0
 
-    .line 810
+    .line 808
     return-void
 .end method
 
@@ -2265,10 +2128,10 @@
     .param p1, "c"    # Landroid/telephony/ims/stub/ImsCallSessionImplBase;
     .param p2, "extras"    # Landroid/os/Bundle;
 
-    .line 314
+    .line 312
     invoke-super {p0, p1, p2}, Landroid/telephony/ims/feature/MmTelFeature;->notifyIncomingCall(Landroid/telephony/ims/stub/ImsCallSessionImplBase;Landroid/os/Bundle;)V
 
-    .line 315
+    .line 313
     return-void
 .end method
 
@@ -2277,24 +2140,24 @@
     .param p1, "c"    # Lcom/android/ims/internal/IImsCallSession;
     .param p2, "extras"    # Landroid/os/Bundle;
 
-    .line 318
+    .line 316
     invoke-super {p0, p1, p2}, Landroid/telephony/ims/feature/MmTelFeature;->notifyIncomingCallSession(Lcom/android/ims/internal/IImsCallSession;Landroid/os/Bundle;)V
 
-    .line 319
+    .line 317
     return-void
 .end method
 
 .method public queryCapabilityConfiguration(II)Z
-    .locals 12
+    .locals 11
     .param p1, "capability"    # I
     .param p2, "radioTech"    # I
 
-    .line 422
+    .line 420
     invoke-direct {p0, p1, p2}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->convertCapability(II)I
 
     move-result v2
 
-    .line 424
+    .line 422
     .local v2, "capConverted":I
     new-instance v4, Ljava/util/concurrent/CountDownLatch;
 
@@ -2302,11 +2165,11 @@
 
     invoke-direct {v4, v8}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
 
-    .line 425
+    .line 423
     .local v4, "latch":Ljava/util/concurrent/CountDownLatch;
     new-array v5, v8, [I
 
-    .line 426
+    .line 424
     .local v5, "returnValue":[I
     const/4 v9, 0x0
 
@@ -2314,19 +2177,19 @@
 
     aput v0, v5, v9
 
-    .line 427
+    .line 425
     sget-object v1, Lcom/mediatek/ims/feature/MtkMmTelFeature;->REG_TECH_TO_NET_TYPE:Ljava/util/Map;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v3
 
-    .line 428
+    .line 426
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
-    .line 427
+    .line 425
     invoke-interface {v1, v3, v0}, Ljava/util/Map;->getOrDefault(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
@@ -2337,7 +2200,7 @@
 
     move-result v3
 
-    .line 430
+    .line 428
     .local v3, "regTech":I
     :try_start_0
     invoke-virtual {p0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->getConfigInterface()Lcom/android/ims/internal/IImsConfig;
@@ -2346,11 +2209,11 @@
 
     move-object v10, v0
 
-    .line 431
+    .line 429
     .local v10, "imsConfig":Lcom/android/ims/internal/IImsConfig;
     if-eqz v10, :cond_0
 
-    .line 432
+    .line 430
     new-instance v0, Lcom/mediatek/ims/feature/MtkMmTelFeature$2;
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_1
@@ -2372,14 +2235,12 @@
 
     goto :goto_0
 
-    .line 442
+    .line 440
     .end local v6    # "capability":I
     .end local v7    # "radioTech":I
     .restart local p1    # "capability":I
     .restart local p2    # "radioTech":I
     :cond_0
-    move-object v1, p0
-
     move v6, p1
 
     move v7, p2
@@ -2394,12 +2255,12 @@
     :try_end_1
     .catch Landroid/os/RemoteException; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 446
+    .line 444
     .end local v10    # "imsConfig":Lcom/android/ims/internal/IImsConfig;
     :goto_0
     goto :goto_2
 
-    .line 444
+    .line 442
     :catch_0
     move-exception v0
 
@@ -2414,15 +2275,13 @@
     :catch_1
     move-exception v0
 
-    move-object v1, p0
-
     move v6, p1
 
     move v7, p2
 
     move-object p1, v0
 
-    .line 445
+    .line 443
     .end local p2    # "radioTech":I
     .restart local v6    # "capability":I
     .restart local v7    # "radioTech":I
@@ -2452,28 +2311,28 @@
 
     invoke-direct {p0, p2}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->loge(Ljava/lang/String;)V
 
-    .line 448
+    .line 446
     .end local p1    # "e":Landroid/os/RemoteException;
     :goto_2
     :try_start_2
     sget-object p1, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
-    const-wide/16 v10, 0x7d0
+    const-wide/16 v0, 0x7d0
 
-    invoke-virtual {v4, v10, v11, p1}, Ljava/util/concurrent/CountDownLatch;->await(JLjava/util/concurrent/TimeUnit;)Z
+    invoke-virtual {v4, v0, v1, p1}, Ljava/util/concurrent/CountDownLatch;->await(JLjava/util/concurrent/TimeUnit;)Z
     :try_end_2
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_2
 
-    .line 451
+    .line 449
     goto :goto_3
 
-    .line 449
+    .line 447
     :catch_2
     move-exception v0
 
     move-object p1, v0
 
-    .line 450
+    .line 448
     .local p1, "e":Ljava/lang/InterruptedException;
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -2499,7 +2358,7 @@
 
     invoke-direct {p0, p2}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->loge(Ljava/lang/String;)V
 
-    .line 452
+    .line 450
     .end local p1    # "e":Ljava/lang/InterruptedException;
     :goto_3
     aget p1, v5, v9
@@ -2520,7 +2379,7 @@
     .param p1, "mode"    # I
     .param p2, "onCompleteMessage"    # Landroid/os/Message;
 
-    .line 767
+    .line 765
     return-void
 .end method
 
@@ -2528,12 +2387,12 @@
     .locals 1
     .param p1, "numbers"    # [Ljava/lang/String;
 
-    .line 662
+    .line 660
     const-string v0, "shouldProcessCall"
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/feature/MtkMmTelFeature;->log(Ljava/lang/String;)V
 
-    .line 664
+    .line 662
     const/4 v0, 0x0
 
     return v0

@@ -53,7 +53,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -96,10 +96,10 @@
 
     iput-object p1, p0, Lkotlin/sequences/SubSequence$iterator$1;->this$0:Lkotlin/sequences/SubSequence;
 
-    .line 383
+    .line 416
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 385
+    .line 418
     invoke-static {p1}, Lkotlin/sequences/SubSequence;->access$getSequence$p(Lkotlin/sequences/SubSequence;)Lkotlin/sequences/Sequence;
 
     move-result-object v0
@@ -110,14 +110,14 @@
 
     iput-object v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
-    .line 383
+    .line 416
     return-void
 .end method
 
 .method private final drop()V
     .locals 2
 
-    .line 390
+    .line 423
     nop
 
     :goto_0
@@ -139,12 +139,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 391
+    .line 424
     iget-object v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    .line 392
+    .line 425
     iget v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->position:I
 
     add-int/lit8 v0, v0, 0x1
@@ -153,7 +153,7 @@
 
     goto :goto_0
 
-    .line 394
+    .line 427
     :cond_0
     return-void
 .end method
@@ -170,7 +170,7 @@
         }
     .end annotation
 
-    .line 385
+    .line 418
     iget-object v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     return-object v0
@@ -179,7 +179,7 @@
 .method public final getPosition()I
     .locals 1
 
-    .line 386
+    .line 419
     iget v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->position:I
 
     return v0
@@ -188,10 +188,10 @@
 .method public hasNext()Z
     .locals 2
 
-    .line 397
+    .line 430
     invoke-direct {p0}, Lkotlin/sequences/SubSequence$iterator$1;->drop()V
 
-    .line 398
+    .line 431
     iget v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->position:I
 
     iget-object v1, p0, Lkotlin/sequences/SubSequence$iterator$1;->this$0:Lkotlin/sequences/SubSequence;
@@ -229,10 +229,10 @@
         }
     .end annotation
 
-    .line 402
+    .line 435
     invoke-direct {p0}, Lkotlin/sequences/SubSequence$iterator$1;->drop()V
 
-    .line 403
+    .line 436
     iget v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->position:I
 
     iget-object v1, p0, Lkotlin/sequences/SubSequence$iterator$1;->this$0:Lkotlin/sequences/SubSequence;
@@ -243,14 +243,14 @@
 
     if-ge v0, v1, :cond_0
 
-    .line 405
+    .line 438
     iget v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->position:I
 
     add-int/lit8 v0, v0, 0x1
 
     iput v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->position:I
 
-    .line 406
+    .line 439
     iget-object v0, p0, Lkotlin/sequences/SubSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
@@ -259,7 +259,7 @@
 
     return-object v0
 
-    .line 404
+    .line 437
     :cond_0
     new-instance v0, Ljava/util/NoSuchElementException;
 
@@ -284,7 +284,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 386
+    .line 419
     iput p1, p0, Lkotlin/sequences/SubSequence$iterator$1;->position:I
 
     return-void

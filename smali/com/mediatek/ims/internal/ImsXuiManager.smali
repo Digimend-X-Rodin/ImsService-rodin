@@ -6,6 +6,8 @@
 # static fields
 .field private static final LOG_TAG:Ljava/lang/String; = "ImsXuiManager"
 
+.field private static final MAX_PPHONE_NUM:I = 0x4
+
 .field static sInstance:Lcom/mediatek/ims/internal/ImsXuiManager;
 
 
@@ -15,98 +17,51 @@
 
 # direct methods
 .method private constructor <init>()V
-    .locals 2
-
-    .line 21
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .locals 1
 
     .line 22
-    invoke-static {}, Landroid/telephony/TelephonyManager;->getDefault()Landroid/telephony/TelephonyManager;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result-object v0
+    .line 26
+    const/4 v0, 0x4
 
-    invoke-virtual {v0}, Landroid/telephony/TelephonyManager;->getPhoneCount()I
-
-    move-result v0
-
-    .line 23
-    .local v0, "numPhones":I
-    const/4 v1, 0x1
-
-    if-le v0, v1, :cond_0
-
-    move v1, v0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v1, 0x2
-
-    .line 25
-    .end local v0    # "numPhones":I
-    .local v1, "numPhones":I
-    :goto_0
-    new-array v0, v1, [Ljava/lang/String;
+    new-array v0, v0, [Ljava/lang/String;
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/ImsXuiManager;->mXui:[Ljava/lang/String;
 
-    .line 26
+    .line 27
     return-void
 .end method
 
 .method public static getInstance()Lcom/mediatek/ims/internal/ImsXuiManager;
     .locals 1
 
-    .line 34
+    .line 35
     sget-object v0, Lcom/mediatek/ims/internal/ImsXuiManager;->sInstance:Lcom/mediatek/ims/internal/ImsXuiManager;
 
     if-nez v0, :cond_0
 
-    .line 35
+    .line 36
     new-instance v0, Lcom/mediatek/ims/internal/ImsXuiManager;
 
     invoke-direct {v0}, Lcom/mediatek/ims/internal/ImsXuiManager;-><init>()V
 
     sput-object v0, Lcom/mediatek/ims/internal/ImsXuiManager;->sInstance:Lcom/mediatek/ims/internal/ImsXuiManager;
 
-    .line 36
-    sget-object v0, Lcom/mediatek/ims/internal/ImsXuiManager;->sInstance:Lcom/mediatek/ims/internal/ImsXuiManager;
-
-    invoke-direct {v0}, Lcom/mediatek/ims/internal/ImsXuiManager;->loadXui()V
-
-    .line 38
+    .line 39
     :cond_0
     sget-object v0, Lcom/mediatek/ims/internal/ImsXuiManager;->sInstance:Lcom/mediatek/ims/internal/ImsXuiManager;
 
     return-object v0
 .end method
 
-.method private loadXui()V
-    .locals 0
-
-    .line 84
-    return-void
-.end method
-
 
 # virtual methods
-.method public clearStoredXui()V
-    .locals 1
-
-    .line 57
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lcom/mediatek/ims/internal/ImsXuiManager;->mXui:[Ljava/lang/String;
-
-    .line 59
-    return-void
-.end method
-
 .method public getSelfIdentifyUri(I)[Landroid/net/Uri;
     .locals 11
     .param p1, "phoneId"    # I
 
-    .line 87
+    .line 88
     const/4 v0, 0x0
 
     const-string v1, "ImsXuiManager"
@@ -121,20 +76,20 @@
 
     goto :goto_2
 
-    .line 91
+    .line 92
     :cond_0
     iget-object v2, p0, Lcom/mediatek/ims/internal/ImsXuiManager;->mXui:[Ljava/lang/String;
 
     aget-object v2, v2, p1
 
-    .line 92
+    .line 93
     .local v2, "xui":Ljava/lang/String;
     if-nez v2, :cond_1
 
-    .line 93
+    .line 94
     return-object v0
 
-    .line 95
+    .line 96
     :cond_1
     const-string v0, ","
 
@@ -142,15 +97,15 @@
 
     move-result-object v0
 
-    .line 96
+    .line 97
     .local v0, "ids":[Ljava/lang/String;
     array-length v3, v0
 
-    .line 97
+    .line 98
     .local v3, "len":I
     new-array v4, v3, [Landroid/net/Uri;
 
-    .line 99
+    .line 100
     .local v4, "uris":[Landroid/net/Uri;
     const/4 v5, 0x0
 
@@ -158,20 +113,20 @@
     :goto_0
     if-ge v5, v3, :cond_4
 
-    .line 100
+    .line 101
     aget-object v6, v0, v5
 
     invoke-static {v6}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     move-result-object v6
 
-    .line 101
+    .line 102
     .local v6, "uri":Landroid/net/Uri;
     invoke-virtual {v6}, Landroid/net/Uri;->getSchemeSpecificPart()Ljava/lang/String;
 
     move-result-object v7
 
-    .line 102
+    .line 103
     .local v7, "number":Ljava/lang/String;
     invoke-static {v7}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -179,15 +134,15 @@
 
     if-eqz v8, :cond_2
 
-    .line 103
+    .line 104
     const-string v8, "empty XUI"
 
     invoke-static {v1, v8}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 104
+    .line 105
     goto :goto_1
 
-    .line 106
+    .line 107
     :cond_2
     const-string v8, "[@;:]"
 
@@ -195,25 +150,25 @@
 
     move-result-object v8
 
-    .line 107
+    .line 108
     .local v8, "numberParts":[Ljava/lang/String;
     array-length v9, v8
 
     if-nez v9, :cond_3
 
-    .line 108
+    .line 109
     const-string v9, "no number in XUI handle"
 
     invoke-static {v1, v9}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 109
+    .line 110
     goto :goto_1
 
-    .line 112
+    .line 113
     :cond_3
     aput-object v6, v4, v5
 
-    .line 114
+    .line 115
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
@@ -240,7 +195,7 @@
 
     invoke-static {v1, v9}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 99
+    .line 100
     .end local v6    # "uri":Landroid/net/Uri;
     .end local v7    # "number":Ljava/lang/String;
     .end local v8    # "numberParts":[Ljava/lang/String;
@@ -249,12 +204,12 @@
 
     goto :goto_0
 
-    .line 116
+    .line 117
     .end local v5    # "i":I
     :cond_4
     return-object v4
 
-    .line 88
+    .line 89
     .end local v0    # "ids":[Ljava/lang/String;
     .end local v2    # "xui":Ljava/lang/String;
     .end local v3    # "len":I
@@ -281,20 +236,7 @@
 
     invoke-static {v1, v2}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 89
-    return-object v0
-.end method
-
-.method public getXui()Ljava/lang/String;
-    .locals 2
-
-    .line 43
-    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsXuiManager;->mXui:[Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    aget-object v0, v0, v1
-
+    .line 90
     return-object v0
 .end method
 
@@ -302,7 +244,7 @@
     .locals 1
     .param p1, "phoneId"    # I
 
-    .line 47
+    .line 48
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsXuiManager;->mXui:[Ljava/lang/String;
 
     aget-object v0, v0, p1
@@ -315,26 +257,11 @@
     .param p1, "phoneId"    # I
     .param p2, "xui"    # Ljava/lang/String;
 
-    .line 78
+    .line 79
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsXuiManager;->mXui:[Ljava/lang/String;
 
     aput-object p2, v0, p1
 
-    .line 80
-    return-void
-.end method
-
-.method public setXui(Ljava/lang/String;)V
-    .locals 2
-    .param p1, "xui"    # Ljava/lang/String;
-
-    .line 67
-    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsXuiManager;->mXui:[Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    aput-object p1, v0, v1
-
-    .line 69
+    .line 81
     return-void
 .end method

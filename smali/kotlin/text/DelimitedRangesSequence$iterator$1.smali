@@ -65,7 +65,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -93,15 +93,15 @@
 
     iput-object p1, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->this$0:Lkotlin/text/DelimitedRangesSequence;
 
-    .line 1190
+    .line 1207
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 1191
+    .line 1208
     const/4 v0, -0x1
 
     iput v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
-    .line 1192
+    .line 1209
     invoke-static {p1}, Lkotlin/text/DelimitedRangesSequence;->access$getStartIndex$p(Lkotlin/text/DelimitedRangesSequence;)I
 
     move-result v0
@@ -122,36 +122,36 @@
 
     iput v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->currentStartIndex:I
 
-    .line 1193
+    .line 1210
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->currentStartIndex:I
 
     iput v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextSearchIndex:I
 
-    .line 1190
+    .line 1207
     return-void
 .end method
 
 .method private final calcNext()V
     .locals 6
 
-    .line 1198
+    .line 1215
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextSearchIndex:I
 
     const/4 v1, 0x0
 
     if-gez v0, :cond_0
 
-    .line 1199
+    .line 1216
     iput v1, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
-    .line 1200
+    .line 1217
     const/4 v0, 0x0
 
     iput-object v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextItem:Lkotlin/ranges/IntRange;
 
     goto/16 :goto_1
 
-    .line 1202
+    .line 1219
     :cond_0
     iget-object v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->this$0:Lkotlin/text/DelimitedRangesSequence;
 
@@ -196,7 +196,7 @@
 
     if-le v0, v4, :cond_3
 
-    .line 1203
+    .line 1220
     :cond_2
     new-instance v0, Lkotlin/ranges/IntRange;
 
@@ -216,12 +216,12 @@
 
     iput-object v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextItem:Lkotlin/ranges/IntRange;
 
-    .line 1204
+    .line 1221
     iput v2, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextSearchIndex:I
 
     goto :goto_0
 
-    .line 1206
+    .line 1223
     :cond_3
     iget-object v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->this$0:Lkotlin/text/DelimitedRangesSequence;
 
@@ -247,11 +247,11 @@
 
     check-cast v0, Lkotlin/Pair;
 
-    .line 1207
+    .line 1224
     .local v0, "match":Lkotlin/Pair;
     if-nez v0, :cond_4
 
-    .line 1208
+    .line 1225
     new-instance v1, Lkotlin/ranges/IntRange;
 
     iget v4, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->currentStartIndex:I
@@ -270,12 +270,12 @@
 
     iput-object v1, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextItem:Lkotlin/ranges/IntRange;
 
-    .line 1209
+    .line 1226
     iput v2, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextSearchIndex:I
 
     goto :goto_0
 
-    .line 1211
+    .line 1228
     :cond_4
     invoke-virtual {v0}, Lkotlin/Pair;->component1()Ljava/lang/Object;
 
@@ -298,7 +298,7 @@
 
     move-result v4
 
-    .line 1212
+    .line 1229
     .local v4, "length":I
     iget v5, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->currentStartIndex:I
 
@@ -308,12 +308,12 @@
 
     iput-object v5, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextItem:Lkotlin/ranges/IntRange;
 
-    .line 1213
+    .line 1230
     add-int v5, v2, v4
 
     iput v5, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->currentStartIndex:I
 
-    .line 1214
+    .line 1231
     iget v5, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->currentStartIndex:I
 
     if-nez v4, :cond_5
@@ -325,14 +325,14 @@
 
     iput v5, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextSearchIndex:I
 
-    .line 1217
+    .line 1234
     .end local v0    # "match":Lkotlin/Pair;
     .end local v2    # "index":I
     .end local v4    # "length":I
     :goto_0
     iput v3, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
-    .line 1219
+    .line 1236
     :goto_1
     return-void
 .end method
@@ -342,7 +342,7 @@
 .method public final getCounter()I
     .locals 1
 
-    .line 1195
+    .line 1212
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->counter:I
 
     return v0
@@ -351,7 +351,7 @@
 .method public final getCurrentStartIndex()I
     .locals 1
 
-    .line 1192
+    .line 1209
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->currentStartIndex:I
 
     return v0
@@ -360,7 +360,7 @@
 .method public final getNextItem()Lkotlin/ranges/IntRange;
     .locals 1
 
-    .line 1194
+    .line 1211
     iget-object v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextItem:Lkotlin/ranges/IntRange;
 
     return-object v0
@@ -369,7 +369,7 @@
 .method public final getNextSearchIndex()I
     .locals 1
 
-    .line 1193
+    .line 1210
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextSearchIndex:I
 
     return v0
@@ -378,7 +378,7 @@
 .method public final getNextState()I
     .locals 1
 
-    .line 1191
+    .line 1208
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
     return v0
@@ -387,17 +387,17 @@
 .method public hasNext()Z
     .locals 2
 
-    .line 1234
+    .line 1251
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
     const/4 v1, -0x1
 
     if-ne v0, v1, :cond_0
 
-    .line 1235
+    .line 1252
     invoke-direct {p0}, Lkotlin/text/DelimitedRangesSequence$iterator$1;->calcNext()V
 
-    .line 1236
+    .line 1253
     :cond_0
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
@@ -417,7 +417,7 @@
 .method public bridge synthetic next()Ljava/lang/Object;
     .locals 1
 
-    .line 1190
+    .line 1207
     invoke-virtual {p0}, Lkotlin/text/DelimitedRangesSequence$iterator$1;->next()Lkotlin/ranges/IntRange;
 
     move-result-object v0
@@ -428,42 +428,42 @@
 .method public next()Lkotlin/ranges/IntRange;
     .locals 3
 
-    .line 1222
+    .line 1239
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
     const/4 v1, -0x1
 
     if-ne v0, v1, :cond_0
 
-    .line 1223
+    .line 1240
     invoke-direct {p0}, Lkotlin/text/DelimitedRangesSequence$iterator$1;->calcNext()V
 
-    .line 1224
+    .line 1241
     :cond_0
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
     if-eqz v0, :cond_1
 
-    .line 1226
+    .line 1243
     iget-object v0, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextItem:Lkotlin/ranges/IntRange;
 
     const-string v2, "null cannot be cast to non-null type kotlin.ranges.IntRange"
 
     invoke-static {v0, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1228
+    .line 1245
     .local v0, "result":Lkotlin/ranges/IntRange;
     const/4 v2, 0x0
 
     iput-object v2, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextItem:Lkotlin/ranges/IntRange;
 
-    .line 1229
+    .line 1246
     iput v1, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
-    .line 1230
+    .line 1247
     return-object v0
 
-    .line 1225
+    .line 1242
     .end local v0    # "result":Lkotlin/ranges/IntRange;
     :cond_1
     new-instance v0, Ljava/util/NoSuchElementException;
@@ -489,7 +489,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 1195
+    .line 1212
     iput p1, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->counter:I
 
     return-void
@@ -499,7 +499,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 1192
+    .line 1209
     iput p1, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->currentStartIndex:I
 
     return-void
@@ -509,7 +509,7 @@
     .locals 0
     .param p1, "<set-?>"    # Lkotlin/ranges/IntRange;
 
-    .line 1194
+    .line 1211
     iput-object p1, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextItem:Lkotlin/ranges/IntRange;
 
     return-void
@@ -519,7 +519,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 1193
+    .line 1210
     iput p1, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextSearchIndex:I
 
     return-void
@@ -529,7 +529,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 1191
+    .line 1208
     iput p1, p0, Lkotlin/text/DelimitedRangesSequence$iterator$1;->nextState:I
 
     return-void

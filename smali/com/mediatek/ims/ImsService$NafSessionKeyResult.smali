@@ -34,20 +34,20 @@
         }
     .end annotation
 
-    .line 404
+    .line 387
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 405
+    .line 388
     const/4 p1, 0x0
 
     iput-object p1, p0, Lcom/mediatek/ims/ImsService$NafSessionKeyResult;->nafSessionKey:Lcom/mediatek/gba/NafSessionKey;
 
-    .line 406
+    .line 389
     const/4 p1, 0x1
 
     iput p1, p0, Lcom/mediatek/ims/ImsService$NafSessionKeyResult;->cmdResult:I
 
-    .line 407
+    .line 390
     new-instance p1, Ljava/lang/Object;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V

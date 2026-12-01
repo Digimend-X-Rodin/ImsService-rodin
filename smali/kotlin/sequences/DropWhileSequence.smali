@@ -39,7 +39,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -93,16 +93,16 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 536
+    .line 569
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 537
+    .line 570
     iput-object p1, p0, Lkotlin/sequences/DropWhileSequence;->sequence:Lkotlin/sequences/Sequence;
 
-    .line 538
+    .line 571
     iput-object p2, p0, Lkotlin/sequences/DropWhileSequence;->predicate:Lkotlin/jvm/functions/Function1;
 
-    .line 536
+    .line 569
     return-void
 .end method
 
@@ -110,7 +110,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/DropWhileSequence;
 
-    .line 535
+    .line 568
     iget-object v0, p0, Lkotlin/sequences/DropWhileSequence;->predicate:Lkotlin/jvm/functions/Function1;
 
     return-object v0
@@ -120,7 +120,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/DropWhileSequence;
 
-    .line 535
+    .line 568
     iget-object v0, p0, Lkotlin/sequences/DropWhileSequence;->sequence:Lkotlin/sequences/Sequence;
 
     return-object v0
@@ -138,13 +138,13 @@
         }
     .end annotation
 
-    .line 541
+    .line 574
     new-instance v0, Lkotlin/sequences/DropWhileSequence$iterator$1;
 
     invoke-direct {v0, p0}, Lkotlin/sequences/DropWhileSequence$iterator$1;-><init>(Lkotlin/sequences/DropWhileSequence;)V
 
     check-cast v0, Ljava/util/Iterator;
 
-    .line 577
+    .line 610
     return-object v0
 .end method

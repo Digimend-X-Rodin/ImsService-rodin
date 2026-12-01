@@ -48,7 +48,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -91,7 +91,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 308
+    .line 315
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lkotlin/text/Regex$Serialized;->pattern:Ljava/lang/String;
@@ -104,7 +104,7 @@
 .method private final readResolve()Ljava/lang/Object;
     .locals 3
 
-    .line 313
+    .line 320
     new-instance v0, Lkotlin/text/Regex;
 
     iget-object v1, p0, Lkotlin/text/Regex$Serialized;->pattern:Ljava/lang/String;
@@ -129,7 +129,7 @@
 .method public final getFlags()I
     .locals 1
 
-    .line 308
+    .line 315
     iget v0, p0, Lkotlin/text/Regex$Serialized;->flags:I
 
     return v0
@@ -138,7 +138,7 @@
 .method public final getPattern()Ljava/lang/String;
     .locals 1
 
-    .line 308
+    .line 315
     iget-object v0, p0, Lkotlin/text/Regex$Serialized;->pattern:Ljava/lang/String;
 
     return-object v0

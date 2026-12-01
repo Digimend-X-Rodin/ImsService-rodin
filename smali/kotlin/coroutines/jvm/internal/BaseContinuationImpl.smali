@@ -57,7 +57,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -371,11 +371,8 @@
 
     move-result-object v1
 
-    if-eqz v1, :cond_0
+    if-nez v1, :cond_0
 
-    goto :goto_0
-
-    :cond_0
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v1
@@ -384,9 +381,7 @@
 
     move-result-object v1
 
-    :goto_0
-    check-cast v1, Ljava/io/Serializable;
-
+    :cond_0
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     move-result-object v0

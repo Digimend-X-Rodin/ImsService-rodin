@@ -18,16 +18,16 @@
 # static fields
 .field public static final DESCRIPTOR:Ljava/lang/String;
 
-.field public static final HASH:Ljava/lang/String; = "b28416394e6595c08e97c0473855eb05eed1baed"
+.field public static final HASH:Ljava/lang/String; = "4305c82b7f2dad0f9664f0be75e4b3e3a3b19475"
 
-.field public static final VERSION:I = 0x4
+.field public static final VERSION:I = 0x5
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 847
+    .line 858
     const/16 v0, 0x24
 
     const/16 v1, 0x2e

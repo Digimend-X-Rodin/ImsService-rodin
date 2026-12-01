@@ -69,18 +69,18 @@
 .method public constructor <init>()V
     .locals 1
 
-    .line 101
+    .line 109
     invoke-direct {p0}, Landroid/os/Binder;-><init>()V
 
-    .line 102
+    .line 110
     invoke-virtual {p0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->markVintfStability()V
 
-    .line 103
+    .line 111
     sget-object v0, Landroid/hardware/radio/modem/IRadioModem$Stub;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {p0, p0, v0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
 
-    .line 104
+    .line 112
     return-void
 .end method
 
@@ -88,15 +88,15 @@
     .locals 2
     .param p0, "obj"    # Landroid/os/IBinder;
 
-    .line 111
+    .line 119
     if-nez p0, :cond_0
 
-    .line 112
+    .line 120
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 114
+    .line 122
     :cond_0
     sget-object v0, Landroid/hardware/radio/modem/IRadioModem$Stub;->DESCRIPTOR:Ljava/lang/String;
 
@@ -104,7 +104,7 @@
 
     move-result-object v0
 
-    .line 115
+    .line 123
     .local v0, "iin":Landroid/os/IInterface;
     if-eqz v0, :cond_1
 
@@ -112,14 +112,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 116
+    .line 124
     move-object v1, v0
 
     check-cast v1, Landroid/hardware/radio/modem/IRadioModem;
 
     return-object v1
 
-    .line 118
+    .line 126
     :cond_1
     new-instance v1, Landroid/hardware/radio/modem/IRadioModem$Stub$Proxy;
 
@@ -133,12 +133,12 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 0
 
-    .line 122
+    .line 130
     return-object p0
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 6
+    .locals 5
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -149,480 +149,468 @@
         }
     .end annotation
 
-    .line 126
-    sget-object v0, Landroid/hardware/radio/modem/IRadioModem$Stub;->DESCRIPTOR:Ljava/lang/String;
-
-    .line 127
-    .local v0, "descriptor":Ljava/lang/String;
-    const v1, 0xffffff
-
-    const/4 v2, 0x1
-
-    if-lt p1, v2, :cond_0
-
-    if-gt p1, v1, :cond_0
-
-    .line 128
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 130
-    :cond_0
-    const v3, 0x5f4e5446
-
-    if-ne p1, v3, :cond_1
-
-    .line 131
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 132
-    return v2
-
     .line 134
-    :cond_1
-    if-ne p1, v1, :cond_2
+    const v0, 0xffffff
+
+    const/4 v1, 0x1
+
+    if-lt p1, v1, :cond_0
+
+    if-gt p1, v0, :cond_0
 
     .line 135
-    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+    sget-object v2, Landroid/hardware/radio/modem/IRadioModem$Stub;->DESCRIPTOR:Ljava/lang/String;
 
-    .line 136
-    invoke-virtual {p0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getInterfaceVersion()I
-
-    move-result v1
-
-    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     .line 137
-    return v2
+    :cond_0
+    if-ne p1, v0, :cond_1
 
-    .line 139
-    :cond_2
-    const v1, 0xfffffe
-
-    if-ne p1, v1, :cond_3
-
-    .line 140
+    .line 138
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 141
-    invoke-virtual {p0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getInterfaceHash()Ljava/lang/String;
+    .line 139
+    invoke-virtual {p0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getInterfaceVersion()I
 
-    move-result-object v1
+    move-result v0
 
-    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 142
-    return v2
-
-    .line 144
-    :cond_3
-    packed-switch p1, :pswitch_data_0
-
-    .line 313
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
-    move-result v1
-
+    .line 140
     return v1
 
-    .line 306
+    .line 142
+    :cond_1
+    const v0, 0xfffffe
+
+    if-ne p1, v0, :cond_2
+
+    .line 143
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    .line 144
+    invoke-virtual {p0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getInterfaceHash()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 145
+    return v1
+
+    .line 147
+    :cond_2
+    packed-switch p1, :pswitch_data_0
+
+    .line 316
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    move-result v0
+
+    return v0
+
+    .line 309
     :pswitch_0
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 307
-    .local v1, "_arg0":I
+    .line 310
+    .local v0, "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 308
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getImei(I)V
+    .line 311
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getImei(I)V
 
-    .line 309
+    .line 312
     goto/16 :goto_0
 
-    .line 296
-    .end local v1    # "_arg0":I
+    .line 299
+    .end local v0    # "_arg0":I
     :pswitch_1
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-static {v1}, Landroid/hardware/radio/modem/IRadioModemResponse$Stub;->asInterface(Landroid/os/IBinder;)Landroid/hardware/radio/modem/IRadioModemResponse;
+    invoke-static {v0}, Landroid/hardware/radio/modem/IRadioModemResponse$Stub;->asInterface(Landroid/os/IBinder;)Landroid/hardware/radio/modem/IRadioModemResponse;
 
-    move-result-object v1
-
-    .line 298
-    .local v1, "_arg0":Landroid/hardware/radio/modem/IRadioModemResponse;
-    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
-
-    move-result-object v3
-
-    invoke-static {v3}, Landroid/hardware/radio/modem/IRadioModemIndication$Stub;->asInterface(Landroid/os/IBinder;)Landroid/hardware/radio/modem/IRadioModemIndication;
-
-    move-result-object v3
-
-    .line 299
-    .local v3, "_arg1":Landroid/hardware/radio/modem/IRadioModemIndication;
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 300
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/modem/IRadioModem$Stub;->setResponseFunctions(Landroid/hardware/radio/modem/IRadioModemResponse;Landroid/hardware/radio/modem/IRadioModemIndication;)V
+    move-result-object v0
 
     .line 301
+    .local v0, "_arg0":Landroid/hardware/radio/modem/IRadioModemResponse;
+    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
+
+    move-result-object v2
+
+    invoke-static {v2}, Landroid/hardware/radio/modem/IRadioModemIndication$Stub;->asInterface(Landroid/os/IBinder;)Landroid/hardware/radio/modem/IRadioModemIndication;
+
+    move-result-object v2
+
+    .line 302
+    .local v2, "_arg1":Landroid/hardware/radio/modem/IRadioModemIndication;
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
+
+    .line 303
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/modem/IRadioModem$Stub;->setResponseFunctions(Landroid/hardware/radio/modem/IRadioModemResponse;Landroid/hardware/radio/modem/IRadioModemIndication;)V
+
+    .line 304
     goto/16 :goto_0
 
-    .line 282
-    .end local v1    # "_arg0":Landroid/hardware/radio/modem/IRadioModemResponse;
-    .end local v3    # "_arg1":Landroid/hardware/radio/modem/IRadioModemIndication;
+    .line 285
+    .end local v0    # "_arg0":Landroid/hardware/radio/modem/IRadioModemResponse;
+    .end local v2    # "_arg1":Landroid/hardware/radio/modem/IRadioModemIndication;
     :pswitch_2
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 284
-    .local v1, "_arg0":I
+    .line 287
+    .local v0, "_arg0":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
+
+    move-result v2
+
+    .line 289
+    .local v2, "_arg1":Z
     invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
 
     move-result v3
 
-    .line 286
-    .local v3, "_arg1":Z
+    .line 291
+    .local v3, "_arg2":Z
     invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
 
     move-result v4
 
-    .line 288
-    .local v4, "_arg2":Z
-    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
-
-    move-result v5
-
-    .line 289
-    .local v5, "_arg3":Z
+    .line 292
+    .local v4, "_arg3":Z
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 290
-    invoke-virtual {p0, v1, v3, v4, v5}, Landroid/hardware/radio/modem/IRadioModem$Stub;->setRadioPower(IZZZ)V
+    .line 293
+    invoke-virtual {p0, v0, v2, v3, v4}, Landroid/hardware/radio/modem/IRadioModem$Stub;->setRadioPower(IZZZ)V
 
-    .line 291
+    .line 294
     goto/16 :goto_0
 
-    .line 272
-    .end local v1    # "_arg0":I
-    .end local v3    # "_arg1":Z
-    .end local v4    # "_arg2":Z
-    .end local v5    # "_arg3":Z
+    .line 275
+    .end local v0    # "_arg0":I
+    .end local v2    # "_arg1":Z
+    .end local v3    # "_arg2":Z
+    .end local v4    # "_arg3":Z
     :pswitch_3
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
-
-    .line 274
-    .restart local v1    # "_arg0":I
-    sget-object v3, Landroid/hardware/radio/modem/RadioCapability;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-virtual {p2, v3}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Landroid/hardware/radio/modem/RadioCapability;
-
-    .line 275
-    .local v3, "_arg1":Landroid/hardware/radio/modem/RadioCapability;
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 276
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/modem/IRadioModem$Stub;->setRadioCapability(ILandroid/hardware/radio/modem/RadioCapability;)V
+    move-result v0
 
     .line 277
+    .restart local v0    # "_arg0":I
+    sget-object v2, Landroid/hardware/radio/modem/RadioCapability;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v2}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/hardware/radio/modem/RadioCapability;
+
+    .line 278
+    .local v2, "_arg1":Landroid/hardware/radio/modem/RadioCapability;
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
+
+    .line 279
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/modem/IRadioModem$Stub;->setRadioCapability(ILandroid/hardware/radio/modem/RadioCapability;)V
+
+    .line 280
     goto/16 :goto_0
 
-    .line 260
-    .end local v1    # "_arg0":I
-    .end local v3    # "_arg1":Landroid/hardware/radio/modem/RadioCapability;
+    .line 263
+    .end local v0    # "_arg0":I
+    .end local v2    # "_arg1":Landroid/hardware/radio/modem/RadioCapability;
     :pswitch_4
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 262
-    .restart local v1    # "_arg0":I
+    .line 265
+    .restart local v0    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result v2
+
+    .line 267
+    .local v2, "_arg1":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
 
     move-result v3
 
-    .line 264
-    .local v3, "_arg1":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
-
-    move-result v4
-
-    .line 265
-    .restart local v4    # "_arg2":Z
+    .line 268
+    .restart local v3    # "_arg2":Z
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 266
-    invoke-virtual {p0, v1, v3, v4}, Landroid/hardware/radio/modem/IRadioModem$Stub;->sendDeviceState(IIZ)V
+    .line 269
+    invoke-virtual {p0, v0, v2, v3}, Landroid/hardware/radio/modem/IRadioModem$Stub;->sendDeviceState(IIZ)V
 
-    .line 267
+    .line 270
     goto/16 :goto_0
 
-    .line 254
-    .end local v1    # "_arg0":I
-    .end local v3    # "_arg1":I
-    .end local v4    # "_arg2":Z
+    .line 257
+    .end local v0    # "_arg0":I
+    .end local v2    # "_arg1":I
+    .end local v3    # "_arg2":Z
     :pswitch_5
     invoke-virtual {p0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->responseAcknowledgement()V
 
-    .line 255
+    .line 258
     goto/16 :goto_0
 
-    .line 247
+    .line 250
     :pswitch_6
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 248
-    .restart local v1    # "_arg0":I
+    .line 251
+    .restart local v0    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 249
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/modem/IRadioModem$Stub;->requestShutdown(I)V
+    .line 252
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->requestShutdown(I)V
 
-    .line 250
+    .line 253
     goto/16 :goto_0
 
-    .line 237
-    .end local v1    # "_arg0":I
+    .line 240
+    .end local v0    # "_arg0":I
     :pswitch_7
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
-
-    .line 239
-    .restart local v1    # "_arg0":I
-    sget-object v3, Landroid/hardware/radio/modem/NvWriteItem;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-virtual {p2, v3}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Landroid/hardware/radio/modem/NvWriteItem;
-
-    .line 240
-    .local v3, "_arg1":Landroid/hardware/radio/modem/NvWriteItem;
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 241
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/modem/IRadioModem$Stub;->nvWriteItem(ILandroid/hardware/radio/modem/NvWriteItem;)V
+    move-result v0
 
     .line 242
+    .restart local v0    # "_arg0":I
+    sget-object v2, Landroid/hardware/radio/modem/NvWriteItem;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v2}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/hardware/radio/modem/NvWriteItem;
+
+    .line 243
+    .local v2, "_arg1":Landroid/hardware/radio/modem/NvWriteItem;
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
+
+    .line 244
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/modem/IRadioModem$Stub;->nvWriteItem(ILandroid/hardware/radio/modem/NvWriteItem;)V
+
+    .line 245
     goto/16 :goto_0
 
-    .line 227
-    .end local v1    # "_arg0":I
-    .end local v3    # "_arg1":Landroid/hardware/radio/modem/NvWriteItem;
+    .line 230
+    .end local v0    # "_arg0":I
+    .end local v2    # "_arg1":Landroid/hardware/radio/modem/NvWriteItem;
     :pswitch_8
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
-
-    .line 229
-    .restart local v1    # "_arg0":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
-
-    move-result-object v3
-
-    .line 230
-    .local v3, "_arg1":[B
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 231
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/modem/IRadioModem$Stub;->nvWriteCdmaPrl(I[B)V
+    move-result v0
 
     .line 232
+    .restart local v0    # "_arg0":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
+
+    move-result-object v2
+
+    .line 233
+    .local v2, "_arg1":[B
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
+
+    .line 234
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/modem/IRadioModem$Stub;->nvWriteCdmaPrl(I[B)V
+
+    .line 235
     goto/16 :goto_0
 
-    .line 217
-    .end local v1    # "_arg0":I
-    .end local v3    # "_arg1":[B
+    .line 220
+    .end local v0    # "_arg0":I
+    .end local v2    # "_arg1":[B
     :pswitch_9
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
-
-    .line 219
-    .restart local v1    # "_arg0":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result v3
-
-    .line 220
-    .local v3, "_arg1":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 221
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/modem/IRadioModem$Stub;->nvResetConfig(II)V
+    move-result v0
 
     .line 222
+    .restart local v0    # "_arg0":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result v2
+
+    .line 223
+    .local v2, "_arg1":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
+
+    .line 224
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/modem/IRadioModem$Stub;->nvResetConfig(II)V
+
+    .line 225
     goto :goto_0
 
-    .line 207
-    .end local v1    # "_arg0":I
-    .end local v3    # "_arg1":I
+    .line 210
+    .end local v0    # "_arg0":I
+    .end local v2    # "_arg1":I
     :pswitch_a
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
-
-    .line 209
-    .restart local v1    # "_arg0":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result v3
-
-    .line 210
-    .restart local v3    # "_arg1":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 211
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/modem/IRadioModem$Stub;->nvReadItem(II)V
+    move-result v0
 
     .line 212
+    .restart local v0    # "_arg0":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result v2
+
+    .line 213
+    .restart local v2    # "_arg1":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
+
+    .line 214
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/modem/IRadioModem$Stub;->nvReadItem(II)V
+
+    .line 215
     goto :goto_0
 
-    .line 199
-    .end local v1    # "_arg0":I
-    .end local v3    # "_arg1":I
+    .line 202
+    .end local v0    # "_arg0":I
+    .end local v2    # "_arg1":I
     :pswitch_b
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 200
-    .restart local v1    # "_arg0":I
+    .line 203
+    .restart local v0    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 201
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getRadioCapability(I)V
+    .line 204
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getRadioCapability(I)V
 
-    .line 202
+    .line 205
     goto :goto_0
 
-    .line 191
-    .end local v1    # "_arg0":I
+    .line 194
+    .end local v0    # "_arg0":I
     :pswitch_c
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 192
-    .restart local v1    # "_arg0":I
+    .line 195
+    .restart local v0    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 193
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getModemStackStatus(I)V
+    .line 196
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getModemStackStatus(I)V
 
-    .line 194
+    .line 197
     goto :goto_0
 
-    .line 183
-    .end local v1    # "_arg0":I
+    .line 186
+    .end local v0    # "_arg0":I
     :pswitch_d
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 184
-    .restart local v1    # "_arg0":I
+    .line 187
+    .restart local v0    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 185
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getModemActivityInfo(I)V
+    .line 188
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getModemActivityInfo(I)V
 
-    .line 186
+    .line 189
     goto :goto_0
 
-    .line 175
-    .end local v1    # "_arg0":I
+    .line 178
+    .end local v0    # "_arg0":I
     :pswitch_e
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 176
-    .restart local v1    # "_arg0":I
+    .line 179
+    .restart local v0    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 177
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getHardwareConfig(I)V
+    .line 180
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getHardwareConfig(I)V
 
-    .line 178
+    .line 181
     goto :goto_0
 
-    .line 167
-    .end local v1    # "_arg0":I
+    .line 170
+    .end local v0    # "_arg0":I
     :pswitch_f
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 168
-    .restart local v1    # "_arg0":I
+    .line 171
+    .restart local v0    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 169
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getDeviceIdentity(I)V
+    .line 172
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getDeviceIdentity(I)V
 
-    .line 170
+    .line 173
     goto :goto_0
 
-    .line 159
-    .end local v1    # "_arg0":I
+    .line 162
+    .end local v0    # "_arg0":I
     :pswitch_10
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 160
-    .restart local v1    # "_arg0":I
+    .line 163
+    .restart local v0    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 161
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getBasebandVersion(I)V
+    .line 164
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/modem/IRadioModem$Stub;->getBasebandVersion(I)V
 
-    .line 162
+    .line 165
     goto :goto_0
 
-    .line 149
-    .end local v1    # "_arg0":I
+    .line 152
+    .end local v0    # "_arg0":I
     :pswitch_11
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
-
-    .line 151
-    .restart local v1    # "_arg0":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
-
-    move-result v3
-
-    .line 152
-    .local v3, "_arg1":Z
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 153
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/modem/IRadioModem$Stub;->enableModem(IZ)V
+    move-result v0
 
     .line 154
+    .restart local v0    # "_arg0":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
+
+    move-result v2
+
+    .line 155
+    .local v2, "_arg1":Z
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
+
+    .line 156
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/modem/IRadioModem$Stub;->enableModem(IZ)V
+
+    .line 157
     nop
 
-    .line 316
-    .end local v1    # "_arg0":I
-    .end local v3    # "_arg1":Z
+    .line 319
+    .end local v0    # "_arg0":I
+    .end local v2    # "_arg1":Z
     :goto_0
-    return v2
+    return v1
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

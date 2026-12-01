@@ -67,48 +67,48 @@
         }
     .end annotation
 
-    .line 576
+    .line 539
     iput-object p1, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->this$0:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 619
+    .line 582
     const/16 v0, 0x20
 
     iput v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->MAXIMUM_DTMF_REQUEST:I
 
-    .line 620
+    .line 583
     const/4 v1, 0x1
 
     iput-boolean v1, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->DTMF_STATUS_START:Z
 
-    .line 621
+    .line 584
     const/4 v1, 0x0
 
     iput-boolean v1, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->DTMF_STATUS_STOP:Z
 
-    .line 622
+    .line 585
     iput-boolean v1, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfStatus:Z
 
-    .line 623
+    .line 586
     new-instance v2, Ljava/util/Vector;
 
     invoke-direct {v2, v0}, Ljava/util/Vector;-><init>(I)V
 
     iput-object v2, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfQueue:Ljava/util/Vector;
 
-    .line 624
+    .line 587
     const/4 v0, 0x0
 
     iput-object v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mPendingCHLDRequest:Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;
 
-    .line 625
+    .line 588
     iput-boolean v1, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mIsSendChldRequest:Z
 
-    .line 577
+    .line 540
     iput-boolean v1, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfStatus:Z
 
-    .line 578
+    .line 541
     return-void
 .end method
 
@@ -118,12 +118,12 @@
     .locals 1
     .param p1, "o"    # Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;
 
-    .line 589
+    .line 552
     iget-object v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfQueue:Ljava/util/Vector;
 
     invoke-virtual {v0, p1}, Ljava/util/Vector;->addElement(Ljava/lang/Object;)V
 
-    .line 590
+    .line 553
     return-void
 .end method
 
@@ -132,15 +132,15 @@
     .param p1, "rr"    # Lcom/mediatek/ims/ril/RILRequest;
     .param p2, "param"    # [Ljava/lang/Object;
 
-    .line 627
+    .line 590
     if-nez p1, :cond_0
 
-    .line 628
+    .line 591
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 631
+    .line 594
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->this$0:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -184,7 +184,7 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 634
+    .line 597
     new-instance v0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;
 
     invoke-direct {v0, p0, p1, p2}, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;-><init>(Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;Lcom/mediatek/ims/ril/RILRequest;[Ljava/lang/Object;)V
@@ -195,7 +195,7 @@
 .method public get()Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;
     .locals 2
 
-    .line 598
+    .line 561
     iget-object v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfQueue:Ljava/util/Vector;
 
     const/4 v1, 0x0
@@ -212,7 +212,7 @@
 .method public getPendingRequest()Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;
     .locals 1
 
-    .line 607
+    .line 570
     iget-object v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mPendingCHLDRequest:Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;
 
     return-object v0
@@ -221,7 +221,7 @@
 .method public hasSendChldRequest()Z
     .locals 3
 
-    .line 616
+    .line 579
     iget-object v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->this$0:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -246,7 +246,7 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 617
+    .line 580
     iget-boolean v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mIsSendChldRequest:Z
 
     return v0
@@ -255,7 +255,7 @@
 .method public isStart()Z
     .locals 2
 
-    .line 586
+    .line 549
     iget-boolean v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfStatus:Z
 
     const/4 v1, 0x1
@@ -275,12 +275,12 @@
     .locals 1
     .param p1, "idx"    # I
 
-    .line 595
+    .line 558
     iget-object v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfQueue:Ljava/util/Vector;
 
     invoke-virtual {v0, p1}, Ljava/util/Vector;->removeElementAt(I)V
 
-    .line 596
+    .line 559
     return-void
 .end method
 
@@ -288,24 +288,24 @@
     .locals 1
     .param p1, "o"    # Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;
 
-    .line 592
+    .line 555
     iget-object v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfQueue:Ljava/util/Vector;
 
     invoke-virtual {v0, p1}, Ljava/util/Vector;->remove(Ljava/lang/Object;)Z
 
-    .line 593
+    .line 556
     return-void
 .end method
 
 .method public resetSendChldRequest()V
     .locals 1
 
-    .line 613
+    .line 576
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mIsSendChldRequest:Z
 
-    .line 614
+    .line 577
     return-void
 .end method
 
@@ -313,29 +313,29 @@
     .locals 0
     .param p1, "r"    # Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;
 
-    .line 604
+    .line 567
     iput-object p1, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mPendingCHLDRequest:Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;
 
-    .line 605
+    .line 568
     return-void
 .end method
 
 .method public setSendChldRequest()V
     .locals 1
 
-    .line 610
+    .line 573
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mIsSendChldRequest:Z
 
-    .line 611
+    .line 574
     return-void
 .end method
 
 .method public size()I
     .locals 1
 
-    .line 601
+    .line 564
     iget-object v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfQueue:Ljava/util/Vector;
 
     invoke-virtual {v0}, Ljava/util/Vector;->size()I
@@ -348,23 +348,23 @@
 .method public start()V
     .locals 1
 
-    .line 580
+    .line 543
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfStatus:Z
 
-    .line 581
+    .line 544
     return-void
 .end method
 
 .method public stop()V
     .locals 1
 
-    .line 583
+    .line 546
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler;->mDtmfStatus:Z
 
-    .line 584
+    .line 547
     return-void
 .end method

@@ -28,7 +28,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -70,7 +70,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v1
 

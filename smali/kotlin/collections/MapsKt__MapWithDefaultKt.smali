@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nMapWithDefault.kt\nKotlin\n*S Kotlin\n*F\n+ 1 MapWithDefault.kt\nkotlin/collections/MapsKt__MapWithDefaultKt\n+ 2 Maps.kt\nkotlin/collections/MapsKt__MapsKt\n*L\n1#1,104:1\n350#2,6:105\n*S KotlinDebug\n*F\n+ 1 MapWithDefault.kt\nkotlin/collections/MapsKt__MapWithDefaultKt\n*L\n24#1:105,6\n*E\n"
+    value = "SMAP\nMapWithDefault.kt\nKotlin\n*S Kotlin\n*F\n+ 1 MapWithDefault.kt\nkotlin/collections/MapsKt__MapWithDefaultKt\n+ 2 Maps.kt\nkotlin/collections/MapsKt__MapsKt\n*L\n1#1,111:1\n348#2,6:112\n*S KotlinDebug\n*F\n+ 1 MapWithDefault.kt\nkotlin/collections/MapsKt__MapWithDefaultKt\n*L\n24#1:112,6\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -32,7 +32,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -92,13 +92,13 @@
     .local v0, "$this$getOrElseNullable$iv":Ljava/util/Map;
     const/4 v1, 0x0
 
-    .line 105
+    .line 112
     .local v1, "$i$f$getOrElseNullable":I
     invoke-interface {v0, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 106
+    .line 113
     .local v2, "value$iv":Ljava/lang/Object;
     if-nez v2, :cond_2
 
@@ -110,7 +110,7 @@
 
     goto :goto_0
 
-    .line 107
+    .line 114
     :cond_1
     const/4 v3, 0x0
 
@@ -146,7 +146,7 @@
 
     throw v4
 
-    .line 110
+    .line 117
     .end local v3    # "$i$a$-getOrElseNullable-MapsKt__MapWithDefaultKt$getOrImplicitDefault$1":I
     :cond_2
     :goto_0
@@ -187,10 +187,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 36
+    .line 39
     nop
 
-    .line 37
+    .line 40
     instance-of v0, p0, Lkotlin/collections/MapWithDefault;
 
     if-eqz v0, :cond_0
@@ -209,7 +209,7 @@
 
     goto :goto_0
 
-    .line 38
+    .line 41
     :cond_0
     new-instance v0, Lkotlin/collections/MapWithDefaultImpl;
 
@@ -217,7 +217,7 @@
 
     check-cast v0, Ljava/util/Map;
 
-    .line 39
+    .line 42
     :goto_0
     return-object v0
 .end method
@@ -250,10 +250,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 51
+    .line 58
     nop
 
-    .line 52
+    .line 59
     instance-of v0, p0, Lkotlin/collections/MutableMapWithDefault;
 
     if-eqz v0, :cond_0
@@ -272,7 +272,7 @@
 
     goto :goto_0
 
-    .line 53
+    .line 60
     :cond_0
     new-instance v0, Lkotlin/collections/MutableMapWithDefaultImpl;
 
@@ -280,7 +280,7 @@
 
     check-cast v0, Ljava/util/Map;
 
-    .line 54
+    .line 61
     :goto_0
     return-object v0
 .end method

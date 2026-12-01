@@ -66,7 +66,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -91,7 +91,7 @@
 
     sput-object v0, Lkotlin/ranges/UIntRange;->Companion:Lkotlin/ranges/UIntRange$Companion;
 
-    .line 52
+    .line 51
     new-instance v0, Lkotlin/ranges/UIntRange;
 
     const/4 v2, -0x1
@@ -110,7 +110,7 @@
     .param p1, "start"    # I
     .param p2, "endInclusive"    # I
 
-    .line 20
+    .line 19
     const/4 v0, 0x1
 
     const/4 v1, 0x0
@@ -172,7 +172,7 @@
     .locals 1
     .param p1, "value"    # I
 
-    .line 32
+    .line 31
     invoke-virtual {p0}, Lkotlin/ranges/UIntRange;->getFirst-pVg5ArA()I
 
     move-result v0
@@ -208,7 +208,7 @@
     .locals 2
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 42
+    .line 41
     instance-of v0, p1, Lkotlin/ranges/UIntRange;
 
     if-eqz v0, :cond_2
@@ -229,7 +229,7 @@
 
     if-nez v0, :cond_1
 
-    .line 43
+    .line 42
     :cond_0
     invoke-virtual {p0}, Lkotlin/ranges/UIntRange;->getFirst-pVg5ArA()I
 
@@ -289,7 +289,7 @@
 .method public getEndExclusive-pVg5ArA()I
     .locals 2
 
-    .line 28
+    .line 27
     invoke-virtual {p0}, Lkotlin/ranges/UIntRange;->getLast-pVg5ArA()I
 
     move-result v0
@@ -298,7 +298,7 @@
 
     if-eq v0, v1, :cond_0
 
-    .line 29
+    .line 28
     invoke-virtual {p0}, Lkotlin/ranges/UIntRange;->getLast-pVg5ArA()I
 
     move-result v0
@@ -311,7 +311,7 @@
 
     return v0
 
-    .line 28
+    .line 27
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
 
@@ -344,7 +344,7 @@
 .method public getEndInclusive-pVg5ArA()I
     .locals 1
 
-    .line 22
+    .line 21
     invoke-virtual {p0}, Lkotlin/ranges/UIntRange;->getLast-pVg5ArA()I
 
     move-result v0
@@ -370,7 +370,7 @@
 .method public getStart-pVg5ArA()I
     .locals 1
 
-    .line 21
+    .line 20
     invoke-virtual {p0}, Lkotlin/ranges/UIntRange;->getFirst-pVg5ArA()I
 
     move-result v0
@@ -381,7 +381,7 @@
 .method public hashCode()I
     .locals 2
 
-    .line 46
+    .line 45
     invoke-virtual {p0}, Lkotlin/ranges/UIntRange;->isEmpty()Z
 
     move-result v0
@@ -412,7 +412,7 @@
 .method public isEmpty()Z
     .locals 2
 
-    .line 39
+    .line 38
     invoke-virtual {p0}, Lkotlin/ranges/UIntRange;->getFirst-pVg5ArA()I
 
     move-result v0
@@ -441,7 +441,7 @@
 .method public toString()Ljava/lang/String;
     .locals 2
 
-    .line 48
+    .line 47
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V

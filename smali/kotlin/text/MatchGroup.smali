@@ -35,7 +35,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -62,7 +62,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 73
+    .line 75
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lkotlin/text/MatchGroup;->value:Ljava/lang/String;
@@ -187,7 +187,7 @@
 .method public final getRange()Lkotlin/ranges/IntRange;
     .locals 1
 
-    .line 73
+    .line 75
     iget-object v0, p0, Lkotlin/text/MatchGroup;->range:Lkotlin/ranges/IntRange;
 
     return-object v0
@@ -196,7 +196,7 @@
 .method public final getValue()Ljava/lang/String;
     .locals 1
 
-    .line 73
+    .line 75
     iget-object v0, p0, Lkotlin/text/MatchGroup;->value:Ljava/lang/String;
 
     return-object v0

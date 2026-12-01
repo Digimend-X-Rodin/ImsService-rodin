@@ -26,6 +26,8 @@
 
 .field private mSimCount:I
 
+.field private mSmsImsLocationHandler:Lcom/mediatek/wfo/impl/SmsImsLocationHandler;
+
 .field private mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
 
 
@@ -60,6 +62,14 @@
     iget p0, p0, Lcom/mediatek/wfo/impl/MwiService;->mSimCount:I
 
     return p0
+.end method
+
+.method static bridge synthetic -$$Nest$fgetmSmsImsLocationHandler(Lcom/mediatek/wfo/impl/MwiService;)Lcom/mediatek/wfo/impl/SmsImsLocationHandler;
+    .locals 0
+
+    iget-object p0, p0, Lcom/mediatek/wfo/impl/MwiService;->mSmsImsLocationHandler:Lcom/mediatek/wfo/impl/SmsImsLocationHandler;
+
+    return-object p0
 .end method
 
 .method static bridge synthetic -$$Nest$fgetmWfcHandler(Lcom/mediatek/wfo/impl/MwiService;)Lcom/mediatek/wfo/impl/WfcHandler;
@@ -97,7 +107,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    .line 67
+    .line 68
     const/4 v0, 0x0
 
     sput-object v0, Lcom/mediatek/wfo/impl/MwiService;->mInstance:Lcom/mediatek/wfo/impl/MwiService;
@@ -108,10 +118,10 @@
 .method public constructor <init>()V
     .locals 2
 
-    .line 130
+    .line 135
     invoke-direct {p0}, Lcom/mediatek/wfo/IMwiService$Stub;-><init>()V
 
-    .line 77
+    .line 80
     new-instance v0, Landroid/os/HandlerThread;
 
     const-string v1, "MwiServiceHandlerThread"
@@ -120,14 +130,14 @@
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mHandlerThread:Landroid/os/HandlerThread;
 
-    .line 133
+    .line 138
     new-instance v0, Lcom/mediatek/wfo/impl/MwiService$1;
 
     invoke-direct {v0, p0}, Lcom/mediatek/wfo/impl/MwiService$1;-><init>(Lcom/mediatek/wfo/impl/MwiService;)V
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mMultiSimConfigChangedReceiver:Landroid/content/BroadcastReceiver;
 
-    .line 131
+    .line 136
     return-void
 .end method
 
@@ -135,10 +145,10 @@
     .locals 8
     .param p1, "context"    # Landroid/content/Context;
 
-    .line 90
+    .line 93
     invoke-direct {p0}, Lcom/mediatek/wfo/IMwiService$Stub;-><init>()V
 
-    .line 77
+    .line 80
     new-instance v0, Landroid/os/HandlerThread;
 
     const-string v1, "MwiServiceHandlerThread"
@@ -147,22 +157,22 @@
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mHandlerThread:Landroid/os/HandlerThread;
 
-    .line 133
+    .line 138
     new-instance v0, Lcom/mediatek/wfo/impl/MwiService$1;
 
     invoke-direct {v0, p0}, Lcom/mediatek/wfo/impl/MwiService$1;-><init>(Lcom/mediatek/wfo/impl/MwiService;)V
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mMultiSimConfigChangedReceiver:Landroid/content/BroadcastReceiver;
 
-    .line 91
+    .line 94
     const-string v0, "Construct MwiService"
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/MwiService;->logd(Ljava/lang/String;)V
 
-    .line 92
+    .line 95
     iput-object p1, p0, Lcom/mediatek/wfo/impl/MwiService;->mContext:Landroid/content/Context;
 
-    .line 94
+    .line 97
     const-string v0, "phone"
 
     invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
@@ -171,11 +181,11 @@
 
     check-cast v0, Landroid/telephony/TelephonyManager;
 
-    .line 95
+    .line 98
     .local v0, "telephonyManager":Landroid/telephony/TelephonyManager;
     if-eqz v0, :cond_0
 
-    .line 96
+    .line 99
     invoke-virtual {v0}, Landroid/telephony/TelephonyManager;->getSimCount()I
 
     move-result v1
@@ -184,13 +194,13 @@
 
     goto :goto_0
 
-    .line 98
+    .line 101
     :cond_0
     const-string v1, "telephonyManager = null"
 
     invoke-static {v1}, Lcom/mediatek/wfo/impl/MwiService;->logd(Ljava/lang/String;)V
 
-    .line 100
+    .line 103
     :goto_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -214,19 +224,19 @@
 
     invoke-static {v1}, Lcom/mediatek/wfo/impl/MwiService;->logd(Ljava/lang/String;)V
 
-    .line 104
+    .line 107
     iget-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mHandlerThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v1}, Landroid/os/HandlerThread;->start()V
 
-    .line 107
+    .line 110
     iget v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mSimCount:I
 
     new-array v1, v1, [Lcom/mediatek/wfo/ril/MwiRIL;
 
     iput-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
-    .line 108
+    .line 111
     const/4 v1, 0x0
 
     .local v1, "i":I
@@ -235,7 +245,7 @@
 
     if-ge v1, v2, :cond_1
 
-    .line 109
+    .line 112
     iget-object v2, p0, Lcom/mediatek/wfo/impl/MwiService;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
     new-instance v3, Lcom/mediatek/wfo/ril/MwiRIL;
@@ -250,12 +260,12 @@
 
     aput-object v3, v2, v1
 
-    .line 108
+    .line 111
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_1
 
-    .line 112
+    .line 115
     .end local v1    # "i":I
     :cond_1
     new-instance v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;
@@ -266,7 +276,7 @@
 
     iget-object v4, p0, Lcom/mediatek/wfo/impl/MwiService;->mHandlerThread:Landroid/os/HandlerThread;
 
-    .line 113
+    .line 116
     invoke-virtual {v4}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
     move-result-object v4
@@ -277,7 +287,7 @@
 
     sput-object v1, Lcom/mediatek/wfo/impl/MwiService;->mWifiPdnHandler:Lcom/mediatek/wfo/impl/WifiPdnHandler;
 
-    .line 114
+    .line 117
     iget-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mContext:Landroid/content/Context;
 
     sget-object v2, Lcom/mediatek/wfo/impl/MwiService;->mWifiPdnHandler:Lcom/mediatek/wfo/impl/WifiPdnHandler;
@@ -286,21 +296,21 @@
 
     iget-object v4, p0, Lcom/mediatek/wfo/impl/MwiService;->mHandlerThread:Landroid/os/HandlerThread;
 
-    .line 115
+    .line 118
     invoke-virtual {v4}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
     move-result-object v4
 
     iget-object v5, p0, Lcom/mediatek/wfo/impl/MwiService;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
-    .line 114
+    .line 117
     invoke-static {v1, v2, v3, v4, v5}, Lcom/mediatek/wfo/impl/WfcHandler;->getInstance(Landroid/content/Context;Lcom/mediatek/wfo/impl/WifiPdnHandler;ILandroid/os/Looper;[Lcom/mediatek/wfo/ril/MwiRIL;)Lcom/mediatek/wfo/impl/WfcHandler;
 
     move-result-object v1
 
     iput-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
 
-    .line 116
+    .line 119
     new-instance v2, Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     iget-object v3, p0, Lcom/mediatek/wfo/impl/MwiService;->mContext:Landroid/content/Context;
@@ -311,7 +321,7 @@
 
     iget-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mHandlerThread:Landroid/os/HandlerThread;
 
-    .line 117
+    .line 120
     invoke-virtual {v1}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
     move-result-object v6
@@ -322,12 +332,31 @@
 
     iput-object v2, p0, Lcom/mediatek/wfo/impl/MwiService;->mImsLocationHandler:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
-    .line 119
+    .line 121
+    iget-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mContext:Landroid/content/Context;
+
+    iget-object v2, p0, Lcom/mediatek/wfo/impl/MwiService;->mHandlerThread:Landroid/os/HandlerThread;
+
+    .line 122
+    invoke-virtual {v2}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+
+    move-result-object v2
+
+    iget-object v3, p0, Lcom/mediatek/wfo/impl/MwiService;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
+
+    .line 121
+    invoke-static {v1, v2, v3}, Lcom/mediatek/wfo/impl/SmsImsLocationHandler;->init(Landroid/content/Context;Landroid/os/Looper;[Lcom/mediatek/wfo/ril/MwiRIL;)Lcom/mediatek/wfo/impl/SmsImsLocationHandler;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mSmsImsLocationHandler:Lcom/mediatek/wfo/impl/SmsImsLocationHandler;
+
+    .line 124
     invoke-static {}, Landroid/app/Application;->getProcessName()Ljava/lang/String;
 
     move-result-object v1
 
-    .line 120
+    .line 125
     .local v1, "processName":Ljava/lang/String;
     const-string v2, "com.mediatek.ims"
 
@@ -337,23 +366,23 @@
 
     if-nez v2, :cond_2
 
-    .line 121
+    .line 126
     new-instance v2, Landroid/content/IntentFilter;
 
     invoke-direct {v2}, Landroid/content/IntentFilter;-><init>()V
 
-    .line 122
+    .line 127
     .local v2, "multiSimConfigChanged":Landroid/content/IntentFilter;
     const-string v3, "android.telephony.action.MULTI_SIM_CONFIG_CHANGED"
 
     invoke-virtual {v2, v3}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 123
+    .line 128
     iget-object v3, p0, Lcom/mediatek/wfo/impl/MwiService;->mMultiSimConfigChangedReceiver:Landroid/content/BroadcastReceiver;
 
     invoke-virtual {p1, v3, v2}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
 
-    .line 125
+    .line 130
     .end local v2    # "multiSimConfigChanged":Landroid/content/IntentFilter;
     :cond_2
     return-void
@@ -362,7 +391,7 @@
 .method public static getInstance()Lcom/mediatek/wfo/impl/MwiService;
     .locals 1
 
-    .line 87
+    .line 90
     sget-object v0, Lcom/mediatek/wfo/impl/MwiService;->mInstance:Lcom/mediatek/wfo/impl/MwiService;
 
     return-object v0
@@ -372,19 +401,19 @@
     .locals 1
     .param p0, "context"    # Landroid/content/Context;
 
-    .line 80
+    .line 83
     sget-object v0, Lcom/mediatek/wfo/impl/MwiService;->mInstance:Lcom/mediatek/wfo/impl/MwiService;
 
     if-nez v0, :cond_0
 
-    .line 81
+    .line 84
     new-instance v0, Lcom/mediatek/wfo/impl/MwiService;
 
     invoke-direct {v0, p0}, Lcom/mediatek/wfo/impl/MwiService;-><init>(Landroid/content/Context;)V
 
     sput-object v0, Lcom/mediatek/wfo/impl/MwiService;->mInstance:Lcom/mediatek/wfo/impl/MwiService;
 
-    .line 83
+    .line 86
     :cond_0
     sget-object v0, Lcom/mediatek/wfo/impl/MwiService;->mInstance:Lcom/mediatek/wfo/impl/MwiService;
 
@@ -395,7 +424,7 @@
     .locals 2
     .param p0, "l"    # Ljava/lang/String;
 
-    .line 201
+    .line 222
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -418,7 +447,7 @@
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 202
+    .line 223
     return-void
 .end method
 
@@ -427,32 +456,32 @@
 .method public dispose()V
     .locals 1
 
-    .line 192
+    .line 213
     const-string v0, "dispose()"
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/MwiService;->logd(Ljava/lang/String;)V
 
-    .line 193
+    .line 214
     iget-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mHandlerThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v0}, Landroid/os/HandlerThread;->quit()Z
 
-    .line 194
+    .line 215
     iget-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mHandlerThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v0}, Landroid/os/HandlerThread;->interrupt()V
 
-    .line 195
+    .line 216
     iget-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
 
     if-eqz v0, :cond_0
 
-    .line 196
+    .line 217
     iget-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
 
     invoke-virtual {v0}, Lcom/mediatek/wfo/impl/WfcHandler;->dispose()V
 
-    .line 198
+    .line 219
     :cond_0
     return-void
 .end method
@@ -461,12 +490,12 @@
     .locals 2
     .param p1, "slotId"    # I
 
-    .line 165
+    .line 171
     iget v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mSimCount:I
 
     if-lt p1, v0, :cond_0
 
-    .line 166
+    .line 172
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -489,12 +518,12 @@
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 167
+    .line 173
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 169
+    .line 175
     :cond_0
     iget-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
@@ -506,12 +535,12 @@
 .method public getWfcHandlerInterface()Lcom/mediatek/wfo/IWifiOffloadService;
     .locals 1
 
-    .line 174
+    .line 180
     const-string v0, "getWfcHandlerInterface"
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/MwiService;->logd(Ljava/lang/String;)V
 
-    .line 175
+    .line 181
     iget-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
 
     invoke-virtual {v0}, Lcom/mediatek/wfo/impl/WfcHandler;->getWfoInterface()Lcom/mediatek/wfo/IWifiOffloadService;
@@ -525,7 +554,7 @@
     .locals 3
     .param p1, "simIdx"    # I
 
-    .line 180
+    .line 186
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -546,7 +575,7 @@
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/MwiService;->logd(Ljava/lang/String;)V
 
-    .line 181
+    .line 187
     const/16 v0, 0xff
 
     if-ltz p1, :cond_2
@@ -557,23 +586,23 @@
 
     goto :goto_0
 
-    .line 184
+    .line 190
     :cond_0
     iget-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
 
     if-nez v1, :cond_1
 
-    .line 185
+    .line 191
     const-string v1, "MWIS"
 
     const-string v2, "getWfcState, mWfcHandler is null"
 
     invoke-static {v1, v2}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 186
+    .line 192
     return v0
 
-    .line 188
+    .line 194
     :cond_1
     iget-object v0, p0, Lcom/mediatek/wfo/impl/MwiService;->mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
 
@@ -583,8 +612,65 @@
 
     return v0
 
-    .line 182
+    .line 188
     :cond_2
     :goto_0
     return v0
+.end method
+
+.method public requestSmsLocation(ILjava/lang/String;)V
+    .locals 4
+    .param p1, "phoneId"    # I
+    .param p2, "destAddress"    # Ljava/lang/String;
+
+    .line 198
+    const/4 v0, 0x0
+
+    .line 199
+    .local v0, "supportT911Location":Z
+    iget-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mSmsImsLocationHandler:Lcom/mediatek/wfo/impl/SmsImsLocationHandler;
+
+    if-eqz v1, :cond_1
+
+    .line 200
+    iget-object v1, p0, Lcom/mediatek/wfo/impl/MwiService;->mSmsImsLocationHandler:Lcom/mediatek/wfo/impl/SmsImsLocationHandler;
+
+    invoke-virtual {v1, p1}, Lcom/mediatek/wfo/impl/SmsImsLocationHandler;->isSupportT911Location(I)Z
+
+    move-result v0
+
+    .line 201
+    if-eqz v0, :cond_1
+
+    .line 202
+    invoke-static {p2}, Landroid/telephony/PhoneNumberUtils;->isEmergencyNumber(Ljava/lang/String;)Z
+
+    move-result v1
+
+    .line 203
+    .local v1, "isEmergencyNumber":Z
+    iget-object v2, p0, Lcom/mediatek/wfo/impl/MwiService;->mSmsImsLocationHandler:Lcom/mediatek/wfo/impl/SmsImsLocationHandler;
+
+    .line 204
+    invoke-virtual {v2, p1, p2}, Lcom/mediatek/wfo/impl/SmsImsLocationHandler;->isTestEmergencyNumber(ILjava/lang/String;)Z
+
+    move-result v2
+
+    .line 205
+    .local v2, "isTestEmergencyNumber":Z
+    if-nez v1, :cond_0
+
+    if-eqz v2, :cond_1
+
+    .line 206
+    :cond_0
+    iget-object v3, p0, Lcom/mediatek/wfo/impl/MwiService;->mSmsImsLocationHandler:Lcom/mediatek/wfo/impl/SmsImsLocationHandler;
+
+    invoke-virtual {v3, p1}, Lcom/mediatek/wfo/impl/SmsImsLocationHandler;->requestLocation(I)V
+
+    .line 210
+    .end local v1    # "isEmergencyNumber":Z
+    .end local v2    # "isTestEmergencyNumber":Z
+    :cond_1
+    return-void
 .end method

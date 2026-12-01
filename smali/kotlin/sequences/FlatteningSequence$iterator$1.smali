@@ -56,7 +56,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -108,10 +108,10 @@
 
     iput-object p1, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->this$0:Lkotlin/sequences/FlatteningSequence;
 
-    .line 298
+    .line 331
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 299
+    .line 332
     invoke-static {p1}, Lkotlin/sequences/FlatteningSequence;->access$getSequence$p(Lkotlin/sequences/FlatteningSequence;)Lkotlin/sequences/Sequence;
 
     move-result-object v0
@@ -122,17 +122,17 @@
 
     iput-object v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
-    .line 298
+    .line 331
     return-void
 .end method
 
 .method private final ensureItemIterator()Z
     .locals 5
 
-    .line 322
+    .line 355
     iget-object v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->itemIterator:Ljava/util/Iterator;
 
-    .line 323
+    .line 356
     .local v0, "itemIterator":Ljava/util/Iterator;
     const/4 v1, 0x1
 
@@ -144,13 +144,13 @@
 
     if-eqz v2, :cond_0
 
-    .line 324
+    .line 357
     iput v1, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
-    .line 325
+    .line 358
     return v1
 
-    .line 328
+    .line 361
     :cond_0
     iget-object v2, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
@@ -160,14 +160,14 @@
 
     if-eqz v2, :cond_1
 
-    .line 329
+    .line 362
     iget-object v2, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 330
+    .line 363
     .local v2, "element":Ljava/lang/Object;
     iget-object v3, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->this$0:Lkotlin/sequences/FlatteningSequence;
 
@@ -191,7 +191,7 @@
 
     check-cast v3, Ljava/util/Iterator;
 
-    .line 331
+    .line 364
     .local v3, "nextItemIterator":Ljava/util/Iterator;
     invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
 
@@ -199,16 +199,16 @@
 
     if-eqz v4, :cond_0
 
-    .line 332
+    .line 365
     iput-object v3, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->itemIterator:Ljava/util/Iterator;
 
-    .line 333
+    .line 366
     iput v1, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
-    .line 334
+    .line 367
     return v1
 
-    .line 338
+    .line 371
     .end local v2    # "element":Ljava/lang/Object;
     .end local v3    # "nextItemIterator":Ljava/util/Iterator;
     :cond_1
@@ -216,12 +216,12 @@
 
     iput v1, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
-    .line 339
+    .line 372
     const/4 v1, 0x0
 
     iput-object v1, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->itemIterator:Ljava/util/Iterator;
 
-    .line 340
+    .line 373
     const/4 v1, 0x0
 
     return v1
@@ -239,7 +239,7 @@
         }
     .end annotation
 
-    .line 300
+    .line 333
     iget-object v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->itemIterator:Ljava/util/Iterator;
 
     return-object v0
@@ -255,7 +255,7 @@
         }
     .end annotation
 
-    .line 299
+    .line 332
     iget-object v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     return-object v0
@@ -264,7 +264,7 @@
 .method public final getState()I
     .locals 1
 
-    .line 304
+    .line 337
     iget v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
     return v0
@@ -273,7 +273,7 @@
 .method public hasNext()Z
     .locals 2
 
-    .line 316
+    .line 349
     iget v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
     const/4 v1, 0x1
@@ -282,7 +282,7 @@
 
     return v1
 
-    .line 317
+    .line 350
     :cond_0
     iget v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
@@ -294,7 +294,7 @@
 
     return v0
 
-    .line 318
+    .line 351
     :cond_1
     invoke-direct {p0}, Lkotlin/sequences/FlatteningSequence$iterator$1;->ensureItemIterator()Z
 
@@ -311,14 +311,14 @@
         }
     .end annotation
 
-    .line 307
+    .line 340
     iget v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
     const/4 v1, 0x2
 
     if-eq v0, v1, :cond_2
 
-    .line 308
+    .line 341
     iget v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
     if-nez v0, :cond_1
@@ -331,7 +331,7 @@
 
     goto :goto_0
 
-    .line 309
+    .line 342
     :cond_0
     new-instance v0, Ljava/util/NoSuchElementException;
 
@@ -339,14 +339,14 @@
 
     throw v0
 
-    .line 311
+    .line 344
     :cond_1
     :goto_0
     const/4 v0, 0x0
 
     iput v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
-    .line 312
+    .line 345
     iget-object v0, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->itemIterator:Ljava/util/Iterator;
 
     invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
@@ -357,7 +357,7 @@
 
     return-object v0
 
-    .line 307
+    .line 340
     :cond_2
     new-instance v0, Ljava/util/NoSuchElementException;
 
@@ -389,7 +389,7 @@
         }
     .end annotation
 
-    .line 300
+    .line 333
     iput-object p1, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->itemIterator:Ljava/util/Iterator;
 
     return-void
@@ -399,7 +399,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 304
+    .line 337
     iput p1, p0, Lkotlin/sequences/FlatteningSequence$iterator$1;->state:I
 
     return-void

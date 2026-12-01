@@ -13,7 +13,7 @@
 
 .annotation runtime Lkotlin/Metadata;
     d1 = {
-        "\u0000N\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\n\n\u0002\u0010\u0012\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0002\u0008\u0005\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\r\n\u0002\u0008\u0013\n\u0002\u0010\u0002\n\u0002\u0008\t\u0008\u0017\u0018\u0000 >2\u00020\u0001:\u0002=>B!\u0008\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u00a2\u0006\u0004\u0008\u0007\u0010\u0008J\u0010\u0010\u000e\u001a\u00020\u00002\u0006\u0010\u000f\u001a\u00020\u0006H\u0007J\"\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u00112\u0008\u0008\u0002\u0010\u0013\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0015\u001a\u00020\u0014J4\u0010\u0016\u001a\u00020\u00142\u0006\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0017\u001a\u00020\u00112\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0013\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0015\u001a\u00020\u0014J\"\u0010\u0019\u001a\u00020\u001a2\u0006\u0010\u0012\u001a\u00020\u00112\u0008\u0008\u0002\u0010\u0013\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0015\u001a\u00020\u0014J=\u0010\u001b\u001a\u0002H\u001c\"\u000c\u0008\u0000\u0010\u001c*\u00060\u001dj\u0002`\u001e2\u0006\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0017\u001a\u0002H\u001c2\u0008\u0008\u0002\u0010\u0013\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0015\u001a\u00020\u0014\u00a2\u0006\u0002\u0010\u001fJ\"\u0010 \u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u00112\u0008\u0008\u0002\u0010\u0013\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0015\u001a\u00020\u0014J4\u0010!\u001a\u00020\u00142\u0006\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0017\u001a\u00020\u00112\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0013\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0015\u001a\u00020\u0014J\"\u0010 \u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\"2\u0008\u0008\u0002\u0010\u0013\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0015\u001a\u00020\u0014J4\u0010!\u001a\u00020\u00142\u0006\u0010\u0012\u001a\u00020\"2\u0006\u0010\u0017\u001a\u00020\u00112\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0013\u001a\u00020\u00142\u0008\u0008\u0002\u0010\u0015\u001a\u00020\u0014J%\u0010#\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0014H\u0000\u00a2\u0006\u0002\u0008$J5\u0010%\u001a\u00020\u00142\u0006\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0017\u001a\u00020\u00112\u0006\u0010\u0018\u001a\u00020\u00142\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0014H\u0000\u00a2\u0006\u0002\u0008&J\u0015\u0010\'\u001a\u00020\u00142\u0006\u0010(\u001a\u00020\u0014H\u0000\u00a2\u0006\u0002\u0008)J\u0008\u0010*\u001a\u00020\u0003H\u0002J0\u0010+\u001a\u00020\u00142\u0006\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0017\u001a\u00020\u00112\u0006\u0010\u0018\u001a\u00020\u00142\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0014H\u0002J%\u0010,\u001a\u00020\u00142\u0006\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0014H\u0000\u00a2\u0006\u0002\u0008-J%\u0010.\u001a\u00020\u00112\u0006\u0010\u0012\u001a\u00020\"2\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0014H\u0000\u00a2\u0006\u0002\u0008/J\u0015\u00100\u001a\u00020\u001a2\u0006\u0010\u0012\u001a\u00020\u0011H\u0000\u00a2\u0006\u0002\u00081J(\u00102\u001a\u00020\u00142\u0006\u0010\u0012\u001a\u00020\u00112\u0006\u00103\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u00142\u0006\u00104\u001a\u00020\u0014H\u0002J\u0010\u00105\u001a\u0002062\u0006\u00103\u001a\u00020\u0014H\u0002J \u00107\u001a\u00020\u00142\u0006\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0014H\u0002J%\u00108\u001a\u0002062\u0006\u0010(\u001a\u00020\u00142\u0006\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0015\u001a\u00020\u0014H\u0000\u00a2\u0006\u0002\u00089J \u0010:\u001a\u0002062\u0006\u0010;\u001a\u00020\u00142\u0006\u0010\u0018\u001a\u00020\u00142\u0006\u0010<\u001a\u00020\u0014H\u0002R\u0014\u0010\u0002\u001a\u00020\u0003X\u0080\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\t\u0010\nR\u0014\u0010\u0004\u001a\u00020\u0003X\u0080\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u000b\u0010\nR\u0014\u0010\u0005\u001a\u00020\u0006X\u0080\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u000c\u0010\r\u00a8\u0006?"
+        "\u0000L\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\r\n\u0002\u0010\u0012\n\u0002\u0008\u0007\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\r\n\u0002\u0008\u0013\n\u0002\u0010\u0002\n\u0002\u0008\t\u0008\u0017\u0018\u0000 B2\u00020\u0001:\u0002ABB)\u0008\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u0012\u0006\u0010\u0007\u001a\u00020\u0008\u00a2\u0006\u0004\u0008\t\u0010\nJ\u0010\u0010\u0013\u001a\u00020\u00002\u0006\u0010\u0014\u001a\u00020\u0008H\u0007J\"\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0019\u001a\u00020\u0006J4\u0010\u001a\u001a\u00020\u00062\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u001b\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u001c\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0019\u001a\u00020\u0006J\"\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\u0017\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0019\u001a\u00020\u0006J=\u0010\u001f\u001a\u0002H \"\u000c\u0008\u0000\u0010 *\u00060!j\u0002`\"2\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u001b\u001a\u0002H 2\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0019\u001a\u00020\u0006\u00a2\u0006\u0002\u0010#J\"\u0010$\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0019\u001a\u00020\u0006J4\u0010%\u001a\u00020\u00062\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u001b\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u001c\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0019\u001a\u00020\u0006J\"\u0010$\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020&2\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0019\u001a\u00020\u0006J4\u0010%\u001a\u00020\u00062\u0006\u0010\u0017\u001a\u00020&2\u0006\u0010\u001b\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u001c\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0019\u001a\u00020\u0006J%\u0010\'\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u0018\u001a\u00020\u00062\u0006\u0010\u0019\u001a\u00020\u0006H\u0000\u00a2\u0006\u0002\u0008(J5\u0010)\u001a\u00020\u00062\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u001b\u001a\u00020\u00162\u0006\u0010\u001c\u001a\u00020\u00062\u0006\u0010\u0018\u001a\u00020\u00062\u0006\u0010\u0019\u001a\u00020\u0006H\u0000\u00a2\u0006\u0002\u0008*J\u0015\u0010+\u001a\u00020\u00062\u0006\u0010,\u001a\u00020\u0006H\u0000\u00a2\u0006\u0002\u0008-J\u0008\u0010.\u001a\u00020\u0003H\u0002J0\u0010/\u001a\u00020\u00062\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u001b\u001a\u00020\u00162\u0006\u0010\u001c\u001a\u00020\u00062\u0006\u0010\u0018\u001a\u00020\u00062\u0006\u0010\u0019\u001a\u00020\u0006H\u0002J%\u00100\u001a\u00020\u00062\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u0018\u001a\u00020\u00062\u0006\u0010\u0019\u001a\u00020\u0006H\u0000\u00a2\u0006\u0002\u00081J%\u00102\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020&2\u0006\u0010\u0018\u001a\u00020\u00062\u0006\u0010\u0019\u001a\u00020\u0006H\u0000\u00a2\u0006\u0002\u00083J\u0015\u00104\u001a\u00020\u001e2\u0006\u0010\u0017\u001a\u00020\u0016H\u0000\u00a2\u0006\u0002\u00085J(\u00106\u001a\u00020\u00062\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u00107\u001a\u00020\u00062\u0006\u0010\u0019\u001a\u00020\u00062\u0006\u00108\u001a\u00020\u0006H\u0002J\u0010\u00109\u001a\u00020:2\u0006\u00107\u001a\u00020\u0006H\u0002J \u0010;\u001a\u00020\u00062\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u0018\u001a\u00020\u00062\u0006\u0010\u0019\u001a\u00020\u0006H\u0002J%\u0010<\u001a\u00020:2\u0006\u0010,\u001a\u00020\u00062\u0006\u0010\u0018\u001a\u00020\u00062\u0006\u0010\u0019\u001a\u00020\u0006H\u0000\u00a2\u0006\u0002\u0008=J \u0010>\u001a\u00020:2\u0006\u0010?\u001a\u00020\u00062\u0006\u0010\u001c\u001a\u00020\u00062\u0006\u0010@\u001a\u00020\u0006H\u0002R\u0014\u0010\u0002\u001a\u00020\u0003X\u0080\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u000b\u0010\u000cR\u0014\u0010\u0004\u001a\u00020\u0003X\u0080\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\r\u0010\u000cR\u0014\u0010\u0005\u001a\u00020\u0006X\u0080\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u000e\u0010\u000fR\u0014\u0010\u0007\u001a\u00020\u0008X\u0080\u0004\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0010\u0010\u0011R\u000e\u0010\u0012\u001a\u00020\u0006X\u0082\u0004\u00a2\u0006\u0002\n\u0000\u00a8\u0006C"
     }
     d2 = {
         "Lkotlin/io/encoding/Base64;",
@@ -21,22 +21,26 @@
         "isUrlSafe",
         "",
         "isMimeScheme",
+        "mimeLineLength",
+        "",
         "paddingOption",
         "Lkotlin/io/encoding/Base64$PaddingOption;",
         "<init>",
-        "(ZZLkotlin/io/encoding/Base64$PaddingOption;)V",
+        "(ZZILkotlin/io/encoding/Base64$PaddingOption;)V",
         "isUrlSafe$kotlin_stdlib",
         "()Z",
         "isMimeScheme$kotlin_stdlib",
+        "getMimeLineLength$kotlin_stdlib",
+        "()I",
         "getPaddingOption$kotlin_stdlib",
         "()Lkotlin/io/encoding/Base64$PaddingOption;",
+        "mimeGroupsPerLine",
         "withPadding",
         "option",
         "encodeToByteArray",
         "",
         "source",
         "startIndex",
-        "",
         "endIndex",
         "encodeIntoByteArray",
         "destination",
@@ -84,7 +88,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -96,6 +100,8 @@
 
 .field private static final Mime:Lkotlin/io/encoding/Base64;
 
+.field private static final Pem:Lkotlin/io/encoding/Base64;
+
 .field private static final UrlSafe:Lkotlin/io/encoding/Base64;
 
 .field private static final bitsPerByte:I = 0x8
@@ -104,9 +110,9 @@
 
 .field public static final bytesPerGroup:I = 0x3
 
-.field private static final mimeGroupsPerLine:I = 0x13
+.field private static final lineLengthMime:I = 0x4c
 
-.field public static final mimeLineLength:I = 0x4c
+.field private static final lineLengthPem:I = 0x40
 
 .field private static final mimeLineSeparatorSymbols:[B
 
@@ -120,12 +126,16 @@
 
 .field private final isUrlSafe:Z
 
+.field private final mimeGroupsPerLine:I
+
+.field private final mimeLineLength:I
+
 .field private final paddingOption:Lkotlin/io/encoding/Base64$PaddingOption;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 5
 
     new-instance v0, Lkotlin/io/encoding/Base64$Default;
 
@@ -135,7 +145,7 @@
 
     sput-object v0, Lkotlin/io/encoding/Base64;->Default:Lkotlin/io/encoding/Base64$Default;
 
-    .line 711
+    .line 718
     const/4 v0, 0x2
 
     new-array v0, v0, [B
@@ -144,27 +154,42 @@
 
     sput-object v0, Lkotlin/io/encoding/Base64;->mimeLineSeparatorSymbols:[B
 
-    .line 728
+    .line 735
     new-instance v0, Lkotlin/io/encoding/Base64;
 
-    sget-object v1, Lkotlin/io/encoding/Base64$PaddingOption;->PRESENT:Lkotlin/io/encoding/Base64$PaddingOption;
+    const/4 v1, -0x1
 
-    const/4 v2, 0x1
+    sget-object v2, Lkotlin/io/encoding/Base64$PaddingOption;->PRESENT:Lkotlin/io/encoding/Base64$PaddingOption;
 
-    const/4 v3, 0x0
+    const/4 v3, 0x1
 
-    invoke-direct {v0, v2, v3, v1}, Lkotlin/io/encoding/Base64;-><init>(ZZLkotlin/io/encoding/Base64$PaddingOption;)V
+    const/4 v4, 0x0
+
+    invoke-direct {v0, v3, v4, v1, v2}, Lkotlin/io/encoding/Base64;-><init>(ZZILkotlin/io/encoding/Base64$PaddingOption;)V
 
     sput-object v0, Lkotlin/io/encoding/Base64;->UrlSafe:Lkotlin/io/encoding/Base64;
 
-    .line 745
+    .line 752
     new-instance v0, Lkotlin/io/encoding/Base64;
 
-    sget-object v1, Lkotlin/io/encoding/Base64$PaddingOption;->PRESENT:Lkotlin/io/encoding/Base64$PaddingOption;
+    const/16 v1, 0x4c
 
-    invoke-direct {v0, v3, v2, v1}, Lkotlin/io/encoding/Base64;-><init>(ZZLkotlin/io/encoding/Base64$PaddingOption;)V
+    sget-object v2, Lkotlin/io/encoding/Base64$PaddingOption;->PRESENT:Lkotlin/io/encoding/Base64$PaddingOption;
+
+    invoke-direct {v0, v4, v3, v1, v2}, Lkotlin/io/encoding/Base64;-><init>(ZZILkotlin/io/encoding/Base64$PaddingOption;)V
 
     sput-object v0, Lkotlin/io/encoding/Base64;->Mime:Lkotlin/io/encoding/Base64;
+
+    .line 769
+    new-instance v0, Lkotlin/io/encoding/Base64;
+
+    const/16 v1, 0x40
+
+    sget-object v2, Lkotlin/io/encoding/Base64$PaddingOption;->PRESENT:Lkotlin/io/encoding/Base64$PaddingOption;
+
+    invoke-direct {v0, v4, v3, v1, v2}, Lkotlin/io/encoding/Base64;-><init>(ZZILkotlin/io/encoding/Base64$PaddingOption;)V
+
+    sput-object v0, Lkotlin/io/encoding/Base64;->Pem:Lkotlin/io/encoding/Base64;
 
     return-void
 
@@ -177,11 +202,12 @@
     .end array-data
 .end method
 
-.method private constructor <init>(ZZLkotlin/io/encoding/Base64$PaddingOption;)V
+.method private constructor <init>(ZZILkotlin/io/encoding/Base64$PaddingOption;)V
     .locals 2
     .param p1, "isUrlSafe"    # Z
     .param p2, "isMimeScheme"    # Z
-    .param p3, "paddingOption"    # Lkotlin/io/encoding/Base64$PaddingOption;
+    .param p3, "mimeLineLength"    # I
+    .param p4, "paddingOption"    # Lkotlin/io/encoding/Base64$PaddingOption;
 
     .line 57
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -193,12 +219,15 @@
     iput-boolean p2, p0, Lkotlin/io/encoding/Base64;->isMimeScheme:Z
 
     .line 60
-    iput-object p3, p0, Lkotlin/io/encoding/Base64;->paddingOption:Lkotlin/io/encoding/Base64$PaddingOption;
+    iput p3, p0, Lkotlin/io/encoding/Base64;->mimeLineLength:I
 
-    .line 62
-    nop
+    .line 61
+    iput-object p4, p0, Lkotlin/io/encoding/Base64;->paddingOption:Lkotlin/io/encoding/Base64$PaddingOption;
 
     .line 63
+    nop
+
+    .line 64
     iget-boolean v0, p0, Lkotlin/io/encoding/Base64;->isUrlSafe:Z
 
     if-eqz v0, :cond_1
@@ -221,13 +250,20 @@
     :goto_1
     if-eqz v0, :cond_2
 
-    .line 64
+    .line 65
     nop
+
+    .line 67
+    iget v0, p0, Lkotlin/io/encoding/Base64;->mimeLineLength:I
+
+    div-int/lit8 v0, v0, 0x4
+
+    iput v0, p0, Lkotlin/io/encoding/Base64;->mimeGroupsPerLine:I
 
     .line 57
     return-void
 
-    .line 63
+    .line 64
     :cond_2
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -242,10 +278,10 @@
     throw v0
 .end method
 
-.method public synthetic constructor <init>(ZZLkotlin/io/encoding/Base64$PaddingOption;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(ZZILkotlin/io/encoding/Base64$PaddingOption;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2, p3}, Lkotlin/io/encoding/Base64;-><init>(ZZLkotlin/io/encoding/Base64$PaddingOption;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lkotlin/io/encoding/Base64;-><init>(ZZILkotlin/io/encoding/Base64$PaddingOption;)V
 
     return-void
 .end method
@@ -268,6 +304,15 @@
     return-object v0
 .end method
 
+.method public static final synthetic access$getPem$cp()Lkotlin/io/encoding/Base64;
+    .locals 1
+
+    .line 55
+    sget-object v0, Lkotlin/io/encoding/Base64;->Pem:Lkotlin/io/encoding/Base64;
+
+    return-object v0
+.end method
+
 .method public static final synthetic access$getUrlSafe$cp()Lkotlin/io/encoding/Base64;
     .locals 1
 
@@ -283,30 +328,30 @@
     .param p2, "destinationOffset"    # I
     .param p3, "capacityNeeded"    # I
 
-    .line 669
+    .line 676
     const-string v0, ", destination size: "
 
     if-ltz p2, :cond_1
 
     if-gt p2, p1, :cond_1
 
-    .line 673
+    .line 680
     add-int v1, p2, p3
 
-    .line 674
+    .line 681
     .local v1, "destinationEndIndex":I
     if-ltz v1, :cond_0
 
     if-gt v1, p1, :cond_0
 
-    .line 680
+    .line 687
     return-void
 
-    .line 675
+    .line 682
     :cond_0
     new-instance v2, Ljava/lang/IndexOutOfBoundsException;
 
-    .line 676
+    .line 683
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -317,44 +362,44 @@
 
     move-result-object v3
 
-    .line 677
+    .line 684
     nop
 
-    .line 676
+    .line 683
     invoke-virtual {v3, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
-    .line 677
+    .line 684
     nop
 
-    .line 676
+    .line 683
     invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    .line 677
+    .line 684
     nop
 
-    .line 676
+    .line 683
     invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    .line 677
+    .line 684
     nop
 
-    .line 676
+    .line 683
     const-string v3, ", capacity needed: "
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    .line 677
+    .line 684
     nop
 
-    .line 676
+    .line 683
     invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v0
@@ -363,12 +408,12 @@
 
     move-result-object v0
 
-    .line 675
+    .line 682
     invoke-direct {v2, v0}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
 
     throw v2
 
-    .line 670
+    .line 677
     .end local v1    # "destinationEndIndex":I
     :cond_1
     new-instance v1, Ljava/lang/IndexOutOfBoundsException;
@@ -408,21 +453,21 @@
     .locals 3
     .param p1, "padIndex"    # I
 
-    .line 642
+    .line 649
     iget-object v0, p0, Lkotlin/io/encoding/Base64;->paddingOption:Lkotlin/io/encoding/Base64$PaddingOption;
 
     sget-object v1, Lkotlin/io/encoding/Base64$PaddingOption;->ABSENT:Lkotlin/io/encoding/Base64$PaddingOption;
 
     if-eq v0, v1, :cond_0
 
-    .line 647
+    .line 654
     return-void
 
-    .line 643
+    .line 650
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    .line 644
+    .line 651
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -441,7 +486,7 @@
 
     move-result-object v1
 
-    .line 643
+    .line 650
     invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     throw v0
@@ -450,7 +495,7 @@
 .method public static synthetic decode$default(Lkotlin/io/encoding/Base64;Ljava/lang/CharSequence;IIILjava/lang/Object;)[B
     .locals 0
 
-    .line 349
+    .line 353
     if-nez p5, :cond_2
 
     and-int/lit8 p5, p4, 0x2
@@ -488,7 +533,7 @@
 .method public static synthetic decode$default(Lkotlin/io/encoding/Base64;[BIIILjava/lang/Object;)[B
     .locals 0
 
-    .line 279
+    .line 283
     if-nez p5, :cond_2
 
     and-int/lit8 p5, p4, 0x2
@@ -529,7 +574,7 @@
     .param p4, "startIndex"    # I
     .param p5, "endIndex"    # I
 
-    .line 490
+    .line 497
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
@@ -551,28 +596,28 @@
 
     move-result-object v3
 
-    .line 491
+    .line 498
     .local v3, "decodeMap":[I
     :goto_0
     const/4 v4, 0x0
 
-    .line 492
+    .line 499
     .local v4, "payload":I
     const/4 v5, -0x8
 
-    .line 493
+    .line 500
     .local v5, "byteStart":I
     move/from16 v6, p4
 
-    .line 494
+    .line 501
     .local v6, "sourceIndex":I
     move/from16 v7, p3
 
-    .line 495
+    .line 502
     .local v7, "destinationIndex":I
     const/4 v8, 0x0
 
-    .line 497
+    .line 504
     .local v8, "hasPadding":Z
     :goto_1
     const-string v9, ") at index "
@@ -585,14 +630,14 @@
 
     if-ge v6, v2, :cond_7
 
-    .line 498
+    .line 505
     if-ne v5, v14, :cond_2
 
     add-int/lit8 v15, v6, 0x3
 
     if-ge v15, v2, :cond_2
 
-    .line 499
+    .line 506
     add-int/lit8 v15, v6, 0x1
 
     .end local v6    # "sourceIndex":I
@@ -603,7 +648,7 @@
 
     aget v6, v3, v6
 
-    .line 500
+    .line 507
     .local v6, "symbol1":I
     add-int/lit8 v16, v15, 0x1
 
@@ -615,7 +660,7 @@
 
     aget v15, v3, v15
 
-    .line 501
+    .line 508
     .local v15, "symbol2":I
     add-int/lit8 v17, v16, 0x1
 
@@ -629,7 +674,7 @@
 
     aget v13, v3, v13
 
-    .line 502
+    .line 509
     .local v13, "symbol3":I
     add-int/lit8 v16, v17, 0x1
 
@@ -641,7 +686,7 @@
 
     aget v14, v3, v14
 
-    .line 503
+    .line 510
     .local v14, "symbol4":I
     shl-int/lit8 v17, v6, 0x12
 
@@ -655,11 +700,11 @@
 
     or-int v12, v17, v14
 
-    .line 504
+    .line 511
     .local v12, "bits":I
     if-ltz v12, :cond_1
 
-    .line 505
+    .line 512
     add-int/lit8 v9, v7, 0x1
 
     .end local v7    # "destinationIndex":I
@@ -670,7 +715,7 @@
 
     aput-byte v10, p2, v7
 
-    .line 506
+    .line 513
     add-int/lit8 v7, v9, 0x1
 
     .end local v9    # "destinationIndex":I
@@ -681,7 +726,7 @@
 
     aput-byte v10, p2, v9
 
-    .line 507
+    .line 514
     add-int/lit8 v9, v7, 0x1
 
     .end local v7    # "destinationIndex":I
@@ -690,14 +735,14 @@
 
     aput-byte v10, p2, v7
 
-    .line 508
+    .line 515
     move v7, v9
 
     move/from16 v6, v16
 
     goto :goto_1
 
-    .line 510
+    .line 517
     .end local v9    # "destinationIndex":I
     .restart local v7    # "destinationIndex":I
     :cond_1
@@ -707,7 +752,7 @@
 
     goto :goto_2
 
-    .line 498
+    .line 505
     .end local v12    # "bits":I
     .end local v13    # "symbol3":I
     .end local v14    # "symbol4":I
@@ -717,51 +762,51 @@
     :cond_2
     const/16 v18, 0x8
 
-    .line 513
+    .line 520
     :goto_2
     aget-byte v12, v1, v6
 
     and-int/lit16 v12, v12, 0xff
 
-    .line 514
+    .line 521
     .local v12, "symbol":I
     aget v13, v3, v12
 
-    .line 515
+    .line 522
     .local v13, "symbolBits":I
     if-gez v13, :cond_5
 
-    .line 516
+    .line 523
     const/4 v14, -0x2
 
     if-ne v13, v14, :cond_3
 
-    .line 517
+    .line 524
     const/4 v8, 0x1
 
-    .line 518
+    .line 525
     invoke-direct {v0, v1, v6, v2, v5}, Lkotlin/io/encoding/Base64;->handlePaddingSymbol([BIII)I
 
     move-result v6
 
-    .line 519
+    .line 526
     move-object/from16 v16, v3
 
     goto :goto_3
 
-    .line 520
+    .line 527
     :cond_3
     iget-boolean v14, v0, Lkotlin/io/encoding/Base64;->isMimeScheme:Z
 
     if-eqz v14, :cond_4
 
-    .line 521
+    .line 528
     add-int/lit8 v6, v6, 0x1
 
-    .line 522
+    .line 529
     goto :goto_1
 
-    .line 524
+    .line 531
     :cond_4
     new-instance v14, Ljava/lang/IllegalArgumentException;
 
@@ -819,7 +864,7 @@
 
     throw v14
 
-    .line 527
+    .line 534
     .end local v16    # "decodeMap":[I
     .restart local v3    # "decodeMap":[I
     :cond_5
@@ -829,18 +874,18 @@
     .restart local v16    # "decodeMap":[I
     add-int/lit8 v6, v6, 0x1
 
-    .line 530
+    .line 537
     shl-int/lit8 v3, v4, 0x6
 
     or-int v4, v3, v13
 
-    .line 531
+    .line 538
     add-int/lit8 v5, v5, 0x6
 
-    .line 533
+    .line 540
     if-ltz v5, :cond_6
 
-    .line 534
+    .line 541
     add-int/lit8 v3, v7, 0x1
 
     .end local v7    # "destinationIndex":I
@@ -851,7 +896,7 @@
 
     aput-byte v9, p2, v7
 
-    .line 536
+    .line 543
     const/4 v7, 0x1
 
     shl-int v9, v7, v5
@@ -860,7 +905,7 @@
 
     and-int/2addr v4, v9
 
-    .line 537
+    .line 544
     nop
 
     .end local v12    # "symbol":I
@@ -873,7 +918,7 @@
 
     goto/16 :goto_1
 
-    .line 533
+    .line 540
     .end local v3    # "destinationIndex":I
     .restart local v7    # "destinationIndex":I
     .restart local v12    # "symbol":I
@@ -883,7 +928,7 @@
 
     goto/16 :goto_1
 
-    .line 497
+    .line 504
     .end local v12    # "symbol":I
     .end local v13    # "symbolBits":I
     .end local v16    # "decodeMap":[I
@@ -893,7 +938,7 @@
 
     const/16 v18, 0x8
 
-    .line 543
+    .line 550
     .end local v3    # "decodeMap":[I
     .restart local v16    # "decodeMap":[I
     :goto_3
@@ -901,7 +946,7 @@
 
     if-eq v5, v14, :cond_c
 
-    .line 546
+    .line 553
     const/4 v3, -0x8
 
     if-eq v5, v3, :cond_9
@@ -916,7 +961,7 @@
 
     goto :goto_4
 
-    .line 547
+    .line 554
     :cond_8
     new-instance v3, Ljava/lang/IllegalArgumentException;
 
@@ -926,33 +971,33 @@
 
     throw v3
 
-    .line 549
+    .line 556
     :cond_9
     :goto_4
     if-nez v4, :cond_b
 
-    .line 553
+    .line 560
     invoke-direct {v0, v1, v6, v2}, Lkotlin/io/encoding/Base64;->skipIllegalSymbolsIfMime([BII)I
 
     move-result v3
 
-    .line 554
+    .line 561
     .end local v6    # "sourceIndex":I
     .local v3, "sourceIndex":I
     if-lt v3, v2, :cond_a
 
-    .line 559
+    .line 566
     sub-int v6, v7, p3
 
     return v6
 
-    .line 555
+    .line 562
     :cond_a
     aget-byte v6, v1, v3
 
     and-int/lit16 v6, v6, 0xff
 
-    .line 556
+    .line 563
     .local v6, "symbol":I
     new-instance v12, Ljava/lang/IllegalArgumentException;
 
@@ -1014,7 +1059,7 @@
 
     throw v12
 
-    .line 550
+    .line 557
     .end local v3    # "sourceIndex":I
     .local v6, "sourceIndex":I
     :cond_b
@@ -1026,7 +1071,7 @@
 
     throw v3
 
-    .line 544
+    .line 551
     :cond_c
     new-instance v3, Ljava/lang/IllegalArgumentException;
 
@@ -1040,7 +1085,7 @@
 .method public static synthetic decodeIntoByteArray$default(Lkotlin/io/encoding/Base64;Ljava/lang/CharSequence;[BIIIILjava/lang/Object;)I
     .locals 1
 
-    .line 378
+    .line 382
     if-nez p7, :cond_3
 
     and-int/lit8 p7, p6, 0x4
@@ -1049,30 +1094,30 @@
 
     if-eqz p7, :cond_0
 
-    .line 381
+    .line 385
     move p3, v0
 
-    .line 378
+    .line 382
     :cond_0
     and-int/lit8 p7, p6, 0x8
 
     if-eqz p7, :cond_1
 
-    .line 382
+    .line 386
     move p4, v0
 
-    .line 378
+    .line 382
     :cond_1
     and-int/lit8 p6, p6, 0x10
 
     if-eqz p6, :cond_2
 
-    .line 383
+    .line 387
     invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
     move-result p5
 
-    .line 378
+    .line 382
     :cond_2
     invoke-virtual/range {p0 .. p5}, Lkotlin/io/encoding/Base64;->decodeIntoByteArray(Ljava/lang/CharSequence;[BIII)I
 
@@ -1093,7 +1138,7 @@
 .method public static synthetic decodeIntoByteArray$default(Lkotlin/io/encoding/Base64;[B[BIIIILjava/lang/Object;)I
     .locals 1
 
-    .line 316
+    .line 320
     if-nez p7, :cond_3
 
     and-int/lit8 p7, p6, 0x4
@@ -1102,28 +1147,28 @@
 
     if-eqz p7, :cond_0
 
-    .line 319
+    .line 323
     move p3, v0
 
-    .line 316
+    .line 320
     :cond_0
     and-int/lit8 p7, p6, 0x8
 
     if-eqz p7, :cond_1
 
-    .line 320
+    .line 324
     move p4, v0
 
-    .line 316
+    .line 320
     :cond_1
     and-int/lit8 p6, p6, 0x10
 
     if-eqz p6, :cond_2
 
-    .line 321
+    .line 325
     array-length p5, p1
 
-    .line 316
+    .line 320
     :cond_2
     invoke-virtual/range {p0 .. p5}, Lkotlin/io/encoding/Base64;->decodeIntoByteArray([B[BIII)I
 
@@ -1144,7 +1189,7 @@
 .method public static synthetic encode$default(Lkotlin/io/encoding/Base64;[BIIILjava/lang/Object;)Ljava/lang/String;
     .locals 0
 
-    .line 226
+    .line 230
     if-nez p5, :cond_2
 
     and-int/lit8 p5, p4, 0x2
@@ -1180,7 +1225,7 @@
 .method public static synthetic encodeIntoByteArray$default(Lkotlin/io/encoding/Base64;[B[BIIIILjava/lang/Object;)I
     .locals 1
 
-    .line 197
+    .line 201
     if-nez p7, :cond_3
 
     and-int/lit8 p7, p6, 0x4
@@ -1189,28 +1234,28 @@
 
     if-eqz p7, :cond_0
 
-    .line 200
+    .line 204
     move p3, v0
 
-    .line 197
+    .line 201
     :cond_0
     and-int/lit8 p7, p6, 0x8
 
     if-eqz p7, :cond_1
 
-    .line 201
+    .line 205
     move p4, v0
 
-    .line 197
+    .line 201
     :cond_1
     and-int/lit8 p6, p6, 0x10
 
     if-eqz p6, :cond_2
 
-    .line 202
+    .line 206
     array-length p5, p1
 
-    .line 197
+    .line 201
     :cond_2
     invoke-virtual/range {p0 .. p5}, Lkotlin/io/encoding/Base64;->encodeIntoByteArray([B[BIII)I
 
@@ -1231,26 +1276,26 @@
 .method public static synthetic encodeToAppendable$default(Lkotlin/io/encoding/Base64;[BLjava/lang/Appendable;IIILjava/lang/Object;)Ljava/lang/Appendable;
     .locals 0
 
-    .line 248
+    .line 252
     if-nez p6, :cond_2
 
     and-int/lit8 p6, p5, 0x4
 
     if-eqz p6, :cond_0
 
-    .line 251
+    .line 255
     const/4 p3, 0x0
 
-    .line 248
+    .line 252
     :cond_0
     and-int/lit8 p5, p5, 0x8
 
     if-eqz p5, :cond_1
 
-    .line 252
+    .line 256
     array-length p4, p1
 
-    .line 248
+    .line 252
     :cond_1
     invoke-virtual {p0, p1, p2, p3, p4}, Lkotlin/io/encoding/Base64;->encodeToAppendable([BLjava/lang/Appendable;II)Ljava/lang/Appendable;
 
@@ -1271,7 +1316,7 @@
 .method public static synthetic encodeToByteArray$default(Lkotlin/io/encoding/Base64;[BIIILjava/lang/Object;)[B
     .locals 0
 
-    .line 172
+    .line 176
     if-nez p5, :cond_2
 
     and-int/lit8 p5, p4, 0x2
@@ -1311,14 +1356,14 @@
     .param p3, "endIndex"    # I
     .param p4, "byteStart"    # I
 
-    .line 619
+    .line 626
     packed-switch p4, :pswitch_data_0
 
-    .line 634
+    .line 641
     :pswitch_0
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    .line 637
+    .line 644
     const-string v1, "Unreachable"
 
     invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -1329,24 +1374,24 @@
 
     throw v0
 
-    .line 623
+    .line 630
     :pswitch_1
     add-int/lit8 v0, p2, 0x1
 
     goto :goto_0
 
-    .line 625
+    .line 632
     :pswitch_2
     invoke-direct {p0, p2}, Lkotlin/io/encoding/Base64;->checkPaddingIsAllowed(I)V
 
-    .line 626
+    .line 633
     add-int/lit8 v0, p2, 0x1
 
     invoke-direct {p0, p1, v0, p3}, Lkotlin/io/encoding/Base64;->skipIllegalSymbolsIfMime([BII)I
 
     move-result v0
 
-    .line 627
+    .line 634
     .local v0, "secondPadIndex":I
     if-eq v0, p3, :cond_0
 
@@ -1356,13 +1401,13 @@
 
     if-ne v1, v2, :cond_0
 
-    .line 630
+    .line 637
     add-int/lit8 v0, v0, 0x1
 
     .end local v0    # "secondPadIndex":I
     goto :goto_0
 
-    .line 628
+    .line 635
     .restart local v0    # "secondPadIndex":I
     :cond_0
     new-instance v1, Ljava/lang/IllegalArgumentException;
@@ -1389,19 +1434,19 @@
 
     throw v1
 
-    .line 633
+    .line 640
     .end local v0    # "secondPadIndex":I
     :pswitch_3
     invoke-direct {p0, p2}, Lkotlin/io/encoding/Base64;->checkPaddingIsAllowed(I)V
 
-    .line 634
+    .line 641
     add-int/lit8 v0, p2, 0x1
 
-    .line 619
+    .line 626
     :goto_0
     return v0
 
-    .line 621
+    .line 628
     :pswitch_4
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -1442,7 +1487,7 @@
 .method private final shouldPadOnEncode()Z
     .locals 2
 
-    .line 481
+    .line 488
     iget-object v0, p0, Lkotlin/io/encoding/Base64;->paddingOption:Lkotlin/io/encoding/Base64$PaddingOption;
 
     sget-object v1, Lkotlin/io/encoding/Base64$PaddingOption;->PRESENT:Lkotlin/io/encoding/Base64$PaddingOption;
@@ -1476,29 +1521,29 @@
     .param p2, "startIndex"    # I
     .param p3, "endIndex"    # I
 
-    .line 650
+    .line 657
     iget-boolean v0, p0, Lkotlin/io/encoding/Base64;->isMimeScheme:Z
 
     if-nez v0, :cond_0
 
-    .line 651
+    .line 658
     return p2
 
-    .line 653
+    .line 660
     :cond_0
     move v0, p2
 
-    .line 654
+    .line 661
     .local v0, "sourceIndex":I
     :goto_0
     if-ge v0, p3, :cond_2
 
-    .line 655
+    .line 662
     aget-byte v1, p1, v0
 
     and-int/lit16 v1, v1, 0xff
 
-    .line 656
+    .line 663
     .local v1, "symbol":I
     invoke-static {}, Lkotlin/io/encoding/Base64Kt;->access$getBase64DecodeMap$p()[I
 
@@ -1510,10 +1555,10 @@
 
     if-eq v2, v3, :cond_1
 
-    .line 657
+    .line 664
     return v0
 
-    .line 659
+    .line 666
     :cond_1
     nop
 
@@ -1522,7 +1567,7 @@
 
     goto :goto_0
 
-    .line 661
+    .line 668
     :cond_2
     return v0
 .end method
@@ -1537,14 +1582,14 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 611
+    .line 618
     new-instance v0, Ljava/lang/StringBuilder;
 
     array-length v1, p1
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
 
-    .line 612
+    .line 619
     .local v0, "stringBuilder":Ljava/lang/StringBuilder;
     array-length v1, p1
 
@@ -1555,19 +1600,19 @@
 
     aget-byte v3, p1, v2
 
-    .line 613
+    .line 620
     .local v3, "byte":B
     int-to-char v4, v3
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 612
+    .line 619
     .end local v3    # "byte":B
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 615
+    .line 622
     :cond_0
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -1586,23 +1631,23 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 593
+    .line 600
     invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
     move-result v0
 
     invoke-virtual {p0, v0, p2, p3}, Lkotlin/io/encoding/Base64;->checkSourceBounds$kotlin_stdlib(III)V
 
-    .line 595
+    .line 602
     sub-int v0, p3, p2
 
     new-array v0, v0, [B
 
-    .line 596
+    .line 603
     .local v0, "byteArray":[B
     const/4 v1, 0x0
 
-    .line 597
+    .line 604
     .local v1, "length":I
     move v2, p2
 
@@ -1610,18 +1655,18 @@
     :goto_0
     if-ge v2, p3, :cond_1
 
-    .line 598
+    .line 605
     invoke-interface {p1, v2}, Ljava/lang/CharSequence;->charAt(I)C
 
     move-result v3
 
-    .line 599
+    .line 606
     .local v3, "symbol":I
     const/16 v4, 0xff
 
     if-gt v3, v4, :cond_0
 
-    .line 600
+    .line 607
     add-int/lit8 v4, v1, 0x1
 
     .end local v1    # "length":I
@@ -1634,7 +1679,7 @@
 
     goto :goto_1
 
-    .line 604
+    .line 611
     .end local v4    # "length":I
     .restart local v1    # "length":I
     :cond_0
@@ -1648,7 +1693,7 @@
 
     move v1, v4
 
-    .line 597
+    .line 604
     .end local v3    # "symbol":I
     .end local v4    # "length":I
     .restart local v1    # "length":I
@@ -1657,7 +1702,7 @@
 
     goto :goto_0
 
-    .line 607
+    .line 614
     .end local v2    # "index":I
     :cond_1
     return-object v0
@@ -1669,12 +1714,12 @@
     .param p2, "startIndex"    # I
     .param p3, "endIndex"    # I
 
-    .line 665
+    .line 672
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     invoke-virtual {v0, p2, p3, p1}, Lkotlin/collections/AbstractList$Companion;->checkBoundsIndexes$kotlin_stdlib(III)V
 
-    .line 666
+    .line 673
     return-void
 .end method
 
@@ -1688,7 +1733,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 350
+    .line 354
     instance-of v0, p1, Ljava/lang/String;
 
     if-eqz v0, :cond_0
@@ -1739,7 +1784,7 @@
     :goto_0
     move-object v2, v0
 
-    .line 351
+    .line 355
     .local v2, "byteSource":[B
     const/4 v5, 0x6
 
@@ -1768,21 +1813,21 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 280
+    .line 284
     array-length v0, p1
 
     invoke-virtual {p0, v0, p2, p3}, Lkotlin/io/encoding/Base64;->checkSourceBounds$kotlin_stdlib(III)V
 
-    .line 282
+    .line 286
     invoke-virtual {p0, p1, p2, p3}, Lkotlin/io/encoding/Base64;->decodeSize$kotlin_stdlib([BII)I
 
     move-result v0
 
-    .line 283
+    .line 287
     .local v0, "decodeSize":I
     new-array v3, v0, [B
 
-    .line 285
+    .line 289
     .local v3, "destination":[B
     const/4 v4, 0x0
 
@@ -1804,7 +1849,7 @@
 
     move-result p1
 
-    .line 287
+    .line 291
     .local p1, "bytesWritten":I
     array-length p2, v3
 
@@ -1820,10 +1865,10 @@
     :goto_0
     if-eqz p2, :cond_1
 
-    .line 289
+    .line 293
     return-object v3
 
-    .line 287
+    .line 291
     :cond_1
     new-instance p2, Ljava/lang/IllegalStateException;
 
@@ -1850,7 +1895,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 385
+    .line 389
     instance-of v0, p1, Ljava/lang/String;
 
     if-eqz v0, :cond_0
@@ -1901,7 +1946,7 @@
     :goto_0
     move-object v2, v0
 
-    .line 386
+    .line 390
     .local v2, "byteSource":[B
     const/16 v7, 0x18
 
@@ -1944,12 +1989,12 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 323
+    .line 327
     array-length v0, p1
 
     invoke-virtual {p0, v0, p4, p5}, Lkotlin/io/encoding/Base64;->checkSourceBounds$kotlin_stdlib(III)V
 
-    .line 324
+    .line 328
     array-length v0, p2
 
     invoke-virtual {p0, p1, p4, p5}, Lkotlin/io/encoding/Base64;->decodeSize$kotlin_stdlib([BII)I
@@ -1958,7 +2003,7 @@
 
     invoke-direct {p0, v0, p3, v1}, Lkotlin/io/encoding/Base64;->checkDestinationBounds(III)V
 
-    .line 326
+    .line 330
     invoke-direct/range {p0 .. p5}, Lkotlin/io/encoding/Base64;->decodeImpl([B[BIII)I
 
     move-result v0
@@ -1976,42 +2021,42 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 564
+    .line 571
     sub-int v0, p3, p2
 
-    .line 565
+    .line 572
     .local v0, "symbols":I
     if-nez v0, :cond_0
 
-    .line 566
+    .line 573
     const/4 v1, 0x0
 
     return v1
 
-    .line 568
+    .line 575
     :cond_0
     const/4 v1, 0x1
 
     if-eq v0, v1, :cond_5
 
-    .line 571
+    .line 578
     iget-boolean v1, p0, Lkotlin/io/encoding/Base64;->isMimeScheme:Z
 
     if-eqz v1, :cond_3
 
-    .line 572
+    .line 579
     move v1, p2
 
     .local v1, "index":I
     :goto_0
     if-ge v1, p3, :cond_4
 
-    .line 573
+    .line 580
     aget-byte v2, p1, v1
 
     and-int/lit16 v2, v2, 0xff
 
-    .line 574
+    .line 581
     .local v2, "symbol":I
     invoke-static {}, Lkotlin/io/encoding/Base64Kt;->access$getBase64DecodeMap$p()[I
 
@@ -2019,28 +2064,28 @@
 
     aget v3, v3, v2
 
-    .line 575
+    .line 582
     .local v3, "symbolBits":I
     if-gez v3, :cond_2
 
-    .line 576
+    .line 583
     const/4 v4, -0x2
 
     if-ne v3, v4, :cond_1
 
-    .line 577
+    .line 584
     sub-int v4, p3, v1
 
     sub-int/2addr v0, v4
 
-    .line 578
+    .line 585
     goto :goto_1
 
-    .line 580
+    .line 587
     :cond_1
     add-int/lit8 v0, v0, -0x1
 
-    .line 572
+    .line 579
     .end local v2    # "symbol":I
     .end local v3    # "symbolBits":I
     :cond_2
@@ -2048,7 +2093,7 @@
 
     goto :goto_0
 
-    .line 583
+    .line 590
     .end local v1    # "index":I
     :cond_3
     add-int/lit8 v1, p3, -0x1
@@ -2059,33 +2104,29 @@
 
     if-ne v1, v2, :cond_4
 
-    .line 584
+    .line 591
     add-int/lit8 v0, v0, -0x1
 
-    .line 585
+    .line 592
     add-int/lit8 v1, p3, -0x2
 
     aget-byte v1, p1, v1
 
     if-ne v1, v2, :cond_4
 
-    .line 586
+    .line 593
     add-int/lit8 v0, v0, -0x1
 
-    .line 589
+    .line 596
     :cond_4
     :goto_1
     int-to-long v1, v0
 
-    const/4 v3, 0x6
-
-    int-to-long v3, v3
+    const-wide/16 v3, 0x6
 
     mul-long/2addr v1, v3
 
-    const/16 v3, 0x8
-
-    int-to-long v3, v3
+    const-wide/16 v3, 0x8
 
     div-long/2addr v1, v3
 
@@ -2093,7 +2134,7 @@
 
     return v1
 
-    .line 569
+    .line 576
     :cond_5
     new-instance v1, Ljava/lang/IllegalArgumentException;
 
@@ -2140,7 +2181,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 227
+    .line 231
     invoke-virtual {p0, p1, p2, p3}, Lkotlin/io/encoding/Base64;->encodeToByteArrayImpl$kotlin_stdlib([BII)[B
 
     move-result-object v0
@@ -2170,7 +2211,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 204
+    .line 208
     invoke-virtual/range {p0 .. p5}, Lkotlin/io/encoding/Base64;->encodeIntoByteArrayImpl$kotlin_stdlib([B[BIII)I
 
     move-result v0
@@ -2206,12 +2247,12 @@
 
     invoke-static {v2, v6}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 407
+    .line 411
     array-length v6, v1
 
     invoke-virtual {v0, v6, v4, v5}, Lkotlin/io/encoding/Base64;->checkSourceBounds$kotlin_stdlib(III)V
 
-    .line 408
+    .line 412
     array-length v6, v2
 
     sub-int v7, v5, v4
@@ -2222,7 +2263,7 @@
 
     invoke-direct {v0, v6, v3, v7}, Lkotlin/io/encoding/Base64;->checkDestinationBounds(III)V
 
-    .line 410
+    .line 414
     iget-boolean v6, v0, Lkotlin/io/encoding/Base64;->isUrlSafe:Z
 
     if-eqz v6, :cond_0
@@ -2238,29 +2279,29 @@
 
     move-result-object v6
 
-    .line 411
+    .line 415
     .local v6, "encodeMap":[B
     :goto_0
     move/from16 v7, p4
 
-    .line 412
+    .line 416
     .local v7, "sourceIndex":I
     move/from16 v8, p3
 
-    .line 413
+    .line 417
     .local v8, "destinationIndex":I
     iget-boolean v9, v0, Lkotlin/io/encoding/Base64;->isMimeScheme:Z
 
     if-eqz v9, :cond_1
 
-    const/16 v9, 0x13
+    iget v9, v0, Lkotlin/io/encoding/Base64;->mimeGroupsPerLine:I
 
     goto :goto_1
 
     :cond_1
     const v9, 0x7fffffff
 
-    .line 415
+    .line 419
     .local v9, "groupsPerLine":I
     :cond_2
     :goto_1
@@ -2272,7 +2313,7 @@
 
     if-ge v10, v5, :cond_4
 
-    .line 416
+    .line 420
     sub-int v10, v5, v7
 
     div-int/lit8 v10, v10, 0x3
@@ -2281,7 +2322,7 @@
 
     move-result v10
 
-    .line 417
+    .line 421
     .local v10, "groups":I
     const/4 v13, 0x0
 
@@ -2289,7 +2330,7 @@
     :goto_2
     if-ge v13, v10, :cond_3
 
-    .line 418
+    .line 422
     add-int/lit8 v14, v7, 0x1
 
     .end local v7    # "sourceIndex":I
@@ -2298,7 +2339,7 @@
 
     and-int/lit16 v7, v7, 0xff
 
-    .line 419
+    .line 423
     .local v7, "byte1":I
     add-int/lit8 v15, v14, 0x1
 
@@ -2308,7 +2349,7 @@
 
     and-int/lit16 v14, v14, 0xff
 
-    .line 420
+    .line 424
     .local v14, "byte2":I
     add-int/lit8 v16, v15, 0x1
 
@@ -2318,7 +2359,7 @@
 
     and-int/lit16 v15, v15, 0xff
 
-    .line 421
+    .line 425
     .local v15, "byte3":I
     shl-int/lit8 v17, v7, 0x10
 
@@ -2328,7 +2369,7 @@
 
     or-int v17, v17, v15
 
-    .line 422
+    .line 426
     .local v17, "bits":I
     add-int/lit8 v18, v8, 0x1
 
@@ -2340,7 +2381,7 @@
 
     aput-byte v19, v2, v8
 
-    .line 423
+    .line 427
     add-int/lit8 v8, v18, 0x1
 
     .end local v18    # "destinationIndex":I
@@ -2353,7 +2394,7 @@
 
     aput-byte v19, v2, v18
 
-    .line 424
+    .line 428
     add-int/lit8 v18, v8, 0x1
 
     .end local v8    # "destinationIndex":I
@@ -2366,7 +2407,7 @@
 
     aput-byte v19, v2, v8
 
-    .line 425
+    .line 429
     add-int/lit8 v8, v18, 0x1
 
     .end local v18    # "destinationIndex":I
@@ -2377,7 +2418,7 @@
 
     aput-byte v19, v2, v18
 
-    .line 417
+    .line 421
     .end local v7    # "byte1":I
     .end local v14    # "byte2":I
     .end local v15    # "byte3":I
@@ -2388,7 +2429,7 @@
 
     goto :goto_2
 
-    .line 427
+    .line 431
     .end local v13    # "i":I
     .end local v16    # "sourceIndex":I
     .local v7, "sourceIndex":I
@@ -2397,7 +2438,7 @@
 
     if-eq v7, v5, :cond_2
 
-    .line 428
+    .line 432
     add-int/lit8 v13, v8, 0x1
 
     .end local v8    # "destinationIndex":I
@@ -2408,7 +2449,7 @@
 
     aput-byte v11, v2, v8
 
-    .line 429
+    .line 433
     add-int/lit8 v8, v13, 0x1
 
     .end local v13    # "destinationIndex":I
@@ -2422,7 +2463,7 @@
     .end local v10    # "groups":I
     goto :goto_1
 
-    .line 433
+    .line 437
     :cond_4
     sub-int v10, v5, v7
 
@@ -2432,7 +2473,7 @@
 
     goto :goto_3
 
-    .line 445
+    .line 449
     :pswitch_0
     add-int/lit8 v10, v7, 0x1
 
@@ -2442,7 +2483,7 @@
 
     and-int/lit16 v7, v7, 0xff
 
-    .line 446
+    .line 450
     .local v7, "byte1":I
     add-int/lit8 v14, v10, 0x1
 
@@ -2452,7 +2493,7 @@
 
     and-int/lit16 v10, v10, 0xff
 
-    .line 447
+    .line 451
     .local v10, "byte2":I
     shl-int/lit8 v15, v7, 0xa
 
@@ -2460,7 +2501,7 @@
 
     or-int v15, v15, v16
 
-    .line 448
+    .line 452
     .local v15, "bits":I
     add-int/lit8 v16, v8, 0x1
 
@@ -2472,7 +2513,7 @@
 
     aput-byte v17, v2, v8
 
-    .line 449
+    .line 453
     add-int/lit8 v8, v16, 0x1
 
     .end local v16    # "destinationIndex":I
@@ -2485,7 +2526,7 @@
 
     aput-byte v17, v2, v16
 
-    .line 450
+    .line 454
     add-int/lit8 v16, v8, 0x1
 
     .end local v8    # "destinationIndex":I
@@ -2496,14 +2537,14 @@
 
     aput-byte v17, v2, v8
 
-    .line 451
+    .line 455
     invoke-direct {v0}, Lkotlin/io/encoding/Base64;->shouldPadOnEncode()Z
 
     move-result v8
 
     if-eqz v8, :cond_5
 
-    .line 452
+    .line 456
     add-int/lit8 v8, v16, 0x1
 
     .end local v16    # "destinationIndex":I
@@ -2514,7 +2555,7 @@
 
     goto :goto_3
 
-    .line 451
+    .line 455
     .end local v8    # "destinationIndex":I
     .restart local v16    # "destinationIndex":I
     :cond_5
@@ -2524,7 +2565,7 @@
 
     goto :goto_3
 
-    .line 435
+    .line 439
     .end local v10    # "byte2":I
     .end local v14    # "sourceIndex":I
     .end local v15    # "bits":I
@@ -2540,11 +2581,11 @@
 
     and-int/lit16 v7, v7, 0xff
 
-    .line 436
+    .line 440
     .local v7, "byte1":I
     shl-int/lit8 v14, v7, 0x4
 
-    .line 437
+    .line 441
     .local v14, "bits":I
     add-int/lit8 v15, v8, 0x1
 
@@ -2556,7 +2597,7 @@
 
     aput-byte v16, v2, v8
 
-    .line 438
+    .line 442
     add-int/lit8 v8, v15, 0x1
 
     .end local v15    # "destinationIndex":I
@@ -2567,21 +2608,21 @@
 
     aput-byte v16, v2, v15
 
-    .line 439
+    .line 443
     invoke-direct {v0}, Lkotlin/io/encoding/Base64;->shouldPadOnEncode()Z
 
     move-result v15
 
     if-eqz v15, :cond_6
 
-    .line 440
+    .line 444
     add-int/lit8 v15, v8, 0x1
 
     .end local v8    # "destinationIndex":I
     .restart local v15    # "destinationIndex":I
     aput-byte v13, v2, v8
 
-    .line 441
+    .line 445
     add-int/lit8 v8, v15, 0x1
 
     .end local v15    # "destinationIndex":I
@@ -2594,13 +2635,13 @@
     .end local v14    # "bits":I
     goto :goto_3
 
-    .line 439
+    .line 443
     .restart local v7    # "byte1":I
     .restart local v14    # "bits":I
     :cond_6
     move v7, v10
 
-    .line 457
+    .line 461
     .end local v10    # "sourceIndex":I
     .end local v14    # "bits":I
     .local v7, "sourceIndex":I
@@ -2612,12 +2653,12 @@
     :cond_7
     if-eqz v11, :cond_8
 
-    .line 459
+    .line 463
     sub-int v10, v8, v3
 
     return v10
 
-    .line 457
+    .line 461
     :cond_8
     new-instance v10, Ljava/lang/IllegalStateException;
 
@@ -2637,25 +2678,25 @@
 .end method
 
 .method public final encodeSize$kotlin_stdlib(I)I
-    .locals 5
+    .locals 6
     .param p1, "sourceSize"    # I
 
-    .line 465
+    .line 469
     div-int/lit8 v0, p1, 0x3
 
-    .line 466
+    .line 470
     .local v0, "groups":I
     rem-int/lit8 v1, p1, 0x3
 
-    .line 467
+    .line 471
     .local v1, "trailingBytes":I
     mul-int/lit8 v2, v0, 0x4
 
-    .line 468
+    .line 472
     .local v2, "size":I
     if-eqz v1, :cond_1
 
-    .line 469
+    .line 473
     invoke-direct {p0}, Lkotlin/io/encoding/Base64;->shouldPadOnEncode()Z
 
     move-result v3
@@ -2672,37 +2713,50 @@
     :goto_0
     add-int/2addr v2, v3
 
-    .line 471
+    .line 475
     :cond_1
-    iget-boolean v3, p0, Lkotlin/io/encoding/Base64;->isMimeScheme:Z
+    const-string v3, "Input is too big"
 
-    if-eqz v3, :cond_2
+    if-ltz v2, :cond_4
 
-    .line 472
-    add-int/lit8 v3, v2, -0x1
+    .line 478
+    iget-boolean v4, p0, Lkotlin/io/encoding/Base64;->isMimeScheme:Z
 
-    div-int/lit8 v3, v3, 0x4c
+    if-eqz v4, :cond_2
 
-    mul-int/lit8 v3, v3, 0x2
+    .line 479
+    add-int/lit8 v4, v2, -0x1
 
-    add-int/2addr v2, v3
+    iget v5, p0, Lkotlin/io/encoding/Base64;->mimeLineLength:I
 
-    .line 474
+    div-int/2addr v4, v5
+
+    mul-int/lit8 v4, v4, 0x2
+
+    add-int/2addr v2, v4
+
+    .line 481
     :cond_2
     if-ltz v2, :cond_3
 
-    .line 477
+    .line 484
     return v2
 
-    .line 475
+    .line 482
     :cond_3
-    new-instance v3, Ljava/lang/IllegalArgumentException;
+    new-instance v4, Ljava/lang/IllegalArgumentException;
 
-    const-string v4, "Input is too big"
+    invoke-direct {v4, v3}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v3, v4}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    throw v4
 
-    throw v3
+    .line 476
+    :cond_4
+    new-instance v4, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {v4, v3}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v4
 .end method
 
 .method public final encodeToAppendable([BLjava/lang/Appendable;II)Ljava/lang/Appendable;
@@ -2727,7 +2781,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 254
+    .line 258
     invoke-virtual {p0, p1, p3, p4}, Lkotlin/io/encoding/Base64;->encodeToByteArrayImpl$kotlin_stdlib([BII)[B
 
     move-result-object v0
@@ -2738,7 +2792,7 @@
 
     invoke-direct {v1, v0, v2}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
 
-    .line 255
+    .line 259
     .local v1, "stringResult":Ljava/lang/String;
     move-object v0, v1
 
@@ -2746,7 +2800,7 @@
 
     invoke-interface {p2, v0}, Ljava/lang/Appendable;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
 
-    .line 256
+    .line 260
     return-object p2
 .end method
 
@@ -2760,7 +2814,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 173
+    .line 177
     invoke-virtual {p0, p1, p2, p3}, Lkotlin/io/encoding/Base64;->encodeToByteArrayImpl$kotlin_stdlib([BII)[B
 
     move-result-object v0
@@ -2778,23 +2832,23 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 392
+    .line 396
     array-length v0, p1
 
     invoke-virtual {p0, v0, p2, p3}, Lkotlin/io/encoding/Base64;->checkSourceBounds$kotlin_stdlib(III)V
 
-    .line 394
+    .line 398
     sub-int v0, p3, p2
 
     invoke-virtual {p0, v0}, Lkotlin/io/encoding/Base64;->encodeSize$kotlin_stdlib(I)I
 
     move-result v0
 
-    .line 395
+    .line 399
     .local v0, "encodeSize":I
     new-array v3, v0, [B
 
-    .line 396
+    .line 400
     .local v3, "destination":[B
     const/4 v4, 0x0
 
@@ -2814,14 +2868,23 @@
     .local v6, "endIndex":I
     invoke-virtual/range {v1 .. v6}, Lkotlin/io/encoding/Base64;->encodeIntoByteArrayImpl$kotlin_stdlib([B[BIII)I
 
-    .line 397
+    .line 401
     return-object v3
+.end method
+
+.method public final getMimeLineLength$kotlin_stdlib()I
+    .locals 1
+
+    .line 60
+    iget v0, p0, Lkotlin/io/encoding/Base64;->mimeLineLength:I
+
+    return v0
 .end method
 
 .method public final getPaddingOption$kotlin_stdlib()Lkotlin/io/encoding/Base64$PaddingOption;
     .locals 1
 
-    .line 60
+    .line 61
     iget-object v0, p0, Lkotlin/io/encoding/Base64;->paddingOption:Lkotlin/io/encoding/Base64$PaddingOption;
 
     return-object v0
@@ -2846,14 +2909,14 @@
 .end method
 
 .method public final withPadding(Lkotlin/io/encoding/Base64$PaddingOption;)Lkotlin/io/encoding/Base64;
-    .locals 3
+    .locals 4
     .param p1, "option"    # Lkotlin/io/encoding/Base64$PaddingOption;
 
     const-string v0, "option"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 147
+    .line 151
     iget-object v0, p0, Lkotlin/io/encoding/Base64;->paddingOption:Lkotlin/io/encoding/Base64$PaddingOption;
 
     if-ne v0, p1, :cond_0
@@ -2862,7 +2925,7 @@
 
     goto :goto_0
 
-    .line 148
+    .line 152
     :cond_0
     new-instance v0, Lkotlin/io/encoding/Base64;
 
@@ -2870,9 +2933,11 @@
 
     iget-boolean v2, p0, Lkotlin/io/encoding/Base64;->isMimeScheme:Z
 
-    invoke-direct {v0, v1, v2, p1}, Lkotlin/io/encoding/Base64;-><init>(ZZLkotlin/io/encoding/Base64$PaddingOption;)V
+    iget v3, p0, Lkotlin/io/encoding/Base64;->mimeLineLength:I
 
-    .line 147
+    invoke-direct {v0, v1, v2, v3, p1}, Lkotlin/io/encoding/Base64;-><init>(ZZILkotlin/io/encoding/Base64$PaddingOption;)V
+
+    .line 151
     :goto_0
     return-object v0
 .end method

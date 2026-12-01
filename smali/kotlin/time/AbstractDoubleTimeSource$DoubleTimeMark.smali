@@ -55,7 +55,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -81,15 +81,19 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 106
+    .line 109
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 110
     iput-wide p1, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->startedAt:D
 
+    .line 111
     iput-object p3, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->timeSource:Lkotlin/time/AbstractDoubleTimeSource;
 
+    .line 113
     iput-wide p4, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->offset:J
 
+    .line 109
     return-void
 .end method
 
@@ -107,7 +111,7 @@
     .locals 1
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 105
+    .line 109
     move-object v0, p1
 
     check-cast v0, Lkotlin/time/ComparableTimeMark;
@@ -123,7 +127,7 @@
     .locals 1
     .param p1, "other"    # Lkotlin/time/ComparableTimeMark;
 
-    .line 105
+    .line 109
     invoke-static {p0, p1}, Lkotlin/time/ComparableTimeMark$DefaultImpls;->compareTo(Lkotlin/time/ComparableTimeMark;Lkotlin/time/ComparableTimeMark;)I
 
     move-result v0
@@ -134,7 +138,7 @@
 .method public elapsedNow-UwyO8pc()J
     .locals 4
 
-    .line 107
+    .line 115
     iget-object v0, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->timeSource:Lkotlin/time/AbstractDoubleTimeSource;
 
     invoke-virtual {v0}, Lkotlin/time/AbstractDoubleTimeSource;->read()D
@@ -168,7 +172,7 @@
     .locals 4
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 121
+    .line 129
     instance-of v0, p1, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;
 
     if-eqz v0, :cond_0
@@ -221,7 +225,7 @@
 .method public hasNotPassedNow()Z
     .locals 1
 
-    .line 105
+    .line 109
     invoke-static {p0}, Lkotlin/time/ComparableTimeMark$DefaultImpls;->hasNotPassedNow(Lkotlin/time/ComparableTimeMark;)Z
 
     move-result v0
@@ -232,7 +236,7 @@
 .method public hasPassedNow()Z
     .locals 1
 
-    .line 105
+    .line 109
     invoke-static {p0}, Lkotlin/time/ComparableTimeMark$DefaultImpls;->hasPassedNow(Lkotlin/time/ComparableTimeMark;)Z
 
     move-result v0
@@ -243,7 +247,7 @@
 .method public hashCode()I
     .locals 4
 
-    .line 125
+    .line 133
     iget-wide v0, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->startedAt:D
 
     iget-object v2, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->timeSource:Lkotlin/time/AbstractDoubleTimeSource;
@@ -273,7 +277,7 @@
     .locals 1
     .param p1, "duration"    # J
 
-    .line 105
+    .line 109
     invoke-static {p0, p1, p2}, Lkotlin/time/ComparableTimeMark$DefaultImpls;->minus-LRDsOJo(Lkotlin/time/ComparableTimeMark;J)Lkotlin/time/ComparableTimeMark;
 
     move-result-object v0
@@ -285,7 +289,7 @@
     .locals 1
     .param p1, "duration"    # J
 
-    .line 105
+    .line 109
     invoke-virtual {p0, p1, p2}, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->minus-LRDsOJo(J)Lkotlin/time/ComparableTimeMark;
 
     move-result-object v0
@@ -303,7 +307,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 111
+    .line 119
     instance-of v0, p1, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;
 
     if-eqz v0, :cond_2
@@ -322,7 +326,7 @@
 
     if-eqz v0, :cond_2
 
-    .line 114
+    .line 122
     iget-wide v0, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->offset:J
 
     move-object v2, p1
@@ -353,7 +357,7 @@
 
     return-wide v0
 
-    .line 115
+    .line 123
     :cond_0
     iget-wide v0, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->offset:J
 
@@ -367,7 +371,7 @@
 
     move-result-wide v0
 
-    .line 116
+    .line 124
     .local v0, "offsetDiff":J
     iget-wide v2, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->startedAt:D
 
@@ -389,7 +393,7 @@
 
     move-result-wide v2
 
-    .line 117
+    .line 125
     .local v2, "startedAtDiff":J
     invoke-static {v0, v1}, Lkotlin/time/Duration;->unaryMinus-UwyO8pc(J)J
 
@@ -417,7 +421,7 @@
     :goto_0
     return-wide v4
 
-    .line 112
+    .line 120
     .end local v0    # "offsetDiff":J
     .end local v2    # "startedAtDiff":J
     :cond_2
@@ -460,7 +464,7 @@
     .locals 7
     .param p1, "duration"    # J
 
-    .line 108
+    .line 116
     new-instance v0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;
 
     iget-wide v1, p0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->startedAt:D
@@ -486,7 +490,7 @@
     .locals 1
     .param p1, "duration"    # J
 
-    .line 105
+    .line 109
     invoke-virtual {p0, p1, p2}, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;->plus-LRDsOJo(J)Lkotlin/time/ComparableTimeMark;
 
     move-result-object v0
@@ -499,7 +503,7 @@
 .method public toString()Ljava/lang/String;
     .locals 3
 
-    .line 128
+    .line 136
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V

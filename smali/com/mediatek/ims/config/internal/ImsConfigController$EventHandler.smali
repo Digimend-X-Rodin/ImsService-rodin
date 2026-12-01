@@ -139,12 +139,8 @@
     :cond_0
     goto/16 :goto_9
 
-    .line 368
-    :sswitch_1
-    goto/16 :goto_9
-
     .line 371
-    :sswitch_2
+    :sswitch_1
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
@@ -258,7 +254,7 @@
     goto/16 :goto_9
 
     .line 353
-    :sswitch_3
+    :sswitch_2
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController$EventHandler;->this$0:Lcom/mediatek/ims/config/internal/ImsConfigController;
 
     invoke-static {v0}, Lcom/mediatek/ims/config/internal/ImsConfigController;->-$$Nest$minitImsCapabilities(Lcom/mediatek/ims/config/internal/ImsConfigController;)V
@@ -331,7 +327,7 @@
     goto/16 :goto_9
 
     .line 314
-    :sswitch_4
+    :sswitch_3
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController$EventHandler;->this$0:Lcom/mediatek/ims/config/internal/ImsConfigController;
 
     invoke-static {v0}, Lcom/mediatek/ims/config/internal/ImsConfigController;->-$$Nest$mresetWfcModeFlag(Lcom/mediatek/ims/config/internal/ImsConfigController;)V
@@ -340,7 +336,7 @@
     goto/16 :goto_9
 
     .line 318
-    :sswitch_5
+    :sswitch_4
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
@@ -536,7 +532,7 @@
     .line 295
     .end local v0    # "ar":Landroid/os/AsyncResult;
     .end local v4    # "cfgResult":Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;
-    :sswitch_6
+    :sswitch_5
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
@@ -658,7 +654,7 @@
     .line 207
     .end local v0    # "ar":Landroid/os/AsyncResult;
     .end local v4    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
-    :sswitch_7
+    :sswitch_6
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
@@ -769,7 +765,7 @@
     .line 228
     .end local v0    # "ar":Landroid/os/AsyncResult;
     .end local v4    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
-    :sswitch_8
+    :sswitch_7
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
@@ -908,7 +904,7 @@
     .line 274
     .end local v0    # "ar":Landroid/os/AsyncResult;
     .end local v4    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
-    :sswitch_9
+    :sswitch_8
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
@@ -1017,7 +1013,7 @@
     .line 251
     .end local v0    # "ar":Landroid/os/AsyncResult;
     .end local v1    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;
-    :sswitch_a
+    :sswitch_9
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
@@ -1160,16 +1156,15 @@
 
     :sswitch_data_0
     .sparse-switch
-        0x65 -> :sswitch_a
-        0x66 -> :sswitch_9
-        0x67 -> :sswitch_8
-        0x68 -> :sswitch_7
-        0x6a -> :sswitch_6
-        0x6b -> :sswitch_5
-        0x6c -> :sswitch_4
-        0x3e9 -> :sswitch_3
-        0x3ea -> :sswitch_2
-        0x3eb -> :sswitch_1
+        0x65 -> :sswitch_9
+        0x66 -> :sswitch_8
+        0x67 -> :sswitch_7
+        0x68 -> :sswitch_6
+        0x6a -> :sswitch_5
+        0x6b -> :sswitch_4
+        0x6c -> :sswitch_3
+        0x3e9 -> :sswitch_2
+        0x3ea -> :sswitch_1
         0x3ec -> :sswitch_0
     .end sparse-switch
 .end method

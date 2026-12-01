@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\n_Collections.kt\nKotlin\n*S Kotlin\n*F\n+ 1 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 ArraysJVM.kt\nkotlin/collections/ArraysKt__ArraysJVMKt\n+ 4 Maps.kt\nkotlin/collections/MapsKt__MapsKt\n+ 5 Iterators.kt\nkotlin/collections/CollectionsKt__IteratorsKt\n*L\n1#1,3686:1\n295#1,2:3687\n528#1,7:3689\n543#1,6:3696\n865#1,2:3703\n796#1:3705\n1872#1,2:3706\n797#1,2:3708\n1874#1:3710\n799#1:3711\n1872#1,3:3712\n817#1,2:3715\n855#1,2:3717\n1261#1,4:3727\n1230#1,4:3731\n1246#1,4:3735\n1293#1,4:3739\n1454#1,5:3743\n1469#1,5:3748\n1510#1,3:3753\n1513#1,3:3763\n1528#1,3:3766\n1531#1,3:3776\n1628#1,3:3793\n1598#1,4:3796\n1587#1:3800\n1872#1,2:3801\n1874#1:3804\n1588#1:3805\n1872#1,3:3806\n1619#1:3809\n1863#1:3810\n1864#1:3812\n1620#1:3813\n1863#1,2:3814\n1872#1,3:3816\n2853#1,3:3819\n2856#1,6:3823\n2878#1,3:3829\n2881#1,7:3833\n865#1,2:3840\n827#1:3842\n855#1,2:3843\n827#1:3845\n855#1,2:3846\n827#1:3848\n855#1,2:3849\n3408#1,8:3855\n3436#1,7:3863\n3467#1,10:3870\n1#2:3702\n1#2:3803\n1#2:3811\n1#2:3822\n1#2:3832\n37#3:3719\n36#3,3:3720\n37#3:3723\n36#3,3:3724\n381#4,7:3756\n381#4,7:3769\n381#4,7:3779\n381#4,7:3786\n32#5,2:3851\n32#5,2:3853\n*S KotlinDebug\n*F\n+ 1 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n174#1:3687,2\n184#1:3689,7\n194#1:3696,6\n774#1:3703,2\n785#1:3705\n785#1:3706,2\n785#1:3708,2\n785#1:3710\n785#1:3711\n796#1:3712,3\n808#1:3715,2\n827#1:3717,2\n1188#1:3727,4\n1203#1:3731,4\n1217#1:3735,4\n1280#1:3739,4\n1368#1:3743,5\n1381#1:3748,5\n1485#1:3753,3\n1485#1:3763,3\n1498#1:3766,3\n1498#1:3776,3\n1557#1:3793,3\n1567#1:3796,4\n1577#1:3800\n1577#1:3801,2\n1577#1:3804\n1577#1:3805\n1587#1:3806,3\n1611#1:3809\n1611#1:3810\n1611#1:3812\n1611#1:3813\n1619#1:3814,2\n2653#1:3816,3\n2953#1:3819,3\n2953#1:3823,6\n2970#1:3829,3\n2970#1:3833,7\n3146#1:3840,2\n3154#1:3842\n3154#1:3843,2\n3164#1:3845\n3164#1:3846,2\n3174#1:3848\n3174#1:3849,2\n3397#1:3855,8\n3425#1:3863,7\n3454#1:3870,10\n1577#1:3803\n1611#1:3811\n2953#1:3822\n2970#1:3832\n1040#1:3719\n1040#1:3720,3\n1083#1:3723\n1083#1:3724,3\n1485#1:3756,7\n1498#1:3769,7\n1512#1:3779,7\n1530#1:3786,7\n3342#1:3851,2\n3384#1:3853,2\n*E\n"
+    value = "SMAP\n_Collections.kt\nKotlin\n*S Kotlin\n*F\n+ 1 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 ArraysJVM.kt\nkotlin/collections/ArraysKt__ArraysJVMKt\n+ 4 Maps.kt\nkotlin/collections/MapsKt__MapsKt\n+ 5 Iterators.kt\nkotlin/collections/CollectionsKt__IteratorsKt\n*L\n1#1,3794:1\n295#1,2:3795\n528#1,7:3797\n543#1,6:3804\n865#1,2:3811\n796#1:3813\n1878#1,2:3814\n797#1,2:3816\n1880#1:3818\n799#1:3819\n1878#1,3:3820\n817#1,2:3823\n855#1,2:3825\n1267#1,4:3835\n1236#1,4:3839\n1252#1,4:3843\n1299#1,4:3847\n1460#1,5:3851\n1475#1,5:3856\n1516#1,3:3861\n1519#1,3:3871\n1534#1,3:3874\n1537#1,3:3884\n1634#1,3:3901\n1604#1,4:3904\n1593#1:3908\n1878#1,2:3909\n1880#1:3912\n1594#1:3913\n1878#1,3:3914\n1625#1:3917\n1869#1:3918\n1870#1:3920\n1626#1:3921\n1869#1,2:3922\n1878#1,3:3924\n2967#1,3:3927\n2970#1,6:3931\n2992#1,3:3937\n2995#1,7:3941\n865#1,2:3948\n827#1:3950\n855#1,2:3951\n827#1:3953\n855#1,2:3954\n827#1:3956\n855#1,2:3957\n3516#1,8:3963\n3544#1,7:3971\n3575#1,10:3978\n1#2:3810\n1#2:3911\n1#2:3919\n1#2:3930\n1#2:3940\n37#3:3827\n36#3,3:3828\n37#3:3831\n36#3,3:3832\n382#4,7:3864\n382#4,7:3877\n382#4,7:3887\n382#4,7:3894\n32#5,2:3959\n32#5,2:3961\n*S KotlinDebug\n*F\n+ 1 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n174#1:3795,2\n184#1:3797,7\n194#1:3804,6\n774#1:3811,2\n785#1:3813\n785#1:3814,2\n785#1:3816,2\n785#1:3818\n785#1:3819\n796#1:3820,3\n808#1:3823,2\n827#1:3825,2\n1194#1:3835,4\n1209#1:3839,4\n1223#1:3843,4\n1286#1:3847,4\n1374#1:3851,5\n1387#1:3856,5\n1491#1:3861,3\n1491#1:3871,3\n1504#1:3874,3\n1504#1:3884,3\n1563#1:3901,3\n1573#1:3904,4\n1583#1:3908\n1583#1:3909,2\n1583#1:3912\n1583#1:3913\n1593#1:3914,3\n1617#1:3917\n1617#1:3918\n1617#1:3920\n1617#1:3921\n1625#1:3922,2\n2767#1:3924,3\n3067#1:3927,3\n3067#1:3931,6\n3084#1:3937,3\n3084#1:3941,7\n3254#1:3948,2\n3262#1:3950\n3262#1:3951,2\n3272#1:3953\n3272#1:3954,2\n3282#1:3956\n3282#1:3957,2\n3505#1:3963,8\n3533#1:3971,7\n3562#1:3978,10\n1583#1:3911\n1617#1:3919\n3067#1:3930\n3084#1:3940\n1042#1:3827\n1042#1:3828,3\n1089#1:3831\n1089#1:3832,3\n1491#1:3864,7\n1504#1:3877,7\n1518#1:3887,7\n1536#1:3894,7\n3450#1:3959,2\n3492#1:3961,2\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -344,7 +344,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -409,7 +409,7 @@
 
     const/4 v0, 0x0
 
-    .line 1734
+    .line 1740
     .local v0, "$i$f$all":I
     instance-of v1, p0, Ljava/util/Collection;
 
@@ -429,7 +429,7 @@
 
     return v2
 
-    .line 1735
+    .line 1741
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -463,7 +463,7 @@
 
     return v1
 
-    .line 1736
+    .line 1742
     .end local v3    # "element":Ljava/lang/Object;
     :cond_2
     return v2
@@ -486,7 +486,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1745
+    .line 1751
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_0
@@ -503,7 +503,7 @@
 
     return v0
 
-    .line 1746
+    .line 1752
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -544,7 +544,7 @@
 
     const/4 v0, 0x0
 
-    .line 1755
+    .line 1761
     .local v0, "$i$f$any":I
     instance-of v1, p0, Ljava/util/Collection;
 
@@ -564,7 +564,7 @@
 
     return v2
 
-    .line 1756
+    .line 1762
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -598,7 +598,7 @@
 
     return v1
 
-    .line 1757
+    .line 1763
     .end local v3    # "element":Ljava/lang/Object;
     :cond_2
     return v2
@@ -623,7 +623,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3518
+    .line 3626
     return-object p0
 .end method
 
@@ -646,7 +646,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3527
+    .line 3635
     new-instance v0, Lkotlin/collections/CollectionsKt___CollectionsKt$asSequence$$inlined$Sequence$1;
 
     invoke-direct {v0, p0}, Lkotlin/collections/CollectionsKt___CollectionsKt$asSequence$$inlined$Sequence$1;-><init>(Ljava/lang/Iterable;)V
@@ -690,7 +690,7 @@
 
     const/4 v0, 0x0
 
-    .line 1187
+    .line 1193
     .local v0, "$i$f$associate":I
     const/16 v1, 0xa
 
@@ -708,7 +708,7 @@
 
     move-result v1
 
-    .line 1188
+    .line 1194
     .local v1, "capacity":I
     new-instance v2, Ljava/util/LinkedHashMap;
 
@@ -722,7 +722,7 @@
     .local v3, "$this$associateTo$iv":Ljava/lang/Iterable;
     const/4 v4, 0x0
 
-    .line 3727
+    .line 3835
     .local v4, "$i$f$associateTo":I
     invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -739,7 +739,7 @@
 
     move-result-object v6
 
-    .line 3728
+    .line 3836
     .local v6, "element$iv":Ljava/lang/Object;
     invoke-interface {p1, v6}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -759,12 +759,12 @@
 
     goto :goto_0
 
-    .line 3730
+    .line 3838
     .end local v6    # "element$iv":Ljava/lang/Object;
     :cond_0
     nop
 
-    .line 1188
+    .line 1194
     .end local v2    # "destination$iv":Ljava/util/Map;
     .end local v3    # "$this$associateTo$iv":Ljava/lang/Iterable;
     .end local v4    # "$i$f$associateTo":I
@@ -801,7 +801,7 @@
 
     const/4 v0, 0x0
 
-    .line 1202
+    .line 1208
     .local v0, "$i$f$associateBy":I
     const/16 v1, 0xa
 
@@ -819,7 +819,7 @@
 
     move-result v1
 
-    .line 1203
+    .line 1209
     .local v1, "capacity":I
     new-instance v2, Ljava/util/LinkedHashMap;
 
@@ -833,7 +833,7 @@
     .local v3, "$this$associateByTo$iv":Ljava/lang/Iterable;
     const/4 v4, 0x0
 
-    .line 3731
+    .line 3839
     .local v4, "$i$f$associateByTo":I
     invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -850,7 +850,7 @@
 
     move-result-object v6
 
-    .line 3732
+    .line 3840
     .local v6, "element$iv":Ljava/lang/Object;
     invoke-interface {p1, v6}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -860,12 +860,12 @@
 
     goto :goto_0
 
-    .line 3734
+    .line 3842
     .end local v6    # "element$iv":Ljava/lang/Object;
     :cond_0
     nop
 
-    .line 1203
+    .line 1209
     .end local v2    # "destination$iv":Ljava/util/Map;
     .end local v3    # "$this$associateByTo$iv":Ljava/lang/Iterable;
     .end local v4    # "$i$f$associateByTo":I
@@ -911,7 +911,7 @@
 
     const/4 v0, 0x0
 
-    .line 1216
+    .line 1222
     .local v0, "$i$f$associateBy":I
     const/16 v1, 0xa
 
@@ -929,7 +929,7 @@
 
     move-result v1
 
-    .line 1217
+    .line 1223
     .local v1, "capacity":I
     new-instance v2, Ljava/util/LinkedHashMap;
 
@@ -943,7 +943,7 @@
     .local v3, "$this$associateByTo$iv":Ljava/lang/Iterable;
     const/4 v4, 0x0
 
-    .line 3735
+    .line 3843
     .local v4, "$i$f$associateByTo":I
     invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -960,7 +960,7 @@
 
     move-result-object v6
 
-    .line 3736
+    .line 3844
     .local v6, "element$iv":Ljava/lang/Object;
     invoke-interface {p1, v6}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -974,12 +974,12 @@
 
     goto :goto_0
 
-    .line 3738
+    .line 3846
     .end local v6    # "element$iv":Ljava/lang/Object;
     :cond_0
     nop
 
-    .line 1217
+    .line 1223
     .end local v2    # "destination$iv":Ljava/util/Map;
     .end local v3    # "$this$associateByTo$iv":Ljava/lang/Iterable;
     .end local v4    # "$i$f$associateByTo":I
@@ -1021,7 +1021,7 @@
 
     const/4 v0, 0x0
 
-    .line 1230
+    .line 1236
     .local v0, "$i$f$associateByTo":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1038,7 +1038,7 @@
 
     move-result-object v2
 
-    .line 1231
+    .line 1237
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1048,7 +1048,7 @@
 
     goto :goto_0
 
-    .line 1233
+    .line 1239
     .end local v2    # "element":Ljava/lang/Object;
     :cond_0
     return-object p1
@@ -1098,7 +1098,7 @@
 
     const/4 v0, 0x0
 
-    .line 1246
+    .line 1252
     .local v0, "$i$f$associateByTo":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1115,7 +1115,7 @@
 
     move-result-object v2
 
-    .line 1247
+    .line 1253
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1129,7 +1129,7 @@
 
     goto :goto_0
 
-    .line 1249
+    .line 1255
     .end local v2    # "element":Ljava/lang/Object;
     :cond_0
     return-object p1
@@ -1174,7 +1174,7 @@
 
     const/4 v0, 0x0
 
-    .line 1261
+    .line 1267
     .local v0, "$i$f$associateTo":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1191,7 +1191,7 @@
 
     move-result-object v2
 
-    .line 1262
+    .line 1268
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1211,7 +1211,7 @@
 
     goto :goto_0
 
-    .line 1264
+    .line 1270
     .end local v2    # "element":Ljava/lang/Object;
     :cond_0
     return-object p1
@@ -1247,7 +1247,7 @@
 
     const/4 v0, 0x0
 
-    .line 1279
+    .line 1285
     .local v0, "$i$f$associateWith":I
     new-instance v1, Ljava/util/LinkedHashMap;
 
@@ -1269,14 +1269,14 @@
 
     invoke-direct {v1, v2}, Ljava/util/LinkedHashMap;-><init>(I)V
 
-    .line 1280
+    .line 1286
     .local v1, "result":Ljava/util/LinkedHashMap;
     move-object v2, p0
 
     .local v2, "$this$associateWithTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3739
+    .line 3847
     .local v3, "$i$f$associateWithTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1293,7 +1293,7 @@
 
     move-result-object v5
 
-    .line 3740
+    .line 3848
     .local v5, "element$iv":Ljava/lang/Object;
     move-object v6, v1
 
@@ -1307,14 +1307,14 @@
 
     goto :goto_0
 
-    .line 3742
+    .line 3850
     .end local v5    # "element$iv":Ljava/lang/Object;
     :cond_0
     move-object v2, v1
 
     check-cast v2, Ljava/util/Map;
 
-    .line 1280
+    .line 1286
     .end local v2    # "$this$associateWithTo$iv":Ljava/lang/Iterable;
     .end local v3    # "$i$f$associateWithTo":I
     return-object v2
@@ -1355,7 +1355,7 @@
 
     const/4 v0, 0x0
 
-    .line 1293
+    .line 1299
     .local v0, "$i$f$associateWithTo":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1372,7 +1372,7 @@
 
     move-result-object v2
 
-    .line 1294
+    .line 1300
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1382,7 +1382,7 @@
 
     goto :goto_0
 
-    .line 1296
+    .line 1302
     .end local v2    # "element":Ljava/lang/Object;
     :cond_0
     return-object p1
@@ -1404,14 +1404,14 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3535
+    .line 3643
     const-wide/16 v0, 0x0
 
-    .line 3536
+    .line 3644
     .local v0, "sum":D
     const/4 v2, 0x0
 
-    .line 3537
+    .line 3645
     .local v2, "count":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1435,13 +1435,13 @@
 
     move-result v4
 
-    .line 3538
+    .line 3646
     .local v4, "element":B
     int-to-double v5, v4
 
     add-double/2addr v0, v5
 
-    .line 3539
+    .line 3647
     add-int/lit8 v2, v2, 0x1
 
     if-gez v2, :cond_0
@@ -1451,7 +1451,7 @@
     .end local v4    # "element":B
     goto :goto_0
 
-    .line 3541
+    .line 3649
     :cond_1
     if-nez v2, :cond_2
 
@@ -1484,14 +1484,14 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3605
+    .line 3713
     const-wide/16 v0, 0x0
 
-    .line 3606
+    .line 3714
     .local v0, "sum":D
     const/4 v2, 0x0
 
-    .line 3607
+    .line 3715
     .local v2, "count":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1515,11 +1515,11 @@
 
     move-result-wide v4
 
-    .line 3608
+    .line 3716
     .local v4, "element":D
     add-double/2addr v0, v4
 
-    .line 3609
+    .line 3717
     add-int/lit8 v2, v2, 0x1
 
     if-gez v2, :cond_0
@@ -1529,7 +1529,7 @@
     .end local v4    # "element":D
     goto :goto_0
 
-    .line 3611
+    .line 3719
     :cond_1
     if-nez v2, :cond_2
 
@@ -1562,14 +1562,14 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3591
+    .line 3699
     const-wide/16 v0, 0x0
 
-    .line 3592
+    .line 3700
     .local v0, "sum":D
     const/4 v2, 0x0
 
-    .line 3593
+    .line 3701
     .local v2, "count":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1593,13 +1593,13 @@
 
     move-result v4
 
-    .line 3594
+    .line 3702
     .local v4, "element":F
     float-to-double v5, v4
 
     add-double/2addr v0, v5
 
-    .line 3595
+    .line 3703
     add-int/lit8 v2, v2, 0x1
 
     if-gez v2, :cond_0
@@ -1609,7 +1609,7 @@
     .end local v4    # "element":F
     goto :goto_0
 
-    .line 3597
+    .line 3705
     :cond_1
     if-nez v2, :cond_2
 
@@ -1642,14 +1642,14 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3563
+    .line 3671
     const-wide/16 v0, 0x0
 
-    .line 3564
+    .line 3672
     .local v0, "sum":D
     const/4 v2, 0x0
 
-    .line 3565
+    .line 3673
     .local v2, "count":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1673,13 +1673,13 @@
 
     move-result v4
 
-    .line 3566
+    .line 3674
     .local v4, "element":I
     int-to-double v5, v4
 
     add-double/2addr v0, v5
 
-    .line 3567
+    .line 3675
     add-int/lit8 v2, v2, 0x1
 
     if-gez v2, :cond_0
@@ -1689,7 +1689,7 @@
     .end local v4    # "element":I
     goto :goto_0
 
-    .line 3569
+    .line 3677
     :cond_1
     if-nez v2, :cond_2
 
@@ -1722,14 +1722,14 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3577
+    .line 3685
     const-wide/16 v0, 0x0
 
-    .line 3578
+    .line 3686
     .local v0, "sum":D
     const/4 v2, 0x0
 
-    .line 3579
+    .line 3687
     .local v2, "count":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1753,13 +1753,13 @@
 
     move-result-wide v4
 
-    .line 3580
+    .line 3688
     .local v4, "element":J
     long-to-double v6, v4
 
     add-double/2addr v0, v6
 
-    .line 3581
+    .line 3689
     add-int/lit8 v2, v2, 0x1
 
     if-gez v2, :cond_0
@@ -1769,7 +1769,7 @@
     .end local v4    # "element":J
     goto :goto_0
 
-    .line 3583
+    .line 3691
     :cond_1
     if-nez v2, :cond_2
 
@@ -1802,14 +1802,14 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3549
+    .line 3657
     const-wide/16 v0, 0x0
 
-    .line 3550
+    .line 3658
     .local v0, "sum":D
     const/4 v2, 0x0
 
-    .line 3551
+    .line 3659
     .local v2, "count":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1833,13 +1833,13 @@
 
     move-result v4
 
-    .line 3552
+    .line 3660
     .local v4, "element":S
     int-to-double v5, v4
 
     add-double/2addr v0, v5
 
-    .line 3553
+    .line 3661
     add-int/lit8 v2, v2, 0x1
 
     if-gez v2, :cond_0
@@ -1849,7 +1849,7 @@
     .end local v4    # "element":S
     goto :goto_0
 
-    .line 3555
+    .line 3663
     :cond_1
     if-nez v2, :cond_2
 
@@ -1887,7 +1887,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3118
+    .line 3226
     const/4 v0, 0x1
 
     invoke-static {p0, p1, p1, v0}, Lkotlin/collections/CollectionsKt;->windowed(Ljava/lang/Iterable;IIZ)Ljava/util/List;
@@ -1928,7 +1928,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3137
+    .line 3245
     const/4 v0, 0x1
 
     invoke-static {p0, p1, p1, v0, p2}, Lkotlin/collections/CollectionsKt;->windowed(Ljava/lang/Iterable;IIZLkotlin/jvm/functions/Function1;)Ljava/util/List;
@@ -2143,7 +2143,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1764
+    .line 1770
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_0
@@ -2158,11 +2158,11 @@
 
     return v0
 
-    .line 1765
+    .line 1771
     :cond_0
     const/4 v0, 0x0
 
-    .line 1766
+    .line 1772
     .local v0, "count":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -2190,13 +2190,13 @@
     .end local v2    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 1767
+    .line 1773
     :cond_2
     return v0
 .end method
 
 .method public static final count(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)I
-    .locals 7
+    .locals 5
     .param p0, "$this$count"    # Ljava/lang/Iterable;
     .param p1, "predicate"    # Lkotlin/jvm/functions/Function1;
     .annotation system Ldalvik/annotation/Signature;
@@ -2223,11 +2223,9 @@
 
     const/4 v0, 0x0
 
-    .line 1782
+    .line 1788
     .local v0, "$i$f$count":I
     instance-of v1, p0, Ljava/util/Collection;
-
-    const/4 v2, 0x0
 
     if-eqz v1, :cond_0
 
@@ -2241,73 +2239,56 @@
 
     if-eqz v1, :cond_0
 
-    return v2
+    const/4 v1, 0x0
 
-    .line 1783
+    return v1
+
+    .line 1789
     :cond_0
     const/4 v1, 0x0
 
-    .line 1784
+    .line 1790
     .local v1, "count":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v3
+    move-result-object v2
 
     :cond_1
     :goto_0
-    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_3
+    if-eqz v3, :cond_2
 
-    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    .local v3, "element":Ljava/lang/Object;
+    invoke-interface {p1, v3}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
-    .local v4, "element":Ljava/lang/Object;
-    invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    check-cast v4, Ljava/lang/Boolean;
 
-    move-result-object v5
+    invoke-virtual {v4}, Ljava/lang/Boolean;->booleanValue()Z
 
-    check-cast v5, Ljava/lang/Boolean;
+    move-result v4
 
-    invoke-virtual {v5}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v5
-
-    if-eqz v5, :cond_1
+    if-eqz v4, :cond_1
 
     add-int/lit8 v1, v1, 0x1
 
     if-gez v1, :cond_1
 
-    const/4 v5, 0x3
-
-    const/4 v6, 0x1
-
-    invoke-static {v6, v5, v2}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_2
-
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwCountOverflow()V
 
+    .end local v3    # "element":Ljava/lang/Object;
     goto :goto_0
 
+    .line 1791
     :cond_2
-    new-instance v2, Ljava/lang/ArithmeticException;
-
-    const-string v3, "Count overflow has happened."
-
-    invoke-direct {v2, v3}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v2
-
-    .line 1785
-    .end local v4    # "element":Ljava/lang/Object;
-    :cond_3
     return v1
 .end method
 
@@ -2328,7 +2309,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1775
+    .line 1781
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result v0
@@ -2355,7 +2336,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1650
+    .line 1656
     invoke-static {p0}, Lkotlin/collections/CollectionsKt;->toMutableSet(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v0
@@ -2399,19 +2380,19 @@
 
     const/4 v0, 0x0
 
-    .line 1663
+    .line 1669
     .local v0, "$i$f$distinctBy":I
     new-instance v1, Ljava/util/HashSet;
 
     invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
 
-    .line 1664
+    .line 1670
     .local v1, "set":Ljava/util/HashSet;
     new-instance v2, Ljava/util/ArrayList;
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    .line 1665
+    .line 1671
     .local v2, "list":Ljava/util/ArrayList;
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -2429,13 +2410,13 @@
 
     move-result-object v4
 
-    .line 1666
+    .line 1672
     .local v4, "e":Ljava/lang/Object;
     invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
-    .line 1667
+    .line 1673
     .local v5, "key":Ljava/lang/Object;
     invoke-virtual {v1, v5}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
@@ -2443,12 +2424,12 @@
 
     if-eqz v6, :cond_0
 
-    .line 1668
+    .line 1674
     invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
-    .line 1670
+    .line 1676
     .end local v4    # "e":Ljava/lang/Object;
     .end local v5    # "key":Ljava/lang/Object;
     :cond_1
@@ -2713,7 +2694,7 @@
 
     return-object v2
 
-    .line 3702
+    .line 3810
     .end local v0    # "list":Ljava/util/ArrayList;
     .end local v1    # "count":I
     :cond_a
@@ -2813,7 +2794,7 @@
 
     return-object v0
 
-    .line 3702
+    .line 3810
     :cond_1
     const/4 v0, 0x0
 
@@ -3090,9 +3071,9 @@
 
     .line 88
     :cond_0
-    new-instance v0, Lkotlin/collections/CollectionsKt___CollectionsKt$$ExternalSyntheticLambda1;
+    new-instance v0, Lkotlin/collections/CollectionsKt___CollectionsKt$$1;
 
-    invoke-direct {v0, p1}, Lkotlin/collections/CollectionsKt___CollectionsKt$$ExternalSyntheticLambda1;-><init>(I)V
+    invoke-direct {v0, p1}, Lkotlin/collections/CollectionsKt___CollectionsKt$$1;-><init>(I)V
 
     invoke-static {p0, p1, v0}, Lkotlin/collections/CollectionsKt;->elementAtOrElse(Ljava/lang/Iterable;ILkotlin/jvm/functions/Function1;)Ljava/lang/Object;
 
@@ -3530,7 +3511,7 @@
     .local v2, "$this$filterTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3703
+    .line 3811
     .local v3, "$i$f$filterTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -3565,7 +3546,7 @@
 
     goto :goto_0
 
-    .line 3704
+    .line 3812
     .end local v5    # "element$iv":Ljava/lang/Object;
     :cond_1
     nop
@@ -3625,18 +3606,18 @@
     .local v2, "$this$filterIndexedTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3705
+    .line 3813
     .local v3, "$i$f$filterIndexedTo":I
     move-object v4, v2
 
     .local v4, "$this$forEachIndexed$iv$iv":Ljava/lang/Iterable;
     const/4 v5, 0x0
 
-    .line 3706
+    .line 3814
     .local v5, "$i$f$forEachIndexed":I
     const/4 v6, 0x0
 
-    .line 3707
+    .line 3815
     .local v6, "index$iv$iv":I
     invoke-interface {v4}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -3647,7 +3628,7 @@
 
     move-result v8
 
-    if-eqz v8, :cond_3
+    if-eqz v8, :cond_2
 
     invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -3658,42 +3639,18 @@
 
     .end local v6    # "index$iv$iv":I
     .local v9, "index$iv$iv":I
-    if-gez v6, :cond_1
-
-    const/4 v10, 0x3
-
-    const/4 v11, 0x0
-
-    const/4 v12, 0x1
-
-    invoke-static {v12, v10, v11}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v10
-
-    if-eqz v10, :cond_0
+    if-gez v6, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
-    :cond_0
-    new-instance v6, Ljava/lang/ArithmeticException;
-
-    const-string v7, "Index overflow has happened."
-
-    invoke-direct {v6, v7}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v6
-
     .local v6, "index$iv":I
-    :cond_1
-    :goto_1
+    :cond_0
     move-object v10, v8
 
     .local v10, "element$iv":Ljava/lang/Object;
     const/4 v11, 0x0
 
-    .line 3708
+    .line 3816
     .local v11, "$i$a$-forEachIndexed-CollectionsKt___CollectionsKt$filterIndexedTo$1$iv":I
     invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -3709,15 +3666,15 @@
 
     move-result v12
 
-    if-eqz v12, :cond_2
+    if-eqz v12, :cond_1
 
     invoke-interface {v1, v10}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    .line 3709
-    :cond_2
+    .line 3817
+    :cond_1
     nop
 
-    .line 3707
+    .line 3815
     .end local v6    # "index$iv":I
     .end local v10    # "element$iv":Ljava/lang/Object;
     .end local v11    # "$i$a$-forEachIndexed-CollectionsKt___CollectionsKt$filterIndexedTo$1$iv":I
@@ -3726,13 +3683,13 @@
     .end local v8    # "item$iv$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3710
+    .line 3818
     .end local v9    # "index$iv$iv":I
     .local v6, "index$iv$iv":I
-    :cond_3
+    :cond_2
     nop
 
-    .line 3711
+    .line 3819
     .end local v4    # "$this$forEachIndexed$iv$iv":Ljava/lang/Iterable;
     .end local v5    # "$i$f$forEachIndexed":I
     .end local v6    # "index$iv$iv":I
@@ -3791,11 +3748,11 @@
     .local v1, "$this$forEachIndexed$iv":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 3712
+    .line 3820
     .local v2, "$i$f$forEachIndexed":I
     const/4 v3, 0x0
 
-    .line 3713
+    .line 3821
     .local v3, "index$iv":I
     invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -3806,7 +3763,7 @@
 
     move-result v5
 
-    if-eqz v5, :cond_3
+    if-eqz v5, :cond_2
 
     invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -3817,36 +3774,12 @@
 
     .end local v3    # "index$iv":I
     .local v6, "index$iv":I
-    if-gez v3, :cond_1
-
-    const/4 v7, 0x3
-
-    const/4 v8, 0x0
-
-    const/4 v9, 0x1
-
-    invoke-static {v9, v7, v8}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_0
+    if-gez v3, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
-    :cond_0
-    new-instance v3, Ljava/lang/ArithmeticException;
-
-    const-string v4, "Index overflow has happened."
-
-    invoke-direct {v3, v4}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v3
-
     .local v3, "index":I
-    :cond_1
-    :goto_1
+    :cond_0
     move-object v7, v5
 
     .local v7, "element":Ljava/lang/Object;
@@ -3868,15 +3801,15 @@
 
     move-result v9
 
-    if-eqz v9, :cond_2
+    if-eqz v9, :cond_1
 
     invoke-interface {p1, v7}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
     .line 798
-    :cond_2
+    :cond_1
     nop
 
-    .line 3713
+    .line 3821
     .end local v3    # "index":I
     .end local v7    # "element":Ljava/lang/Object;
     .end local v8    # "$i$a$-forEachIndexed-CollectionsKt___CollectionsKt$filterIndexedTo$1":I
@@ -3885,10 +3818,10 @@
     .end local v5    # "item$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3714
+    .line 3822
     .end local v6    # "index$iv":I
     .local v3, "index$iv":I
-    :cond_3
+    :cond_2
     nop
 
     .line 799
@@ -3933,7 +3866,7 @@
     .local v2, "$this$filterIsInstanceTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3715
+    .line 3823
     .local v3, "$i$f$filterIsInstanceTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -3966,7 +3899,7 @@
 
     goto :goto_0
 
-    .line 3716
+    .line 3824
     .end local v5    # "element$iv":Ljava/lang/Object;
     :cond_1
     nop
@@ -4089,7 +4022,7 @@
     .local v2, "$this$filterNotTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3717
+    .line 3825
     .local v3, "$i$f$filterNotTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -4124,7 +4057,7 @@
 
     goto :goto_0
 
-    .line 3718
+    .line 3826
     .end local v5    # "element$iv":Ljava/lang/Object;
     :cond_1
     nop
@@ -4411,7 +4344,7 @@
     .local v0, "$this$firstOrNull$iv":Ljava/lang/Iterable;
     const/4 v1, 0x0
 
-    .line 3687
+    .line 3795
     .local v1, "$i$f$firstOrNull":I
     invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -4443,7 +4376,7 @@
 
     goto :goto_0
 
-    .line 3688
+    .line 3796
     .end local v3    # "element$iv":Ljava/lang/Object;
     :cond_1
     const/4 v3, 0x0
@@ -4487,11 +4420,11 @@
     .local v0, "$this$lastOrNull$iv":Ljava/lang/Iterable;
     const/4 v1, 0x0
 
-    .line 3689
+    .line 3797
     .local v1, "$i$f$lastOrNull":I
     const/4 v2, 0x0
 
-    .line 3690
+    .line 3798
     .local v2, "last$iv":Ljava/lang/Object;
     invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -4509,7 +4442,7 @@
 
     move-result-object v4
 
-    .line 3691
+    .line 3799
     .local v4, "element$iv":Ljava/lang/Object;
     invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -4523,13 +4456,13 @@
 
     if-eqz v5, :cond_0
 
-    .line 3692
+    .line 3800
     move-object v2, v4
 
     .end local v4    # "element$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3695
+    .line 3803
     :cond_1
     nop
 
@@ -4572,7 +4505,7 @@
     .local v0, "$this$lastOrNull$iv":Ljava/util/List;
     const/4 v1, 0x0
 
-    .line 3696
+    .line 3804
     .local v1, "$i$f$lastOrNull":I
     invoke-interface {v0}, Ljava/util/List;->size()I
 
@@ -4582,7 +4515,7 @@
 
     move-result-object v2
 
-    .line 3697
+    .line 3805
     .local v2, "iterator$iv":Ljava/util/ListIterator;
     :cond_0
     invoke-interface {v2}, Ljava/util/ListIterator;->hasPrevious()Z
@@ -4591,12 +4524,12 @@
 
     if-eqz v3, :cond_1
 
-    .line 3698
+    .line 3806
     invoke-interface {v2}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     move-result-object v3
 
-    .line 3699
+    .line 3807
     .local v3, "element$iv":Ljava/lang/Object;
     invoke-interface {p1, v3}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -4612,7 +4545,7 @@
 
     goto :goto_0
 
-    .line 3701
+    .line 3809
     .end local v3    # "element$iv":Ljava/lang/Object;
     :cond_1
     const/4 v3, 0x0
@@ -5160,7 +5093,7 @@
 
     const/4 v0, 0x0
 
-    .line 1368
+    .line 1374
     .local v0, "$i$f$flatMap":I
     new-instance v1, Ljava/util/ArrayList;
 
@@ -5174,7 +5107,7 @@
     .local v2, "$this$flatMapTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3743
+    .line 3851
     .local v3, "$i$f$flatMapTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -5191,7 +5124,7 @@
 
     move-result-object v5
 
-    .line 3744
+    .line 3852
     .local v5, "element$iv":Ljava/lang/Object;
     invoke-interface {p1, v5}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5199,14 +5132,14 @@
 
     check-cast v6, Ljava/lang/Iterable;
 
-    .line 3745
+    .line 3853
     .local v6, "list$iv":Ljava/lang/Iterable;
     invoke-static {v1, v6}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
     .end local v6    # "list$iv":Ljava/lang/Iterable;
     goto :goto_0
 
-    .line 3747
+    .line 3855
     .end local v5    # "element$iv":Ljava/lang/Object;
     :cond_0
     nop
@@ -5216,12 +5149,12 @@
     .end local v3    # "$i$f$flatMapTo":I
     check-cast v1, Ljava/util/List;
 
-    .line 1368
+    .line 1374
     return-object v1
 .end method
 
 .method private static final flatMapIndexedIterable(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function2;)Ljava/util/List;
-    .locals 8
+    .locals 5
     .param p0, "$this$flatMapIndexed"    # Ljava/lang/Iterable;
     .param p1, "transform"    # Lkotlin/jvm/functions/Function2;
     .annotation system Ldalvik/annotation/Signature;
@@ -5252,7 +5185,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1396
+    .line 1402
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
@@ -5265,72 +5198,48 @@
 
     const/4 v2, 0x0
 
-    move v3, v2
-
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_2
+    if-eqz v3, :cond_1
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v3
 
-    add-int/lit8 v5, v3, 0x1
+    add-int/lit8 v4, v2, 0x1
 
-    if-gez v3, :cond_1
-
-    const/4 v6, 0x3
-
-    const/4 v7, 0x1
-
-    invoke-static {v7, v6, v2}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_0
+    if-gez v2, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_0
-    new-instance v0, Ljava/lang/ArithmeticException;
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    const-string v1, "Index overflow has happened."
+    move-result-object v2
 
-    invoke-direct {v0, v1}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
+    invoke-interface {p1, v2, v3}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    throw v0
+    move-result-object v2
 
-    :cond_1
-    :goto_1
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    check-cast v2, Ljava/lang/Iterable;
 
-    move-result-object v3
+    invoke-static {v0, v2}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    invoke-interface {p1, v3, v4}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Ljava/lang/Iterable;
-
-    invoke-static {v0, v3}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
-
-    move v3, v5
+    move v2, v4
 
     goto :goto_0
 
-    :cond_2
+    :cond_1
     check-cast v0, Ljava/util/List;
 
     return-object v0
 .end method
 
 .method private static final flatMapIndexedIterableTo(Ljava/lang/Iterable;Ljava/util/Collection;Lkotlin/jvm/functions/Function2;)Ljava/util/Collection;
-    .locals 7
+    .locals 4
     .param p0, "$this$flatMapIndexedTo"    # Ljava/lang/Iterable;
     .param p1, "destination"    # Ljava/util/Collection;
     .param p2, "transform"    # Lkotlin/jvm/functions/Function2;
@@ -5366,10 +5275,10 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1424
+    .line 1430
     const/4 v0, 0x0
 
-    .line 1425
+    .line 1431
     .local v0, "index":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -5380,47 +5289,23 @@
 
     move-result v2
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_1
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 1426
+    .line 1432
     .local v2, "element":Ljava/lang/Object;
     add-int/lit8 v3, v0, 0x1
 
     .end local v0    # "index":I
     .local v3, "index":I
-    if-gez v0, :cond_1
-
-    const/4 v4, 0x3
-
-    const/4 v5, 0x0
-
-    const/4 v6, 0x1
-
-    invoke-static {v6, v4, v5}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_0
+    if-gez v0, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_0
-    new-instance v0, Ljava/lang/ArithmeticException;
-
-    const-string v1, "Index overflow has happened."
-
-    invoke-direct {v0, v1}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_1
-    :goto_1
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
@@ -5431,7 +5316,7 @@
 
     check-cast v0, Ljava/lang/Iterable;
 
-    .line 1427
+    .line 1433
     .local v0, "list":Ljava/lang/Iterable;
     invoke-static {p1, v0}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
@@ -5440,16 +5325,16 @@
     .end local v0    # "list":Ljava/lang/Iterable;
     goto :goto_0
 
-    .line 1429
+    .line 1435
     .end local v2    # "element":Ljava/lang/Object;
     .end local v3    # "index":I
     .local v0, "index":I
-    :cond_2
+    :cond_1
     return-object p1
 .end method
 
 .method private static final flatMapIndexedSequence(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function2;)Ljava/util/List;
-    .locals 8
+    .locals 5
     .param p0, "$this$flatMapIndexed"    # Ljava/lang/Iterable;
     .param p1, "transform"    # Lkotlin/jvm/functions/Function2;
     .annotation system Ldalvik/annotation/Signature;
@@ -5480,7 +5365,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1411
+    .line 1417
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
@@ -5493,72 +5378,48 @@
 
     const/4 v2, 0x0
 
-    move v3, v2
-
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_2
+    if-eqz v3, :cond_1
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v3
 
-    add-int/lit8 v5, v3, 0x1
+    add-int/lit8 v4, v2, 0x1
 
-    if-gez v3, :cond_1
-
-    const/4 v6, 0x3
-
-    const/4 v7, 0x1
-
-    invoke-static {v7, v6, v2}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_0
+    if-gez v2, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_0
-    new-instance v0, Ljava/lang/ArithmeticException;
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    const-string v1, "Index overflow has happened."
+    move-result-object v2
 
-    invoke-direct {v0, v1}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
+    invoke-interface {p1, v2, v3}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    throw v0
+    move-result-object v2
 
-    :cond_1
-    :goto_1
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    check-cast v2, Lkotlin/sequences/Sequence;
 
-    move-result-object v3
+    invoke-static {v0, v2}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Lkotlin/sequences/Sequence;)Z
 
-    invoke-interface {p1, v3, v4}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lkotlin/sequences/Sequence;
-
-    invoke-static {v0, v3}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Lkotlin/sequences/Sequence;)Z
-
-    move v3, v5
+    move v2, v4
 
     goto :goto_0
 
-    :cond_2
+    :cond_1
     check-cast v0, Ljava/util/List;
 
     return-object v0
 .end method
 
 .method private static final flatMapIndexedSequenceTo(Ljava/lang/Iterable;Ljava/util/Collection;Lkotlin/jvm/functions/Function2;)Ljava/util/Collection;
-    .locals 7
+    .locals 4
     .param p0, "$this$flatMapIndexedTo"    # Ljava/lang/Iterable;
     .param p1, "destination"    # Ljava/util/Collection;
     .param p2, "transform"    # Lkotlin/jvm/functions/Function2;
@@ -5594,10 +5455,10 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1442
+    .line 1448
     const/4 v0, 0x0
 
-    .line 1443
+    .line 1449
     .local v0, "index":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -5608,47 +5469,23 @@
 
     move-result v2
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_1
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 1444
+    .line 1450
     .local v2, "element":Ljava/lang/Object;
     add-int/lit8 v3, v0, 0x1
 
     .end local v0    # "index":I
     .local v3, "index":I
-    if-gez v0, :cond_1
-
-    const/4 v4, 0x3
-
-    const/4 v5, 0x0
-
-    const/4 v6, 0x1
-
-    invoke-static {v6, v4, v5}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_0
+    if-gez v0, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_0
-    new-instance v0, Ljava/lang/ArithmeticException;
-
-    const-string v1, "Index overflow has happened."
-
-    invoke-direct {v0, v1}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_1
-    :goto_1
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
@@ -5659,7 +5496,7 @@
 
     check-cast v0, Lkotlin/sequences/Sequence;
 
-    .line 1445
+    .line 1451
     .local v0, "list":Lkotlin/sequences/Sequence;
     invoke-static {p1, v0}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Lkotlin/sequences/Sequence;)Z
 
@@ -5668,11 +5505,11 @@
     .end local v0    # "list":Lkotlin/sequences/Sequence;
     goto :goto_0
 
-    .line 1447
+    .line 1453
     .end local v2    # "element":Ljava/lang/Object;
     .end local v3    # "index":I
     .local v0, "index":I
-    :cond_2
+    :cond_1
     return-object p1
 .end method
 
@@ -5708,7 +5545,7 @@
 
     const/4 v0, 0x0
 
-    .line 1381
+    .line 1387
     .local v0, "$i$f$flatMapSequence":I
     new-instance v1, Ljava/util/ArrayList;
 
@@ -5722,7 +5559,7 @@
     .local v2, "$this$flatMapTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3748
+    .line 3856
     .local v3, "$i$f$flatMapSequenceTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -5739,7 +5576,7 @@
 
     move-result-object v5
 
-    .line 3749
+    .line 3857
     .local v5, "element$iv":Ljava/lang/Object;
     invoke-interface {p1, v5}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5747,14 +5584,14 @@
 
     check-cast v6, Lkotlin/sequences/Sequence;
 
-    .line 3750
+    .line 3858
     .local v6, "list$iv":Lkotlin/sequences/Sequence;
     invoke-static {v1, v6}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Lkotlin/sequences/Sequence;)Z
 
     .end local v6    # "list$iv":Lkotlin/sequences/Sequence;
     goto :goto_0
 
-    .line 3752
+    .line 3860
     .end local v5    # "element$iv":Ljava/lang/Object;
     :cond_0
     nop
@@ -5764,7 +5601,7 @@
     .end local v3    # "$i$f$flatMapSequenceTo":I
     check-cast v1, Ljava/util/List;
 
-    .line 1381
+    .line 1387
     return-object v1
 .end method
 
@@ -5805,7 +5642,7 @@
 
     const/4 v0, 0x0
 
-    .line 1469
+    .line 1475
     .local v0, "$i$f$flatMapSequenceTo":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -5822,7 +5659,7 @@
 
     move-result-object v2
 
-    .line 1470
+    .line 1476
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5830,14 +5667,14 @@
 
     check-cast v3, Lkotlin/sequences/Sequence;
 
-    .line 1471
+    .line 1477
     .local v3, "list":Lkotlin/sequences/Sequence;
     invoke-static {p1, v3}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Lkotlin/sequences/Sequence;)Z
 
     .end local v3    # "list":Lkotlin/sequences/Sequence;
     goto :goto_0
 
-    .line 1473
+    .line 1479
     .end local v2    # "element":Ljava/lang/Object;
     :cond_0
     return-object p1
@@ -5880,7 +5717,7 @@
 
     const/4 v0, 0x0
 
-    .line 1454
+    .line 1460
     .local v0, "$i$f$flatMapTo":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -5897,7 +5734,7 @@
 
     move-result-object v2
 
-    .line 1455
+    .line 1461
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -5905,14 +5742,14 @@
 
     check-cast v3, Ljava/lang/Iterable;
 
-    .line 1456
+    .line 1462
     .local v3, "list":Ljava/lang/Iterable;
     invoke-static {p1, v3}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
     .end local v3    # "list":Ljava/lang/Iterable;
     goto :goto_0
 
-    .line 1458
+    .line 1464
     .end local v2    # "element":Ljava/lang/Object;
     :cond_0
     return-object p1
@@ -5947,11 +5784,11 @@
 
     const/4 v0, 0x0
 
-    .line 1797
+    .line 1803
     .local v0, "$i$f$fold":I
     move-object v1, p1
 
-    .line 1798
+    .line 1804
     .local v1, "accumulator":Ljava/lang/Object;
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -5976,13 +5813,13 @@
     .end local v3    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 1799
+    .line 1805
     :cond_0
     return-object v1
 .end method
 
 .method public static final foldIndexed(Ljava/lang/Iterable;Ljava/lang/Object;Lkotlin/jvm/functions/Function3;)Ljava/lang/Object;
-    .locals 9
+    .locals 6
     .param p0, "$this$foldIndexed"    # Ljava/lang/Iterable;
     .param p1, "initial"    # Ljava/lang/Object;
     .param p2, "operation"    # Lkotlin/jvm/functions/Function3;
@@ -6012,15 +5849,15 @@
 
     const/4 v0, 0x0
 
-    .line 1812
+    .line 1818
     .local v0, "$i$f$foldIndexed":I
     const/4 v1, 0x0
 
-    .line 1813
+    .line 1819
     .local v1, "index":I
     move-object v2, p1
 
-    .line 1814
+    .line 1820
     .local v2, "accumulator":Ljava/lang/Object;
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -6031,7 +5868,7 @@
 
     move-result v4
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_1
 
     invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -6042,35 +5879,11 @@
 
     .end local v1    # "index":I
     .local v5, "index":I
-    if-gez v1, :cond_1
-
-    const/4 v6, 0x3
-
-    const/4 v7, 0x0
-
-    const/4 v8, 0x1
-
-    invoke-static {v8, v6, v7}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_0
+    if-gez v1, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_0
-    new-instance v1, Ljava/lang/ArithmeticException;
-
-    const-string v3, "Index overflow has happened."
-
-    invoke-direct {v1, v3}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v1
-
-    :cond_1
-    :goto_1
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
@@ -6084,10 +5897,10 @@
     .end local v4    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 1815
+    .line 1821
     .end local v5    # "index":I
     .restart local v1    # "index":I
-    :cond_2
+    :cond_1
     return-object v2
 .end method
 
@@ -6120,11 +5933,11 @@
 
     const/4 v0, 0x0
 
-    .line 1827
+    .line 1833
     .local v0, "$i$f$foldRight":I
     move-object v1, p1
 
-    .line 1828
+    .line 1834
     .local v1, "accumulator":Ljava/lang/Object;
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
@@ -6132,7 +5945,7 @@
 
     if-nez v2, :cond_0
 
-    .line 1829
+    .line 1835
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result v2
@@ -6141,7 +5954,7 @@
 
     move-result-object v2
 
-    .line 1830
+    .line 1836
     .local v2, "iterator":Ljava/util/ListIterator;
     :goto_0
     invoke-interface {v2}, Ljava/util/ListIterator;->hasPrevious()Z
@@ -6150,7 +5963,7 @@
 
     if-eqz v3, :cond_0
 
-    .line 1831
+    .line 1837
     invoke-interface {v2}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     move-result-object v3
@@ -6161,7 +5974,7 @@
 
     goto :goto_0
 
-    .line 1834
+    .line 1840
     .end local v2    # "iterator":Ljava/util/ListIterator;
     :cond_0
     return-object v1
@@ -6198,11 +6011,11 @@
 
     const/4 v0, 0x0
 
-    .line 1847
+    .line 1853
     .local v0, "$i$f$foldRightIndexed":I
     move-object v1, p1
 
-    .line 1848
+    .line 1854
     .local v1, "accumulator":Ljava/lang/Object;
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
@@ -6210,7 +6023,7 @@
 
     if-nez v2, :cond_0
 
-    .line 1849
+    .line 1855
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result v2
@@ -6219,7 +6032,7 @@
 
     move-result-object v2
 
-    .line 1850
+    .line 1856
     .local v2, "iterator":Ljava/util/ListIterator;
     :goto_0
     invoke-interface {v2}, Ljava/util/ListIterator;->hasPrevious()Z
@@ -6228,12 +6041,12 @@
 
     if-eqz v3, :cond_0
 
-    .line 1851
+    .line 1857
     invoke-interface {v2}, Ljava/util/ListIterator;->previousIndex()I
 
     move-result v3
 
-    .line 1852
+    .line 1858
     .local v3, "index":I
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -6250,7 +6063,7 @@
     .end local v3    # "index":I
     goto :goto_0
 
-    .line 1855
+    .line 1861
     .end local v2    # "iterator":Ljava/util/ListIterator;
     :cond_0
     return-object v1
@@ -6284,7 +6097,7 @@
 
     const/4 v0, 0x0
 
-    .line 1863
+    .line 1869
     .local v0, "$i$f$forEach":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -6306,14 +6119,14 @@
 
     goto :goto_0
 
-    .line 1864
+    .line 1870
     .end local v2    # "element":Ljava/lang/Object;
     :cond_0
     return-void
 .end method
 
 .method public static final forEachIndexed(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function2;)V
-    .locals 8
+    .locals 5
     .param p0, "$this$forEachIndexed"    # Ljava/lang/Iterable;
     .param p1, "action"    # Lkotlin/jvm/functions/Function2;
     .annotation system Ldalvik/annotation/Signature;
@@ -6342,11 +6155,11 @@
 
     const/4 v0, 0x0
 
-    .line 1872
+    .line 1878
     .local v0, "$i$f$forEachIndexed":I
     const/4 v1, 0x0
 
-    .line 1873
+    .line 1879
     .local v1, "index":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -6357,7 +6170,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_2
+    if-eqz v3, :cond_1
 
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -6368,35 +6181,11 @@
 
     .end local v1    # "index":I
     .local v4, "index":I
-    if-gez v1, :cond_1
-
-    const/4 v5, 0x3
-
-    const/4 v6, 0x0
-
-    const/4 v7, 0x1
-
-    invoke-static {v7, v5, v6}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_0
+    if-gez v1, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_0
-    new-instance v1, Ljava/lang/ArithmeticException;
-
-    const-string v2, "Index overflow has happened."
-
-    invoke-direct {v1, v2}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v1
-
-    :cond_1
-    :goto_1
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
@@ -6407,11 +6196,11 @@
 
     goto :goto_0
 
-    .line 1874
+    .line 1880
     .end local v3    # "item":Ljava/lang/Object;
     .end local v4    # "index":I
     .restart local v1    # "index":I
-    :cond_2
+    :cond_1
     return-void
 .end method
 
@@ -6556,7 +6345,7 @@
 
     const/4 v0, 0x0
 
-    .line 1485
+    .line 1491
     .local v0, "$i$f$groupBy":I
     new-instance v1, Ljava/util/LinkedHashMap;
 
@@ -6570,7 +6359,7 @@
     .local v2, "$this$groupByTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3753
+    .line 3861
     .local v3, "$i$f$groupByTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -6587,33 +6376,33 @@
 
     move-result-object v5
 
-    .line 3754
+    .line 3862
     .local v5, "element$iv":Ljava/lang/Object;
     invoke-interface {p1, v5}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v6
 
-    .line 3755
+    .line 3863
     .local v6, "key$iv":Ljava/lang/Object;
     move-object v7, v1
 
     .local v7, "$this$getOrPut$iv$iv":Ljava/util/Map;
     const/4 v8, 0x0
 
-    .line 3756
+    .line 3864
     .local v8, "$i$f$getOrPut":I
     invoke-interface {v7, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v9
 
-    .line 3757
+    .line 3865
     .local v9, "value$iv$iv":Ljava/lang/Object;
     if-nez v9, :cond_0
 
-    .line 3758
+    .line 3866
     const/4 v10, 0x0
 
-    .line 3755
+    .line 3863
     .local v10, "$i$a$-getOrPut-CollectionsKt___CollectionsKt$groupByTo$list$1$iv":I
     new-instance v11, Ljava/util/ArrayList;
 
@@ -6621,29 +6410,29 @@
 
     check-cast v11, Ljava/util/List;
 
-    .line 3758
+    .line 3866
     .end local v10    # "$i$a$-getOrPut-CollectionsKt___CollectionsKt$groupByTo$list$1$iv":I
     nop
 
-    .line 3759
+    .line 3867
     .local v11, "answer$iv$iv":Ljava/lang/Object;
     invoke-interface {v7, v6, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3760
+    .line 3868
     nop
 
     .end local v11    # "answer$iv$iv":Ljava/lang/Object;
     goto :goto_1
 
-    .line 3762
+    .line 3870
     :cond_0
     move-object v11, v9
 
-    .line 3757
+    .line 3865
     :goto_1
     nop
 
-    .line 3755
+    .line 3863
     .end local v7    # "$this$getOrPut$iv$iv":Ljava/util/Map;
     .end local v8    # "$i$f$getOrPut":I
     .end local v9    # "value$iv$iv":Ljava/lang/Object;
@@ -6651,7 +6440,7 @@
 
     check-cast v7, Ljava/util/List;
 
-    .line 3763
+    .line 3871
     .local v7, "list$iv":Ljava/util/List;
     invoke-interface {v7, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -6659,12 +6448,12 @@
     .end local v7    # "list$iv":Ljava/util/List;
     goto :goto_0
 
-    .line 3765
+    .line 3873
     .end local v5    # "element$iv":Ljava/lang/Object;
     :cond_1
     nop
 
-    .line 1485
+    .line 1491
     .end local v1    # "destination$iv":Ljava/util/Map;
     .end local v2    # "$this$groupByTo$iv":Ljava/lang/Iterable;
     .end local v3    # "$i$f$groupByTo":I
@@ -6712,7 +6501,7 @@
 
     const/4 v0, 0x0
 
-    .line 1498
+    .line 1504
     .local v0, "$i$f$groupBy":I
     new-instance v1, Ljava/util/LinkedHashMap;
 
@@ -6726,7 +6515,7 @@
     .local v2, "$this$groupByTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3766
+    .line 3874
     .local v3, "$i$f$groupByTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -6743,33 +6532,33 @@
 
     move-result-object v5
 
-    .line 3767
+    .line 3875
     .local v5, "element$iv":Ljava/lang/Object;
     invoke-interface {p1, v5}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v6
 
-    .line 3768
+    .line 3876
     .local v6, "key$iv":Ljava/lang/Object;
     move-object v7, v1
 
     .local v7, "$this$getOrPut$iv$iv":Ljava/util/Map;
     const/4 v8, 0x0
 
-    .line 3769
+    .line 3877
     .local v8, "$i$f$getOrPut":I
     invoke-interface {v7, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v9
 
-    .line 3770
+    .line 3878
     .local v9, "value$iv$iv":Ljava/lang/Object;
     if-nez v9, :cond_0
 
-    .line 3771
+    .line 3879
     const/4 v10, 0x0
 
-    .line 3768
+    .line 3876
     .local v10, "$i$a$-getOrPut-CollectionsKt___CollectionsKt$groupByTo$list$2$iv":I
     new-instance v11, Ljava/util/ArrayList;
 
@@ -6777,29 +6566,29 @@
 
     check-cast v11, Ljava/util/List;
 
-    .line 3771
+    .line 3879
     .end local v10    # "$i$a$-getOrPut-CollectionsKt___CollectionsKt$groupByTo$list$2$iv":I
     nop
 
-    .line 3772
+    .line 3880
     .local v11, "answer$iv$iv":Ljava/lang/Object;
     invoke-interface {v7, v6, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3773
+    .line 3881
     nop
 
     .end local v11    # "answer$iv$iv":Ljava/lang/Object;
     goto :goto_1
 
-    .line 3775
+    .line 3883
     :cond_0
     move-object v11, v9
 
-    .line 3770
+    .line 3878
     :goto_1
     nop
 
-    .line 3768
+    .line 3876
     .end local v7    # "$this$getOrPut$iv$iv":Ljava/util/Map;
     .end local v8    # "$i$f$getOrPut":I
     .end local v9    # "value$iv$iv":Ljava/lang/Object;
@@ -6807,7 +6596,7 @@
 
     check-cast v7, Ljava/util/List;
 
-    .line 3776
+    .line 3884
     .local v7, "list$iv":Ljava/util/List;
     invoke-interface {p2, v5}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -6819,12 +6608,12 @@
     .end local v7    # "list$iv":Ljava/util/List;
     goto :goto_0
 
-    .line 3778
+    .line 3886
     .end local v5    # "element$iv":Ljava/lang/Object;
     :cond_1
     nop
 
-    .line 1498
+    .line 1504
     .end local v1    # "destination$iv":Ljava/util/Map;
     .end local v2    # "$this$groupByTo$iv":Ljava/lang/Iterable;
     .end local v3    # "$i$f$groupByTo":I
@@ -6868,7 +6657,7 @@
 
     const/4 v0, 0x0
 
-    .line 1510
+    .line 1516
     .local v0, "$i$f$groupByTo":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -6885,33 +6674,33 @@
 
     move-result-object v2
 
-    .line 1511
+    .line 1517
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 
-    .line 1512
+    .line 1518
     .local v3, "key":Ljava/lang/Object;
     move-object v4, p1
 
     .local v4, "$this$getOrPut$iv":Ljava/util/Map;
     const/4 v5, 0x0
 
-    .line 3779
+    .line 3887
     .local v5, "$i$f$getOrPut":I
     invoke-interface {v4, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v6
 
-    .line 3780
+    .line 3888
     .local v6, "value$iv":Ljava/lang/Object;
     if-nez v6, :cond_0
 
-    .line 3781
+    .line 3889
     const/4 v7, 0x0
 
-    .line 1512
+    .line 1518
     .local v7, "$i$a$-getOrPut-CollectionsKt___CollectionsKt$groupByTo$list$1":I
     new-instance v8, Ljava/util/ArrayList;
 
@@ -6919,29 +6708,29 @@
 
     check-cast v8, Ljava/util/List;
 
-    .line 3781
+    .line 3889
     .end local v7    # "$i$a$-getOrPut-CollectionsKt___CollectionsKt$groupByTo$list$1":I
     nop
 
-    .line 3782
+    .line 3890
     .local v8, "answer$iv":Ljava/lang/Object;
     invoke-interface {v4, v3, v8}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3783
+    .line 3891
     nop
 
     .end local v8    # "answer$iv":Ljava/lang/Object;
     goto :goto_1
 
-    .line 3785
+    .line 3893
     :cond_0
     move-object v8, v6
 
-    .line 3780
+    .line 3888
     :goto_1
     nop
 
-    .line 1512
+    .line 1518
     .end local v4    # "$this$getOrPut$iv":Ljava/util/Map;
     .end local v5    # "$i$f$getOrPut":I
     .end local v6    # "value$iv":Ljava/lang/Object;
@@ -6949,7 +6738,7 @@
 
     check-cast v4, Ljava/util/List;
 
-    .line 1513
+    .line 1519
     .local v4, "list":Ljava/util/List;
     invoke-interface {v4, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -6957,7 +6746,7 @@
     .end local v4    # "list":Ljava/util/List;
     goto :goto_0
 
-    .line 1515
+    .line 1521
     .end local v2    # "element":Ljava/lang/Object;
     :cond_1
     return-object p1
@@ -7009,7 +6798,7 @@
 
     const/4 v0, 0x0
 
-    .line 1528
+    .line 1534
     .local v0, "$i$f$groupByTo":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -7026,33 +6815,33 @@
 
     move-result-object v2
 
-    .line 1529
+    .line 1535
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 
-    .line 1530
+    .line 1536
     .local v3, "key":Ljava/lang/Object;
     move-object v4, p1
 
     .local v4, "$this$getOrPut$iv":Ljava/util/Map;
     const/4 v5, 0x0
 
-    .line 3786
+    .line 3894
     .local v5, "$i$f$getOrPut":I
     invoke-interface {v4, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v6
 
-    .line 3787
+    .line 3895
     .local v6, "value$iv":Ljava/lang/Object;
     if-nez v6, :cond_0
 
-    .line 3788
+    .line 3896
     const/4 v7, 0x0
 
-    .line 1530
+    .line 1536
     .local v7, "$i$a$-getOrPut-CollectionsKt___CollectionsKt$groupByTo$list$2":I
     new-instance v8, Ljava/util/ArrayList;
 
@@ -7060,29 +6849,29 @@
 
     check-cast v8, Ljava/util/List;
 
-    .line 3788
+    .line 3896
     .end local v7    # "$i$a$-getOrPut-CollectionsKt___CollectionsKt$groupByTo$list$2":I
     nop
 
-    .line 3789
+    .line 3897
     .local v8, "answer$iv":Ljava/lang/Object;
     invoke-interface {v4, v3, v8}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 3790
+    .line 3898
     nop
 
     .end local v8    # "answer$iv":Ljava/lang/Object;
     goto :goto_1
 
-    .line 3792
+    .line 3900
     :cond_0
     move-object v8, v6
 
-    .line 3787
+    .line 3895
     :goto_1
     nop
 
-    .line 1530
+    .line 1536
     .end local v4    # "$this$getOrPut$iv":Ljava/util/Map;
     .end local v5    # "$i$f$getOrPut":I
     .end local v6    # "value$iv":Ljava/lang/Object;
@@ -7090,7 +6879,7 @@
 
     check-cast v4, Ljava/util/List;
 
-    .line 1531
+    .line 1537
     .local v4, "list":Ljava/util/List;
     invoke-interface {p3, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -7102,7 +6891,7 @@
     .end local v4    # "list":Ljava/util/List;
     goto :goto_0
 
-    .line 1533
+    .line 1539
     .end local v2    # "element":Ljava/lang/Object;
     :cond_1
     return-object p1
@@ -7138,7 +6927,7 @@
 
     const/4 v0, 0x0
 
-    .line 1544
+    .line 1550
     .local v0, "$i$f$groupingBy":I
     new-instance v1, Lkotlin/collections/CollectionsKt___CollectionsKt$groupingBy$1;
 
@@ -7263,7 +7052,7 @@
 .end method
 
 .method public static final indexOfFirst(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)I
-    .locals 7
+    .locals 5
     .param p0, "$this$indexOfFirst"    # Ljava/lang/Iterable;
     .param p1, "predicate"    # Lkotlin/jvm/functions/Function1;
     .annotation system Ldalvik/annotation/Signature;
@@ -7305,7 +7094,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_3
+    if-eqz v3, :cond_2
 
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -7313,36 +7102,12 @@
 
     .line 348
     .local v3, "item":Ljava/lang/Object;
-    if-gez v1, :cond_1
-
-    const/4 v4, 0x3
-
-    const/4 v5, 0x0
-
-    const/4 v6, 0x1
-
-    invoke-static {v6, v4, v5}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_0
+    if-gez v1, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
-    :cond_0
-    new-instance v2, Ljava/lang/ArithmeticException;
-
-    const-string v4, "Index overflow has happened."
-
-    invoke-direct {v2, v4}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v2
-
     .line 349
-    :cond_1
-    :goto_1
+    :cond_0
     invoke-interface {p1, v3}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
@@ -7353,13 +7118,13 @@
 
     move-result v4
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_1
 
     .line 350
     return v1
 
     .line 351
-    :cond_2
+    :cond_1
     nop
 
     .end local v3    # "item":Ljava/lang/Object;
@@ -7368,7 +7133,7 @@
     goto :goto_0
 
     .line 353
-    :cond_3
+    :cond_2
     const/4 v2, -0x1
 
     return v2
@@ -7457,7 +7222,7 @@
 .end method
 
 .method public static final indexOfLast(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)I
-    .locals 8
+    .locals 6
     .param p0, "$this$indexOfLast"    # Ljava/lang/Iterable;
     .param p1, "predicate"    # Lkotlin/jvm/functions/Function1;
     .annotation system Ldalvik/annotation/Signature;
@@ -7503,7 +7268,7 @@
 
     move-result v4
 
-    if-eqz v4, :cond_3
+    if-eqz v4, :cond_2
 
     invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -7511,36 +7276,12 @@
 
     .line 376
     .local v4, "item":Ljava/lang/Object;
-    if-gez v2, :cond_1
-
-    const/4 v5, 0x3
-
-    const/4 v6, 0x0
-
-    const/4 v7, 0x1
-
-    invoke-static {v7, v5, v6}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_0
+    if-gez v2, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
-    :cond_0
-    new-instance v3, Ljava/lang/ArithmeticException;
-
-    const-string v5, "Index overflow has happened."
-
-    invoke-direct {v3, v5}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v3
-
     .line 377
-    :cond_1
-    :goto_1
+    :cond_0
     invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
@@ -7551,13 +7292,13 @@
 
     move-result v5
 
-    if-eqz v5, :cond_2
+    if-eqz v5, :cond_1
 
     .line 378
     move v1, v2
 
     .line 379
-    :cond_2
+    :cond_1
     nop
 
     .end local v4    # "item":Ljava/lang/Object;
@@ -7566,7 +7307,7 @@
     goto :goto_0
 
     .line 381
-    :cond_3
+    :cond_2
     return v1
 .end method
 
@@ -7674,12 +7415,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1681
+    .line 1687
     invoke-static {p0}, Lkotlin/collections/CollectionsKt;->toMutableSet(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v0
 
-    .line 1682
+    .line 1688
     .local v0, "set":Ljava/util/Set;
     move-object v1, v0
 
@@ -7687,7 +7428,7 @@
 
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->retainAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    .line 1683
+    .line 1689
     return-object v0
 .end method
 
@@ -7746,13 +7487,13 @@
 
     invoke-static {p6, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3488
+    .line 3596
     invoke-interface {p1, p3}, Ljava/lang/Appendable;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
 
-    .line 3489
+    .line 3597
     const/4 v0, 0x0
 
-    .line 3490
+    .line 3598
     .local v0, "count":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -7769,7 +7510,7 @@
 
     move-result-object v2
 
-    .line 3491
+    .line 3599
     .local v2, "element":Ljava/lang/Object;
     add-int/lit8 v0, v0, 0x1
 
@@ -7779,7 +7520,7 @@
 
     invoke-interface {p1, p2}, Ljava/lang/Appendable;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
 
-    .line 3492
+    .line 3600
     :cond_0
     if-ltz p5, :cond_2
 
@@ -7787,18 +7528,18 @@
 
     goto :goto_1
 
-    .line 3494
+    .line 3602
     :cond_1
     goto :goto_2
 
-    .line 3493
+    .line 3601
     :cond_2
     :goto_1
     invoke-static {p1, v2, p7}, Lkotlin/text/StringsKt;->appendElement(Ljava/lang/Appendable;Ljava/lang/Object;Lkotlin/jvm/functions/Function1;)V
 
     goto :goto_0
 
-    .line 3496
+    .line 3604
     .end local v2    # "element":Ljava/lang/Object;
     :cond_3
     :goto_2
@@ -7808,18 +7549,18 @@
 
     invoke-interface {p1, p6}, Ljava/lang/Appendable;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
 
-    .line 3497
+    .line 3605
     :cond_4
     invoke-interface {p1, p4}, Ljava/lang/Appendable;->append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
 
-    .line 3498
+    .line 3606
     return-object p1
 .end method
 
 .method public static synthetic joinTo$default(Ljava/lang/Iterable;Ljava/lang/Appendable;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;ILjava/lang/CharSequence;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/Appendable;
     .locals 6
 
-    .line 3487
+    .line 3595
     and-int/lit8 v0, p8, 0x2
 
     if-eqz v0, :cond_0
@@ -7972,7 +7713,7 @@
 
     invoke-static {p5, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3510
+    .line 3618
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8025,7 +7766,7 @@
 .method public static synthetic joinToString$default(Ljava/lang/Iterable;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;ILjava/lang/CharSequence;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/String;
     .locals 1
 
-    .line 3509
+    .line 3617
     and-int/lit8 p8, p7, 0x1
 
     if-eqz p8, :cond_0
@@ -8850,7 +8591,7 @@
 
     const/4 v0, 0x0
 
-    .line 1557
+    .line 1563
     .local v0, "$i$f$map":I
     new-instance v1, Ljava/util/ArrayList;
 
@@ -8870,7 +8611,7 @@
     .local v2, "$this$mapTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3793
+    .line 3901
     .local v3, "$i$f$mapTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -8887,7 +8628,7 @@
 
     move-result-object v5
 
-    .line 3794
+    .line 3902
     .local v5, "item$iv":Ljava/lang/Object;
     invoke-interface {p1, v5}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -8897,7 +8638,7 @@
 
     goto :goto_0
 
-    .line 3795
+    .line 3903
     .end local v5    # "item$iv":Ljava/lang/Object;
     :cond_0
     nop
@@ -8907,12 +8648,12 @@
     .end local v3    # "$i$f$mapTo":I
     check-cast v1, Ljava/util/List;
 
-    .line 1557
+    .line 1563
     return-object v1
 .end method
 
 .method public static final mapIndexed(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function2;)Ljava/util/List;
-    .locals 11
+    .locals 8
     .param p0, "$this$mapIndexed"    # Ljava/lang/Iterable;
     .param p1, "transform"    # Lkotlin/jvm/functions/Function2;
     .annotation system Ldalvik/annotation/Signature;
@@ -8943,7 +8684,7 @@
 
     const/4 v0, 0x0
 
-    .line 1567
+    .line 1573
     .local v0, "$i$f$mapIndexed":I
     new-instance v1, Ljava/util/ArrayList;
 
@@ -8963,11 +8704,11 @@
     .local v2, "$this$mapIndexedTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3796
+    .line 3904
     .local v3, "$i$f$mapIndexedTo":I
     const/4 v4, 0x0
 
-    .line 3797
+    .line 3905
     .local v4, "index$iv":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -8978,47 +8719,23 @@
 
     move-result v6
 
-    if-eqz v6, :cond_2
+    if-eqz v6, :cond_1
 
     invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v6
 
-    .line 3798
+    .line 3906
     .local v6, "item$iv":Ljava/lang/Object;
     add-int/lit8 v7, v4, 0x1
 
     .end local v4    # "index$iv":I
     .local v7, "index$iv":I
-    if-gez v4, :cond_1
-
-    const/4 v8, 0x3
-
-    const/4 v9, 0x0
-
-    const/4 v10, 0x1
-
-    invoke-static {v10, v8, v9}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v8
-
-    if-eqz v8, :cond_0
+    if-gez v4, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_0
-    new-instance v4, Ljava/lang/ArithmeticException;
-
-    const-string v5, "Index overflow has happened."
-
-    invoke-direct {v4, v5}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v4
-
-    :cond_1
-    :goto_1
     invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
@@ -9033,11 +8750,11 @@
 
     goto :goto_0
 
-    .line 3799
+    .line 3907
     .end local v6    # "item$iv":Ljava/lang/Object;
     .end local v7    # "index$iv":I
     .restart local v4    # "index$iv":I
-    :cond_2
+    :cond_1
     nop
 
     .end local v1    # "destination$iv":Ljava/util/Collection;
@@ -9046,7 +8763,7 @@
     .end local v4    # "index$iv":I
     check-cast v1, Ljava/util/List;
 
-    .line 1567
+    .line 1573
     return-object v1
 .end method
 
@@ -9082,7 +8799,7 @@
 
     const/4 v0, 0x0
 
-    .line 1577
+    .line 1583
     .local v0, "$i$f$mapIndexedNotNull":I
     new-instance v1, Ljava/util/ArrayList;
 
@@ -9096,18 +8813,18 @@
     .local v2, "$this$mapIndexedNotNullTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3800
+    .line 3908
     .local v3, "$i$f$mapIndexedNotNullTo":I
     move-object v4, v2
 
     .local v4, "$this$forEachIndexed$iv$iv":Ljava/lang/Iterable;
     const/4 v5, 0x0
 
-    .line 3801
+    .line 3909
     .local v5, "$i$f$forEachIndexed":I
     const/4 v6, 0x0
 
-    .line 3802
+    .line 3910
     .local v6, "index$iv$iv":I
     invoke-interface {v4}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -9118,7 +8835,7 @@
 
     move-result v8
 
-    if-eqz v8, :cond_3
+    if-eqz v8, :cond_2
 
     invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -9129,42 +8846,18 @@
 
     .end local v6    # "index$iv$iv":I
     .local v9, "index$iv$iv":I
-    if-gez v6, :cond_1
-
-    const/4 v10, 0x3
-
-    const/4 v11, 0x0
-
-    const/4 v12, 0x1
-
-    invoke-static {v12, v10, v11}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v10
-
-    if-eqz v10, :cond_0
+    if-gez v6, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
-    :cond_0
-    new-instance v6, Ljava/lang/ArithmeticException;
-
-    const-string v7, "Index overflow has happened."
-
-    invoke-direct {v6, v7}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v6
-
     .local v6, "index$iv":I
-    :cond_1
-    :goto_1
+    :cond_0
     move-object v10, v8
 
     .local v10, "element$iv":Ljava/lang/Object;
     const/4 v11, 0x0
 
-    .line 3800
+    .line 3908
     .local v11, "$i$a$-forEachIndexed-CollectionsKt___CollectionsKt$mapIndexedNotNullTo$1$iv":I
     invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -9174,35 +8867,35 @@
 
     move-result-object v12
 
-    if-eqz v12, :cond_2
+    if-eqz v12, :cond_1
 
-    .line 3803
+    .line 3911
     .local v12, "it$iv":Ljava/lang/Object;
     const/4 v13, 0x0
 
-    .line 3800
+    .line 3908
     .local v13, "$i$a$-let-CollectionsKt___CollectionsKt$mapIndexedNotNullTo$1$1$iv":I
     invoke-interface {v1, v12}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    .line 3802
+    .line 3910
     .end local v6    # "index$iv":I
     .end local v10    # "element$iv":Ljava/lang/Object;
     .end local v11    # "$i$a$-forEachIndexed-CollectionsKt___CollectionsKt$mapIndexedNotNullTo$1$iv":I
     .end local v12    # "it$iv":Ljava/lang/Object;
     .end local v13    # "$i$a$-let-CollectionsKt___CollectionsKt$mapIndexedNotNullTo$1$1$iv":I
-    :cond_2
+    :cond_1
     move v6, v9
 
     .end local v8    # "item$iv$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3804
+    .line 3912
     .end local v9    # "index$iv$iv":I
     .local v6, "index$iv$iv":I
-    :cond_3
+    :cond_2
     nop
 
-    .line 3805
+    .line 3913
     .end local v4    # "$this$forEachIndexed$iv$iv":Ljava/lang/Iterable;
     .end local v5    # "$i$f$forEachIndexed":I
     .end local v6    # "index$iv$iv":I
@@ -9213,7 +8906,7 @@
     .end local v3    # "$i$f$mapIndexedNotNullTo":I
     check-cast v1, Ljava/util/List;
 
-    .line 1577
+    .line 1583
     return-object v1
 .end method
 
@@ -9254,18 +8947,18 @@
 
     const/4 v0, 0x0
 
-    .line 1587
+    .line 1593
     .local v0, "$i$f$mapIndexedNotNullTo":I
     move-object v1, p0
 
     .local v1, "$this$forEachIndexed$iv":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 3806
+    .line 3914
     .local v2, "$i$f$forEachIndexed":I
     const/4 v3, 0x0
 
-    .line 3807
+    .line 3915
     .local v3, "index$iv":I
     invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -9276,7 +8969,7 @@
 
     move-result v5
 
-    if-eqz v5, :cond_3
+    if-eqz v5, :cond_2
 
     invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -9287,42 +8980,18 @@
 
     .end local v3    # "index$iv":I
     .local v6, "index$iv":I
-    if-gez v3, :cond_1
-
-    const/4 v7, 0x3
-
-    const/4 v8, 0x0
-
-    const/4 v9, 0x1
-
-    invoke-static {v9, v7, v8}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_0
+    if-gez v3, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
-    :cond_0
-    new-instance v3, Ljava/lang/ArithmeticException;
-
-    const-string v4, "Index overflow has happened."
-
-    invoke-direct {v3, v4}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v3
-
     .local v3, "index":I
-    :cond_1
-    :goto_1
+    :cond_0
     move-object v7, v5
 
     .local v7, "element":Ljava/lang/Object;
     const/4 v8, 0x0
 
-    .line 1587
+    .line 1593
     .local v8, "$i$a$-forEachIndexed-CollectionsKt___CollectionsKt$mapIndexedNotNullTo$1":I
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -9332,35 +9001,35 @@
 
     move-result-object v9
 
-    if-eqz v9, :cond_2
+    if-eqz v9, :cond_1
 
-    .line 3702
+    .line 3810
     .local v9, "it":Ljava/lang/Object;
     const/4 v10, 0x0
 
-    .line 1587
+    .line 1593
     .local v10, "$i$a$-let-CollectionsKt___CollectionsKt$mapIndexedNotNullTo$1$1":I
     invoke-interface {p1, v9}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    .line 3807
+    .line 3915
     .end local v3    # "index":I
     .end local v7    # "element":Ljava/lang/Object;
     .end local v8    # "$i$a$-forEachIndexed-CollectionsKt___CollectionsKt$mapIndexedNotNullTo$1":I
     .end local v9    # "it":Ljava/lang/Object;
     .end local v10    # "$i$a$-let-CollectionsKt___CollectionsKt$mapIndexedNotNullTo$1$1":I
-    :cond_2
+    :cond_1
     move v3, v6
 
     .end local v5    # "item$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3808
+    .line 3916
     .end local v6    # "index$iv":I
     .local v3, "index$iv":I
-    :cond_3
+    :cond_2
     nop
 
-    .line 1588
+    .line 1594
     .end local v1    # "$this$forEachIndexed$iv":Ljava/lang/Iterable;
     .end local v2    # "$i$f$forEachIndexed":I
     .end local v3    # "index$iv":I
@@ -9368,7 +9037,7 @@
 .end method
 
 .method public static final mapIndexedTo(Ljava/lang/Iterable;Ljava/util/Collection;Lkotlin/jvm/functions/Function2;)Ljava/util/Collection;
-    .locals 8
+    .locals 5
     .param p0, "$this$mapIndexedTo"    # Ljava/lang/Iterable;
     .param p1, "destination"    # Ljava/util/Collection;
     .param p2, "transform"    # Lkotlin/jvm/functions/Function2;
@@ -9404,11 +9073,11 @@
 
     const/4 v0, 0x0
 
-    .line 1598
+    .line 1604
     .local v0, "$i$f$mapIndexedTo":I
     const/4 v1, 0x0
 
-    .line 1599
+    .line 1605
     .local v1, "index":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -9419,47 +9088,23 @@
 
     move-result v3
 
-    if-eqz v3, :cond_2
+    if-eqz v3, :cond_1
 
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
 
-    .line 1600
+    .line 1606
     .local v3, "item":Ljava/lang/Object;
     add-int/lit8 v4, v1, 0x1
 
     .end local v1    # "index":I
     .local v4, "index":I
-    if-gez v1, :cond_1
-
-    const/4 v5, 0x3
-
-    const/4 v6, 0x0
-
-    const/4 v7, 0x1
-
-    invoke-static {v7, v5, v6}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_0
+    if-gez v1, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_0
-    new-instance v1, Ljava/lang/ArithmeticException;
-
-    const-string v2, "Index overflow has happened."
-
-    invoke-direct {v1, v2}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v1
-
-    :cond_1
-    :goto_1
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
@@ -9474,11 +9119,11 @@
 
     goto :goto_0
 
-    .line 1601
+    .line 1607
     .end local v3    # "item":Ljava/lang/Object;
     .end local v4    # "index":I
     .restart local v1    # "index":I
-    :cond_2
+    :cond_1
     return-object p1
 .end method
 
@@ -9512,7 +9157,7 @@
 
     const/4 v0, 0x0
 
-    .line 1611
+    .line 1617
     .local v0, "$i$f$mapNotNull":I
     new-instance v1, Ljava/util/ArrayList;
 
@@ -9526,14 +9171,14 @@
     .local v2, "$this$mapNotNullTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3809
+    .line 3917
     .local v3, "$i$f$mapNotNullTo":I
     move-object v4, v2
 
     .local v4, "$this$forEach$iv$iv":Ljava/lang/Iterable;
     const/4 v5, 0x0
 
-    .line 3810
+    .line 3918
     .local v5, "$i$f$forEach":I
     invoke-interface {v4}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -9556,7 +9201,7 @@
     .local v8, "element$iv":Ljava/lang/Object;
     const/4 v9, 0x0
 
-    .line 3809
+    .line 3917
     .local v9, "$i$a$-forEach-CollectionsKt___CollectionsKt$mapNotNullTo$1$iv":I
     invoke-interface {p1, v8}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9564,15 +9209,15 @@
 
     if-eqz v10, :cond_0
 
-    .line 3811
+    .line 3919
     .local v10, "it$iv":Ljava/lang/Object;
     const/4 v11, 0x0
 
-    .line 3809
+    .line 3917
     .local v11, "$i$a$-let-CollectionsKt___CollectionsKt$mapNotNullTo$1$1$iv":I
     invoke-interface {v1, v10}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    .line 3810
+    .line 3918
     .end local v8    # "element$iv":Ljava/lang/Object;
     .end local v9    # "$i$a$-forEach-CollectionsKt___CollectionsKt$mapNotNullTo$1$iv":I
     .end local v10    # "it$iv":Ljava/lang/Object;
@@ -9583,11 +9228,11 @@
     .end local v7    # "element$iv$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3812
+    .line 3920
     :cond_1
     nop
 
-    .line 3813
+    .line 3921
     .end local v4    # "$this$forEach$iv$iv":Ljava/lang/Iterable;
     .end local v5    # "$i$f$forEach":I
     nop
@@ -9597,7 +9242,7 @@
     .end local v3    # "$i$f$mapNotNullTo":I
     check-cast v1, Ljava/util/List;
 
-    .line 1611
+    .line 1617
     return-object v1
 .end method
 
@@ -9636,14 +9281,14 @@
 
     const/4 v0, 0x0
 
-    .line 1619
+    .line 1625
     .local v0, "$i$f$mapNotNullTo":I
     move-object v1, p0
 
     .local v1, "$this$forEach$iv":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 3814
+    .line 3922
     .local v2, "$i$f$forEach":I
     invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -9666,7 +9311,7 @@
     .local v5, "element":Ljava/lang/Object;
     const/4 v6, 0x0
 
-    .line 1619
+    .line 1625
     .local v6, "$i$a$-forEach-CollectionsKt___CollectionsKt$mapNotNullTo$1":I
     invoke-interface {p2, v5}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9674,15 +9319,15 @@
 
     if-eqz v7, :cond_0
 
-    .line 3702
+    .line 3810
     .local v7, "it":Ljava/lang/Object;
     const/4 v8, 0x0
 
-    .line 1619
+    .line 1625
     .local v8, "$i$a$-let-CollectionsKt___CollectionsKt$mapNotNullTo$1$1":I
     invoke-interface {p1, v7}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    .line 3814
+    .line 3922
     .end local v5    # "element":Ljava/lang/Object;
     .end local v6    # "$i$a$-forEach-CollectionsKt___CollectionsKt$mapNotNullTo$1":I
     .end local v7    # "it":Ljava/lang/Object;
@@ -9693,11 +9338,11 @@
     .end local v4    # "element$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3815
+    .line 3923
     :cond_1
     nop
 
-    .line 1620
+    .line 1626
     .end local v1    # "$this$forEach$iv":Ljava/lang/Iterable;
     .end local v2    # "$i$f$forEach":I
     return-object p1
@@ -9738,7 +9383,7 @@
 
     const/4 v0, 0x0
 
-    .line 1628
+    .line 1634
     .local v0, "$i$f$mapTo":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -9755,7 +9400,7 @@
 
     move-result-object v2
 
-    .line 1629
+    .line 1635
     .local v2, "item":Ljava/lang/Object;
     invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9765,7 +9410,7 @@
 
     goto :goto_0
 
-    .line 1630
+    .line 1636
     .end local v2    # "item":Ljava/lang/Object;
     :cond_0
     return-object p1
@@ -9799,13 +9444,13 @@
 
     const/4 v0, 0x0
 
-    .line 1971
+    .line 1999
     .local v0, "$i$f$maxByOrNull":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 1972
+    .line 2000
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -9817,13 +9462,13 @@
 
     return-object v2
 
-    .line 1973
+    .line 2001
     :cond_0
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 1974
+    .line 2002
     .local v2, "maxElem":Ljava/lang/Object;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -9833,7 +9478,7 @@
 
     return-object v2
 
-    .line 1975
+    .line 2003
     :cond_1
     invoke-interface {p1, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9841,14 +9486,14 @@
 
     check-cast v3, Ljava/lang/Comparable;
 
-    .line 1977
+    .line 2005
     .local v3, "maxValue":Ljava/lang/Comparable;
     :cond_2
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v4
 
-    .line 1978
+    .line 2006
     .local v4, "e":Ljava/lang/Object;
     invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9856,7 +9501,7 @@
 
     check-cast v5, Ljava/lang/Comparable;
 
-    .line 1979
+    .line 2007
     .local v5, "v":Ljava/lang/Comparable;
     invoke-interface {v3, v5}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -9864,13 +9509,13 @@
 
     if-gez v6, :cond_3
 
-    .line 1980
+    .line 2008
     move-object v2, v4
 
-    .line 1981
+    .line 2009
     move-object v3, v5
 
-    .line 1983
+    .line 2011
     .end local v4    # "e":Ljava/lang/Object;
     .end local v5    # "v":Ljava/lang/Comparable;
     :cond_3
@@ -9880,7 +9525,7 @@
 
     if-nez v4, :cond_2
 
-    .line 1984
+    .line 2012
     return-object v2
 .end method
 
@@ -9912,13 +9557,13 @@
 
     const/4 v0, 0x0
 
-    .line 1948
+    .line 1969
     .local v0, "$i$f$maxByOrThrow":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 1949
+    .line 1970
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -9926,12 +9571,12 @@
 
     if-eqz v2, :cond_3
 
-    .line 1950
+    .line 1971
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 1951
+    .line 1972
     .local v2, "maxElem":Ljava/lang/Object;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -9941,7 +9586,7 @@
 
     return-object v2
 
-    .line 1952
+    .line 1973
     :cond_0
     invoke-interface {p1, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9949,14 +9594,14 @@
 
     check-cast v3, Ljava/lang/Comparable;
 
-    .line 1954
+    .line 1975
     .local v3, "maxValue":Ljava/lang/Comparable;
     :cond_1
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v4
 
-    .line 1955
+    .line 1976
     .local v4, "e":Ljava/lang/Object;
     invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -9964,7 +9609,7 @@
 
     check-cast v5, Ljava/lang/Comparable;
 
-    .line 1956
+    .line 1977
     .local v5, "v":Ljava/lang/Comparable;
     invoke-interface {v3, v5}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -9972,13 +9617,13 @@
 
     if-gez v6, :cond_2
 
-    .line 1957
+    .line 1978
     move-object v2, v4
 
-    .line 1958
+    .line 1979
     move-object v3, v5
 
-    .line 1960
+    .line 1981
     .end local v4    # "e":Ljava/lang/Object;
     .end local v5    # "v":Ljava/lang/Comparable;
     :cond_2
@@ -9988,10 +9633,10 @@
 
     if-nez v4, :cond_1
 
-    .line 1961
+    .line 1982
     return-object v2
 
-    .line 1949
+    .line 1970
     .end local v2    # "maxElem":Ljava/lang/Object;
     .end local v3    # "maxValue":Ljava/lang/Comparable;
     :cond_3
@@ -10028,12 +9673,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2000
+    .line 2030
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2001
+    .line 2031
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10041,7 +9686,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 2002
+    .line 2032
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -10056,7 +9701,7 @@
 
     move-result-wide v1
 
-    .line 2003
+    .line 2033
     .local v1, "maxValue":D
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -10065,7 +9710,7 @@
 
     if-eqz v3, :cond_0
 
-    .line 2004
+    .line 2034
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -10080,7 +9725,7 @@
 
     move-result-wide v3
 
-    .line 2005
+    .line 2035
     .local v3, "v":D
     invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(DD)D
 
@@ -10089,11 +9734,11 @@
     .end local v3    # "v":D
     goto :goto_0
 
-    .line 2007
+    .line 2037
     :cond_0
     return-wide v1
 
-    .line 2001
+    .line 2031
     .end local v1    # "maxValue":D
     :cond_1
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -10129,12 +9774,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2023
+    .line 2055
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2024
+    .line 2056
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10142,7 +9787,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 2025
+    .line 2057
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -10157,7 +9802,7 @@
 
     move-result v1
 
-    .line 2026
+    .line 2058
     .local v1, "maxValue":F
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -10166,7 +9811,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 2027
+    .line 2059
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -10181,7 +9826,7 @@
 
     move-result v2
 
-    .line 2028
+    .line 2060
     .local v2, "v":F
     invoke-static {v1, v2}, Ljava/lang/Math;->max(FF)F
 
@@ -10190,11 +9835,11 @@
     .end local v2    # "v":F
     goto :goto_0
 
-    .line 2030
+    .line 2062
     :cond_0
     return v1
 
-    .line 2024
+    .line 2056
     .end local v1    # "maxValue":F
     :cond_1
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -10230,12 +9875,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2044
+    .line 2080
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2045
+    .line 2081
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10243,7 +9888,7 @@
 
     if-eqz v1, :cond_2
 
-    .line 2046
+    .line 2082
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -10254,7 +9899,7 @@
 
     check-cast v1, Ljava/lang/Comparable;
 
-    .line 2047
+    .line 2083
     .local v1, "maxValue":Ljava/lang/Comparable;
     :cond_0
     :goto_0
@@ -10264,7 +9909,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 2048
+    .line 2084
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -10275,7 +9920,7 @@
 
     check-cast v2, Ljava/lang/Comparable;
 
-    .line 2049
+    .line 2085
     .local v2, "v":Ljava/lang/Comparable;
     invoke-interface {v1, v2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -10283,17 +9928,17 @@
 
     if-gez v3, :cond_0
 
-    .line 2050
+    .line 2086
     move-object v1, v2
 
     .end local v2    # "v":Ljava/lang/Comparable;
     goto :goto_0
 
-    .line 2053
+    .line 2089
     :cond_1
     return-object v1
 
-    .line 2045
+    .line 2081
     .end local v1    # "maxValue":Ljava/lang/Comparable;
     :cond_2
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -10329,12 +9974,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2107
+    .line 2151
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2108
+    .line 2152
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10346,7 +9991,7 @@
 
     return-object v1
 
-    .line 2109
+    .line 2153
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -10358,7 +10003,7 @@
 
     check-cast v1, Ljava/lang/Comparable;
 
-    .line 2110
+    .line 2154
     .local v1, "maxValue":Ljava/lang/Comparable;
     :cond_1
     :goto_0
@@ -10368,7 +10013,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 2111
+    .line 2155
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -10379,7 +10024,7 @@
 
     check-cast v2, Ljava/lang/Comparable;
 
-    .line 2112
+    .line 2156
     .local v2, "v":Ljava/lang/Comparable;
     invoke-interface {v1, v2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -10387,13 +10032,13 @@
 
     if-gez v3, :cond_1
 
-    .line 2113
+    .line 2157
     move-object v1, v2
 
     .end local v2    # "v":Ljava/lang/Comparable;
     goto :goto_0
 
-    .line 2116
+    .line 2160
     :cond_2
     return-object v1
 .end method
@@ -10425,12 +10070,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2067
+    .line 2105
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2068
+    .line 2106
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10442,7 +10087,7 @@
 
     return-object v1
 
-    .line 2069
+    .line 2107
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -10458,7 +10103,7 @@
 
     move-result-wide v1
 
-    .line 2070
+    .line 2108
     .local v1, "maxValue":D
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -10467,7 +10112,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 2071
+    .line 2109
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -10482,7 +10127,7 @@
 
     move-result-wide v3
 
-    .line 2072
+    .line 2110
     .local v3, "v":D
     invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(DD)D
 
@@ -10491,7 +10136,7 @@
     .end local v3    # "v":D
     goto :goto_0
 
-    .line 2074
+    .line 2112
     :cond_1
     invoke-static {v1, v2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
@@ -10527,12 +10172,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2088
+    .line 2128
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2089
+    .line 2129
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10544,7 +10189,7 @@
 
     return-object v1
 
-    .line 2090
+    .line 2130
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -10560,7 +10205,7 @@
 
     move-result v1
 
-    .line 2091
+    .line 2131
     .local v1, "maxValue":F
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -10569,7 +10214,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 2092
+    .line 2132
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -10584,7 +10229,7 @@
 
     move-result v2
 
-    .line 2093
+    .line 2133
     .local v2, "v":F
     invoke-static {v1, v2}, Ljava/lang/Math;->max(FF)F
 
@@ -10593,7 +10238,7 @@
     .end local v2    # "v":F
     goto :goto_0
 
-    .line 2095
+    .line 2135
     :cond_1
     invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -10635,12 +10280,12 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2130
+    .line 2178
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2131
+    .line 2179
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10648,7 +10293,7 @@
 
     if-eqz v1, :cond_2
 
-    .line 2132
+    .line 2180
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -10657,7 +10302,7 @@
 
     move-result-object v1
 
-    .line 2133
+    .line 2181
     .local v1, "maxValue":Ljava/lang/Object;
     :cond_0
     :goto_0
@@ -10667,7 +10312,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 2134
+    .line 2182
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -10676,7 +10321,7 @@
 
     move-result-object v2
 
-    .line 2135
+    .line 2183
     .local v2, "v":Ljava/lang/Object;
     invoke-interface {p1, v1, v2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
 
@@ -10684,17 +10329,17 @@
 
     if-gez v3, :cond_0
 
-    .line 2136
+    .line 2184
     move-object v1, v2
 
     .end local v2    # "v":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2139
+    .line 2187
     :cond_1
     return-object v1
 
-    .line 2131
+    .line 2179
     .end local v1    # "maxValue":Ljava/lang/Object;
     :cond_2
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -10737,12 +10382,12 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2151
+    .line 2203
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2152
+    .line 2204
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10754,7 +10399,7 @@
 
     return-object v1
 
-    .line 2153
+    .line 2205
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -10764,7 +10409,7 @@
 
     move-result-object v1
 
-    .line 2154
+    .line 2206
     .local v1, "maxValue":Ljava/lang/Object;
     :cond_1
     :goto_0
@@ -10774,7 +10419,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 2155
+    .line 2207
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -10783,7 +10428,7 @@
 
     move-result-object v2
 
-    .line 2156
+    .line 2208
     .local v2, "v":Ljava/lang/Object;
     invoke-interface {p1, v1, v2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
 
@@ -10791,13 +10436,13 @@
 
     if-gez v3, :cond_1
 
-    .line 2157
+    .line 2209
     move-object v1, v2
 
     .end local v2    # "v":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2160
+    .line 2212
     :cond_2
     return-object v1
 .end method
@@ -10819,12 +10464,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2202
+    .line 2262
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2203
+    .line 2263
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10836,7 +10481,7 @@
 
     return-object v1
 
-    .line 2204
+    .line 2264
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -10844,7 +10489,7 @@
 
     check-cast v1, Ljava/lang/Comparable;
 
-    .line 2205
+    .line 2265
     .local v1, "max":Ljava/lang/Comparable;
     :cond_1
     :goto_0
@@ -10854,14 +10499,14 @@
 
     if-eqz v2, :cond_2
 
-    .line 2206
+    .line 2266
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Ljava/lang/Comparable;
 
-    .line 2207
+    .line 2267
     .local v2, "e":Ljava/lang/Comparable;
     invoke-interface {v1, v2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -10874,7 +10519,7 @@
     .end local v2    # "e":Ljava/lang/Comparable;
     goto :goto_0
 
-    .line 2209
+    .line 2269
     :cond_2
     return-object v1
 .end method
@@ -10896,12 +10541,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2170
+    .line 2224
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2171
+    .line 2225
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10913,7 +10558,7 @@
 
     return-object v1
 
-    .line 2172
+    .line 2226
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -10925,7 +10570,7 @@
 
     move-result-wide v1
 
-    .line 2173
+    .line 2227
     .local v1, "max":D
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -10934,7 +10579,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 2174
+    .line 2228
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -10945,7 +10590,7 @@
 
     move-result-wide v3
 
-    .line 2175
+    .line 2229
     .local v3, "e":D
     invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(DD)D
 
@@ -10954,7 +10599,7 @@
     .end local v3    # "e":D
     goto :goto_0
 
-    .line 2177
+    .line 2231
     :cond_1
     invoke-static {v1, v2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
@@ -10980,12 +10625,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2187
+    .line 2243
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2188
+    .line 2244
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -10997,7 +10642,7 @@
 
     return-object v1
 
-    .line 2189
+    .line 2245
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -11009,7 +10654,7 @@
 
     move-result v1
 
-    .line 2190
+    .line 2246
     .local v1, "max":F
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -11018,7 +10663,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 2191
+    .line 2247
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -11029,7 +10674,7 @@
 
     move-result v2
 
-    .line 2192
+    .line 2248
     .local v2, "e":F
     invoke-static {v1, v2}, Ljava/lang/Math;->max(FF)F
 
@@ -11038,7 +10683,7 @@
     .end local v2    # "e":F
     goto :goto_0
 
-    .line 2194
+    .line 2250
     :cond_1
     invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -11063,12 +10708,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1887
+    .line 1895
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 1888
+    .line 1896
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11076,7 +10721,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 1889
+    .line 1897
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -11087,7 +10732,7 @@
 
     move-result-wide v1
 
-    .line 1890
+    .line 1898
     .local v1, "max":D
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -11096,7 +10741,7 @@
 
     if-eqz v3, :cond_0
 
-    .line 1891
+    .line 1899
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -11107,7 +10752,7 @@
 
     move-result-wide v3
 
-    .line 1892
+    .line 1900
     .local v3, "e":D
     invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(DD)D
 
@@ -11116,11 +10761,11 @@
     .end local v3    # "e":D
     goto :goto_0
 
-    .line 1894
+    .line 1902
     :cond_0
     return-wide v1
 
-    .line 1888
+    .line 1896
     .end local v1    # "max":D
     :cond_1
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -11146,12 +10791,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1908
+    .line 1918
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 1909
+    .line 1919
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11159,7 +10804,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 1910
+    .line 1920
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -11170,7 +10815,7 @@
 
     move-result v1
 
-    .line 1911
+    .line 1921
     .local v1, "max":F
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -11179,7 +10824,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 1912
+    .line 1922
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -11190,7 +10835,7 @@
 
     move-result v2
 
-    .line 1913
+    .line 1923
     .local v2, "e":F
     invoke-static {v1, v2}, Ljava/lang/Math;->max(FF)F
 
@@ -11199,11 +10844,11 @@
     .end local v2    # "e":F
     goto :goto_0
 
-    .line 1915
+    .line 1925
     :cond_0
     return v1
 
-    .line 1909
+    .line 1919
     .end local v1    # "max":F
     :cond_1
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -11230,12 +10875,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1927
+    .line 1941
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 1928
+    .line 1942
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11243,14 +10888,14 @@
 
     if-eqz v1, :cond_2
 
-    .line 1929
+    .line 1943
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Ljava/lang/Comparable;
 
-    .line 1930
+    .line 1944
     .local v1, "max":Ljava/lang/Comparable;
     :cond_0
     :goto_0
@@ -11260,14 +10905,14 @@
 
     if-eqz v2, :cond_1
 
-    .line 1931
+    .line 1945
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Ljava/lang/Comparable;
 
-    .line 1932
+    .line 1946
     .local v2, "e":Ljava/lang/Comparable;
     invoke-interface {v1, v2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -11280,11 +10925,11 @@
     .end local v2    # "e":Ljava/lang/Comparable;
     goto :goto_0
 
-    .line 1934
+    .line 1948
     :cond_1
     return-object v1
 
-    .line 1928
+    .line 1942
     .end local v1    # "max":Ljava/lang/Comparable;
     :cond_2
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -11318,12 +10963,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2236
+    .line 2296
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2237
+    .line 2297
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11335,13 +10980,13 @@
 
     return-object v1
 
-    .line 2238
+    .line 2298
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
-    .line 2239
+    .line 2299
     .local v1, "max":Ljava/lang/Object;
     :cond_1
     :goto_0
@@ -11351,12 +10996,12 @@
 
     if-eqz v2, :cond_2
 
-    .line 2240
+    .line 2300
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2241
+    .line 2301
     .local v2, "e":Ljava/lang/Object;
     invoke-interface {p1, v1, v2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
 
@@ -11369,7 +11014,7 @@
     .end local v2    # "e":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2243
+    .line 2303
     :cond_2
     return-object v1
 .end method
@@ -11398,12 +11043,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2221
+    .line 2281
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2222
+    .line 2282
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11411,12 +11056,12 @@
 
     if-eqz v1, :cond_2
 
-    .line 2223
+    .line 2283
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
-    .line 2224
+    .line 2284
     .local v1, "max":Ljava/lang/Object;
     :cond_0
     :goto_0
@@ -11426,12 +11071,12 @@
 
     if-eqz v2, :cond_1
 
-    .line 2225
+    .line 2285
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2226
+    .line 2286
     .local v2, "e":Ljava/lang/Object;
     invoke-interface {p1, v1, v2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
 
@@ -11444,11 +11089,11 @@
     .end local v2    # "e":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2228
+    .line 2288
     :cond_1
     return-object v1
 
-    .line 2222
+    .line 2282
     .end local v1    # "max":Ljava/lang/Object;
     :cond_2
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -11486,13 +11131,13 @@
 
     const/4 v0, 0x0
 
-    .line 2341
+    .line 2423
     .local v0, "$i$f$minByOrNull":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 2342
+    .line 2424
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11504,13 +11149,13 @@
 
     return-object v2
 
-    .line 2343
+    .line 2425
     :cond_0
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2344
+    .line 2426
     .local v2, "minElem":Ljava/lang/Object;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11520,7 +11165,7 @@
 
     return-object v2
 
-    .line 2345
+    .line 2427
     :cond_1
     invoke-interface {p1, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -11528,14 +11173,14 @@
 
     check-cast v3, Ljava/lang/Comparable;
 
-    .line 2347
+    .line 2429
     .local v3, "minValue":Ljava/lang/Comparable;
     :cond_2
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v4
 
-    .line 2348
+    .line 2430
     .local v4, "e":Ljava/lang/Object;
     invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -11543,7 +11188,7 @@
 
     check-cast v5, Ljava/lang/Comparable;
 
-    .line 2349
+    .line 2431
     .local v5, "v":Ljava/lang/Comparable;
     invoke-interface {v3, v5}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -11551,13 +11196,13 @@
 
     if-lez v6, :cond_3
 
-    .line 2350
+    .line 2432
     move-object v2, v4
 
-    .line 2351
+    .line 2433
     move-object v3, v5
 
-    .line 2353
+    .line 2435
     .end local v4    # "e":Ljava/lang/Object;
     .end local v5    # "v":Ljava/lang/Comparable;
     :cond_3
@@ -11567,7 +11212,7 @@
 
     if-nez v4, :cond_2
 
-    .line 2354
+    .line 2436
     return-object v2
 .end method
 
@@ -11599,13 +11244,13 @@
 
     const/4 v0, 0x0
 
-    .line 2318
+    .line 2393
     .local v0, "$i$f$minByOrThrow":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 2319
+    .line 2394
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11613,12 +11258,12 @@
 
     if-eqz v2, :cond_3
 
-    .line 2320
+    .line 2395
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2321
+    .line 2396
     .local v2, "minElem":Ljava/lang/Object;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11628,7 +11273,7 @@
 
     return-object v2
 
-    .line 2322
+    .line 2397
     :cond_0
     invoke-interface {p1, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -11636,14 +11281,14 @@
 
     check-cast v3, Ljava/lang/Comparable;
 
-    .line 2324
+    .line 2399
     .local v3, "minValue":Ljava/lang/Comparable;
     :cond_1
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v4
 
-    .line 2325
+    .line 2400
     .local v4, "e":Ljava/lang/Object;
     invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -11651,7 +11296,7 @@
 
     check-cast v5, Ljava/lang/Comparable;
 
-    .line 2326
+    .line 2401
     .local v5, "v":Ljava/lang/Comparable;
     invoke-interface {v3, v5}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -11659,13 +11304,13 @@
 
     if-lez v6, :cond_2
 
-    .line 2327
+    .line 2402
     move-object v2, v4
 
-    .line 2328
+    .line 2403
     move-object v3, v5
 
-    .line 2330
+    .line 2405
     .end local v4    # "e":Ljava/lang/Object;
     .end local v5    # "v":Ljava/lang/Comparable;
     :cond_2
@@ -11675,10 +11320,10 @@
 
     if-nez v4, :cond_1
 
-    .line 2331
+    .line 2406
     return-object v2
 
-    .line 2319
+    .line 2394
     .end local v2    # "minElem":Ljava/lang/Object;
     .end local v3    # "minValue":Ljava/lang/Comparable;
     :cond_3
@@ -11715,12 +11360,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2370
+    .line 2454
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2371
+    .line 2455
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11728,7 +11373,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 2372
+    .line 2456
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -11743,7 +11388,7 @@
 
     move-result-wide v1
 
-    .line 2373
+    .line 2457
     .local v1, "minValue":D
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -11752,7 +11397,7 @@
 
     if-eqz v3, :cond_0
 
-    .line 2374
+    .line 2458
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -11767,7 +11412,7 @@
 
     move-result-wide v3
 
-    .line 2375
+    .line 2459
     .local v3, "v":D
     invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->min(DD)D
 
@@ -11776,11 +11421,11 @@
     .end local v3    # "v":D
     goto :goto_0
 
-    .line 2377
+    .line 2461
     :cond_0
     return-wide v1
 
-    .line 2371
+    .line 2455
     .end local v1    # "minValue":D
     :cond_1
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -11816,12 +11461,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2393
+    .line 2479
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2394
+    .line 2480
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11829,7 +11474,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 2395
+    .line 2481
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -11844,7 +11489,7 @@
 
     move-result v1
 
-    .line 2396
+    .line 2482
     .local v1, "minValue":F
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -11853,7 +11498,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 2397
+    .line 2483
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -11868,7 +11513,7 @@
 
     move-result v2
 
-    .line 2398
+    .line 2484
     .local v2, "v":F
     invoke-static {v1, v2}, Ljava/lang/Math;->min(FF)F
 
@@ -11877,11 +11522,11 @@
     .end local v2    # "v":F
     goto :goto_0
 
-    .line 2400
+    .line 2486
     :cond_0
     return v1
 
-    .line 2394
+    .line 2480
     .end local v1    # "minValue":F
     :cond_1
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -11917,12 +11562,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2414
+    .line 2504
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2415
+    .line 2505
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -11930,7 +11575,7 @@
 
     if-eqz v1, :cond_2
 
-    .line 2416
+    .line 2506
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -11941,7 +11586,7 @@
 
     check-cast v1, Ljava/lang/Comparable;
 
-    .line 2417
+    .line 2507
     .local v1, "minValue":Ljava/lang/Comparable;
     :cond_0
     :goto_0
@@ -11951,7 +11596,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 2418
+    .line 2508
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -11962,7 +11607,7 @@
 
     check-cast v2, Ljava/lang/Comparable;
 
-    .line 2419
+    .line 2509
     .local v2, "v":Ljava/lang/Comparable;
     invoke-interface {v1, v2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -11970,17 +11615,17 @@
 
     if-lez v3, :cond_0
 
-    .line 2420
+    .line 2510
     move-object v1, v2
 
     .end local v2    # "v":Ljava/lang/Comparable;
     goto :goto_0
 
-    .line 2423
+    .line 2513
     :cond_1
     return-object v1
 
-    .line 2415
+    .line 2505
     .end local v1    # "minValue":Ljava/lang/Comparable;
     :cond_2
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -12016,12 +11661,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2477
+    .line 2575
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2478
+    .line 2576
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12033,7 +11678,7 @@
 
     return-object v1
 
-    .line 2479
+    .line 2577
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -12045,7 +11690,7 @@
 
     check-cast v1, Ljava/lang/Comparable;
 
-    .line 2480
+    .line 2578
     .local v1, "minValue":Ljava/lang/Comparable;
     :cond_1
     :goto_0
@@ -12055,7 +11700,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 2481
+    .line 2579
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -12066,7 +11711,7 @@
 
     check-cast v2, Ljava/lang/Comparable;
 
-    .line 2482
+    .line 2580
     .local v2, "v":Ljava/lang/Comparable;
     invoke-interface {v1, v2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -12074,13 +11719,13 @@
 
     if-lez v3, :cond_1
 
-    .line 2483
+    .line 2581
     move-object v1, v2
 
     .end local v2    # "v":Ljava/lang/Comparable;
     goto :goto_0
 
-    .line 2486
+    .line 2584
     :cond_2
     return-object v1
 .end method
@@ -12112,12 +11757,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2437
+    .line 2529
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2438
+    .line 2530
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12129,7 +11774,7 @@
 
     return-object v1
 
-    .line 2439
+    .line 2531
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -12145,7 +11790,7 @@
 
     move-result-wide v1
 
-    .line 2440
+    .line 2532
     .local v1, "minValue":D
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -12154,7 +11799,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 2441
+    .line 2533
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -12169,7 +11814,7 @@
 
     move-result-wide v3
 
-    .line 2442
+    .line 2534
     .local v3, "v":D
     invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->min(DD)D
 
@@ -12178,7 +11823,7 @@
     .end local v3    # "v":D
     goto :goto_0
 
-    .line 2444
+    .line 2536
     :cond_1
     invoke-static {v1, v2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
@@ -12214,12 +11859,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2458
+    .line 2552
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2459
+    .line 2553
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12231,7 +11876,7 @@
 
     return-object v1
 
-    .line 2460
+    .line 2554
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -12247,7 +11892,7 @@
 
     move-result v1
 
-    .line 2461
+    .line 2555
     .local v1, "minValue":F
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -12256,7 +11901,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 2462
+    .line 2556
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -12271,7 +11916,7 @@
 
     move-result v2
 
-    .line 2463
+    .line 2557
     .local v2, "v":F
     invoke-static {v1, v2}, Ljava/lang/Math;->min(FF)F
 
@@ -12280,7 +11925,7 @@
     .end local v2    # "v":F
     goto :goto_0
 
-    .line 2465
+    .line 2559
     :cond_1
     invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -12322,12 +11967,12 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2500
+    .line 2602
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2501
+    .line 2603
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12335,7 +11980,7 @@
 
     if-eqz v1, :cond_2
 
-    .line 2502
+    .line 2604
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -12344,7 +11989,7 @@
 
     move-result-object v1
 
-    .line 2503
+    .line 2605
     .local v1, "minValue":Ljava/lang/Object;
     :cond_0
     :goto_0
@@ -12354,7 +11999,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 2504
+    .line 2606
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -12363,7 +12008,7 @@
 
     move-result-object v2
 
-    .line 2505
+    .line 2607
     .local v2, "v":Ljava/lang/Object;
     invoke-interface {p1, v1, v2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
 
@@ -12371,17 +12016,17 @@
 
     if-lez v3, :cond_0
 
-    .line 2506
+    .line 2608
     move-object v1, v2
 
     .end local v2    # "v":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2509
+    .line 2611
     :cond_1
     return-object v1
 
-    .line 2501
+    .line 2603
     .end local v1    # "minValue":Ljava/lang/Object;
     :cond_2
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -12424,12 +12069,12 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2521
+    .line 2627
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2522
+    .line 2628
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12441,7 +12086,7 @@
 
     return-object v1
 
-    .line 2523
+    .line 2629
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -12451,7 +12096,7 @@
 
     move-result-object v1
 
-    .line 2524
+    .line 2630
     .local v1, "minValue":Ljava/lang/Object;
     :cond_1
     :goto_0
@@ -12461,7 +12106,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 2525
+    .line 2631
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -12470,7 +12115,7 @@
 
     move-result-object v2
 
-    .line 2526
+    .line 2632
     .local v2, "v":Ljava/lang/Object;
     invoke-interface {p1, v1, v2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
 
@@ -12478,13 +12123,13 @@
 
     if-lez v3, :cond_1
 
-    .line 2527
+    .line 2633
     move-object v1, v2
 
     .end local v2    # "v":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2530
+    .line 2636
     :cond_2
     return-object v1
 .end method
@@ -12506,12 +12151,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2572
+    .line 2686
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2573
+    .line 2687
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12523,7 +12168,7 @@
 
     return-object v1
 
-    .line 2574
+    .line 2688
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -12531,7 +12176,7 @@
 
     check-cast v1, Ljava/lang/Comparable;
 
-    .line 2575
+    .line 2689
     .local v1, "min":Ljava/lang/Comparable;
     :cond_1
     :goto_0
@@ -12541,14 +12186,14 @@
 
     if-eqz v2, :cond_2
 
-    .line 2576
+    .line 2690
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Ljava/lang/Comparable;
 
-    .line 2577
+    .line 2691
     .local v2, "e":Ljava/lang/Comparable;
     invoke-interface {v1, v2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -12561,7 +12206,7 @@
     .end local v2    # "e":Ljava/lang/Comparable;
     goto :goto_0
 
-    .line 2579
+    .line 2693
     :cond_2
     return-object v1
 .end method
@@ -12583,12 +12228,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2540
+    .line 2648
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2541
+    .line 2649
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12600,7 +12245,7 @@
 
     return-object v1
 
-    .line 2542
+    .line 2650
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -12612,7 +12257,7 @@
 
     move-result-wide v1
 
-    .line 2543
+    .line 2651
     .local v1, "min":D
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -12621,7 +12266,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 2544
+    .line 2652
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -12632,7 +12277,7 @@
 
     move-result-wide v3
 
-    .line 2545
+    .line 2653
     .local v3, "e":D
     invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->min(DD)D
 
@@ -12641,7 +12286,7 @@
     .end local v3    # "e":D
     goto :goto_0
 
-    .line 2547
+    .line 2655
     :cond_1
     invoke-static {v1, v2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
@@ -12667,12 +12312,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2557
+    .line 2667
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2558
+    .line 2668
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12684,7 +12329,7 @@
 
     return-object v1
 
-    .line 2559
+    .line 2669
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -12696,7 +12341,7 @@
 
     move-result v1
 
-    .line 2560
+    .line 2670
     .local v1, "min":F
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -12705,7 +12350,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 2561
+    .line 2671
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -12716,7 +12361,7 @@
 
     move-result v2
 
-    .line 2562
+    .line 2672
     .local v2, "e":F
     invoke-static {v1, v2}, Ljava/lang/Math;->min(FF)F
 
@@ -12725,7 +12370,7 @@
     .end local v2    # "e":F
     goto :goto_0
 
-    .line 2564
+    .line 2674
     :cond_1
     invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -12750,12 +12395,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2257
+    .line 2319
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2258
+    .line 2320
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12763,7 +12408,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 2259
+    .line 2321
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -12774,7 +12419,7 @@
 
     move-result-wide v1
 
-    .line 2260
+    .line 2322
     .local v1, "min":D
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -12783,7 +12428,7 @@
 
     if-eqz v3, :cond_0
 
-    .line 2261
+    .line 2323
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -12794,7 +12439,7 @@
 
     move-result-wide v3
 
-    .line 2262
+    .line 2324
     .local v3, "e":D
     invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->min(DD)D
 
@@ -12803,11 +12448,11 @@
     .end local v3    # "e":D
     goto :goto_0
 
-    .line 2264
+    .line 2326
     :cond_0
     return-wide v1
 
-    .line 2258
+    .line 2320
     .end local v1    # "min":D
     :cond_1
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -12833,12 +12478,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2278
+    .line 2342
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2279
+    .line 2343
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12846,7 +12491,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 2280
+    .line 2344
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
@@ -12857,7 +12502,7 @@
 
     move-result v1
 
-    .line 2281
+    .line 2345
     .local v1, "min":F
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -12866,7 +12511,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 2282
+    .line 2346
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
@@ -12877,7 +12522,7 @@
 
     move-result v2
 
-    .line 2283
+    .line 2347
     .local v2, "e":F
     invoke-static {v1, v2}, Ljava/lang/Math;->min(FF)F
 
@@ -12886,11 +12531,11 @@
     .end local v2    # "e":F
     goto :goto_0
 
-    .line 2285
+    .line 2349
     :cond_0
     return v1
 
-    .line 2279
+    .line 2343
     .end local v1    # "min":F
     :cond_1
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -12917,12 +12562,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2297
+    .line 2365
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2298
+    .line 2366
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -12930,14 +12575,14 @@
 
     if-eqz v1, :cond_2
 
-    .line 2299
+    .line 2367
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Ljava/lang/Comparable;
 
-    .line 2300
+    .line 2368
     .local v1, "min":Ljava/lang/Comparable;
     :cond_0
     :goto_0
@@ -12947,14 +12592,14 @@
 
     if-eqz v2, :cond_1
 
-    .line 2301
+    .line 2369
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Ljava/lang/Comparable;
 
-    .line 2302
+    .line 2370
     .local v2, "e":Ljava/lang/Comparable;
     invoke-interface {v1, v2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
@@ -12967,11 +12612,11 @@
     .end local v2    # "e":Ljava/lang/Comparable;
     goto :goto_0
 
-    .line 2304
+    .line 2372
     :cond_1
     return-object v1
 
-    .line 2298
+    .line 2366
     .end local v1    # "min":Ljava/lang/Comparable;
     :cond_2
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -13005,12 +12650,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2606
+    .line 2720
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2607
+    .line 2721
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -13022,13 +12667,13 @@
 
     return-object v1
 
-    .line 2608
+    .line 2722
     :cond_0
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
-    .line 2609
+    .line 2723
     .local v1, "min":Ljava/lang/Object;
     :cond_1
     :goto_0
@@ -13038,12 +12683,12 @@
 
     if-eqz v2, :cond_2
 
-    .line 2610
+    .line 2724
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2611
+    .line 2725
     .local v2, "e":Ljava/lang/Object;
     invoke-interface {p1, v1, v2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
 
@@ -13056,7 +12701,7 @@
     .end local v2    # "e":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2613
+    .line 2727
     :cond_2
     return-object v1
 .end method
@@ -13085,12 +12730,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2591
+    .line 2705
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 2592
+    .line 2706
     .local v0, "iterator":Ljava/util/Iterator;
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -13098,12 +12743,12 @@
 
     if-eqz v1, :cond_2
 
-    .line 2593
+    .line 2707
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
-    .line 2594
+    .line 2708
     .local v1, "min":Ljava/lang/Object;
     :cond_0
     :goto_0
@@ -13113,12 +12758,12 @@
 
     if-eqz v2, :cond_1
 
-    .line 2595
+    .line 2709
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2596
+    .line 2710
     .local v2, "e":Ljava/lang/Object;
     invoke-interface {p1, v1, v2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
 
@@ -13131,11 +12776,11 @@
     .end local v2    # "e":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2598
+    .line 2712
     :cond_1
     return-object v1
 
-    .line 2592
+    .line 2706
     .end local v1    # "min":Ljava/lang/Object;
     :cond_2
     new-instance v1, Ljava/util/NoSuchElementException;
@@ -13171,12 +12816,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3161
+    .line 3269
     invoke-static {p1}, Lkotlin/collections/CollectionsKt;->convertToListIfNotCollection(Ljava/lang/Iterable;)Ljava/util/Collection;
 
     move-result-object v0
 
-    .line 3162
+    .line 3270
     .local v0, "other":Ljava/util/Collection;
     invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
 
@@ -13184,21 +12829,21 @@
 
     if-eqz v1, :cond_0
 
-    .line 3163
+    .line 3271
     invoke-static {p0}, Lkotlin/collections/CollectionsKt;->toList(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object v1
 
     return-object v1
 
-    .line 3164
+    .line 3272
     :cond_0
     move-object v1, p0
 
     .local v1, "$this$filterNot$iv":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 3845
+    .line 3953
     .local v2, "$i$f$filterNot":I
     new-instance v3, Ljava/util/ArrayList;
 
@@ -13212,7 +12857,7 @@
     .local v4, "$this$filterNotTo$iv$iv":Ljava/lang/Iterable;
     const/4 v5, 0x0
 
-    .line 3846
+    .line 3954
     .local v5, "$i$f$filterNotTo":I
     invoke-interface {v4}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -13236,13 +12881,13 @@
     .local v8, "it":Ljava/lang/Object;
     const/4 v9, 0x0
 
-    .line 3164
+    .line 3272
     .local v9, "$i$a$-filterNot-CollectionsKt___CollectionsKt$minus$3":I
     invoke-interface {v0, v8}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
 
     move-result v8
 
-    .line 3846
+    .line 3954
     .end local v8    # "it":Ljava/lang/Object;
     .end local v9    # "$i$a$-filterNot-CollectionsKt___CollectionsKt$minus$3":I
     if-nez v8, :cond_1
@@ -13251,7 +12896,7 @@
 
     goto :goto_0
 
-    .line 3847
+    .line 3955
     .end local v7    # "element$iv$iv":Ljava/lang/Object;
     :cond_2
     nop
@@ -13261,10 +12906,10 @@
     .end local v5    # "$i$f$filterNotTo":I
     check-cast v3, Ljava/util/List;
 
-    .line 3845
+    .line 3953
     nop
 
-    .line 3164
+    .line 3272
     .end local v1    # "$this$filterNot$iv":Ljava/lang/Iterable;
     .end local v2    # "$i$f$filterNot":I
     return-object v3
@@ -13290,7 +12935,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3144
+    .line 3252
     new-instance v0, Ljava/util/ArrayList;
 
     const/16 v1, 0xa
@@ -13301,18 +12946,18 @@
 
     invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3145
+    .line 3253
     .local v0, "result":Ljava/util/ArrayList;
     const/4 v1, 0x0
 
-    .line 3146
+    .line 3254
     .local v1, "removed":Z
     move-object v2, p0
 
     .local v2, "$this$filterTo$iv":Ljava/lang/Iterable;
     const/4 v3, 0x0
 
-    .line 3840
+    .line 3948
     .local v3, "$i$f$filterTo":I
     invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -13336,7 +12981,7 @@
     .local v6, "it":Ljava/lang/Object;
     const/4 v7, 0x0
 
-    .line 3146
+    .line 3254
     .local v7, "$i$a$-filterTo-CollectionsKt___CollectionsKt$minus$1":I
     if-nez v1, :cond_1
 
@@ -13355,7 +13000,7 @@
     :cond_1
     const/4 v8, 0x1
 
-    .line 3840
+    .line 3948
     .end local v6    # "it":Ljava/lang/Object;
     .end local v7    # "$i$a$-filterTo-CollectionsKt___CollectionsKt$minus$1":I
     :goto_1
@@ -13369,7 +13014,7 @@
 
     goto :goto_0
 
-    .line 3841
+    .line 3949
     .end local v5    # "element$iv":Ljava/lang/Object;
     :cond_2
     move-object v2, v0
@@ -13380,7 +13025,7 @@
     .end local v3    # "$i$f$filterTo":I
     check-cast v2, Ljava/util/List;
 
-    .line 3146
+    .line 3254
     return-object v2
 .end method
 
@@ -13410,12 +13055,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3171
+    .line 3279
     invoke-static {p1}, Lkotlin/sequences/SequencesKt;->toList(Lkotlin/sequences/Sequence;)Ljava/util/List;
 
     move-result-object v0
 
-    .line 3172
+    .line 3280
     .local v0, "other":Ljava/util/List;
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
@@ -13423,21 +13068,21 @@
 
     if-eqz v1, :cond_0
 
-    .line 3173
+    .line 3281
     invoke-static {p0}, Lkotlin/collections/CollectionsKt;->toList(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object v1
 
     return-object v1
 
-    .line 3174
+    .line 3282
     :cond_0
     move-object v1, p0
 
     .local v1, "$this$filterNot$iv":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 3848
+    .line 3956
     .local v2, "$i$f$filterNot":I
     new-instance v3, Ljava/util/ArrayList;
 
@@ -13451,7 +13096,7 @@
     .local v4, "$this$filterNotTo$iv$iv":Ljava/lang/Iterable;
     const/4 v5, 0x0
 
-    .line 3849
+    .line 3957
     .local v5, "$i$f$filterNotTo":I
     invoke-interface {v4}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -13475,13 +13120,13 @@
     .local v8, "it":Ljava/lang/Object;
     const/4 v9, 0x0
 
-    .line 3174
+    .line 3282
     .local v9, "$i$a$-filterNot-CollectionsKt___CollectionsKt$minus$4":I
     invoke-interface {v0, v8}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
     move-result v8
 
-    .line 3849
+    .line 3957
     .end local v8    # "it":Ljava/lang/Object;
     .end local v9    # "$i$a$-filterNot-CollectionsKt___CollectionsKt$minus$4":I
     if-nez v8, :cond_1
@@ -13490,7 +13135,7 @@
 
     goto :goto_0
 
-    .line 3850
+    .line 3958
     .end local v7    # "element$iv$iv":Ljava/lang/Object;
     :cond_2
     nop
@@ -13500,10 +13145,10 @@
     .end local v5    # "$i$f$filterNotTo":I
     check-cast v3, Ljava/util/List;
 
-    .line 3848
+    .line 3956
     nop
 
-    .line 3174
+    .line 3282
     .end local v1    # "$this$filterNot$iv":Ljava/lang/Iterable;
     .end local v2    # "$i$f$filterNot":I
     return-object v3
@@ -13533,7 +13178,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3153
+    .line 3261
     array-length v0, p1
 
     if-nez v0, :cond_0
@@ -13554,14 +13199,14 @@
 
     return-object v0
 
-    .line 3154
+    .line 3262
     :cond_1
     move-object v0, p0
 
     .local v0, "$this$filterNot$iv":Ljava/lang/Iterable;
     const/4 v1, 0x0
 
-    .line 3842
+    .line 3950
     .local v1, "$i$f$filterNot":I
     new-instance v2, Ljava/util/ArrayList;
 
@@ -13575,7 +13220,7 @@
     .local v3, "$this$filterNotTo$iv$iv":Ljava/lang/Iterable;
     const/4 v4, 0x0
 
-    .line 3843
+    .line 3951
     .local v4, "$i$f$filterNotTo":I
     invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -13599,13 +13244,13 @@
     .local v7, "it":Ljava/lang/Object;
     const/4 v8, 0x0
 
-    .line 3154
+    .line 3262
     .local v8, "$i$a$-filterNot-CollectionsKt___CollectionsKt$minus$2":I
     invoke-static {p1, v7}, Lkotlin/collections/ArraysKt;->contains([Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v7
 
-    .line 3843
+    .line 3951
     .end local v7    # "it":Ljava/lang/Object;
     .end local v8    # "$i$a$-filterNot-CollectionsKt___CollectionsKt$minus$2":I
     if-nez v7, :cond_2
@@ -13614,7 +13259,7 @@
 
     goto :goto_1
 
-    .line 3844
+    .line 3952
     .end local v6    # "element$iv$iv":Ljava/lang/Object;
     :cond_3
     nop
@@ -13624,10 +13269,10 @@
     .end local v4    # "$i$f$filterNotTo":I
     check-cast v2, Ljava/util/List;
 
-    .line 3842
+    .line 3950
     nop
 
-    .line 3154
+    .line 3262
     .end local v0    # "$this$filterNot$iv":Ljava/lang/Iterable;
     .end local v1    # "$i$f$filterNot":I
     return-object v2
@@ -13653,7 +13298,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3182
+    .line 3290
     invoke-static {p0, p1}, Lkotlin/collections/CollectionsKt;->minus(Ljava/lang/Iterable;Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v0
@@ -13678,7 +13323,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2622
+    .line 2736
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_0
@@ -13693,7 +13338,7 @@
 
     return v0
 
-    .line 2623
+    .line 2737
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -13736,7 +13381,7 @@
 
     const/4 v0, 0x0
 
-    .line 2632
+    .line 2746
     .local v0, "$i$f$none":I
     instance-of v1, p0, Ljava/util/Collection;
 
@@ -13756,7 +13401,7 @@
 
     return v2
 
-    .line 2633
+    .line 2747
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -13790,7 +13435,7 @@
 
     return v1
 
-    .line 2634
+    .line 2748
     .end local v3    # "element":Ljava/lang/Object;
     :cond_2
     return v2
@@ -13824,15 +13469,15 @@
 
     const/4 v0, 0x0
 
-    .line 2642
+    .line 2756
     .local v0, "$i$f$onEach":I
     move-object v1, p0
 
-    .line 3702
+    .line 3810
     .local v1, "$this$onEach_u24lambda_u2418":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 2642
+    .line 2756
     .local v2, "$i$a$-apply-CollectionsKt___CollectionsKt$onEach$1":I
     invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -13891,26 +13536,26 @@
 
     const/4 v0, 0x0
 
-    .line 2653
+    .line 2767
     .local v0, "$i$f$onEachIndexed":I
     move-object v1, p0
 
-    .line 3702
+    .line 3810
     .local v1, "$this$onEachIndexed_u24lambda_u2419":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 2653
+    .line 2767
     .local v2, "$i$a$-apply-CollectionsKt___CollectionsKt$onEachIndexed$1":I
     move-object v3, v1
 
     .local v3, "$this$forEachIndexed$iv":Ljava/lang/Iterable;
     const/4 v4, 0x0
 
-    .line 3816
+    .line 3924
     .local v4, "$i$f$forEachIndexed":I
     const/4 v5, 0x0
 
-    .line 3817
+    .line 3925
     .local v5, "index$iv":I
     invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -13947,14 +13592,14 @@
 
     goto :goto_0
 
-    .line 3818
+    .line 3926
     .end local v7    # "item$iv":Ljava/lang/Object;
     .end local v8    # "index$iv":I
     .restart local v5    # "index$iv":I
     :cond_1
     nop
 
-    .line 2653
+    .line 2767
     .end local v3    # "$this$forEachIndexed$iv":Ljava/lang/Iterable;
     .end local v4    # "$i$f$forEachIndexed":I
     .end local v5    # "index$iv":I
@@ -13998,19 +13643,19 @@
 
     const/4 v0, 0x0
 
-    .line 3193
+    .line 3301
     .local v0, "$i$f$partition":I
     new-instance v1, Ljava/util/ArrayList;
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3194
+    .line 3302
     .local v1, "first":Ljava/util/ArrayList;
     new-instance v2, Ljava/util/ArrayList;
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3195
+    .line 3303
     .local v2, "second":Ljava/util/ArrayList;
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -14027,7 +13672,7 @@
 
     move-result-object v4
 
-    .line 3196
+    .line 3304
     .local v4, "element":Ljava/lang/Object;
     invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -14041,19 +13686,19 @@
 
     if-eqz v5, :cond_0
 
-    .line 3197
+    .line 3305
     invoke-virtual {v1, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_1
 
-    .line 3199
+    .line 3307
     :cond_0
     invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :goto_1
     goto :goto_0
 
-    .line 3202
+    .line 3310
     .end local v4    # "element":Ljava/lang/Object;
     :cond_1
     new-instance v3, Lkotlin/Pair;
@@ -14089,7 +13734,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3251
+    .line 3359
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_0
@@ -14104,13 +13749,13 @@
 
     return-object v0
 
-    .line 3252
+    .line 3360
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3253
+    .line 3361
     .local v0, "result":Ljava/util/ArrayList;
     move-object v1, v0
 
@@ -14118,14 +13763,14 @@
 
     invoke-static {v1, p0}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    .line 3254
+    .line 3362
     move-object v1, v0
 
     check-cast v1, Ljava/util/Collection;
 
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    .line 3255
+    .line 3363
     move-object v1, v0
 
     check-cast v1, Ljava/util/List;
@@ -14153,7 +13798,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3209
+    .line 3317
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_0
@@ -14168,13 +13813,13 @@
 
     return-object v0
 
-    .line 3210
+    .line 3318
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3211
+    .line 3319
     .local v0, "result":Ljava/util/ArrayList;
     move-object v1, v0
 
@@ -14182,10 +13827,10 @@
 
     invoke-static {v1, p0}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    .line 3212
+    .line 3320
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3213
+    .line 3321
     move-object v1, v0
 
     check-cast v1, Ljava/util/List;
@@ -14219,12 +13864,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3278
+    .line 3386
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3279
+    .line 3387
     .local v0, "result":Ljava/util/ArrayList;
     move-object v1, v0
 
@@ -14232,14 +13877,14 @@
 
     invoke-static {v1, p0}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    .line 3280
+    .line 3388
     move-object v1, v0
 
     check-cast v1, Ljava/util/Collection;
 
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Lkotlin/sequences/Sequence;)Z
 
-    .line 3281
+    .line 3389
     move-object v1, v0
 
     check-cast v1, Ljava/util/List;
@@ -14271,7 +13916,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3230
+    .line 3338
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_0
@@ -14286,13 +13931,13 @@
 
     return-object v0
 
-    .line 3231
+    .line 3339
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3232
+    .line 3340
     .local v0, "result":Ljava/util/ArrayList;
     move-object v1, v0
 
@@ -14300,14 +13945,14 @@
 
     invoke-static {v1, p0}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    .line 3233
+    .line 3341
     move-object v1, v0
 
     check-cast v1, Ljava/util/Collection;
 
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;[Ljava/lang/Object;)Z
 
-    .line 3234
+    .line 3342
     move-object v1, v0
 
     check-cast v1, Ljava/util/List;
@@ -14341,12 +13986,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3262
+    .line 3370
     instance-of v0, p1, Ljava/util/Collection;
 
     if-eqz v0, :cond_0
 
-    .line 3263
+    .line 3371
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-interface {p0}, Ljava/util/Collection;->size()I
@@ -14365,32 +14010,32 @@
 
     invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3264
+    .line 3372
     .local v0, "result":Ljava/util/ArrayList;
     invoke-virtual {v0, p0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    .line 3265
+    .line 3373
     move-object v1, p1
 
     check-cast v1, Ljava/util/Collection;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    .line 3266
+    .line 3374
     move-object v1, v0
 
     check-cast v1, Ljava/util/List;
 
     return-object v1
 
-    .line 3268
+    .line 3376
     .end local v0    # "result":Ljava/util/ArrayList;
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    .line 3269
+    .line 3377
     .restart local v0    # "result":Ljava/util/ArrayList;
     move-object v1, v0
 
@@ -14398,7 +14043,7 @@
 
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    .line 3270
+    .line 3378
     move-object v1, v0
 
     check-cast v1, Ljava/util/List;
@@ -14426,7 +14071,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3220
+    .line 3328
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-interface {p0}, Ljava/util/Collection;->size()I
@@ -14437,14 +14082,14 @@
 
     invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3221
+    .line 3329
     .local v0, "result":Ljava/util/ArrayList;
     invoke-virtual {v0, p0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    .line 3222
+    .line 3330
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3223
+    .line 3331
     move-object v1, v0
 
     check-cast v1, Ljava/util/List;
@@ -14478,7 +14123,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3288
+    .line 3396
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-interface {p0}, Ljava/util/Collection;->size()I
@@ -14489,18 +14134,18 @@
 
     invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3289
+    .line 3397
     .local v0, "result":Ljava/util/ArrayList;
     invoke-virtual {v0, p0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    .line 3290
+    .line 3398
     move-object v1, v0
 
     check-cast v1, Ljava/util/Collection;
 
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Lkotlin/sequences/Sequence;)Z
 
-    .line 3291
+    .line 3399
     move-object v1, v0
 
     check-cast v1, Ljava/util/List;
@@ -14532,7 +14177,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3241
+    .line 3349
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-interface {p0}, Ljava/util/Collection;->size()I
@@ -14545,18 +14190,18 @@
 
     invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3242
+    .line 3350
     .local v0, "result":Ljava/util/ArrayList;
     invoke-virtual {v0, p0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    .line 3243
+    .line 3351
     move-object v1, v0
 
     check-cast v1, Ljava/util/Collection;
 
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;[Ljava/lang/Object;)Z
 
-    .line 3244
+    .line 3352
     move-object v1, v0
 
     check-cast v1, Ljava/util/List;
@@ -14584,7 +14229,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3299
+    .line 3407
     invoke-static {p0, p1}, Lkotlin/collections/CollectionsKt;->plus(Ljava/lang/Iterable;Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v0
@@ -14612,7 +14257,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3307
+    .line 3415
     invoke-static {p0, p1}, Lkotlin/collections/CollectionsKt;->plus(Ljava/util/Collection;Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v0
@@ -14822,13 +14467,13 @@
 
     const/4 v0, 0x0
 
-    .line 2669
+    .line 2783
     .local v0, "$i$f$reduce":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 2670
+    .line 2784
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -14836,12 +14481,12 @@
 
     if-eqz v2, :cond_1
 
-    .line 2671
+    .line 2785
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2672
+    .line 2786
     .local v2, "accumulator":Ljava/lang/Object;
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
@@ -14850,7 +14495,7 @@
 
     if-eqz v3, :cond_0
 
-    .line 2673
+    .line 2787
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -14861,11 +14506,11 @@
 
     goto :goto_0
 
-    .line 2675
+    .line 2789
     :cond_0
     return-object v2
 
-    .line 2670
+    .line 2784
     .end local v2    # "accumulator":Ljava/lang/Object;
     :cond_1
     new-instance v2, Ljava/lang/UnsupportedOperationException;
@@ -14878,7 +14523,7 @@
 .end method
 
 .method public static final reduceIndexed(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function3;)Ljava/lang/Object;
-    .locals 8
+    .locals 6
     .param p0, "$this$reduceIndexed"    # Ljava/lang/Iterable;
     .param p1, "operation"    # Lkotlin/jvm/functions/Function3;
     .annotation system Ldalvik/annotation/Signature;
@@ -14905,72 +14550,48 @@
 
     const/4 v0, 0x0
 
-    .line 2691
+    .line 2805
     .local v0, "$i$f$reduceIndexed":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 2692
+    .line 2806
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v2
 
-    if-eqz v2, :cond_3
+    if-eqz v2, :cond_2
 
-    .line 2693
+    .line 2807
     const/4 v2, 0x1
 
-    .line 2694
+    .line 2808
     .local v2, "index":I
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
 
-    .line 2695
+    .line 2809
     .local v3, "accumulator":Ljava/lang/Object;
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v4
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_1
 
-    .line 2696
+    .line 2810
     add-int/lit8 v4, v2, 0x1
 
     .end local v2    # "index":I
     .local v4, "index":I
-    if-gez v2, :cond_1
-
-    const/4 v5, 0x3
-
-    const/4 v6, 0x0
-
-    const/4 v7, 0x1
-
-    invoke-static {v7, v5, v6}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_0
+    if-gez v2, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_0
-    new-instance v2, Ljava/lang/ArithmeticException;
-
-    const-string v5, "Index overflow has happened."
-
-    invoke-direct {v2, v5}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v2
-
-    :cond_1
-    :goto_1
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
@@ -14987,16 +14608,16 @@
 
     goto :goto_0
 
-    .line 2698
+    .line 2812
     .end local v4    # "index":I
     .restart local v2    # "index":I
-    :cond_2
+    :cond_1
     return-object v3
 
-    .line 2692
+    .line 2806
     .end local v2    # "index":I
     .end local v3    # "accumulator":Ljava/lang/Object;
-    :cond_3
+    :cond_2
     new-instance v2, Ljava/lang/UnsupportedOperationException;
 
     const-string v3, "Empty collection can\'t be reduced."
@@ -15007,7 +14628,7 @@
 .end method
 
 .method public static final reduceIndexedOrNull(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function3;)Ljava/lang/Object;
-    .locals 8
+    .locals 6
     .param p0, "$this$reduceIndexedOrNull"    # Ljava/lang/Iterable;
     .param p1, "operation"    # Lkotlin/jvm/functions/Function3;
     .annotation system Ldalvik/annotation/Signature;
@@ -15034,13 +14655,13 @@
 
     const/4 v0, 0x0
 
-    .line 2714
+    .line 2828
     .local v0, "$i$f$reduceIndexedOrNull":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 2715
+    .line 2829
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -15052,59 +14673,35 @@
 
     return-object v2
 
-    .line 2716
+    .line 2830
     :cond_0
     const/4 v2, 0x1
 
-    .line 2717
+    .line 2831
     .local v2, "index":I
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
 
-    .line 2718
+    .line 2832
     .local v3, "accumulator":Ljava/lang/Object;
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v4
 
-    if-eqz v4, :cond_3
+    if-eqz v4, :cond_2
 
-    .line 2719
+    .line 2833
     add-int/lit8 v4, v2, 0x1
 
     .end local v2    # "index":I
     .local v4, "index":I
-    if-gez v2, :cond_2
-
-    const/4 v5, 0x3
-
-    const/4 v6, 0x0
-
-    const/4 v7, 0x1
-
-    invoke-static {v7, v5, v6}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_1
+    if-gez v2, :cond_1
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
-    goto :goto_1
-
     :cond_1
-    new-instance v2, Ljava/lang/ArithmeticException;
-
-    const-string v5, "Index overflow has happened."
-
-    invoke-direct {v2, v5}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
-
-    throw v2
-
-    :cond_2
-    :goto_1
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
@@ -15121,10 +14718,10 @@
 
     goto :goto_0
 
-    .line 2721
+    .line 2835
     .end local v4    # "index":I
     .restart local v2    # "index":I
-    :cond_3
+    :cond_2
     return-object v3
 .end method
 
@@ -15154,13 +14751,13 @@
 
     const/4 v0, 0x0
 
-    .line 2737
+    .line 2851
     .local v0, "$i$f$reduceOrNull":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 2738
+    .line 2852
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -15172,13 +14769,13 @@
 
     return-object v2
 
-    .line 2739
+    .line 2853
     :cond_0
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2740
+    .line 2854
     .local v2, "accumulator":Ljava/lang/Object;
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
@@ -15187,7 +14784,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 2741
+    .line 2855
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
@@ -15198,7 +14795,7 @@
 
     goto :goto_0
 
-    .line 2743
+    .line 2857
     :cond_1
     return-object v2
 .end method
@@ -15229,7 +14826,7 @@
 
     const/4 v0, 0x0
 
-    .line 2759
+    .line 2873
     .local v0, "$i$f$reduceRight":I
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -15239,7 +14836,7 @@
 
     move-result-object v1
 
-    .line 2760
+    .line 2874
     .local v1, "iterator":Ljava/util/ListIterator;
     invoke-interface {v1}, Ljava/util/ListIterator;->hasPrevious()Z
 
@@ -15247,12 +14844,12 @@
 
     if-eqz v2, :cond_1
 
-    .line 2762
+    .line 2876
     invoke-interface {v1}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2763
+    .line 2877
     .local v2, "accumulator":Ljava/lang/Object;
     :goto_0
     invoke-interface {v1}, Ljava/util/ListIterator;->hasPrevious()Z
@@ -15261,7 +14858,7 @@
 
     if-eqz v3, :cond_0
 
-    .line 2764
+    .line 2878
     invoke-interface {v1}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     move-result-object v3
@@ -15272,11 +14869,11 @@
 
     goto :goto_0
 
-    .line 2766
+    .line 2880
     :cond_0
     return-object v2
 
-    .line 2761
+    .line 2875
     .end local v2    # "accumulator":Ljava/lang/Object;
     :cond_1
     new-instance v2, Ljava/lang/UnsupportedOperationException;
@@ -15316,7 +14913,7 @@
 
     const/4 v0, 0x0
 
-    .line 2782
+    .line 2896
     .local v0, "$i$f$reduceRightIndexed":I
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -15326,7 +14923,7 @@
 
     move-result-object v1
 
-    .line 2783
+    .line 2897
     .local v1, "iterator":Ljava/util/ListIterator;
     invoke-interface {v1}, Ljava/util/ListIterator;->hasPrevious()Z
 
@@ -15334,12 +14931,12 @@
 
     if-eqz v2, :cond_1
 
-    .line 2785
+    .line 2899
     invoke-interface {v1}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2786
+    .line 2900
     .local v2, "accumulator":Ljava/lang/Object;
     :goto_0
     invoke-interface {v1}, Ljava/util/ListIterator;->hasPrevious()Z
@@ -15348,12 +14945,12 @@
 
     if-eqz v3, :cond_0
 
-    .line 2787
+    .line 2901
     invoke-interface {v1}, Ljava/util/ListIterator;->previousIndex()I
 
     move-result v3
 
-    .line 2788
+    .line 2902
     .local v3, "index":I
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -15370,11 +14967,11 @@
     .end local v3    # "index":I
     goto :goto_0
 
-    .line 2790
+    .line 2904
     :cond_0
     return-object v2
 
-    .line 2784
+    .line 2898
     .end local v2    # "accumulator":Ljava/lang/Object;
     :cond_1
     new-instance v2, Ljava/lang/UnsupportedOperationException;
@@ -15414,7 +15011,7 @@
 
     const/4 v0, 0x0
 
-    .line 2806
+    .line 2920
     .local v0, "$i$f$reduceRightIndexedOrNull":I
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -15424,7 +15021,7 @@
 
     move-result-object v1
 
-    .line 2807
+    .line 2921
     .local v1, "iterator":Ljava/util/ListIterator;
     invoke-interface {v1}, Ljava/util/ListIterator;->hasPrevious()Z
 
@@ -15432,18 +15029,18 @@
 
     if-nez v2, :cond_0
 
-    .line 2808
+    .line 2922
     const/4 v2, 0x0
 
     return-object v2
 
-    .line 2809
+    .line 2923
     :cond_0
     invoke-interface {v1}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2810
+    .line 2924
     .local v2, "accumulator":Ljava/lang/Object;
     :goto_0
     invoke-interface {v1}, Ljava/util/ListIterator;->hasPrevious()Z
@@ -15452,12 +15049,12 @@
 
     if-eqz v3, :cond_1
 
-    .line 2811
+    .line 2925
     invoke-interface {v1}, Ljava/util/ListIterator;->previousIndex()I
 
     move-result v3
 
-    .line 2812
+    .line 2926
     .local v3, "index":I
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -15474,7 +15071,7 @@
     .end local v3    # "index":I
     goto :goto_0
 
-    .line 2814
+    .line 2928
     :cond_1
     return-object v2
 .end method
@@ -15505,7 +15102,7 @@
 
     const/4 v0, 0x0
 
-    .line 2830
+    .line 2944
     .local v0, "$i$f$reduceRightOrNull":I
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -15515,7 +15112,7 @@
 
     move-result-object v1
 
-    .line 2831
+    .line 2945
     .local v1, "iterator":Ljava/util/ListIterator;
     invoke-interface {v1}, Ljava/util/ListIterator;->hasPrevious()Z
 
@@ -15523,18 +15120,18 @@
 
     if-nez v2, :cond_0
 
-    .line 2832
+    .line 2946
     const/4 v2, 0x0
 
     return-object v2
 
-    .line 2833
+    .line 2947
     :cond_0
     invoke-interface {v1}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 2834
+    .line 2948
     .local v2, "accumulator":Ljava/lang/Object;
     :goto_0
     invoke-interface {v1}, Ljava/util/ListIterator;->hasPrevious()Z
@@ -15543,7 +15140,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 2835
+    .line 2949
     invoke-interface {v1}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     move-result-object v3
@@ -15554,7 +15151,7 @@
 
     goto :goto_0
 
-    .line 2837
+    .line 2951
     :cond_1
     return-object v2
 .end method
@@ -15578,7 +15175,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3085
+    .line 3193
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -15594,13 +15191,13 @@
 
     move-result-object v1
 
-    .line 3086
+    .line 3194
     .local v1, "element":Ljava/lang/Object;
     if-eqz v1, :cond_0
 
     goto :goto_0
 
-    .line 3087
+    .line 3195
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -15632,7 +15229,7 @@
 
     throw v0
 
-    .line 3091
+    .line 3199
     .end local v1    # "element":Ljava/lang/Object;
     :cond_1
     return-object p0
@@ -15657,7 +15254,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3098
+    .line 3206
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -15673,13 +15270,13 @@
 
     move-result-object v1
 
-    .line 3099
+    .line 3207
     .local v1, "element":Ljava/lang/Object;
     if-eqz v1, :cond_0
 
     goto :goto_0
 
-    .line 3100
+    .line 3208
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -15711,7 +15308,7 @@
 
     throw v0
 
-    .line 3104
+    .line 3212
     .end local v1    # "element":Ljava/lang/Object;
     :cond_1
     return-object p0
@@ -15804,7 +15401,7 @@
 
     const/4 v0, 0x0
 
-    .line 2853
+    .line 2967
     .local v0, "$i$f$runningFold":I
     const/16 v1, 0x9
 
@@ -15812,7 +15409,7 @@
 
     move-result v1
 
-    .line 2854
+    .line 2968
     .local v1, "estimatedSize":I
     if-nez v1, :cond_0
 
@@ -15822,7 +15419,7 @@
 
     return-object v2
 
-    .line 2855
+    .line 2969
     :cond_0
     new-instance v2, Ljava/util/ArrayList;
 
@@ -15832,21 +15429,21 @@
 
     move-object v3, v2
 
-    .line 3702
+    .line 3810
     .local v3, "$this$runningFold_u24lambda_u2420":Ljava/util/ArrayList;
     const/4 v4, 0x0
 
-    .line 2855
+    .line 2969
     .local v4, "$i$a$-apply-CollectionsKt___CollectionsKt$runningFold$result$1":I
     invoke-virtual {v3, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 2856
+    .line 2970
     .end local v3    # "$this$runningFold_u24lambda_u2420":Ljava/util/ArrayList;
     .end local v4    # "$i$a$-apply-CollectionsKt___CollectionsKt$runningFold$result$1":I
     .local v2, "result":Ljava/util/ArrayList;
     move-object v3, p1
 
-    .line 2857
+    .line 2971
     .local v3, "accumulator":Ljava/lang/Object;
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -15863,18 +15460,18 @@
 
     move-result-object v5
 
-    .line 2858
+    .line 2972
     .local v5, "element":Ljava/lang/Object;
     invoke-interface {p2, v3, v5}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 
-    .line 2859
+    .line 2973
     invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
-    .line 2861
+    .line 2975
     .end local v5    # "element":Ljava/lang/Object;
     :cond_1
     move-object v4, v2
@@ -15917,7 +15514,7 @@
 
     const/4 v0, 0x0
 
-    .line 2878
+    .line 2992
     .local v0, "$i$f$runningFoldIndexed":I
     const/16 v1, 0x9
 
@@ -15925,7 +15522,7 @@
 
     move-result v1
 
-    .line 2879
+    .line 2993
     .local v1, "estimatedSize":I
     if-nez v1, :cond_0
 
@@ -15935,7 +15532,7 @@
 
     return-object v2
 
-    .line 2880
+    .line 2994
     :cond_0
     new-instance v2, Ljava/util/ArrayList;
 
@@ -15945,25 +15542,25 @@
 
     move-object v3, v2
 
-    .line 3702
+    .line 3810
     .local v3, "$this$runningFoldIndexed_u24lambda_u2421":Ljava/util/ArrayList;
     const/4 v4, 0x0
 
-    .line 2880
+    .line 2994
     .local v4, "$i$a$-apply-CollectionsKt___CollectionsKt$runningFoldIndexed$result$1":I
     invoke-virtual {v3, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 2881
+    .line 2995
     .end local v3    # "$this$runningFoldIndexed_u24lambda_u2421":Ljava/util/ArrayList;
     .end local v4    # "$i$a$-apply-CollectionsKt___CollectionsKt$runningFoldIndexed$result$1":I
     .local v2, "result":Ljava/util/ArrayList;
     const/4 v3, 0x0
 
-    .line 2882
+    .line 2996
     .local v3, "index":I
     move-object v4, p1
 
-    .line 2883
+    .line 2997
     .local v4, "accumulator":Ljava/lang/Object;
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -15980,7 +15577,7 @@
 
     move-result-object v6
 
-    .line 2884
+    .line 2998
     .local v6, "element":Ljava/lang/Object;
     add-int/lit8 v7, v3, 0x1
 
@@ -15994,14 +15591,14 @@
 
     move-result-object v4
 
-    .line 2885
+    .line 2999
     invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     move v3, v7
 
     goto :goto_0
 
-    .line 2887
+    .line 3001
     .end local v6    # "element":Ljava/lang/Object;
     .end local v7    # "index":I
     .restart local v3    # "index":I
@@ -16041,13 +15638,13 @@
 
     const/4 v0, 0x0
 
-    .line 2903
+    .line 3017
     .local v0, "$i$f$runningReduce":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 2904
+    .line 3018
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -16061,7 +15658,7 @@
 
     return-object v2
 
-    .line 2905
+    .line 3019
     :cond_0
     const/4 v2, 0x0
 
@@ -16070,7 +15667,7 @@
 
     move-result-object v2
 
-    .line 2906
+    .line 3020
     new-instance v3, Ljava/util/ArrayList;
 
     const/16 v4, 0xa
@@ -16083,15 +15680,15 @@
 
     move-object v4, v3
 
-    .line 3702
+    .line 3810
     .local v4, "$this$runningReduce_u24lambda_u2422":Ljava/util/ArrayList;
     const/4 v5, 0x0
 
-    .line 2906
+    .line 3020
     .local v5, "$i$a$-apply-CollectionsKt___CollectionsKt$runningReduce$result$1":I
     invoke-virtual {v4, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 2907
+    .line 3021
     .end local v4    # "$this$runningReduce_u24lambda_u2422":Ljava/util/ArrayList;
     .end local v5    # "$i$a$-apply-CollectionsKt___CollectionsKt$runningReduce$result$1":I
     .local v3, "result":Ljava/util/ArrayList;
@@ -16102,7 +15699,7 @@
 
     if-eqz v4, :cond_1
 
-    .line 2908
+    .line 3022
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v4
@@ -16111,12 +15708,12 @@
 
     move-result-object v2
 
-    .line 2909
+    .line 3023
     invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
-    .line 2911
+    .line 3025
     :cond_1
     move-object v4, v3
 
@@ -16155,13 +15752,13 @@
 
     const/4 v0, 0x0
 
-    .line 2928
+    .line 3042
     .local v0, "$i$f$runningReduceIndexed":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 2929
+    .line 3043
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -16175,7 +15772,7 @@
 
     return-object v2
 
-    .line 2930
+    .line 3044
     :cond_0
     const/4 v2, 0x0
 
@@ -16184,7 +15781,7 @@
 
     move-result-object v2
 
-    .line 2931
+    .line 3045
     new-instance v3, Ljava/util/ArrayList;
 
     const/16 v4, 0xa
@@ -16197,21 +15794,21 @@
 
     move-object v4, v3
 
-    .line 3702
+    .line 3810
     .local v4, "$this$runningReduceIndexed_u24lambda_u2423":Ljava/util/ArrayList;
     const/4 v5, 0x0
 
-    .line 2931
+    .line 3045
     .local v5, "$i$a$-apply-CollectionsKt___CollectionsKt$runningReduceIndexed$result$1":I
     invoke-virtual {v4, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 2932
+    .line 3046
     .end local v4    # "$this$runningReduceIndexed_u24lambda_u2423":Ljava/util/ArrayList;
     .end local v5    # "$i$a$-apply-CollectionsKt___CollectionsKt$runningReduceIndexed$result$1":I
     .local v3, "result":Ljava/util/ArrayList;
     const/4 v4, 0x1
 
-    .line 2933
+    .line 3047
     .local v4, "index":I
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
@@ -16220,7 +15817,7 @@
 
     if-eqz v5, :cond_1
 
-    .line 2934
+    .line 3048
     add-int/lit8 v5, v4, 0x1
 
     .end local v4    # "index":I
@@ -16237,14 +15834,14 @@
 
     move-result-object v2
 
-    .line 2935
+    .line 3049
     invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     move v4, v5
 
     goto :goto_0
 
-    .line 2937
+    .line 3051
     .end local v5    # "index":I
     .restart local v4    # "index":I
     :cond_1
@@ -16286,14 +15883,14 @@
 
     const/4 v0, 0x0
 
-    .line 2953
+    .line 3067
     .local v0, "$i$f$scan":I
     move-object v1, p0
 
     .local v1, "$this$runningFold$iv":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 3819
+    .line 3927
     .local v2, "$i$f$runningFold":I
     const/16 v3, 0x9
 
@@ -16301,7 +15898,7 @@
 
     move-result v3
 
-    .line 3820
+    .line 3928
     .local v3, "estimatedSize$iv":I
     if-nez v3, :cond_0
 
@@ -16311,7 +15908,7 @@
 
     goto :goto_1
 
-    .line 3821
+    .line 3929
     :cond_0
     new-instance v4, Ljava/util/ArrayList;
 
@@ -16321,21 +15918,21 @@
 
     move-object v5, v4
 
-    .line 3822
+    .line 3930
     .local v5, "$this$runningFold_u24lambda_u2420$iv":Ljava/util/ArrayList;
     const/4 v6, 0x0
 
-    .line 3821
+    .line 3929
     .local v6, "$i$a$-apply-CollectionsKt___CollectionsKt$runningFold$result$1$iv":I
     invoke-virtual {v5, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3823
+    .line 3931
     .end local v5    # "$this$runningFold_u24lambda_u2420$iv":Ljava/util/ArrayList;
     .end local v6    # "$i$a$-apply-CollectionsKt___CollectionsKt$runningFold$result$1$iv":I
     .local v4, "result$iv":Ljava/util/ArrayList;
     move-object v5, p1
 
-    .line 3824
+    .line 3932
     .local v5, "accumulator$iv":Ljava/lang/Object;
     invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -16352,18 +15949,18 @@
 
     move-result-object v7
 
-    .line 3825
+    .line 3933
     .local v7, "element$iv":Ljava/lang/Object;
     invoke-interface {p2, v5, v7}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
-    .line 3826
+    .line 3934
     invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
-    .line 3828
+    .line 3936
     .end local v7    # "element$iv":Ljava/lang/Object;
     :cond_1
     move-object v6, v4
@@ -16372,7 +15969,7 @@
 
     move-object v4, v6
 
-    .line 2953
+    .line 3067
     .end local v1    # "$this$runningFold$iv":Ljava/lang/Iterable;
     .end local v2    # "$i$f$runningFold":I
     .end local v3    # "estimatedSize$iv":I
@@ -16415,14 +16012,14 @@
 
     const/4 v0, 0x0
 
-    .line 2970
+    .line 3084
     .local v0, "$i$f$scanIndexed":I
     move-object v1, p0
 
     .local v1, "$this$runningFoldIndexed$iv":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 3829
+    .line 3937
     .local v2, "$i$f$runningFoldIndexed":I
     const/16 v3, 0x9
 
@@ -16430,7 +16027,7 @@
 
     move-result v3
 
-    .line 3830
+    .line 3938
     .local v3, "estimatedSize$iv":I
     if-nez v3, :cond_0
 
@@ -16440,7 +16037,7 @@
 
     goto :goto_1
 
-    .line 3831
+    .line 3939
     :cond_0
     new-instance v4, Ljava/util/ArrayList;
 
@@ -16450,25 +16047,25 @@
 
     move-object v5, v4
 
-    .line 3832
+    .line 3940
     .local v5, "$this$runningFoldIndexed_u24lambda_u2421$iv":Ljava/util/ArrayList;
     const/4 v6, 0x0
 
-    .line 3831
+    .line 3939
     .local v6, "$i$a$-apply-CollectionsKt___CollectionsKt$runningFoldIndexed$result$1$iv":I
     invoke-virtual {v5, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3833
+    .line 3941
     .end local v5    # "$this$runningFoldIndexed_u24lambda_u2421$iv":Ljava/util/ArrayList;
     .end local v6    # "$i$a$-apply-CollectionsKt___CollectionsKt$runningFoldIndexed$result$1$iv":I
     .local v4, "result$iv":Ljava/util/ArrayList;
     const/4 v5, 0x0
 
-    .line 3834
+    .line 3942
     .local v5, "index$iv":I
     move-object v6, p1
 
-    .line 3835
+    .line 3943
     .local v6, "accumulator$iv":Ljava/lang/Object;
     invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -16485,7 +16082,7 @@
 
     move-result-object v8
 
-    .line 3836
+    .line 3944
     .local v8, "element$iv":Ljava/lang/Object;
     add-int/lit8 v9, v5, 0x1
 
@@ -16499,14 +16096,14 @@
 
     move-result-object v6
 
-    .line 3837
+    .line 3945
     invoke-virtual {v4, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     move v5, v9
 
     goto :goto_0
 
-    .line 3839
+    .line 3947
     .end local v8    # "element$iv":Ljava/lang/Object;
     .end local v9    # "index$iv":I
     .restart local v5    # "index$iv":I
@@ -16517,7 +16114,7 @@
 
     move-object v4, v7
 
-    .line 2970
+    .line 3084
     .end local v1    # "$this$runningFoldIndexed$iv":Ljava/lang/Iterable;
     .end local v2    # "$i$f$runningFoldIndexed":I
     .end local v3    # "estimatedSize$iv":I
@@ -17271,7 +16868,7 @@
 
     const/4 v0, 0x0
 
-    .line 1010
+    .line 1011
     .local v0, "$i$f$sortBy":I
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -17289,7 +16886,7 @@
 
     invoke-static {p0, v1}, Lkotlin/collections/CollectionsKt;->sortWith(Ljava/util/List;Ljava/util/Comparator;)V
 
-    .line 1011
+    .line 1012
     :cond_0
     return-void
 .end method
@@ -17322,7 +16919,7 @@
 
     const/4 v0, 0x0
 
-    .line 1019
+    .line 1021
     .local v0, "$i$f$sortByDescending":I
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -17340,7 +16937,7 @@
 
     invoke-static {p0, v1}, Lkotlin/collections/CollectionsKt;->sortWith(Ljava/util/List;Ljava/util/Comparator;)V
 
-    .line 1020
+    .line 1022
     :cond_0
     return-void
 .end method
@@ -17362,14 +16959,14 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1028
+    .line 1030
     invoke-static {}, Lkotlin/comparisons/ComparisonsKt;->reverseOrder()Ljava/util/Comparator;
 
     move-result-object v0
 
     invoke-static {p0, v0}, Lkotlin/collections/CollectionsKt;->sortWith(Ljava/util/List;Ljava/util/Comparator;)V
 
-    .line 1029
+    .line 1031
     return-void
 .end method
 
@@ -17392,20 +16989,20 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1037
+    .line 1039
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_1
 
-    .line 1038
+    .line 1040
     nop
 
-    .line 1040
+    .line 1042
     move-object v0, p0
 
     check-cast v0, Ljava/util/Collection;
 
-    .line 1038
+    .line 1040
     invoke-interface {v0}, Ljava/util/Collection;->size()I
 
     move-result v0
@@ -17420,7 +17017,7 @@
 
     return-object v0
 
-    .line 1040
+    .line 1042
     :cond_0
     move-object v0, p0
 
@@ -17429,14 +17026,14 @@
     .local v0, "$this$toTypedArray$iv":Ljava/util/Collection;
     const/4 v1, 0x0
 
-    .line 3719
+    .line 3827
     .local v1, "$i$f$toTypedArray":I
     nop
 
-    .line 3720
+    .line 3828
     move-object v2, v0
 
-    .line 3722
+    .line 3830
     .local v2, "thisCollection$iv":Ljava/util/Collection;
     const/4 v3, 0x0
 
@@ -17446,7 +17043,7 @@
 
     move-result-object v0
 
-    .line 1040
+    .line 1042
     .end local v0    # "$this$toTypedArray$iv":Ljava/util/Collection;
     .end local v1    # "$i$f$toTypedArray":I
     .end local v2    # "thisCollection$iv":Ljava/util/Collection;
@@ -17454,11 +17051,11 @@
 
     check-cast v1, [Ljava/lang/Comparable;
 
-    .line 3702
+    .line 3810
     .local v1, "$this$sorted_u24lambda_u247":[Ljava/lang/Comparable;
     const/4 v2, 0x0
 
-    .line 1040
+    .line 1042
     .local v2, "$i$a$-apply-CollectionsKt___CollectionsKt$sorted$1":I
     invoke-static {v1}, Lkotlin/collections/ArraysKt;->sort([Ljava/lang/Object;)V
 
@@ -17470,7 +17067,7 @@
 
     return-object v0
 
-    .line 1042
+    .line 1044
     :cond_1
     invoke-static {p0}, Lkotlin/collections/CollectionsKt;->toMutableList(Ljava/lang/Iterable;)Ljava/util/List;
 
@@ -17478,11 +17075,11 @@
 
     move-object v1, v0
 
-    .line 3702
+    .line 3810
     .local v1, "$this$sorted_u24lambda_u248":Ljava/util/List;
     const/4 v2, 0x0
 
-    .line 1042
+    .line 1044
     .local v2, "$i$a$-apply-CollectionsKt___CollectionsKt$sorted$2":I
     invoke-static {v1}, Lkotlin/collections/CollectionsKt;->sort(Ljava/util/List;)V
 
@@ -17521,7 +17118,7 @@
 
     const/4 v0, 0x0
 
-    .line 1053
+    .line 1056
     .local v0, "$i$f$sortedBy":I
     new-instance v1, Lkotlin/comparisons/ComparisonsKt__ComparisonsKt$compareBy$2;
 
@@ -17566,7 +17163,7 @@
 
     const/4 v0, 0x0
 
-    .line 1062
+    .line 1068
     .local v0, "$i$f$sortedByDescending":I
     new-instance v1, Lkotlin/comparisons/ComparisonsKt__ComparisonsKt$compareByDescending$1;
 
@@ -17600,7 +17197,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1071
+    .line 1077
     invoke-static {}, Lkotlin/comparisons/ComparisonsKt;->reverseOrder()Ljava/util/Comparator;
 
     move-result-object v0
@@ -17638,20 +17235,20 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1080
+    .line 1086
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_1
 
-    .line 1081
+    .line 1087
     nop
 
-    .line 1083
+    .line 1089
     move-object v0, p0
 
     check-cast v0, Ljava/util/Collection;
 
-    .line 1081
+    .line 1087
     invoke-interface {v0}, Ljava/util/Collection;->size()I
 
     move-result v0
@@ -17666,7 +17263,7 @@
 
     return-object v0
 
-    .line 1083
+    .line 1089
     :cond_0
     move-object v0, p0
 
@@ -17675,14 +17272,14 @@
     .local v0, "$this$toTypedArray$iv":Ljava/util/Collection;
     const/4 v1, 0x0
 
-    .line 3723
+    .line 3831
     .local v1, "$i$f$toTypedArray":I
     nop
 
-    .line 3724
+    .line 3832
     move-object v2, v0
 
-    .line 3726
+    .line 3834
     .local v2, "thisCollection$iv":Ljava/util/Collection;
     const/4 v3, 0x0
 
@@ -17692,17 +17289,17 @@
 
     move-result-object v0
 
-    .line 1083
+    .line 1089
     .end local v0    # "$this$toTypedArray$iv":Ljava/util/Collection;
     .end local v1    # "$i$f$toTypedArray":I
     .end local v2    # "thisCollection$iv":Ljava/util/Collection;
     move-object v1, v0
 
-    .line 3702
+    .line 3810
     .local v1, "$this$sortedWith_u24lambda_u249":[Ljava/lang/Object;
     const/4 v2, 0x0
 
-    .line 1083
+    .line 1089
     .local v2, "$i$a$-apply-CollectionsKt___CollectionsKt$sortedWith$1":I
     invoke-static {v1, p1}, Lkotlin/collections/ArraysKt;->sortWith([Ljava/lang/Object;Ljava/util/Comparator;)V
 
@@ -17714,7 +17311,7 @@
 
     return-object v0
 
-    .line 1085
+    .line 1091
     :cond_1
     invoke-static {p0}, Lkotlin/collections/CollectionsKt;->toMutableList(Ljava/lang/Iterable;)Ljava/util/List;
 
@@ -17722,11 +17319,11 @@
 
     move-object v1, v0
 
-    .line 3702
+    .line 3810
     .local v1, "$this$sortedWith_u24lambda_u2410":Ljava/util/List;
     const/4 v2, 0x0
 
-    .line 1085
+    .line 1091
     .local v2, "$i$a$-apply-CollectionsKt___CollectionsKt$sortedWith$2":I
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->sortWith(Ljava/util/List;Ljava/util/Comparator;)V
 
@@ -17761,12 +17358,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1692
+    .line 1698
     invoke-static {p0}, Lkotlin/collections/CollectionsKt;->toMutableSet(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v0
 
-    .line 1693
+    .line 1699
     .local v0, "set":Ljava/util/Set;
     move-object v1, v0
 
@@ -17774,7 +17371,7 @@
 
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->removeAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    .line 1694
+    .line 1700
     return-object v0
 .end method
 
@@ -17818,11 +17415,11 @@
 
     const/4 v0, 0x0
 
-    .line 2979
+    .line 3093
     .local v0, "$i$f$sumBy":I
     const/4 v1, 0x0
 
-    .line 2980
+    .line 3094
     .local v1, "sum":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -17839,7 +17436,7 @@
 
     move-result-object v3
 
-    .line 2981
+    .line 3095
     .local v3, "element":Ljava/lang/Object;
     invoke-interface {p1, v3}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -17856,7 +17453,7 @@
     .end local v3    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2983
+    .line 3097
     :cond_0
     return v1
 .end method
@@ -17901,11 +17498,11 @@
 
     const/4 v0, 0x0
 
-    .line 2992
+    .line 3106
     .local v0, "$i$f$sumByDouble":I
     const-wide/16 v1, 0x0
 
-    .line 2993
+    .line 3107
     .local v1, "sum":D
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -17922,7 +17519,7 @@
 
     move-result-object v4
 
-    .line 2994
+    .line 3108
     .local v4, "element":Ljava/lang/Object;
     invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -17939,7 +17536,7 @@
     .end local v4    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 2996
+    .line 3110
     :cond_0
     return-wide v1
 .end method
@@ -17960,10 +17557,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3619
+    .line 3727
     const/4 v0, 0x0
 
-    .line 3620
+    .line 3728
     .local v0, "sum":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -17986,14 +17583,14 @@
 
     move-result v2
 
-    .line 3621
+    .line 3729
     .local v2, "element":B
     add-int/2addr v0, v2
 
     .end local v2    # "element":B
     goto :goto_0
 
-    .line 3623
+    .line 3731
     :cond_0
     return v0
 .end method
@@ -18014,10 +17611,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3679
+    .line 3787
     const-wide/16 v0, 0x0
 
-    .line 3680
+    .line 3788
     .local v0, "sum":D
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18040,14 +17637,14 @@
 
     move-result-wide v3
 
-    .line 3681
+    .line 3789
     .local v3, "element":D
     add-double/2addr v0, v3
 
     .end local v3    # "element":D
     goto :goto_0
 
-    .line 3683
+    .line 3791
     :cond_0
     return-wide v0
 .end method
@@ -18078,10 +17675,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3008
+    .line 3122
     const-wide/16 v0, 0x0
 
-    .line 3009
+    .line 3123
     .local v0, "sum":D
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18098,7 +17695,7 @@
 
     move-result-object v3
 
-    .line 3010
+    .line 3124
     .local v3, "element":Ljava/lang/Object;
     invoke-interface {p1, v3}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -18115,7 +17712,7 @@
     .end local v3    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3012
+    .line 3126
     :cond_0
     return-wide v0
 .end method
@@ -18136,10 +17733,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3667
+    .line 3775
     const/4 v0, 0x0
 
-    .line 3668
+    .line 3776
     .local v0, "sum":F
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18162,14 +17759,14 @@
 
     move-result v2
 
-    .line 3669
+    .line 3777
     .local v2, "element":F
     add-float/2addr v0, v2
 
     .end local v2    # "element":F
     goto :goto_0
 
-    .line 3671
+    .line 3779
     :cond_0
     return v0
 .end method
@@ -18190,10 +17787,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3643
+    .line 3751
     const/4 v0, 0x0
 
-    .line 3644
+    .line 3752
     .local v0, "sum":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18216,14 +17813,14 @@
 
     move-result v2
 
-    .line 3645
+    .line 3753
     .local v2, "element":I
     add-int/2addr v0, v2
 
     .end local v2    # "element":I
     goto :goto_0
 
-    .line 3647
+    .line 3755
     :cond_0
     return v0
 .end method
@@ -18254,10 +17851,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3024
+    .line 3136
     const/4 v0, 0x0
 
-    .line 3025
+    .line 3137
     .local v0, "sum":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18274,7 +17871,7 @@
 
     move-result-object v2
 
-    .line 3026
+    .line 3138
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p1, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -18291,7 +17888,7 @@
     .end local v2    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3028
+    .line 3140
     :cond_0
     return v0
 .end method
@@ -18312,10 +17909,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3655
+    .line 3763
     const-wide/16 v0, 0x0
 
-    .line 3656
+    .line 3764
     .local v0, "sum":J
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18338,14 +17935,14 @@
 
     move-result-wide v3
 
-    .line 3657
+    .line 3765
     .local v3, "element":J
     add-long/2addr v0, v3
 
     .end local v3    # "element":J
     goto :goto_0
 
-    .line 3659
+    .line 3767
     :cond_0
     return-wide v0
 .end method
@@ -18376,10 +17973,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3040
+    .line 3152
     const-wide/16 v0, 0x0
 
-    .line 3041
+    .line 3153
     .local v0, "sum":J
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18396,7 +17993,7 @@
 
     move-result-object v3
 
-    .line 3042
+    .line 3154
     .local v3, "element":Ljava/lang/Object;
     invoke-interface {p1, v3}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -18413,7 +18010,7 @@
     .end local v3    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3044
+    .line 3156
     :cond_0
     return-wide v0
 .end method
@@ -18434,10 +18031,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3631
+    .line 3739
     const/4 v0, 0x0
 
-    .line 3632
+    .line 3740
     .local v0, "sum":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18460,14 +18057,14 @@
 
     move-result v2
 
-    .line 3633
+    .line 3741
     .local v2, "element":S
     add-int/2addr v0, v2
 
     .end local v2    # "element":S
     goto :goto_0
 
-    .line 3635
+    .line 3743
     :cond_0
     return v0
 .end method
@@ -18498,14 +18095,14 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3057
+    .line 3166
     const/4 v0, 0x0
 
     invoke-static {v0}, Lkotlin/UInt;->constructor-impl(I)I
 
     move-result v0
 
-    .line 3058
+    .line 3167
     .local v0, "sum":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18522,7 +18119,7 @@
 
     move-result-object v2
 
-    .line 3059
+    .line 3168
     .local v2, "element":Ljava/lang/Object;
     invoke-interface {p1, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -18543,7 +18140,7 @@
     .end local v2    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3061
+    .line 3170
     :cond_0
     return v0
 .end method
@@ -18574,14 +18171,14 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3074
+    .line 3182
     const-wide/16 v0, 0x0
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
 
     move-result-wide v0
 
-    .line 3075
+    .line 3183
     .local v0, "sum":J
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -18598,7 +18195,7 @@
 
     move-result-object v3
 
-    .line 3076
+    .line 3184
     .local v3, "element":Ljava/lang/Object;
     invoke-interface {p1, v3}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -18619,7 +18216,7 @@
     .end local v3    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3078
+    .line 3186
     :cond_0
     return-wide v0
 .end method
@@ -18765,7 +18362,7 @@
 
     return-object v2
 
-    .line 3702
+    .line 3810
     .end local v0    # "count":I
     .end local v1    # "list":Ljava/util/ArrayList;
     :cond_6
@@ -18955,7 +18552,7 @@
 
     return-object v2
 
-    .line 3702
+    .line 3810
     .end local v0    # "list":Ljava/util/ArrayList;
     .end local v1    # "size":I
     :cond_6
@@ -19261,18 +18858,18 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1092
+    .line 1098
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result v0
 
     new-array v0, v0, [Z
 
-    .line 1093
+    .line 1099
     .local v0, "result":[Z
     const/4 v1, 0x0
 
-    .line 1094
+    .line 1100
     .local v1, "index":I
     invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -19295,7 +18892,7 @@
 
     move-result v3
 
-    .line 1095
+    .line 1101
     .local v3, "element":Z
     add-int/lit8 v4, v1, 0x1
 
@@ -19308,7 +18905,7 @@
     .end local v3    # "element":Z
     goto :goto_0
 
-    .line 1096
+    .line 1102
     .end local v4    # "index":I
     .restart local v1    # "index":I
     :cond_0
@@ -19331,18 +18928,18 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1103
+    .line 1109
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result v0
 
     new-array v0, v0, [B
 
-    .line 1104
+    .line 1110
     .local v0, "result":[B
     const/4 v1, 0x0
 
-    .line 1105
+    .line 1111
     .local v1, "index":I
     invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -19365,7 +18962,7 @@
 
     move-result v3
 
-    .line 1106
+    .line 1112
     .local v3, "element":B
     add-int/lit8 v4, v1, 0x1
 
@@ -19378,7 +18975,7 @@
     .end local v3    # "element":B
     goto :goto_0
 
-    .line 1107
+    .line 1113
     .end local v4    # "index":I
     .restart local v1    # "index":I
     :cond_0
@@ -19401,18 +18998,18 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1114
+    .line 1120
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result v0
 
     new-array v0, v0, [C
 
-    .line 1115
+    .line 1121
     .local v0, "result":[C
     const/4 v1, 0x0
 
-    .line 1116
+    .line 1122
     .local v1, "index":I
     invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -19435,7 +19032,7 @@
 
     move-result v3
 
-    .line 1117
+    .line 1123
     .local v3, "element":C
     add-int/lit8 v4, v1, 0x1
 
@@ -19448,7 +19045,7 @@
     .end local v3    # "element":C
     goto :goto_0
 
-    .line 1118
+    .line 1124
     .end local v4    # "index":I
     .restart local v1    # "index":I
     :cond_0
@@ -19479,7 +19076,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1303
+    .line 1309
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -19495,13 +19092,13 @@
 
     move-result-object v1
 
-    .line 1304
+    .line 1310
     .local v1, "item":Ljava/lang/Object;
     invoke-interface {p1, v1}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
-    .line 1306
+    .line 1312
     .end local v1    # "item":Ljava/lang/Object;
     :cond_0
     return-object p1
@@ -19523,18 +19120,18 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1125
+    .line 1131
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result v0
 
     new-array v0, v0, [D
 
-    .line 1126
+    .line 1132
     .local v0, "result":[D
     const/4 v1, 0x0
 
-    .line 1127
+    .line 1133
     .local v1, "index":I
     invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -19557,7 +19154,7 @@
 
     move-result-wide v3
 
-    .line 1128
+    .line 1134
     .local v3, "element":D
     add-int/lit8 v5, v1, 0x1
 
@@ -19570,7 +19167,7 @@
     .end local v3    # "element":D
     goto :goto_0
 
-    .line 1129
+    .line 1135
     .end local v5    # "index":I
     .restart local v1    # "index":I
     :cond_0
@@ -19593,18 +19190,18 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1136
+    .line 1142
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result v0
 
     new-array v0, v0, [F
 
-    .line 1137
+    .line 1143
     .local v0, "result":[F
     const/4 v1, 0x0
 
-    .line 1138
+    .line 1144
     .local v1, "index":I
     invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -19627,7 +19224,7 @@
 
     move-result v3
 
-    .line 1139
+    .line 1145
     .local v3, "element":F
     add-int/lit8 v4, v1, 0x1
 
@@ -19640,7 +19237,7 @@
     .end local v3    # "element":F
     goto :goto_0
 
-    .line 1140
+    .line 1146
     .end local v4    # "index":I
     .restart local v1    # "index":I
     :cond_0
@@ -19666,7 +19263,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1313
+    .line 1319
     new-instance v0, Ljava/util/HashSet;
 
     const/16 v1, 0xc
@@ -19708,18 +19305,18 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1147
+    .line 1153
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result v0
 
     new-array v0, v0, [I
 
-    .line 1148
+    .line 1154
     .local v0, "result":[I
     const/4 v1, 0x0
 
-    .line 1149
+    .line 1155
     .local v1, "index":I
     invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -19742,7 +19339,7 @@
 
     move-result v3
 
-    .line 1150
+    .line 1156
     .local v3, "element":I
     add-int/lit8 v4, v1, 0x1
 
@@ -19755,7 +19352,7 @@
     .end local v3    # "element":I
     goto :goto_0
 
-    .line 1151
+    .line 1157
     .end local v4    # "index":I
     .restart local v1    # "index":I
     :cond_0
@@ -19781,12 +19378,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1320
+    .line 1326
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_1
 
-    .line 1321
+    .line 1327
     move-object v0, p0
 
     check-cast v0, Ljava/util/Collection;
@@ -19797,7 +19394,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    .line 1324
+    .line 1330
     move-object v0, p0
 
     check-cast v0, Ljava/util/Collection;
@@ -19808,7 +19405,7 @@
 
     goto :goto_1
 
-    .line 1323
+    .line 1329
     :pswitch_0
     instance-of v0, p0, Ljava/util/List;
 
@@ -19846,17 +19443,17 @@
 
     goto :goto_1
 
-    .line 1322
+    .line 1328
     :pswitch_1
     invoke-static {}, Lkotlin/collections/CollectionsKt;->emptyList()Ljava/util/List;
 
     move-result-object v0
 
-    .line 1321
+    .line 1327
     :goto_1
     return-object v0
 
-    .line 1327
+    .line 1333
     :cond_1
     invoke-static {p0}, Lkotlin/collections/CollectionsKt;->toMutableList(Ljava/lang/Iterable;)Ljava/util/List;
 
@@ -19891,18 +19488,18 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1158
+    .line 1164
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result v0
 
     new-array v0, v0, [J
 
-    .line 1159
+    .line 1165
     .local v0, "result":[J
     const/4 v1, 0x0
 
-    .line 1160
+    .line 1166
     .local v1, "index":I
     invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -19925,7 +19522,7 @@
 
     move-result-wide v3
 
-    .line 1161
+    .line 1167
     .local v3, "element":J
     add-int/lit8 v5, v1, 0x1
 
@@ -19938,7 +19535,7 @@
     .end local v3    # "element":J
     goto :goto_0
 
-    .line 1162
+    .line 1168
     .end local v5    # "index":I
     .restart local v1    # "index":I
     :cond_0
@@ -19964,12 +19561,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1334
+    .line 1340
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_0
 
-    .line 1335
+    .line 1341
     move-object v0, p0
 
     check-cast v0, Ljava/util/Collection;
@@ -19980,7 +19577,7 @@
 
     return-object v0
 
-    .line 1336
+    .line 1342
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
 
@@ -20016,7 +19613,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1343
+    .line 1349
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
@@ -20045,10 +19642,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1703
+    .line 1709
     nop
 
-    .line 1704
+    .line 1710
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_0
@@ -20065,7 +19662,7 @@
 
     goto :goto_0
 
-    .line 1705
+    .line 1711
     :cond_0
     new-instance v0, Ljava/util/LinkedHashSet;
 
@@ -20079,7 +19676,7 @@
 
     check-cast v0, Ljava/util/Set;
 
-    .line 1703
+    .line 1709
     :goto_0
     return-object v0
 .end method
@@ -20103,12 +19700,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1352
+    .line 1358
     instance-of v0, p0, Ljava/util/Collection;
 
     if-eqz v0, :cond_1
 
-    .line 1353
+    .line 1359
     move-object v0, p0
 
     check-cast v0, Ljava/util/Collection;
@@ -20119,7 +19716,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    .line 1356
+    .line 1362
     new-instance v0, Ljava/util/LinkedHashSet;
 
     move-object v1, p0
@@ -20146,7 +19743,7 @@
 
     goto :goto_1
 
-    .line 1355
+    .line 1361
     :pswitch_0
     instance-of v0, p0, Ljava/util/List;
 
@@ -20164,13 +19761,13 @@
 
     goto :goto_0
 
-    .line 1356
+    .line 1362
     :cond_0
     move-object v0, p0
 
     check-cast v0, Ljava/util/Collection;
 
-    .line 1355
+    .line 1361
     invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -20186,17 +19783,17 @@
 
     goto :goto_1
 
-    .line 1354
+    .line 1360
     :pswitch_1
     invoke-static {}, Lkotlin/collections/SetsKt;->emptySet()Ljava/util/Set;
 
     move-result-object v0
 
-    .line 1353
+    .line 1359
     :goto_1
     return-object v0
 
-    .line 1359
+    .line 1365
     :cond_1
     new-instance v0, Ljava/util/LinkedHashSet;
 
@@ -20239,18 +19836,18 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1169
+    .line 1175
     invoke-interface {p0}, Ljava/util/Collection;->size()I
 
     move-result v0
 
     new-array v0, v0, [S
 
-    .line 1170
+    .line 1176
     .local v0, "result":[S
     const/4 v1, 0x0
 
-    .line 1171
+    .line 1177
     .local v1, "index":I
     invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -20273,7 +19870,7 @@
 
     move-result v3
 
-    .line 1172
+    .line 1178
     .local v3, "element":S
     add-int/lit8 v4, v1, 0x1
 
@@ -20286,7 +19883,7 @@
     .end local v3    # "element":S
     goto :goto_0
 
-    .line 1173
+    .line 1179
     .end local v4    # "index":I
     .restart local v1    # "index":I
     :cond_0
@@ -20319,12 +19916,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1719
+    .line 1725
     invoke-static {p0}, Lkotlin/collections/CollectionsKt;->toMutableSet(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v0
 
-    .line 1720
+    .line 1726
     .local v0, "set":Ljava/util/Set;
     move-object v1, v0
 
@@ -20332,7 +19929,7 @@
 
     invoke-static {v1, p1}, Lkotlin/collections/CollectionsKt;->addAll(Ljava/util/Collection;Ljava/lang/Iterable;)Z
 
-    .line 1721
+    .line 1727
     return-object v0
 .end method
 
@@ -20367,10 +19964,10 @@
 
     invoke-static {v0, v4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3327
+    .line 3435
     invoke-static/range {p1 .. p2}, Lkotlin/collections/SlidingWindowKt;->checkWindowSizeStep(II)V
 
-    .line 3328
+    .line 3436
     instance-of v4, v0, Ljava/util/RandomAccess;
 
     const/4 v5, 0x0
@@ -20381,7 +19978,7 @@
 
     if-eqz v4, :cond_5
 
-    .line 3329
+    .line 3437
     move-object v4, v0
 
     check-cast v4, Ljava/util/List;
@@ -20390,7 +19987,7 @@
 
     move-result v4
 
-    .line 3330
+    .line 3438
     .local v4, "thisSize":I
     div-int v6, v4, v2
 
@@ -20408,17 +20005,17 @@
     :goto_0
     add-int/2addr v6, v7
 
-    .line 3331
+    .line 3439
     .local v6, "resultCapacity":I
     new-instance v7, Ljava/util/ArrayList;
 
     invoke-direct {v7, v6}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3332
+    .line 3440
     .local v7, "result":Ljava/util/ArrayList;
     const/4 v9, 0x0
 
-    .line 3333
+    .line 3441
     .local v9, "index":I
     :goto_1
     if-ltz v9, :cond_1
@@ -20435,20 +20032,20 @@
     :goto_2
     if-eqz v10, :cond_4
 
-    .line 3334
+    .line 3442
     sub-int v10, v4, v9
 
     invoke-static {v1, v10}, Lkotlin/ranges/RangesKt;->coerceAtMost(II)I
 
     move-result v10
 
-    .line 3335
+    .line 3443
     .local v10, "windowSize":I
     if-ge v10, v1, :cond_2
 
     if-eqz v3, :cond_4
 
-    .line 3336
+    .line 3444
     :cond_2
     new-instance v11, Ljava/util/ArrayList;
 
@@ -20459,13 +20056,13 @@
     :goto_3
     if-ge v12, v10, :cond_3
 
-    .line 3702
+    .line 3810
     move v13, v12
 
     .local v13, "it":I
     const/4 v14, 0x0
 
-    .line 3336
+    .line 3444
     .local v14, "$i$a$-List-CollectionsKt___CollectionsKt$windowed$1":I
     move-object v15, v0
 
@@ -20490,13 +20087,13 @@
 
     invoke-virtual {v7, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3337
+    .line 3445
     add-int/2addr v9, v2
 
     .end local v10    # "windowSize":I
     goto :goto_1
 
-    .line 3339
+    .line 3447
     :cond_4
     move-object v5, v7
 
@@ -20504,7 +20101,7 @@
 
     return-object v5
 
-    .line 3341
+    .line 3449
     .end local v4    # "thisSize":I
     .end local v6    # "resultCapacity":I
     .end local v7    # "result":Ljava/util/ArrayList;
@@ -20514,7 +20111,7 @@
 
     invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3342
+    .line 3450
     .local v4, "result":Ljava/util/ArrayList;
     invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -20527,7 +20124,7 @@
     .local v5, "$this$forEach$iv":Ljava/util/Iterator;
     const/4 v6, 0x0
 
-    .line 3851
+    .line 3959
     .local v6, "$i$f$forEach":I
     nop
 
@@ -20550,14 +20147,14 @@
     .local v8, "it":Ljava/util/List;
     const/4 v9, 0x0
 
-    .line 3343
+    .line 3451
     .local v9, "$i$a$-forEach-CollectionsKt___CollectionsKt$windowed$2":I
     invoke-virtual {v4, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3344
+    .line 3452
     nop
 
-    .line 3851
+    .line 3959
     .end local v8    # "it":Ljava/util/List;
     .end local v9    # "$i$a$-forEach-CollectionsKt___CollectionsKt$windowed$2":I
     nop
@@ -20565,11 +20162,11 @@
     .end local v7    # "element$iv":Ljava/lang/Object;
     goto :goto_4
 
-    .line 3852
+    .line 3960
     :cond_6
     nop
 
-    .line 3345
+    .line 3453
     .end local v5    # "$this$forEach$iv":Ljava/util/Iterator;
     .end local v6    # "$i$f$forEach":I
     move-object v5, v4
@@ -20612,10 +20209,10 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3367
+    .line 3475
     invoke-static {p1, p2}, Lkotlin/collections/SlidingWindowKt;->checkWindowSizeStep(II)V
 
-    .line 3368
+    .line 3476
     instance-of v0, p0, Ljava/util/RandomAccess;
 
     const/4 v1, 0x1
@@ -20626,7 +20223,7 @@
 
     if-eqz v0, :cond_4
 
-    .line 3369
+    .line 3477
     move-object v0, p0
 
     check-cast v0, Ljava/util/List;
@@ -20635,7 +20232,7 @@
 
     move-result v0
 
-    .line 3370
+    .line 3478
     .local v0, "thisSize":I
     div-int v2, v0, p2
 
@@ -20655,13 +20252,13 @@
     :goto_0
     add-int/2addr v2, v3
 
-    .line 3371
+    .line 3479
     .local v2, "resultCapacity":I
     new-instance v3, Ljava/util/ArrayList;
 
     invoke-direct {v3, v2}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3372
+    .line 3480
     .local v3, "result":Ljava/util/ArrayList;
     new-instance v5, Lkotlin/collections/MovingSubList;
 
@@ -20671,11 +20268,11 @@
 
     invoke-direct {v5, v6}, Lkotlin/collections/MovingSubList;-><init>(Ljava/util/List;)V
 
-    .line 3373
+    .line 3481
     .local v5, "window":Lkotlin/collections/MovingSubList;
     const/4 v6, 0x0
 
-    .line 3374
+    .line 3482
     .local v6, "index":I
     :goto_1
     if-ltz v6, :cond_1
@@ -20692,39 +20289,39 @@
     :goto_2
     if-eqz v7, :cond_3
 
-    .line 3375
+    .line 3483
     sub-int v7, v0, v6
 
     invoke-static {p1, v7}, Lkotlin/ranges/RangesKt;->coerceAtMost(II)I
 
     move-result v7
 
-    .line 3376
+    .line 3484
     .local v7, "windowSize":I
     if-nez p3, :cond_2
 
     if-lt v7, p1, :cond_3
 
-    .line 3377
+    .line 3485
     :cond_2
     add-int v8, v6, v7
 
     invoke-virtual {v5, v6, v8}, Lkotlin/collections/MovingSubList;->move(II)V
 
-    .line 3378
+    .line 3486
     invoke-interface {p4, v5}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v8
 
     invoke-virtual {v3, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3379
+    .line 3487
     add-int/2addr v6, p2
 
     .end local v7    # "windowSize":I
     goto :goto_1
 
-    .line 3381
+    .line 3489
     :cond_3
     move-object v1, v3
 
@@ -20732,7 +20329,7 @@
 
     return-object v1
 
-    .line 3383
+    .line 3491
     .end local v0    # "thisSize":I
     .end local v2    # "resultCapacity":I
     .end local v3    # "result":Ljava/util/ArrayList;
@@ -20743,7 +20340,7 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 3384
+    .line 3492
     .local v0, "result":Ljava/util/ArrayList;
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -20756,7 +20353,7 @@
     .local v1, "$this$forEach$iv":Ljava/util/Iterator;
     const/4 v2, 0x0
 
-    .line 3853
+    .line 3961
     .local v2, "$i$f$forEach":I
     nop
 
@@ -20779,7 +20376,7 @@
     .local v4, "it":Ljava/util/List;
     const/4 v5, 0x0
 
-    .line 3385
+    .line 3493
     .local v5, "$i$a$-forEach-CollectionsKt___CollectionsKt$windowed$3":I
     invoke-interface {p4, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -20787,10 +20384,10 @@
 
     invoke-virtual {v0, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 3386
+    .line 3494
     nop
 
-    .line 3853
+    .line 3961
     .end local v4    # "it":Ljava/util/List;
     .end local v5    # "$i$a$-forEach-CollectionsKt___CollectionsKt$windowed$3":I
     nop
@@ -20798,11 +20395,11 @@
     .end local v3    # "element$iv":Ljava/lang/Object;
     goto :goto_3
 
-    .line 3854
+    .line 3962
     :cond_5
     nop
 
-    .line 3387
+    .line 3495
     .end local v1    # "$this$forEach$iv":Ljava/util/Iterator;
     .end local v2    # "$i$f$forEach":I
     move-object v1, v0
@@ -20815,24 +20412,24 @@
 .method public static synthetic windowed$default(Ljava/lang/Iterable;IIZILjava/lang/Object;)Ljava/util/List;
     .locals 0
 
-    .line 3325
+    .line 3433
     and-int/lit8 p5, p4, 0x2
 
     if-eqz p5, :cond_0
 
-    .line 3326
+    .line 3434
     const/4 p2, 0x1
 
-    .line 3325
+    .line 3433
     :cond_0
     and-int/lit8 p4, p4, 0x4
 
     if-eqz p4, :cond_1
 
-    .line 3326
+    .line 3434
     const/4 p3, 0x0
 
-    .line 3325
+    .line 3433
     :cond_1
     invoke-static {p0, p1, p2, p3}, Lkotlin/collections/CollectionsKt;->windowed(Ljava/lang/Iterable;IIZ)Ljava/util/List;
 
@@ -20844,24 +20441,24 @@
 .method public static synthetic windowed$default(Ljava/lang/Iterable;IIZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/util/List;
     .locals 0
 
-    .line 3365
+    .line 3473
     and-int/lit8 p6, p5, 0x2
 
     if-eqz p6, :cond_0
 
-    .line 3366
+    .line 3474
     const/4 p2, 0x1
 
-    .line 3365
+    .line 3473
     :cond_0
     and-int/lit8 p5, p5, 0x4
 
     if-eqz p5, :cond_1
 
-    .line 3366
+    .line 3474
     const/4 p3, 0x0
 
-    .line 3365
+    .line 3473
     :cond_1
     invoke-static {p0, p1, p2, p3, p4}, Lkotlin/collections/CollectionsKt;->windowed(Ljava/lang/Iterable;IIZLkotlin/jvm/functions/Function1;)Ljava/util/List;
 
@@ -20890,12 +20487,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1638
+    .line 1644
     new-instance v0, Lkotlin/collections/IndexingIterable;
 
-    new-instance v1, Lkotlin/collections/CollectionsKt___CollectionsKt$$ExternalSyntheticLambda0;
+    new-instance v1, Lkotlin/collections/CollectionsKt___CollectionsKt$$0;
 
-    invoke-direct {v1, p0}, Lkotlin/collections/CollectionsKt___CollectionsKt$$ExternalSyntheticLambda0;-><init>(Ljava/lang/Iterable;)V
+    invoke-direct {v1, p0}, Lkotlin/collections/CollectionsKt___CollectionsKt$$0;-><init>(Ljava/lang/Iterable;)V
 
     invoke-direct {v0, v1}, Lkotlin/collections/IndexingIterable;-><init>(Lkotlin/jvm/functions/Function0;)V
 
@@ -20908,7 +20505,7 @@
     .locals 1
     .param p0, "$this_withIndex"    # Ljava/lang/Iterable;
 
-    .line 1638
+    .line 1644
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -20945,25 +20542,25 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3425
+    .line 3533
     move-object v0, p0
 
     .local v0, "$this$zip$iv":Ljava/lang/Iterable;
     const/4 v1, 0x0
 
-    .line 3863
+    .line 3971
     .local v1, "$i$f$zip":I
     invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v2
 
-    .line 3864
+    .line 3972
     .local v2, "first$iv":Ljava/util/Iterator;
     invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v3
 
-    .line 3865
+    .line 3973
     .local v3, "second$iv":Ljava/util/Iterator;
     new-instance v4, Ljava/util/ArrayList;
 
@@ -20983,7 +20580,7 @@
 
     invoke-direct {v4, v5}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3866
+    .line 3974
     .local v4, "list$iv":Ljava/util/ArrayList;
     :goto_0
     invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
@@ -20998,7 +20595,7 @@
 
     if-eqz v5, :cond_0
 
-    .line 3867
+    .line 3975
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v5
@@ -21011,13 +20608,13 @@
     .local v6, "t2":Ljava/lang/Object;
     const/4 v7, 0x0
 
-    .line 3425
+    .line 3533
     .local v7, "$i$a$-zip-CollectionsKt___CollectionsKt$zip$2":I
     invoke-static {v5, v6}, Lkotlin/TuplesKt;->to(Ljava/lang/Object;Ljava/lang/Object;)Lkotlin/Pair;
 
     move-result-object v5
 
-    .line 3867
+    .line 3975
     .end local v5    # "t1":Ljava/lang/Object;
     .end local v6    # "t2":Ljava/lang/Object;
     .end local v7    # "$i$a$-zip-CollectionsKt___CollectionsKt$zip$2":I
@@ -21025,13 +20622,13 @@
 
     goto :goto_0
 
-    .line 3869
+    .line 3977
     :cond_0
     move-object v0, v4
 
     check-cast v0, Ljava/util/List;
 
-    .line 3425
+    .line 3533
     .end local v0    # "$this$zip$iv":Ljava/lang/Iterable;
     .end local v1    # "$i$f$zip":I
     .end local v2    # "first$iv":Ljava/util/Iterator;
@@ -21079,19 +20676,19 @@
 
     const/4 v0, 0x0
 
-    .line 3436
+    .line 3544
     .local v0, "$i$f$zip":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 3437
+    .line 3545
     .local v1, "first":Ljava/util/Iterator;
     invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v2
 
-    .line 3438
+    .line 3546
     .local v2, "second":Ljava/util/Iterator;
     new-instance v3, Ljava/util/ArrayList;
 
@@ -21111,7 +20708,7 @@
 
     invoke-direct {v3, v4}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3439
+    .line 3547
     .local v3, "list":Ljava/util/ArrayList;
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
@@ -21126,7 +20723,7 @@
 
     if-eqz v4, :cond_0
 
-    .line 3440
+    .line 3548
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v4
@@ -21143,7 +20740,7 @@
 
     goto :goto_0
 
-    .line 3442
+    .line 3550
     :cond_0
     move-object v4, v3
 
@@ -21179,17 +20776,17 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3397
+    .line 3505
     move-object v0, p0
 
     .local v0, "$this$zip$iv":Ljava/lang/Iterable;
     const/4 v1, 0x0
 
-    .line 3855
+    .line 3963
     .local v1, "$i$f$zip":I
     array-length v2, p1
 
-    .line 3856
+    .line 3964
     .local v2, "arraySize$iv":I
     new-instance v3, Ljava/util/ArrayList;
 
@@ -21205,11 +20802,11 @@
 
     invoke-direct {v3, v4}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3857
+    .line 3965
     .local v3, "list$iv":Ljava/util/ArrayList;
     const/4 v4, 0x0
 
-    .line 3858
+    .line 3966
     .local v4, "i$iv":I
     invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -21226,11 +20823,11 @@
 
     move-result-object v6
 
-    .line 3859
+    .line 3967
     .local v6, "element$iv":Ljava/lang/Object;
     if-ge v4, v2, :cond_0
 
-    .line 3860
+    .line 3968
     add-int/lit8 v7, v4, 0x1
 
     .end local v4    # "i$iv":I
@@ -21243,13 +20840,13 @@
     .local v8, "t1":Ljava/lang/Object;
     const/4 v9, 0x0
 
-    .line 3397
+    .line 3505
     .local v9, "$i$a$-zip-CollectionsKt___CollectionsKt$zip$1":I
     invoke-static {v8, v4}, Lkotlin/TuplesKt;->to(Ljava/lang/Object;Ljava/lang/Object;)Lkotlin/Pair;
 
     move-result-object v4
 
-    .line 3860
+    .line 3968
     .end local v4    # "t2":Ljava/lang/Object;
     .end local v8    # "t1":Ljava/lang/Object;
     .end local v9    # "$i$a$-zip-CollectionsKt___CollectionsKt$zip$1":I
@@ -21259,7 +20856,7 @@
 
     goto :goto_0
 
-    .line 3862
+    .line 3970
     .end local v6    # "element$iv":Ljava/lang/Object;
     .end local v7    # "i$iv":I
     .local v4, "i$iv":I
@@ -21268,7 +20865,7 @@
 
     check-cast v0, Ljava/util/List;
 
-    .line 3397
+    .line 3505
     .end local v0    # "$this$zip$iv":Ljava/lang/Iterable;
     .end local v1    # "$i$f$zip":I
     .end local v2    # "arraySize$iv":I
@@ -21314,11 +20911,11 @@
 
     const/4 v0, 0x0
 
-    .line 3408
+    .line 3516
     .local v0, "$i$f$zip":I
     array-length v1, p1
 
-    .line 3409
+    .line 3517
     .local v1, "arraySize":I
     new-instance v2, Ljava/util/ArrayList;
 
@@ -21334,11 +20931,11 @@
 
     invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 3410
+    .line 3518
     .local v2, "list":Ljava/util/ArrayList;
     const/4 v3, 0x0
 
-    .line 3411
+    .line 3519
     .local v3, "i":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -21355,11 +20952,11 @@
 
     move-result-object v5
 
-    .line 3412
+    .line 3520
     .local v5, "element":Ljava/lang/Object;
     if-ge v3, v1, :cond_0
 
-    .line 3413
+    .line 3521
     add-int/lit8 v6, v3, 0x1
 
     .end local v3    # "i":I
@@ -21376,7 +20973,7 @@
 
     goto :goto_0
 
-    .line 3415
+    .line 3523
     .end local v5    # "element":Ljava/lang/Object;
     .end local v6    # "i":I
     .restart local v3    # "i":I
@@ -21408,19 +21005,19 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 3454
+    .line 3562
     move-object v0, p0
 
     .local v0, "$this$zipWithNext$iv":Ljava/lang/Iterable;
     const/4 v1, 0x0
 
-    .line 3870
+    .line 3978
     .local v1, "$i$f$zipWithNext":I
     invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v2
 
-    .line 3871
+    .line 3979
     .local v2, "iterator$iv":Ljava/util/Iterator;
     invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
 
@@ -21434,7 +21031,7 @@
 
     goto :goto_1
 
-    .line 3872
+    .line 3980
     :cond_0
     new-instance v3, Ljava/util/ArrayList;
 
@@ -21442,13 +21039,13 @@
 
     check-cast v3, Ljava/util/List;
 
-    .line 3873
+    .line 3981
     .local v3, "result$iv":Ljava/util/List;
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v4
 
-    .line 3874
+    .line 3982
     .local v4, "current$iv":Ljava/lang/Object;
     :goto_0
     invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
@@ -21457,12 +21054,12 @@
 
     if-eqz v5, :cond_1
 
-    .line 3875
+    .line 3983
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v5
 
-    .line 3876
+    .line 3984
     .local v5, "next$iv":Ljava/lang/Object;
     move-object v6, v4
 
@@ -21472,29 +21069,29 @@
     .local v7, "b":Ljava/lang/Object;
     const/4 v8, 0x0
 
-    .line 3454
+    .line 3562
     .local v8, "$i$a$-zipWithNext-CollectionsKt___CollectionsKt$zipWithNext$1":I
     invoke-static {v6, v7}, Lkotlin/TuplesKt;->to(Ljava/lang/Object;Ljava/lang/Object;)Lkotlin/Pair;
 
     move-result-object v6
 
-    .line 3876
+    .line 3984
     .end local v6    # "a":Ljava/lang/Object;
     .end local v7    # "b":Ljava/lang/Object;
     .end local v8    # "$i$a$-zipWithNext-CollectionsKt___CollectionsKt$zipWithNext$1":I
     invoke-interface {v3, v6}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    .line 3877
+    .line 3985
     move-object v4, v5
 
     .end local v5    # "next$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3879
+    .line 3987
     :cond_1
     nop
 
-    .line 3454
+    .line 3562
     .end local v0    # "$this$zipWithNext$iv":Ljava/lang/Iterable;
     .end local v1    # "$i$f$zipWithNext":I
     .end local v2    # "iterator$iv":Ljava/util/Iterator;
@@ -21534,13 +21131,13 @@
 
     const/4 v0, 0x0
 
-    .line 3467
+    .line 3575
     .local v0, "$i$f$zipWithNext":I
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 3468
+    .line 3576
     .local v1, "iterator":Ljava/util/Iterator;
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -21554,7 +21151,7 @@
 
     return-object v2
 
-    .line 3469
+    .line 3577
     :cond_0
     new-instance v2, Ljava/util/ArrayList;
 
@@ -21562,13 +21159,13 @@
 
     check-cast v2, Ljava/util/List;
 
-    .line 3470
+    .line 3578
     .local v2, "result":Ljava/util/List;
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v3
 
-    .line 3471
+    .line 3579
     .local v3, "current":Ljava/lang/Object;
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
@@ -21577,12 +21174,12 @@
 
     if-eqz v4, :cond_1
 
-    .line 3472
+    .line 3580
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v4
 
-    .line 3473
+    .line 3581
     .local v4, "next":Ljava/lang/Object;
     invoke-interface {p1, v3, v4}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -21590,13 +21187,13 @@
 
     invoke-interface {v2, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    .line 3474
+    .line 3582
     move-object v3, v4
 
     .end local v4    # "next":Ljava/lang/Object;
     goto :goto_0
 
-    .line 3476
+    .line 3584
     :cond_1
     return-object v2
 .end method

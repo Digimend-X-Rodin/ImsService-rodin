@@ -45,7 +45,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -72,7 +72,7 @@
         }
     .end annotation
 
-    .line 112
+    .line 116
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lkotlin/InitializedLazyImpl;->value:Ljava/lang/Object;
@@ -90,7 +90,7 @@
         }
     .end annotation
 
-    .line 112
+    .line 116
     iget-object v0, p0, Lkotlin/InitializedLazyImpl;->value:Ljava/lang/Object;
 
     return-object v0
@@ -99,7 +99,7 @@
 .method public isInitialized()Z
     .locals 1
 
-    .line 114
+    .line 118
     const/4 v0, 0x1
 
     return v0
@@ -108,7 +108,7 @@
 .method public toString()Ljava/lang/String;
     .locals 1
 
-    .line 116
+    .line 120
     invoke-virtual {p0}, Lkotlin/InitializedLazyImpl;->getValue()Ljava/lang/Object;
 
     move-result-object v0

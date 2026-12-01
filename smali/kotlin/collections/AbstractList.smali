@@ -31,7 +31,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nAbstractList.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AbstractList.kt\nkotlin/collections/AbstractList\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,175:1\n360#2,7:176\n388#2,7:183\n*S KotlinDebug\n*F\n+ 1 AbstractList.kt\nkotlin/collections/AbstractList\n*L\n27#1:176,7\n29#1:183,7\n*E\n"
+    value = "SMAP\nAbstractList.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AbstractList.kt\nkotlin/collections/AbstractList\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,181:1\n360#2,7:182\n388#2,7:189\n*S KotlinDebug\n*F\n+ 1 AbstractList.kt\nkotlin/collections/AbstractList\n*L\n27#1:182,7\n29#1:189,7\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -77,7 +77,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -156,14 +156,14 @@
     .locals 3
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 65
+    .line 70
     if-ne p1, p0, :cond_0
 
     const/4 v0, 0x1
 
     return v0
 
-    .line 66
+    .line 71
     :cond_0
     instance-of v0, p1, Ljava/util/List;
 
@@ -173,7 +173,7 @@
 
     return v0
 
-    .line 68
+    .line 73
     :cond_1
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
@@ -206,7 +206,7 @@
 .method public hashCode()I
     .locals 2
 
-    .line 74
+    .line 79
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     move-object v1, p0
@@ -223,11 +223,6 @@
 .method public indexOf(Ljava/lang/Object;)I
     .locals 7
     .param p1, "element"    # Ljava/lang/Object;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TE;)I"
-        }
-    .end annotation
 
     .line 27
     move-object v0, p0
@@ -237,11 +232,11 @@
     .local v0, "$this$indexOfFirst$iv":Ljava/util/List;
     const/4 v1, 0x0
 
-    .line 176
+    .line 182
     .local v1, "$i$f$indexOfFirst":I
     const/4 v2, 0x0
 
-    .line 177
+    .line 183
     .local v2, "index$iv":I
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -258,7 +253,7 @@
 
     move-result-object v4
 
-    .line 178
+    .line 184
     .local v4, "item$iv":Ljava/lang/Object;
     move-object v5, v4
 
@@ -271,15 +266,15 @@
 
     move-result v5
 
-    .line 178
+    .line 184
     .end local v5    # "it":Ljava/lang/Object;
     .end local v6    # "$i$a$-indexOfFirst-AbstractList$indexOf$1":I
     if-eqz v5, :cond_0
 
-    .line 179
+    .line 185
     goto :goto_1
 
-    .line 180
+    .line 186
     :cond_0
     nop
 
@@ -288,7 +283,7 @@
 
     goto :goto_0
 
-    .line 182
+    .line 188
     :cond_1
     const/4 v3, -0x1
 
@@ -325,11 +320,6 @@
 .method public lastIndexOf(Ljava/lang/Object;)I
     .locals 5
     .param p1, "element"    # Ljava/lang/Object;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TE;)I"
-        }
-    .end annotation
 
     .line 29
     move-object v0, p0
@@ -339,7 +329,7 @@
     .local v0, "$this$indexOfLast$iv":Ljava/util/List;
     const/4 v1, 0x0
 
-    .line 183
+    .line 189
     .local v1, "$i$f$indexOfLast":I
     invoke-interface {v0}, Ljava/util/List;->size()I
 
@@ -349,7 +339,7 @@
 
     move-result-object v2
 
-    .line 184
+    .line 190
     .local v2, "iterator$iv":Ljava/util/ListIterator;
     :cond_0
     invoke-interface {v2}, Ljava/util/ListIterator;->hasPrevious()Z
@@ -358,7 +348,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 185
+    .line 191
     invoke-interface {v2}, Ljava/util/ListIterator;->previous()Ljava/lang/Object;
 
     move-result-object v3
@@ -372,19 +362,19 @@
 
     move-result v3
 
-    .line 185
+    .line 191
     .end local v3    # "it":Ljava/lang/Object;
     .end local v4    # "$i$a$-indexOfLast-AbstractList$lastIndexOf$1":I
     if-eqz v3, :cond_0
 
-    .line 186
+    .line 192
     invoke-interface {v2}, Ljava/util/ListIterator;->nextIndex()I
 
     move-result v3
 
     goto :goto_0
 
-    .line 189
+    .line 195
     :cond_1
     const/4 v3, -0x1
 

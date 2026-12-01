@@ -36,7 +36,7 @@
 .method private static synthetic $values()[Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
     .locals 3
 
-    .line 144
+    .line 136
     sget-object v0, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->USER_PRESENT:Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
     sget-object v1, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->SCREEN_OFF:Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
@@ -53,7 +53,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 145
+    .line 137
     new-instance v0, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
     const-string v1, "USER_PRESENT"
@@ -64,7 +64,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->USER_PRESENT:Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
-    .line 146
+    .line 138
     new-instance v0, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
     const-string v1, "SCREEN_OFF"
@@ -75,7 +75,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->SCREEN_OFF:Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
-    .line 147
+    .line 139
     new-instance v0, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
     const-string v1, "SCREEN_ON"
@@ -86,7 +86,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->SCREEN_ON:Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
-    .line 144
+    .line 136
     invoke-static {}, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->$values()[Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
     move-result-object v0
@@ -115,7 +115,7 @@
         }
     .end annotation
 
-    .line 144
+    .line 136
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     return-void
@@ -133,7 +133,7 @@
         }
     .end annotation
 
-    .line 144
+    .line 136
     const-class v0, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
     invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
@@ -148,7 +148,7 @@
 .method public static values()[Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
     .locals 1
 
-    .line 144
+    .line 136
     sget-object v0, Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->$VALUES:[Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;
 
     invoke-virtual {v0}, [Lcom/mediatek/wfo/impl/WfcHandler$ScreenState;->clone()Ljava/lang/Object;

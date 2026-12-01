@@ -1,4 +1,4 @@
-.class Lcom/newcalllib/arcall/IImsARCall$Stub$Proxy;
+.class final Lcom/newcalllib/arcall/IImsARCall$Stub$Proxy;
 .super Ljava/lang/Object;
 .source "IImsARCall.java"
 
@@ -12,7 +12,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0xa
+    accessFlags = 0x1a
     name = "Proxy"
 .end annotation
 
@@ -26,13 +26,13 @@
     .locals 0
     .param p1, "remote"    # Landroid/os/IBinder;
 
-    .line 120
+    .line 115
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 121
+    .line 116
     iput-object p1, p0, Lcom/newcalllib/arcall/IImsARCall$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    .line 122
+    .line 117
     return-void
 .end method
 
@@ -41,16 +41,16 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 125
+    .line 120
     iget-object v0, p0, Lcom/newcalllib/arcall/IImsARCall$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     return-object v0
 .end method
 
-.method public getInterfaceDescriptor()Ljava/lang/String;
+.method public final getInterfaceDescriptor()Ljava/lang/String;
     .locals 1
 
-    .line 129
+    .line 124
     const-string v0, "com.newcalllib.arcall.IImsARCall"
 
     return-object v0
@@ -64,25 +64,25 @@
         }
     .end annotation
 
-    .line 148
+    .line 143
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 149
+    .line 144
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 152
+    .line 147
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.newcalllib.arcall.IImsARCall"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 153
+    .line 148
     iget-object v2, p0, Lcom/newcalllib/arcall/IImsARCall$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x2
@@ -93,11 +93,11 @@
 
     move-result v2
 
-    .line 154
+    .line 149
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 155
+    .line 150
     invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
@@ -108,32 +108,32 @@
 
     const/4 v4, 0x1
 
-    .line 158
+    .line 153
     .end local v2    # "_status":Z
     .local v4, "_result":Z
     :cond_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 159
+    .line 154
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 160
+    .line 155
     nop
 
-    .line 161
+    .line 156
     return v4
 
-    .line 158
+    .line 153
     .end local v4    # "_result":Z
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 159
+    .line 154
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 160
+    .line 155
     throw v2
 .end method
 
@@ -145,25 +145,25 @@
         }
     .end annotation
 
-    .line 179
+    .line 174
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 180
+    .line 175
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 182
+    .line 177
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.newcalllib.arcall.IImsARCall"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 183
+    .line 178
     iget-object v2, p0, Lcom/newcalllib/arcall/IImsARCall$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x4
@@ -174,35 +174,35 @@
 
     move-result v2
 
-    .line 184
+    .line 179
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 187
+    .line 182
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 188
+    .line 183
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 189
+    .line 184
     nop
 
-    .line 190
+    .line 185
     return-void
 
-    .line 187
+    .line 182
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 188
+    .line 183
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 189
+    .line 184
     throw v2
 .end method
 
@@ -215,28 +215,28 @@
         }
     .end annotation
 
-    .line 133
+    .line 128
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 134
+    .line 129
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 136
+    .line 131
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.newcalllib.arcall.IImsARCall"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 137
+    .line 132
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStrongInterface(Landroid/os/IInterface;)V
 
-    .line 138
+    .line 133
     iget-object v2, p0, Lcom/newcalllib/arcall/IImsARCall$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x1
@@ -247,35 +247,35 @@
 
     move-result v2
 
-    .line 139
+    .line 134
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 142
+    .line 137
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 143
+    .line 138
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 144
+    .line 139
     nop
 
-    .line 145
+    .line 140
     return-void
 
-    .line 142
+    .line 137
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 143
+    .line 138
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 144
+    .line 139
     throw v2
 .end method
 
@@ -287,25 +287,25 @@
         }
     .end annotation
 
-    .line 165
+    .line 160
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 166
+    .line 161
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 168
+    .line 163
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.newcalllib.arcall.IImsARCall"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 169
+    .line 164
     iget-object v2, p0, Lcom/newcalllib/arcall/IImsARCall$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x3
@@ -316,35 +316,35 @@
 
     move-result v2
 
-    .line 170
+    .line 165
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 173
+    .line 168
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 174
+    .line 169
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 175
+    .line 170
     nop
 
-    .line 176
+    .line 171
     return-void
 
-    .line 173
+    .line 168
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 174
+    .line 169
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 175
+    .line 170
     throw v2
 .end method
 
@@ -356,25 +356,25 @@
         }
     .end annotation
 
-    .line 193
+    .line 188
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 194
+    .line 189
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 196
+    .line 191
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.newcalllib.arcall.IImsARCall"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 197
+    .line 192
     iget-object v2, p0, Lcom/newcalllib/arcall/IImsARCall$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x5
@@ -385,34 +385,34 @@
 
     move-result v2
 
-    .line 198
+    .line 193
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 201
+    .line 196
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 202
+    .line 197
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 203
+    .line 198
     nop
 
-    .line 204
+    .line 199
     return-void
 
-    .line 201
+    .line 196
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 202
+    .line 197
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 203
+    .line 198
     throw v2
 .end method

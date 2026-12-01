@@ -105,7 +105,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 3
+    .locals 2
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -117,115 +117,103 @@
     .end annotation
 
     .line 66
-    const-string v0, "com.newcalllib.arcall.IImsARCall"
+    const/4 v0, 0x1
+
+    if-lt p1, v0, :cond_0
+
+    const v1, 0xffffff
+
+    if-gt p1, v1, :cond_0
 
     .line 67
-    .local v0, "descriptor":Ljava/lang/String;
-    const/4 v1, 0x1
+    const-string v1, "com.newcalllib.arcall.IImsARCall"
 
-    if-lt p1, v1, :cond_0
+    invoke-virtual {p2, v1}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    const v2, 0xffffff
-
-    if-gt p1, v2, :cond_0
-
-    .line 68
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 70
+    .line 69
     :cond_0
-    const v2, 0x5f4e5446
-
-    if-ne p1, v2, :cond_1
-
-    .line 71
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 72
-    return v1
-
-    .line 74
-    :cond_1
     packed-switch p1, :pswitch_data_0
 
-    .line 111
+    .line 106
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
-    move-result v1
+    move-result v0
 
-    return v1
+    return v0
 
-    .line 105
+    .line 100
     :pswitch_0
     invoke-virtual {p0}, Lcom/newcalllib/arcall/IImsARCall$Stub;->stopARCall()V
 
-    .line 106
+    .line 101
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 107
+    .line 102
     goto :goto_0
 
-    .line 99
+    .line 94
     :pswitch_1
     invoke-virtual {p0}, Lcom/newcalllib/arcall/IImsARCall$Stub;->releaseSurface()V
 
-    .line 100
+    .line 95
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 101
+    .line 96
     goto :goto_0
 
-    .line 93
+    .line 88
     :pswitch_2
     invoke-virtual {p0}, Lcom/newcalllib/arcall/IImsARCall$Stub;->startARCall()V
 
-    .line 94
+    .line 89
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 95
+    .line 90
     goto :goto_0
 
-    .line 86
+    .line 81
     :pswitch_3
     invoke-virtual {p0}, Lcom/newcalllib/arcall/IImsARCall$Stub;->isARAvailable()Z
 
-    move-result v2
+    move-result v1
 
-    .line 87
-    .local v2, "_result":Z
+    .line 82
+    .local v1, "_result":Z
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 88
-    invoke-virtual {p3, v2}, Landroid/os/Parcel;->writeInt(I)V
+    .line 83
+    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 89
+    .line 84
     goto :goto_0
 
-    .line 79
-    .end local v2    # "_result":Z
+    .line 74
+    .end local v1    # "_result":Z
     :pswitch_4
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-static {v2}, Lcom/newcalllib/arcall/IImsARCallListener$Stub;->asInterface(Landroid/os/IBinder;)Lcom/newcalllib/arcall/IImsARCallListener;
+    invoke-static {v1}, Lcom/newcalllib/arcall/IImsARCallListener$Stub;->asInterface(Landroid/os/IBinder;)Lcom/newcalllib/arcall/IImsARCallListener;
 
-    move-result-object v2
+    move-result-object v1
 
-    .line 80
-    .local v2, "_arg0":Lcom/newcalllib/arcall/IImsARCallListener;
-    invoke-virtual {p0, v2}, Lcom/newcalllib/arcall/IImsARCall$Stub;->setARCallListener(Lcom/newcalllib/arcall/IImsARCallListener;)V
+    .line 75
+    .local v1, "_arg0":Lcom/newcalllib/arcall/IImsARCallListener;
+    invoke-virtual {p0, v1}, Lcom/newcalllib/arcall/IImsARCall$Stub;->setARCallListener(Lcom/newcalllib/arcall/IImsARCallListener;)V
 
-    .line 81
+    .line 76
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 82
+    .line 77
     nop
 
-    .line 114
-    .end local v2    # "_arg0":Lcom/newcalllib/arcall/IImsARCallListener;
+    .line 109
+    .end local v1    # "_arg0":Lcom/newcalllib/arcall/IImsARCallListener;
     :goto_0
-    return v1
+    return v0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

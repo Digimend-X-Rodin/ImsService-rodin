@@ -364,12 +364,14 @@
 
     move-result v0
 
+    .line 675
+    iget-object v1, p0, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;->mAcsCallbacks:Ljava/util/Set;
+
+    .line 666
     if-nez v0, :cond_0
 
     .line 667
-    iget-object v0, p0, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;->mAcsCallbacks:Ljava/util/Set;
-
-    invoke-interface {v0, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+    invoke-interface {v1, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
     .line 668
     iget-object v0, p0, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;->mUaService:Lcom/mediatek/ims/rcsua/service/IRcsUaService;
@@ -398,9 +400,7 @@
 
     .line 675
     :cond_0
-    iget-object v0, p0, Lcom/mediatek/ims/rcs/UaServiceManager$UaServiceContext;->mAcsCallbacks:Ljava/util/Set;
-
-    invoke-interface {v0, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+    invoke-interface {v1, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
     .line 677
     :cond_1

@@ -50,7 +50,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -111,7 +111,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1245
+    .line 1262
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lkotlin/text/LinesIterator;->string:Ljava/lang/CharSequence;
@@ -124,7 +124,7 @@
 .method public hasNext()Z
     .locals 8
 
-    .line 1258
+    .line 1275
     iget v0, p0, Lkotlin/text/LinesIterator;->state:I
 
     const/4 v1, 0x0
@@ -133,7 +133,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 1259
+    .line 1276
     iget v0, p0, Lkotlin/text/LinesIterator;->state:I
 
     if-ne v0, v2, :cond_0
@@ -143,7 +143,7 @@
     :cond_0
     return v1
 
-    .line 1262
+    .line 1279
     :cond_1
     iget v0, p0, Lkotlin/text/LinesIterator;->delimiterLength:I
 
@@ -151,17 +151,17 @@
 
     if-gez v0, :cond_2
 
-    .line 1263
+    .line 1280
     iput v3, p0, Lkotlin/text/LinesIterator;->state:I
 
-    .line 1264
+    .line 1281
     return v1
 
-    .line 1267
+    .line 1284
     :cond_2
     const/4 v0, -0x1
 
-    .line 1268
+    .line 1285
     .local v0, "_delimiterLength":I
     iget-object v1, p0, Lkotlin/text/LinesIterator;->string:Ljava/lang/CharSequence;
 
@@ -169,7 +169,7 @@
 
     move-result v1
 
-    .line 1270
+    .line 1287
     .local v1, "_delimiterStartIndex":I
     iget v4, p0, Lkotlin/text/LinesIterator;->tokenStartIndex:I
 
@@ -183,24 +183,24 @@
     :goto_0
     if-ge v4, v5, :cond_4
 
-    .line 1271
+    .line 1288
     iget-object v6, p0, Lkotlin/text/LinesIterator;->string:Ljava/lang/CharSequence;
 
     invoke-interface {v6, v4}, Ljava/lang/CharSequence;->charAt(I)C
 
     move-result v6
 
-    .line 1272
+    .line 1289
     .local v6, "c":C
     sparse-switch v6, :sswitch_data_0
 
-    .line 1270
+    .line 1287
     .end local v6    # "c":C
     add-int/lit8 v4, v4, 0x1
 
     goto :goto_0
 
-    .line 1275
+    .line 1292
     .restart local v6    # "c":C
     :sswitch_0
     const/16 v5, 0xd
@@ -237,25 +237,25 @@
     :goto_1
     move v0, v3
 
-    .line 1276
+    .line 1293
     move v1, v4
 
-    .line 1277
+    .line 1294
     nop
 
-    .line 1282
+    .line 1299
     .end local v4    # "idx":I
     .end local v6    # "c":C
     :cond_4
     iput v2, p0, Lkotlin/text/LinesIterator;->state:I
 
-    .line 1283
+    .line 1300
     iput v0, p0, Lkotlin/text/LinesIterator;->delimiterLength:I
 
-    .line 1284
+    .line 1301
     iput v1, p0, Lkotlin/text/LinesIterator;->delimiterStartIndex:I
 
-    .line 1286
+    .line 1303
     return v2
 
     nop
@@ -270,7 +270,7 @@
 .method public bridge synthetic next()Ljava/lang/Object;
     .locals 1
 
-    .line 1245
+    .line 1262
     invoke-virtual {p0}, Lkotlin/text/LinesIterator;->next()Ljava/lang/String;
 
     move-result-object v0
@@ -281,26 +281,26 @@
 .method public next()Ljava/lang/String;
     .locals 4
 
-    .line 1290
+    .line 1307
     invoke-virtual {p0}, Lkotlin/text/LinesIterator;->hasNext()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 1294
+    .line 1311
     const/4 v0, 0x0
 
     iput v0, p0, Lkotlin/text/LinesIterator;->state:I
 
-    .line 1295
+    .line 1312
     iget v0, p0, Lkotlin/text/LinesIterator;->delimiterStartIndex:I
 
-    .line 1296
+    .line 1313
     .local v0, "lastIndex":I
     iget v1, p0, Lkotlin/text/LinesIterator;->tokenStartIndex:I
 
-    .line 1297
+    .line 1314
     .local v1, "firstIndex":I
     iget v2, p0, Lkotlin/text/LinesIterator;->delimiterStartIndex:I
 
@@ -310,7 +310,7 @@
 
     iput v2, p0, Lkotlin/text/LinesIterator;->tokenStartIndex:I
 
-    .line 1298
+    .line 1315
     iget-object v2, p0, Lkotlin/text/LinesIterator;->string:Ljava/lang/CharSequence;
 
     invoke-interface {v2, v1, v0}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
@@ -323,7 +323,7 @@
 
     return-object v2
 
-    .line 1291
+    .line 1308
     .end local v0    # "lastIndex":I
     .end local v1    # "firstIndex":I
     :cond_0

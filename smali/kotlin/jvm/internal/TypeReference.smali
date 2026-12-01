@@ -67,7 +67,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -103,16 +103,6 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$TqUhj1JlPuVAfFHzMnjOlMDw418(Lkotlin/jvm/internal/TypeReference;Lkotlin/reflect/KTypeProjection;)Ljava/lang/CharSequence;
-    .locals 0
-
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/TypeReference;->asString$lambda$0(Lkotlin/jvm/internal/TypeReference;Lkotlin/reflect/KTypeProjection;)Ljava/lang/CharSequence;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method static constructor <clinit>()V
     .locals 2
 
@@ -507,9 +497,9 @@
 
     check-cast v7, Ljava/lang/CharSequence;
 
-    new-instance v10, Lkotlin/jvm/internal/TypeReference$$ExternalSyntheticLambda0;
+    new-instance v10, Lkotlin/jvm/internal/TypeReference$$0;
 
-    invoke-direct {v10, p0}, Lkotlin/jvm/internal/TypeReference$$ExternalSyntheticLambda0;-><init>(Lkotlin/jvm/internal/TypeReference;)V
+    invoke-direct {v10, p0}, Lkotlin/jvm/internal/TypeReference$$0;-><init>(Lkotlin/jvm/internal/TypeReference;)V
 
     const/16 v11, 0x18
 
@@ -693,7 +683,7 @@
     return-object v7
 .end method
 
-.method private static final asString$lambda$0(Lkotlin/jvm/internal/TypeReference;Lkotlin/reflect/KTypeProjection;)Ljava/lang/CharSequence;
+.method static final asString$lambda$0(Lkotlin/jvm/internal/TypeReference;Lkotlin/reflect/KTypeProjection;)Ljava/lang/CharSequence;
     .locals 1
     .param p0, "this$0"    # Lkotlin/jvm/internal/TypeReference;
     .param p1, "it"    # Lkotlin/reflect/KTypeProjection;

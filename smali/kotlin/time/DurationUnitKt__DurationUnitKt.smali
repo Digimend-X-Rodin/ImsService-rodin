@@ -29,7 +29,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -51,16 +51,16 @@
     .param p0, "isoChar"    # C
     .param p1, "isTimeComponent"    # Z
 
-    .line 90
+    .line 89
     nop
 
-    .line 91
+    .line 90
     if-nez p1, :cond_1
 
-    .line 92
+    .line 91
     nop
 
-    .line 93
+    .line 92
     const/16 v0, 0x44
 
     if-ne p0, v0, :cond_0
@@ -69,7 +69,7 @@
 
     goto :goto_0
 
-    .line 94
+    .line 93
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -95,11 +95,11 @@
 
     throw v0
 
-    .line 98
+    .line 97
     :cond_1
     sparse-switch p0, :sswitch_data_0
 
-    .line 102
+    .line 101
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -124,23 +124,23 @@
 
     throw v0
 
-    .line 101
+    .line 100
     :sswitch_0
     sget-object v0, Lkotlin/time/DurationUnit;->SECONDS:Lkotlin/time/DurationUnit;
 
     goto :goto_0
 
-    .line 100
+    .line 99
     :sswitch_1
     sget-object v0, Lkotlin/time/DurationUnit;->MINUTES:Lkotlin/time/DurationUnit;
 
     goto :goto_0
 
-    .line 99
+    .line 98
     :sswitch_2
     sget-object v0, Lkotlin/time/DurationUnit;->HOURS:Lkotlin/time/DurationUnit;
 
-    .line 105
+    .line 104
     :goto_0
     return-object v0
 
@@ -162,7 +162,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 77
+    .line 76
     invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
     move-result v0
@@ -181,12 +181,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 79
+    .line 78
     sget-object v0, Lkotlin/time/DurationUnit;->MICROSECONDS:Lkotlin/time/DurationUnit;
 
     goto :goto_0
 
-    .line 77
+    .line 76
     :sswitch_1
     const-string v0, "ns"
 
@@ -196,12 +196,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 78
+    .line 77
     sget-object v0, Lkotlin/time/DurationUnit;->NANOSECONDS:Lkotlin/time/DurationUnit;
 
     goto :goto_0
 
-    .line 77
+    .line 76
     :sswitch_2
     const-string v0, "ms"
 
@@ -211,12 +211,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 80
+    .line 79
     sget-object v0, Lkotlin/time/DurationUnit;->MILLISECONDS:Lkotlin/time/DurationUnit;
 
     goto :goto_0
 
-    .line 77
+    .line 76
     :sswitch_3
     const-string v0, "s"
 
@@ -226,12 +226,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 81
+    .line 80
     sget-object v0, Lkotlin/time/DurationUnit;->SECONDS:Lkotlin/time/DurationUnit;
 
     goto :goto_0
 
-    .line 77
+    .line 76
     :sswitch_4
     const-string v0, "m"
 
@@ -241,12 +241,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 82
+    .line 81
     sget-object v0, Lkotlin/time/DurationUnit;->MINUTES:Lkotlin/time/DurationUnit;
 
     goto :goto_0
 
-    .line 77
+    .line 76
     :sswitch_5
     const-string v0, "h"
 
@@ -256,12 +256,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 83
+    .line 82
     sget-object v0, Lkotlin/time/DurationUnit;->HOURS:Lkotlin/time/DurationUnit;
 
     goto :goto_0
 
-    .line 77
+    .line 76
     :sswitch_6
     const-string v0, "d"
 
@@ -271,14 +271,14 @@
 
     if-eqz v0, :cond_0
 
-    .line 84
+    .line 83
     sget-object v0, Lkotlin/time/DurationUnit;->DAYS:Lkotlin/time/DurationUnit;
 
-    .line 86
+    .line 85
     :goto_0
     return-object v0
 
-    .line 85
+    .line 84
     :goto_1
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -326,7 +326,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 65
+    .line 64
     sget-object v0, Lkotlin/time/DurationUnitKt__DurationUnitKt$WhenMappings;->$EnumSwitchMapping$0:[I
 
     invoke-virtual {p0}, Lkotlin/time/DurationUnit;->ordinal()I
@@ -337,10 +337,10 @@
 
     packed-switch v0, :pswitch_data_0
 
-    .line 72
+    .line 71
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    .line 73
+    .line 72
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -367,47 +367,47 @@
 
     throw v0
 
-    .line 72
+    .line 71
     :pswitch_0
     const-string v0, "d"
 
     goto :goto_0
 
-    .line 71
+    .line 70
     :pswitch_1
     const-string v0, "h"
 
     goto :goto_0
 
-    .line 70
+    .line 69
     :pswitch_2
     const-string v0, "m"
 
     goto :goto_0
 
-    .line 69
+    .line 68
     :pswitch_3
     const-string v0, "s"
 
     goto :goto_0
 
-    .line 68
+    .line 67
     :pswitch_4
     const-string v0, "ms"
 
     goto :goto_0
 
-    .line 67
+    .line 66
     :pswitch_5
     const-string v0, "us"
 
     goto :goto_0
 
-    .line 66
+    .line 65
     :pswitch_6
     const-string v0, "ns"
 
-    .line 74
+    .line 73
     :goto_0
     return-object v0
 

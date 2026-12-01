@@ -45,7 +45,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 191
+    .line 212
     const/4 v0, 0x0
 
     return-object v0
@@ -60,7 +60,33 @@
         }
     .end annotation
 
-    .line 147
+    .line 154
+    return-void
+.end method
+
+.method public disablePrioritizedNetworkScanResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .locals 0
+    .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 198
+    return-void
+.end method
+
+.method public enablePrioritizedNetworkScanResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .locals 0
+    .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 195
     return-void
 .end method
 
@@ -73,7 +99,7 @@
         }
     .end annotation
 
-    .line 144
+    .line 151
     return-void
 .end method
 
@@ -101,7 +127,10 @@
         }
     .end annotation
 
-    .line 33
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 34
     return-void
 .end method
 
@@ -115,7 +144,7 @@
         }
     .end annotation
 
-    .line 36
+    .line 37
     return-void
 .end method
 
@@ -130,7 +159,7 @@
         }
     .end annotation
 
-    .line 39
+    .line 40
     return-void
 .end method
 
@@ -144,7 +173,10 @@
         }
     .end annotation
 
-    .line 43
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 45
     return-void
 .end method
 
@@ -158,7 +190,7 @@
         }
     .end annotation
 
-    .line 46
+    .line 48
     return-void
 .end method
 
@@ -172,7 +204,7 @@
         }
     .end annotation
 
-    .line 49
+    .line 51
     return-void
 .end method
 
@@ -187,14 +219,17 @@
         }
     .end annotation
 
-    .line 53
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 56
     return-void
 .end method
 
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 187
+    .line 208
     const-string v0, ""
 
     return-object v0
@@ -203,7 +238,7 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 183
+    .line 204
     const/4 v0, 0x0
 
     return v0
@@ -219,7 +254,7 @@
         }
     .end annotation
 
-    .line 56
+    .line 59
     return-void
 .end method
 
@@ -235,7 +270,7 @@
         }
     .end annotation
 
-    .line 59
+    .line 62
     return-void
 .end method
 
@@ -249,7 +284,21 @@
         }
     .end annotation
 
-    .line 62
+    .line 65
+    return-void
+.end method
+
+.method public getSupportedNetworkAlertCategoriesResponse(Landroid/hardware/radio/RadioResponseInfo;[I)V
+    .locals 0
+    .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
+    .param p2, "alertCategories"    # [I
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 201
     return-void
 .end method
 
@@ -263,7 +312,7 @@
         }
     .end annotation
 
-    .line 65
+    .line 68
     return-void
 .end method
 
@@ -277,7 +326,7 @@
         }
     .end annotation
 
-    .line 135
+    .line 142
     return-void
 .end method
 
@@ -291,7 +340,7 @@
         }
     .end annotation
 
-    .line 68
+    .line 71
     return-void
 .end method
 
@@ -305,7 +354,7 @@
         }
     .end annotation
 
-    .line 71
+    .line 74
     return-void
 .end method
 
@@ -319,7 +368,7 @@
         }
     .end annotation
 
-    .line 162
+    .line 169
     return-void
 .end method
 
@@ -333,7 +382,7 @@
         }
     .end annotation
 
-    .line 156
+    .line 163
     return-void
 .end method
 
@@ -347,7 +396,7 @@
         }
     .end annotation
 
-    .line 74
+    .line 77
     return-void
 .end method
 
@@ -361,7 +410,7 @@
         }
     .end annotation
 
-    .line 153
+    .line 160
     return-void
 .end method
 
@@ -375,7 +424,7 @@
         }
     .end annotation
 
-    .line 180
+    .line 189
     return-void
 .end method
 
@@ -389,7 +438,7 @@
         }
     .end annotation
 
-    .line 171
+    .line 178
     return-void
 .end method
 
@@ -402,7 +451,7 @@
         }
     .end annotation
 
-    .line 77
+    .line 80
     return-void
 .end method
 
@@ -415,7 +464,10 @@
         }
     .end annotation
 
-    .line 81
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 85
     return-void
 .end method
 
@@ -428,7 +480,7 @@
         }
     .end annotation
 
-    .line 84
+    .line 88
     return-void
 .end method
 
@@ -441,7 +493,10 @@
         }
     .end annotation
 
-    .line 88
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 93
     return-void
 .end method
 
@@ -454,7 +509,7 @@
         }
     .end annotation
 
-    .line 91
+    .line 96
     return-void
 .end method
 
@@ -467,7 +522,7 @@
         }
     .end annotation
 
-    .line 165
+    .line 172
     return-void
 .end method
 
@@ -481,7 +536,7 @@
         }
     .end annotation
 
-    .line 138
+    .line 145
     return-void
 .end method
 
@@ -494,7 +549,7 @@
         }
     .end annotation
 
-    .line 94
+    .line 99
     return-void
 .end method
 
@@ -507,7 +562,7 @@
         }
     .end annotation
 
-    .line 97
+    .line 102
     return-void
 .end method
 
@@ -520,7 +575,10 @@
         }
     .end annotation
 
-    .line 101
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 107
     return-void
 .end method
 
@@ -533,7 +591,7 @@
         }
     .end annotation
 
-    .line 159
+    .line 166
     return-void
 .end method
 
@@ -546,7 +604,7 @@
         }
     .end annotation
 
-    .line 104
+    .line 110
     return-void
 .end method
 
@@ -559,7 +617,7 @@
         }
     .end annotation
 
-    .line 107
+    .line 113
     return-void
 .end method
 
@@ -572,7 +630,7 @@
         }
     .end annotation
 
-    .line 110
+    .line 116
     return-void
 .end method
 
@@ -585,7 +643,7 @@
         }
     .end annotation
 
-    .line 150
+    .line 157
     return-void
 .end method
 
@@ -598,7 +656,20 @@
         }
     .end annotation
 
-    .line 177
+    .line 186
+    return-void
+.end method
+
+.method public setSatelliteNetworkInfoResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .locals 0
+    .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 192
     return-void
 .end method
 
@@ -611,7 +682,10 @@
         }
     .end annotation
 
-    .line 174
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 183
     return-void
 .end method
 
@@ -624,7 +698,7 @@
         }
     .end annotation
 
-    .line 168
+    .line 175
     return-void
 .end method
 
@@ -637,7 +711,7 @@
         }
     .end annotation
 
-    .line 113
+    .line 119
     return-void
 .end method
 
@@ -650,7 +724,10 @@
         }
     .end annotation
 
-    .line 117
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 124
     return-void
 .end method
 
@@ -663,7 +740,7 @@
         }
     .end annotation
 
-    .line 120
+    .line 127
     return-void
 .end method
 
@@ -676,7 +753,7 @@
         }
     .end annotation
 
-    .line 132
+    .line 139
     return-void
 .end method
 
@@ -689,7 +766,7 @@
         }
     .end annotation
 
-    .line 123
+    .line 130
     return-void
 .end method
 
@@ -702,7 +779,7 @@
         }
     .end annotation
 
-    .line 126
+    .line 133
     return-void
 .end method
 
@@ -716,7 +793,7 @@
         }
     .end annotation
 
-    .line 129
+    .line 136
     return-void
 .end method
 
@@ -729,6 +806,6 @@
         }
     .end annotation
 
-    .line 141
+    .line 148
     return-void
 .end method

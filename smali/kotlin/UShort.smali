@@ -148,7 +148,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -193,7 +193,7 @@
     .locals 0
     .param p1, "data"    # S
 
-    .line 17
+    .line 16
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-short p1, p0, Lkotlin/UShort;->data:S
@@ -206,7 +206,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 253
+    .line 252
     and-int v0, p0, p1
 
     int-to-short v0, v0
@@ -233,7 +233,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # B
 
-    .line 47
+    .line 46
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -252,7 +252,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # J
 
-    .line 72
+    .line 71
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -275,7 +275,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # I
 
-    .line 64
+    .line 63
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -299,7 +299,7 @@
 
     move-result v0
 
-    .line 54
+    .line 53
     const v1, 0xffff
 
     and-int/2addr v0, v1
@@ -310,7 +310,7 @@
 
     move-result v0
 
-    .line 56
+    .line 55
     return v0
 .end method
 
@@ -319,7 +319,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 56
+    .line 55
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -343,7 +343,7 @@
     .locals 1
     .param p0, "arg0"    # S
 
-    .line 235
+    .line 234
     add-int/lit8 v0, p0, -0x1
 
     int-to-short v0, v0
@@ -360,7 +360,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # B
 
-    .line 115
+    .line 114
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -387,7 +387,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # J
 
-    .line 124
+    .line 123
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -410,7 +410,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # I
 
-    .line 121
+    .line 120
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -431,7 +431,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 118
+    .line 117
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -504,7 +504,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # B
 
-    .line 161
+    .line 160
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -531,7 +531,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # J
 
-    .line 182
+    .line 181
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -554,7 +554,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # I
 
-    .line 175
+    .line 174
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -575,7 +575,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 168
+    .line 167
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -617,7 +617,7 @@
     .locals 1
     .param p0, "arg0"    # S
 
-    .line 227
+    .line 226
     add-int/lit8 v0, p0, 0x1
 
     int-to-short v0, v0
@@ -633,7 +633,7 @@
     .locals 1
     .param p0, "arg0"    # S
 
-    .line 262
+    .line 261
     not-int v0, p0
 
     int-to-short v0, v0
@@ -650,7 +650,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # B
 
-    .line 89
+    .line 88
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -679,7 +679,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # J
 
-    .line 98
+    .line 97
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -704,7 +704,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # I
 
-    .line 95
+    .line 94
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -727,7 +727,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 92
+    .line 91
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -756,7 +756,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # B
 
-    .line 192
+    .line 191
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -789,7 +789,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # J
 
-    .line 219
+    .line 218
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -812,7 +812,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # I
 
-    .line 210
+    .line 209
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -833,7 +833,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 201
+    .line 200
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -866,7 +866,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 256
+    .line 255
     or-int v0, p0, p1
 
     int-to-short v0, v0
@@ -883,7 +883,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # B
 
-    .line 76
+    .line 75
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -912,7 +912,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # J
 
-    .line 85
+    .line 84
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -937,7 +937,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # I
 
-    .line 82
+    .line 81
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -960,7 +960,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 79
+    .line 78
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -989,7 +989,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 239
+    .line 238
     new-instance v0, Lkotlin/ranges/UIntRange;
 
     const v1, 0xffff
@@ -1018,7 +1018,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 249
+    .line 248
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -1045,7 +1045,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # B
 
-    .line 132
+    .line 131
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -1072,7 +1072,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # J
 
-    .line 153
+    .line 152
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -1095,7 +1095,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # I
 
-    .line 146
+    .line 145
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -1116,7 +1116,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 139
+    .line 138
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -1143,7 +1143,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # B
 
-    .line 102
+    .line 101
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -1172,7 +1172,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # J
 
-    .line 111
+    .line 110
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -1197,7 +1197,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # I
 
-    .line 108
+    .line 107
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -1220,7 +1220,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 105
+    .line 104
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -1248,7 +1248,7 @@
     .locals 1
     .param p0, "arg0"    # S
 
-    .line 274
+    .line 273
     int-to-byte v0, p0
 
     return v0
@@ -1258,7 +1258,7 @@
     .locals 2
     .param p0, "arg0"    # S
 
-    .line 353
+    .line 352
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -1274,7 +1274,7 @@
     .locals 2
     .param p0, "arg0"    # S
 
-    .line 346
+    .line 345
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -1292,7 +1292,7 @@
     .locals 1
     .param p0, "arg0"    # S
 
-    .line 294
+    .line 293
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -1304,7 +1304,7 @@
     .locals 4
     .param p0, "arg0"    # S
 
-    .line 304
+    .line 303
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -1318,7 +1318,7 @@
     .locals 0
     .param p0, "arg0"    # S
 
-    .line 284
+    .line 283
     return p0
 .end method
 
@@ -1326,7 +1326,7 @@
     .locals 1
     .param p0, "arg0"    # S
 
-    .line 355
+    .line 354
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -1342,7 +1342,7 @@
     .locals 1
     .param p0, "arg0"    # S
 
-    .line 315
+    .line 314
     int-to-byte v0, p0
 
     invoke-static {v0}, Lkotlin/UByte;->constructor-impl(B)B
@@ -1356,7 +1356,7 @@
     .locals 1
     .param p0, "arg0"    # S
 
-    .line 328
+    .line 327
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -1372,7 +1372,7 @@
     .locals 4
     .param p0, "arg0"    # S
 
-    .line 338
+    .line 337
     int-to-long v0, p0
 
     const-wide/32 v2, 0xffff
@@ -1390,7 +1390,7 @@
     .locals 0
     .param p0, "arg0"    # S
 
-    .line 318
+    .line 317
     return p0
 .end method
 
@@ -1399,7 +1399,7 @@
     .param p0, "arg0"    # S
     .param p1, "other"    # S
 
-    .line 259
+    .line 258
     xor-int v0, p0, p1
 
     int-to-short v0, v0
@@ -1470,7 +1470,7 @@
 .method public toString()Ljava/lang/String;
     .locals 1
 
-    .line 355
+    .line 354
     iget-short v0, p0, Lkotlin/UShort;->data:S
 
     invoke-static {v0}, Lkotlin/UShort;->toString-impl(S)Ljava/lang/String;

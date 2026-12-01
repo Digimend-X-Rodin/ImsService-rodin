@@ -9,7 +9,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x1001
+    accessFlags = 0x1019
     name = "WhenMappings"
 .end annotation
 
@@ -17,7 +17,7 @@
     k = 0x3
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30

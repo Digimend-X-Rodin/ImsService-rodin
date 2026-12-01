@@ -53,7 +53,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -85,10 +85,10 @@
         }
     .end annotation
 
-    .line 507
+    .line 540
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 508
+    .line 541
     invoke-static {p1}, Lkotlin/sequences/DropSequence;->access$getSequence$p(Lkotlin/sequences/DropSequence;)Lkotlin/sequences/Sequence;
 
     move-result-object v0
@@ -99,21 +99,21 @@
 
     iput-object v0, p0, Lkotlin/sequences/DropSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
-    .line 509
+    .line 542
     invoke-static {p1}, Lkotlin/sequences/DropSequence;->access$getCount$p(Lkotlin/sequences/DropSequence;)I
 
     move-result v0
 
     iput v0, p0, Lkotlin/sequences/DropSequence$iterator$1;->left:I
 
-    .line 507
+    .line 540
     return-void
 .end method
 
 .method private final drop()V
     .locals 1
 
-    .line 513
+    .line 546
     nop
 
     :goto_0
@@ -129,12 +129,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 514
+    .line 547
     iget-object v0, p0, Lkotlin/sequences/DropSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    .line 515
+    .line 548
     iget v0, p0, Lkotlin/sequences/DropSequence$iterator$1;->left:I
 
     add-int/lit8 v0, v0, -0x1
@@ -143,7 +143,7 @@
 
     goto :goto_0
 
-    .line 517
+    .line 550
     :cond_0
     return-void
 .end method
@@ -160,7 +160,7 @@
         }
     .end annotation
 
-    .line 508
+    .line 541
     iget-object v0, p0, Lkotlin/sequences/DropSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     return-object v0
@@ -169,7 +169,7 @@
 .method public final getLeft()I
     .locals 1
 
-    .line 509
+    .line 542
     iget v0, p0, Lkotlin/sequences/DropSequence$iterator$1;->left:I
 
     return v0
@@ -178,10 +178,10 @@
 .method public hasNext()Z
     .locals 1
 
-    .line 525
+    .line 558
     invoke-direct {p0}, Lkotlin/sequences/DropSequence$iterator$1;->drop()V
 
-    .line 526
+    .line 559
     iget-object v0, p0, Lkotlin/sequences/DropSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -199,10 +199,10 @@
         }
     .end annotation
 
-    .line 520
+    .line 553
     invoke-direct {p0}, Lkotlin/sequences/DropSequence$iterator$1;->drop()V
 
-    .line 521
+    .line 554
     iget-object v0, p0, Lkotlin/sequences/DropSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
@@ -228,7 +228,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 509
+    .line 542
     iput p1, p0, Lkotlin/sequences/DropSequence$iterator$1;->left:I
 
     return-void

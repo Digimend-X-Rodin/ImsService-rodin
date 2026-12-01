@@ -1,4 +1,4 @@
-.class Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub$Proxy;
+.class final Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub$Proxy;
 .super Ljava/lang/Object;
 .source "IMtkPublishResponseCallback.java"
 
@@ -12,7 +12,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0xa
+    accessFlags = 0x1a
     name = "Proxy"
 .end annotation
 
@@ -26,13 +26,13 @@
     .locals 0
     .param p1, "remote"    # Landroid/os/IBinder;
 
-    .line 100
+    .line 95
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 101
+    .line 96
     iput-object p1, p0, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    .line 102
+    .line 97
     return-void
 .end method
 
@@ -41,16 +41,16 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 105
+    .line 100
     iget-object v0, p0, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     return-object v0
 .end method
 
-.method public getInterfaceDescriptor()Ljava/lang/String;
+.method public final getInterfaceDescriptor()Ljava/lang/String;
     .locals 1
 
-    .line 109
+    .line 104
     const-string v0, "com.mediatek.ims.rcs.aidl.IMtkPublishResponseCallback"
 
     return-object v0
@@ -66,25 +66,25 @@
         }
     .end annotation
 
-    .line 113
+    .line 108
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 115
+    .line 110
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcs.aidl.IMtkPublishResponseCallback"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 116
+    .line 111
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 117
+    .line 112
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 118
+    .line 113
     iget-object v1, p0, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -95,22 +95,22 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 121
+    .line 116
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 122
+    .line 117
     nop
 
-    .line 123
+    .line 118
     return-void
 
-    .line 121
+    .line 116
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 122
+    .line 117
     throw v1
 .end method
 
@@ -124,27 +124,27 @@
         }
     .end annotation
 
-    .line 126
+    .line 121
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 128
+    .line 123
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     const-string v1, "com.mediatek.ims.rcs.aidl.IMtkPublishResponseCallback"
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 129
+    .line 124
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 130
+    .line 125
     const/4 v1, 0x0
 
     invoke-static {v0, p2, v1}, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
 
-    .line 131
+    .line 126
     iget-object v1, p0, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -157,21 +157,21 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 134
+    .line 129
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 135
+    .line 130
     nop
 
-    .line 136
+    .line 131
     return-void
 
-    .line 134
+    .line 129
     :catchall_0
     move-exception v1
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 135
+    .line 130
     throw v1
 .end method

@@ -32,22 +32,10 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 35
+    .line 29
     const/4 v0, 0x0
 
     return-object v0
-.end method
-
-.method public onAllowWifiOff()V
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-
-    .line 29
-    return-void
 .end method
 
 .method public onHandover(III)V
@@ -62,20 +50,6 @@
     .end annotation
 
     .line 17
-    return-void
-.end method
-
-.method public onRequestImsSwitch(IZ)V
-    .locals 0
-    .param p1, "simIdx"    # I
-    .param p2, "isImsOn"    # Z
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-
-    .line 23
     return-void
 .end method
 
@@ -104,7 +78,7 @@
         }
     .end annotation
 
-    .line 32
+    .line 26
     return-void
 .end method
 
@@ -118,6 +92,6 @@
         }
     .end annotation
 
-    .line 26
+    .line 23
     return-void
 .end method

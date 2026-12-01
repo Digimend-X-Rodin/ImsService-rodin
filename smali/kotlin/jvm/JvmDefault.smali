@@ -18,8 +18,8 @@
 .end annotation
 
 .annotation runtime Lkotlin/Deprecated;
-    level = .enum Lkotlin/DeprecationLevel;->ERROR:Lkotlin/DeprecationLevel;
-    message = "Switch to new -Xjvm-default modes: `all` or `all-compatibility`"
+    level = .enum Lkotlin/DeprecationLevel;->HIDDEN:Lkotlin/DeprecationLevel;
+    message = "Switch to new -jvm-default modes: `enable` or `no-compatibility`"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -34,7 +34,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30

@@ -107,7 +107,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -129,7 +129,7 @@
     .param p0, "$this$coerceAtLeast_u2d5PvTz6A"    # S
     .param p1, "minimumValue"    # S
 
-    .line 468
+    .line 444
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -158,7 +158,7 @@
     .param p0, "$this$coerceAtLeast_u2dJ1ME1BU"    # I
     .param p1, "minimumValue"    # I
 
-    .line 429
+    .line 408
     invoke-static {p0, p1}, Ljava/lang/Integer;->compareUnsigned(II)I
 
     move-result v0
@@ -181,7 +181,7 @@
     .param p0, "$this$coerceAtLeast_u2dKr8caGY"    # B
     .param p1, "minimumValue"    # B
 
-    .line 455
+    .line 432
     and-int/lit16 v0, p0, 0xff
 
     and-int/lit16 v1, p1, 0xff
@@ -208,7 +208,7 @@
     .param p0, "$this$coerceAtLeast_u2deb3DHEI"    # J
     .param p2, "minimumValue"    # J
 
-    .line 442
+    .line 420
     invoke-static {p0, p1, p2, p3}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
     move-result v0
@@ -231,7 +231,7 @@
     .param p0, "$this$coerceAtMost_u2d5PvTz6A"    # S
     .param p1, "maximumValue"    # S
 
-    .line 520
+    .line 492
     const v0, 0xffff
 
     and-int v1, p0, v0
@@ -260,7 +260,7 @@
     .param p0, "$this$coerceAtMost_u2dJ1ME1BU"    # I
     .param p1, "maximumValue"    # I
 
-    .line 481
+    .line 456
     invoke-static {p0, p1}, Ljava/lang/Integer;->compareUnsigned(II)I
 
     move-result v0
@@ -283,7 +283,7 @@
     .param p0, "$this$coerceAtMost_u2dKr8caGY"    # B
     .param p1, "maximumValue"    # B
 
-    .line 507
+    .line 480
     and-int/lit16 v0, p0, 0xff
 
     and-int/lit16 v1, p1, 0xff
@@ -310,7 +310,7 @@
     .param p0, "$this$coerceAtMost_u2deb3DHEI"    # J
     .param p2, "maximumValue"    # J
 
-    .line 494
+    .line 468
     invoke-static {p0, p1, p2, p3}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
     move-result v0
@@ -345,12 +345,12 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 618
+    .line 584
     instance-of v0, p2, Lkotlin/ranges/ClosedFloatingPointRange;
 
     if-eqz v0, :cond_0
 
-    .line 619
+    .line 585
     invoke-static {p0, p1}, Lkotlin/ULong;->box-impl(J)Lkotlin/ULong;
 
     move-result-object v0
@@ -371,7 +371,7 @@
 
     return-wide v0
 
-    .line 621
+    .line 587
     :cond_0
     invoke-interface {p2}, Lkotlin/ranges/ClosedRange;->isEmpty()Z
 
@@ -379,10 +379,10 @@
 
     if-nez v0, :cond_3
 
-    .line 622
+    .line 588
     nop
 
-    .line 623
+    .line 589
     invoke-interface {p2}, Lkotlin/ranges/ClosedRange;->getStart()Ljava/lang/Comparable;
 
     move-result-object v0
@@ -411,7 +411,7 @@
 
     goto :goto_0
 
-    .line 624
+    .line 590
     :cond_1
     invoke-interface {p2}, Lkotlin/ranges/ClosedRange;->getEndInclusive()Ljava/lang/Comparable;
 
@@ -441,15 +441,15 @@
 
     goto :goto_0
 
-    .line 625
+    .line 591
     :cond_2
     move-wide v0, p0
 
-    .line 622
+    .line 588
     :goto_0
     return-wide v0
 
-    .line 621
+    .line 587
     :cond_3
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -488,7 +488,7 @@
     .param p1, "minimumValue"    # S
     .param p2, "maximumValue"    # S
 
-    .line 581
+    .line 549
     const v0, 0xffff
 
     and-int v1, p1, v0
@@ -501,7 +501,7 @@
 
     if-gtz v1, :cond_2
 
-    .line 582
+    .line 550
     and-int v1, p0, v0
 
     and-int v2, p1, v0
@@ -514,7 +514,7 @@
 
     return p1
 
-    .line 583
+    .line 551
     :cond_0
     and-int v1, p0, v0
 
@@ -528,11 +528,11 @@
 
     return p2
 
-    .line 584
+    .line 552
     :cond_1
     return p0
 
-    .line 581
+    .line 549
     :cond_2
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -589,14 +589,14 @@
     .param p1, "minimumValue"    # I
     .param p2, "maximumValue"    # I
 
-    .line 533
+    .line 504
     invoke-static {p1, p2}, Ljava/lang/Integer;->compareUnsigned(II)I
 
     move-result v0
 
     if-gtz v0, :cond_2
 
-    .line 534
+    .line 505
     invoke-static {p0, p1}, Ljava/lang/Integer;->compareUnsigned(II)I
 
     move-result v0
@@ -605,7 +605,7 @@
 
     return p1
 
-    .line 535
+    .line 506
     :cond_0
     invoke-static {p0, p2}, Ljava/lang/Integer;->compareUnsigned(II)I
 
@@ -615,11 +615,11 @@
 
     return p2
 
-    .line 536
+    .line 507
     :cond_1
     return p0
 
-    .line 533
+    .line 504
     :cond_2
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -676,7 +676,7 @@
     .param p1, "minimumValue"    # B
     .param p2, "maximumValue"    # B
 
-    .line 565
+    .line 534
     and-int/lit16 v0, p1, 0xff
 
     and-int/lit16 v1, p2, 0xff
@@ -687,7 +687,7 @@
 
     if-gtz v0, :cond_2
 
-    .line 566
+    .line 535
     and-int/lit16 v0, p0, 0xff
 
     and-int/lit16 v1, p1, 0xff
@@ -700,7 +700,7 @@
 
     return p1
 
-    .line 567
+    .line 536
     :cond_0
     and-int/lit16 v0, p0, 0xff
 
@@ -714,11 +714,11 @@
 
     return p2
 
-    .line 568
+    .line 537
     :cond_1
     return p0
 
-    .line 565
+    .line 534
     :cond_2
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -775,14 +775,14 @@
     .param p2, "minimumValue"    # J
     .param p4, "maximumValue"    # J
 
-    .line 549
+    .line 519
     invoke-static {p2, p3, p4, p5}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
     move-result v0
 
     if-gtz v0, :cond_2
 
-    .line 550
+    .line 520
     invoke-static {p0, p1, p2, p3}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
     move-result v0
@@ -791,7 +791,7 @@
 
     return-wide p2
 
-    .line 551
+    .line 521
     :cond_0
     invoke-static {p0, p1, p4, p5}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
@@ -801,11 +801,11 @@
 
     return-wide p4
 
-    .line 552
+    .line 522
     :cond_1
     return-wide p0
 
-    .line 549
+    .line 519
     :cond_2
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -873,12 +873,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 597
+    .line 564
     instance-of v0, p1, Lkotlin/ranges/ClosedFloatingPointRange;
 
     if-eqz v0, :cond_0
 
-    .line 598
+    .line 565
     invoke-static {p0}, Lkotlin/UInt;->box-impl(I)Lkotlin/UInt;
 
     move-result-object v0
@@ -899,7 +899,7 @@
 
     return v0
 
-    .line 600
+    .line 567
     :cond_0
     invoke-interface {p1}, Lkotlin/ranges/ClosedRange;->isEmpty()Z
 
@@ -907,10 +907,10 @@
 
     if-nez v0, :cond_3
 
-    .line 601
+    .line 568
     nop
 
-    .line 602
+    .line 569
     invoke-interface {p1}, Lkotlin/ranges/ClosedRange;->getStart()Ljava/lang/Comparable;
 
     move-result-object v0
@@ -939,7 +939,7 @@
 
     goto :goto_0
 
-    .line 603
+    .line 570
     :cond_1
     invoke-interface {p1}, Lkotlin/ranges/ClosedRange;->getEndInclusive()Ljava/lang/Comparable;
 
@@ -969,15 +969,15 @@
 
     goto :goto_0
 
-    .line 604
+    .line 571
     :cond_2
     move v0, p0
 
-    .line 601
+    .line 568
     :goto_0
     return v0
 
-    .line 600
+    .line 567
     :cond_3
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -1019,7 +1019,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 233
+    .line 222
     and-int/lit16 v0, p1, 0xff
 
     invoke-static {v0}, Lkotlin/UInt;->constructor-impl(I)I
@@ -1042,7 +1042,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 224
+    .line 214
     if-eqz p1, :cond_0
 
     invoke-virtual {p1}, Lkotlin/ULong;->unbox-impl()J
@@ -1075,7 +1075,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 251
+    .line 238
     int-to-long v0, p1
 
     const-wide v2, 0xffffffffL
@@ -1102,7 +1102,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 242
+    .line 230
     int-to-long v0, p1
 
     const-wide/16 v2, 0xff
@@ -1129,7 +1129,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 269
+    .line 254
     const v0, 0xffff
 
     and-int/2addr v0, p1
@@ -1154,7 +1154,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 212
+    .line 203
     if-eqz p1, :cond_0
 
     invoke-virtual {p1}, Lkotlin/UInt;->unbox-impl()I
@@ -1187,7 +1187,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 260
+    .line 246
     const/16 v0, 0x20
 
     ushr-long v0, p1, v0
@@ -1234,7 +1234,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 278
+    .line 262
     int-to-long v0, p1
 
     const-wide/32 v2, 0xffff
@@ -1257,7 +1257,7 @@
     .param p0, "$this$downTo_u2d5PvTz6A"    # S
     .param p1, "to"    # S
 
-    .line 326
+    .line 314
     sget-object v0, Lkotlin/ranges/UIntProgression;->Companion:Lkotlin/ranges/UIntProgression$Companion;
 
     const v1, 0xffff
@@ -1288,7 +1288,7 @@
     .param p0, "$this$downTo_u2dJ1ME1BU"    # I
     .param p1, "to"    # I
 
-    .line 302
+    .line 288
     sget-object v0, Lkotlin/ranges/UIntProgression;->Companion:Lkotlin/ranges/UIntProgression$Companion;
 
     const/4 v1, -0x1
@@ -1305,7 +1305,7 @@
     .param p0, "$this$downTo_u2dKr8caGY"    # B
     .param p1, "to"    # B
 
-    .line 290
+    .line 275
     sget-object v0, Lkotlin/ranges/UIntProgression;->Companion:Lkotlin/ranges/UIntProgression$Companion;
 
     and-int/lit16 v1, p0, 0xff
@@ -1334,7 +1334,7 @@
     .param p0, "$this$downTo_u2deb3DHEI"    # J
     .param p2, "to"    # J
 
-    .line 314
+    .line 301
     sget-object v0, Lkotlin/ranges/ULongProgression;->Companion:Lkotlin/ranges/ULongProgression$Companion;
 
     const-wide/16 v5, -0x1
@@ -1710,7 +1710,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 116
+    .line 115
     sget-object v0, Lkotlin/random/Random;->Default:Lkotlin/random/Random$Default;
 
     check-cast v0, Lkotlin/random/Random;
@@ -1735,10 +1735,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 139
+    .line 136
     nop
 
-    .line 140
+    .line 137
     :try_start_0
     invoke-static {p1, p0}, Lkotlin/random/URandomKt;->nextUInt(Lkotlin/random/Random;Lkotlin/ranges/UIntRange;)I
 
@@ -1748,11 +1748,11 @@
 
     return v0
 
-    .line 141
+    .line 138
     :catch_0
     move-exception v0
 
-    .line 142
+    .line 139
     .local v0, "e":Ljava/lang/IllegalArgumentException;
     new-instance v1, Ljava/util/NoSuchElementException;
 
@@ -1773,7 +1773,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 128
+    .line 126
     sget-object v0, Lkotlin/random/Random;->Default:Lkotlin/random/Random$Default;
 
     check-cast v0, Lkotlin/random/Random;
@@ -1798,10 +1798,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 154
+    .line 150
     nop
 
-    .line 155
+    .line 151
     :try_start_0
     invoke-static {p1, p0}, Lkotlin/random/URandomKt;->nextULong(Lkotlin/random/Random;Lkotlin/ranges/ULongRange;)J
 
@@ -1811,11 +1811,11 @@
 
     return-wide v0
 
-    .line 156
+    .line 152
     :catch_0
     move-exception v0
 
-    .line 157
+    .line 153
     .local v0, "e":Ljava/lang/IllegalArgumentException;
     new-instance v1, Ljava/util/NoSuchElementException;
 
@@ -1836,7 +1836,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 168
+    .line 163
     sget-object v0, Lkotlin/random/Random;->Default:Lkotlin/random/Random$Default;
 
     check-cast v0, Lkotlin/random/Random;
@@ -1861,19 +1861,19 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 187
+    .line 180
     invoke-virtual {p0}, Lkotlin/ranges/UIntRange;->isEmpty()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 188
+    .line 181
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 189
+    .line 182
     :cond_0
     invoke-static {p1, p0}, Lkotlin/random/URandomKt;->nextUInt(Lkotlin/random/Random;Lkotlin/ranges/UIntRange;)I
 
@@ -1894,7 +1894,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 178
+    .line 172
     sget-object v0, Lkotlin/random/Random;->Default:Lkotlin/random/Random$Default;
 
     check-cast v0, Lkotlin/random/Random;
@@ -1919,19 +1919,19 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 198
+    .line 190
     invoke-virtual {p0}, Lkotlin/ranges/ULongRange;->isEmpty()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 199
+    .line 191
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 200
+    .line 192
     :cond_0
     invoke-static {p1, p0}, Lkotlin/random/URandomKt;->nextULong(Lkotlin/random/Random;Lkotlin/ranges/ULongRange;)J
 
@@ -1952,7 +1952,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 335
+    .line 322
     sget-object v0, Lkotlin/ranges/UIntProgression;->Companion:Lkotlin/ranges/UIntProgression$Companion;
 
     invoke-virtual {p0}, Lkotlin/ranges/UIntProgression;->getLast-pVg5ArA()I
@@ -1984,7 +1984,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 344
+    .line 330
     sget-object v1, Lkotlin/ranges/ULongProgression;->Companion:Lkotlin/ranges/ULongProgression$Companion;
 
     invoke-virtual {p0}, Lkotlin/ranges/ULongProgression;->getLast-s-VKNKU()J
@@ -2017,7 +2017,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 355
+    .line 340
     if-lez p1, :cond_0
 
     const/4 v0, 0x1
@@ -2036,7 +2036,7 @@
 
     invoke-static {v0, v1}, Lkotlin/ranges/RangesKt;->checkStepIsPositive(ZLjava/lang/Number;)V
 
-    .line 356
+    .line 341
     sget-object v0, Lkotlin/ranges/UIntProgression;->Companion:Lkotlin/ranges/UIntProgression$Companion;
 
     invoke-virtual {p0}, Lkotlin/ranges/UIntProgression;->getFirst-pVg5ArA()I
@@ -2077,7 +2077,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 367
+    .line 351
     const-wide/16 v0, 0x0
 
     cmp-long v2, p1, v0
@@ -2100,7 +2100,7 @@
 
     invoke-static {v2, v3}, Lkotlin/ranges/RangesKt;->checkStepIsPositive(ZLjava/lang/Number;)V
 
-    .line 368
+    .line 352
     sget-object v4, Lkotlin/ranges/ULongProgression;->Companion:Lkotlin/ranges/ULongProgression$Companion;
 
     invoke-virtual {p0}, Lkotlin/ranges/ULongProgression;->getFirst-s-VKNKU()J
@@ -2141,7 +2141,7 @@
     .param p0, "$this$until_u2d5PvTz6A"    # S
     .param p1, "to"    # S
 
-    .line 415
+    .line 395
     const v0, 0xffff
 
     and-int v1, p1, v0
@@ -2162,7 +2162,7 @@
 
     return-object v0
 
-    .line 416
+    .line 396
     :cond_0
     and-int v1, p0, v0
 
@@ -2196,7 +2196,7 @@
     .param p0, "$this$until_u2dJ1ME1BU"    # I
     .param p1, "to"    # I
 
-    .line 391
+    .line 373
     const/4 v0, 0x0
 
     invoke-static {p1, v0}, Ljava/lang/Integer;->compareUnsigned(II)I
@@ -2213,7 +2213,7 @@
 
     return-object v0
 
-    .line 392
+    .line 374
     :cond_0
     new-instance v0, Lkotlin/ranges/UIntRange;
 
@@ -2235,7 +2235,7 @@
     .param p0, "$this$until_u2dKr8caGY"    # B
     .param p1, "to"    # B
 
-    .line 379
+    .line 362
     and-int/lit16 v0, p1, 0xff
 
     const/4 v1, 0x0
@@ -2254,7 +2254,7 @@
 
     return-object v0
 
-    .line 380
+    .line 363
     :cond_0
     and-int/lit16 v0, p0, 0xff
 
@@ -2288,7 +2288,7 @@
     .param p0, "$this$until_u2deb3DHEI"    # J
     .param p2, "to"    # J
 
-    .line 403
+    .line 384
     const-wide/16 v0, 0x0
 
     invoke-static {p2, p3, v0, v1}, Ljava/lang/Long;->compareUnsigned(JJ)I
@@ -2305,15 +2305,9 @@
 
     return-object v0
 
-    .line 404
+    .line 385
     :cond_0
-    const/4 v0, 0x1
-
-    int-to-long v0, v0
-
-    const-wide v2, 0xffffffffL
-
-    and-long/2addr v0, v2
+    const-wide/16 v0, 0x1
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
 

@@ -39,15 +39,15 @@
         }
     .end annotation
 
-    .line 571
+    .line 534
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 572
+    .line 535
     iput-object p2, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;->rr:Lcom/mediatek/ims/ril/RILRequest;
 
-    .line 573
+    .line 536
     iput-object p3, p0, Lcom/mediatek/ims/ril/ImsRILAdapter$DtmfQueueHandler$DtmfQueueRR;->params:[Ljava/lang/Object;
 
-    .line 574
+    .line 537
     return-void
 .end method

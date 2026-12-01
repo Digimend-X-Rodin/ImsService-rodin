@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nReadWrite.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ReadWrite.kt\nkotlin/io/TextStreamsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Sequences.kt\nkotlin/sequences/SequencesKt___SequencesKt\n*L\n1#1,157:1\n57#1:158\n1#2:159\n1#2:162\n1317#3,2:160\n*S KotlinDebug\n*F\n+ 1 ReadWrite.kt\nkotlin/io/TextStreamsKt\n*L\n35#1:158\n35#1:159\n35#1:160,2\n*E\n"
+    value = "SMAP\nReadWrite.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ReadWrite.kt\nkotlin/io/TextStreamsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Sequences.kt\nkotlin/sequences/SequencesKt___SequencesKt\n*L\n1#1,157:1\n57#1:158\n1#2:159\n1#2:162\n1321#3,2:160\n*S KotlinDebug\n*F\n+ 1 ReadWrite.kt\nkotlin/io/TextStreamsKt\n*L\n35#1:158\n35#1:159\n35#1:160,2\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -49,7 +49,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -57,16 +57,6 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$uJuWTzuh3RiWd3H-eZeBP1NitVI(Ljava/util/ArrayList;Ljava/lang/String;)Lkotlin/Unit;
-    .locals 0
-
-    invoke-static {p0, p1}, Lkotlin/io/TextStreamsKt;->readLines$lambda$1(Ljava/util/ArrayList;Ljava/lang/String;)Lkotlin/Unit;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method private static final buffered(Ljava/io/Reader;I)Ljava/io/BufferedReader;
     .locals 1
     .param p0, "$this$buffered"    # Ljava/io/Reader;
@@ -548,9 +538,9 @@
 
     .line 44
     .local v0, "result":Ljava/util/ArrayList;
-    new-instance v1, Lkotlin/io/TextStreamsKt$$ExternalSyntheticLambda0;
+    new-instance v1, Lkotlin/io/TextStreamsKt$$0;
 
-    invoke-direct {v1, v0}, Lkotlin/io/TextStreamsKt$$ExternalSyntheticLambda0;-><init>(Ljava/util/ArrayList;)V
+    invoke-direct {v1, v0}, Lkotlin/io/TextStreamsKt$$0;-><init>(Ljava/util/ArrayList;)V
 
     invoke-static {p0, v1}, Lkotlin/io/TextStreamsKt;->forEachLine(Ljava/io/Reader;Lkotlin/jvm/functions/Function1;)V
 
@@ -562,7 +552,7 @@
     return-object v1
 .end method
 
-.method private static final readLines$lambda$1(Ljava/util/ArrayList;Ljava/lang/String;)Lkotlin/Unit;
+.method static final readLines$lambda$1(Ljava/util/ArrayList;Ljava/lang/String;)Lkotlin/Unit;
     .locals 1
     .param p0, "$result"    # Ljava/util/ArrayList;
     .param p1, "it"    # Ljava/lang/String;
@@ -695,7 +685,7 @@
 .end method
 
 .method public static final useLines(Ljava/io/Reader;Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
-    .locals 7
+    .locals 5
     .param p0, "$this$useLines"    # Ljava/io/Reader;
     .param p1, "block"    # Lkotlin/jvm/functions/Function1;
     .annotation system Ldalvik/annotation/Signature;
@@ -744,59 +734,43 @@
     :goto_0
     check-cast v1, Ljava/io/Closeable;
 
-    const/4 v2, 0x0
-
-    const/4 v3, 0x1
-
     :try_start_0
-    move-object v4, v1
+    move-object v2, v1
 
-    check-cast v4, Ljava/io/BufferedReader;
+    check-cast v2, Ljava/io/BufferedReader;
 
     .line 162
-    .local v4, "it":Ljava/io/BufferedReader;
-    const/4 v5, 0x0
+    .local v2, "it":Ljava/io/BufferedReader;
+    const/4 v3, 0x0
 
     .line 57
-    .local v5, "$i$a$-use-TextStreamsKt$useLines$1":I
-    invoke-static {v4}, Lkotlin/io/TextStreamsKt;->lineSequence(Ljava/io/BufferedReader;)Lkotlin/sequences/Sequence;
+    .local v3, "$i$a$-use-TextStreamsKt$useLines$1":I
+    invoke-static {v2}, Lkotlin/io/TextStreamsKt;->lineSequence(Ljava/io/BufferedReader;)Lkotlin/sequences/Sequence;
 
-    move-result-object v6
+    move-result-object v4
 
-    invoke-interface {p1, v6}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v4
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .end local v4    # "it":Ljava/io/BufferedReader;
-    .end local v5    # "$i$a$-use-TextStreamsKt$useLines$1":I
-    invoke-static {v3, v3, v2}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
+    .end local v2    # "it":Ljava/io/BufferedReader;
+    .end local v3    # "$i$a$-use-TextStreamsKt$useLines$1":I
     const/4 v2, 0x0
 
     invoke-static {v1, v2}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    goto :goto_1
-
-    :cond_1
-    invoke-interface {v1}, Ljava/io/Closeable;->close()V
-
-    :goto_1
-    return-object v6
+    return-object v4
 
     :catchall_0
-    move-exception v4
+    move-exception v2
 
     .end local v0    # "$i$f$useLines":I
     .end local p0    # "$this$useLines":Ljava/io/Reader;
     .end local p1    # "block":Lkotlin/jvm/functions/Function1;
     :try_start_1
-    throw v4
+    throw v2
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -804,29 +778,9 @@
     .restart local p0    # "$this$useLines":Ljava/io/Reader;
     .restart local p1    # "block":Lkotlin/jvm/functions/Function1;
     :catchall_1
-    move-exception v5
+    move-exception v3
 
-    invoke-static {v3, v3, v2}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
+    invoke-static {v1, v2}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    move-result v2
-
-    if-nez v2, :cond_2
-
-    :try_start_2
-    invoke-interface {v1}, Ljava/io/Closeable;->close()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    goto :goto_2
-
-    :catchall_2
-    move-exception v1
-
-    goto :goto_2
-
-    :cond_2
-    invoke-static {v1, v4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    :goto_2
-    throw v5
+    throw v3
 .end method

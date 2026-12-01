@@ -19,8 +19,6 @@
 
 .field public static final BIND_VT_OEM_SERVICE:Ljava/lang/String; = "com.mediatek.permission.BIND_VT_OEM_SERVICE"
 
-.field public static final DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION:Ljava/lang/String; = "androidx.legacy.coreutils.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-
 .field public static final IMS_ERR_NOTIFICATION:Ljava/lang/String; = "com.mediatek.permission.IMS_ERR_NOTIFICATION"
 
 .field public static final READ:Ljava/lang/String; = "com.mediatek.ims.config.provider.PERMISSION.READ"

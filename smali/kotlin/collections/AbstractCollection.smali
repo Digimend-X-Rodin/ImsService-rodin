@@ -21,7 +21,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nAbstractCollection.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AbstractCollection.kt\nkotlin/collections/AbstractCollection\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,50:1\n1755#2,3:51\n1734#2,3:54\n*S KotlinDebug\n*F\n+ 1 AbstractCollection.kt\nkotlin/collections/AbstractCollection\n*L\n19#1:51,3\n22#1:54,3\n*E\n"
+    value = "SMAP\nAbstractCollection.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AbstractCollection.kt\nkotlin/collections/AbstractCollection\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,50:1\n1761#2,3:51\n1740#2,3:54\n*S KotlinDebug\n*F\n+ 1 AbstractCollection.kt\nkotlin/collections/AbstractCollection\n*L\n19#1:51,3\n22#1:54,3\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -61,7 +61,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -69,16 +69,6 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$B441ZGcCSKKTBFWtLUFnJDN9ccw(Lkotlin/collections/AbstractCollection;Ljava/lang/Object;)Ljava/lang/CharSequence;
-    .locals 0
-
-    invoke-static {p0, p1}, Lkotlin/collections/AbstractCollection;->toString$lambda$2(Lkotlin/collections/AbstractCollection;Ljava/lang/Object;)Ljava/lang/CharSequence;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method protected constructor <init>()V
     .locals 0
 
@@ -88,7 +78,7 @@
     return-void
 .end method
 
-.method private static final toString$lambda$2(Lkotlin/collections/AbstractCollection;Ljava/lang/Object;)Ljava/lang/CharSequence;
+.method static final toString$lambda$2(Lkotlin/collections/AbstractCollection;Ljava/lang/Object;)Ljava/lang/CharSequence;
     .locals 1
     .param p0, "this$0"    # Lkotlin/collections/AbstractCollection;
     .param p1, "it"    # Ljava/lang/Object;
@@ -164,11 +154,6 @@
 .method public contains(Ljava/lang/Object;)Z
     .locals 7
     .param p1, "element"    # Ljava/lang/Object;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(TE;)Z"
-        }
-    .end annotation
 
     .line 19
     move-object v0, p0
@@ -255,9 +240,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -391,9 +374,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -412,9 +393,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -500,9 +479,9 @@
 
     check-cast v3, Ljava/lang/CharSequence;
 
-    new-instance v6, Lkotlin/collections/AbstractCollection$$ExternalSyntheticLambda0;
+    new-instance v6, Lkotlin/collections/AbstractCollection$$0;
 
-    invoke-direct {v6, p0}, Lkotlin/collections/AbstractCollection$$ExternalSyntheticLambda0;-><init>(Lkotlin/collections/AbstractCollection;)V
+    invoke-direct {v6, p0}, Lkotlin/collections/AbstractCollection$$0;-><init>(Lkotlin/collections/AbstractCollection;)V
 
     const/16 v7, 0x18
 

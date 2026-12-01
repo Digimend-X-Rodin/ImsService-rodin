@@ -127,7 +127,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -633,13 +633,15 @@
     .line 484
     iget v4, p0, Lkotlin/collections/ArrayDeque;->head:I
 
+    .line 494
     .local v4, "index":I
     :goto_1
+    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 484
     if-ge v4, v1, :cond_3
 
     .line 485
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     aget-object v6, v6, v4
 
     .line 488
@@ -685,9 +687,7 @@
     .line 494
     .end local v4    # "index":I
     :cond_3
-    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
-    invoke-static {v4, v5, v2, v1}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-static {v6, v5, v2, v1}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
 
     goto :goto_7
 
@@ -932,33 +932,35 @@
     .param p2, "internalToIndex"    # I
 
     .line 632
-    const/4 v0, 0x0
+    nop
+
+    .line 635
+    iget-object v0, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 632
+    const/4 v1, 0x0
 
     if-ge p1, p2, :cond_0
 
     .line 633
-    iget-object v1, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
-    invoke-static {v1, v0, p1, p2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-static {v0, v1, p1, p2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
 
     goto :goto_0
 
     .line 635
     :cond_0
-    iget-object v1, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget-object v2, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     array-length v2, v2
 
-    invoke-static {v1, v0, p1, v2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-static {v0, v1, p1, v2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 636
-    iget-object v1, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    iget-object v0, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     const/4 v2, 0x0
 
-    invoke-static {v1, v0, v2, p2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-static {v0, v1, v2, p2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 638
     :goto_0
@@ -1011,25 +1013,25 @@
     .param p2, "toIndex"    # I
 
     .line 601
-    iget v0, p0, Lkotlin/collections/ArrayDeque;->head:I
+    add-int/lit8 v0, p1, -0x1
 
-    add-int/lit8 v1, p1, -0x1
+    iget v1, p0, Lkotlin/collections/ArrayDeque;->head:I
 
-    add-int/2addr v0, v1
+    add-int/2addr v1, v0
 
-    invoke-direct {p0, v0}, Lkotlin/collections/ArrayDeque;->positiveMod(I)I
+    invoke-direct {p0, v1}, Lkotlin/collections/ArrayDeque;->positiveMod(I)I
 
     move-result v0
 
     .line 602
     .local v0, "copyFromIndex":I
-    iget v1, p0, Lkotlin/collections/ArrayDeque;->head:I
+    add-int/lit8 v1, p2, -0x1
 
-    add-int/lit8 v2, p2, -0x1
+    iget v2, p0, Lkotlin/collections/ArrayDeque;->head:I
 
-    add-int/2addr v1, v2
+    add-int/2addr v2, v1
 
-    invoke-direct {p0, v1}, Lkotlin/collections/ArrayDeque;->positiveMod(I)I
+    invoke-direct {p0, v2}, Lkotlin/collections/ArrayDeque;->positiveMod(I)I
 
     move-result v1
 
@@ -1290,18 +1292,20 @@
     .local v4, "decrementedHead":I
     iget v5, p0, Lkotlin/collections/ArrayDeque;->head:I
 
+    .line 236
+    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 232
     if-lt v2, v5, :cond_2
 
     .line 233
     iget-object v3, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v5, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    iget v5, p0, Lkotlin/collections/ArrayDeque;->head:I
 
-    iget v6, p0, Lkotlin/collections/ArrayDeque;->head:I
+    aget-object v3, v3, v5
 
-    aget-object v5, v5, v6
-
-    aput-object v5, v3, v4
+    aput-object v3, v6, v4
 
     .line 234
     iget-object v3, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
@@ -1324,8 +1328,6 @@
     :cond_2
     iget-object v5, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget v7, p0, Lkotlin/collections/ArrayDeque;->head:I
 
     sub-int/2addr v7, v1
@@ -1336,7 +1338,7 @@
 
     array-length v9, v9
 
-    invoke-static {v5, v6, v7, v8, v9}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v6, v5, v7, v8, v9}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     .line 237
     iget-object v5, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
@@ -1391,23 +1393,25 @@
 
     .line 247
     .local v2, "tail":I
+    nop
+
+    .line 250
+    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 247
     if-ge v0, v2, :cond_4
 
     .line 248
     iget-object v3, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     add-int/lit8 v5, v0, 0x1
 
-    invoke-static {v3, v4, v5, v0, v2}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v4, v3, v5, v0, v2}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     goto :goto_1
 
     .line 250
     :cond_4
-    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget-object v5, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     invoke-static {v4, v5, v1, v3, v2}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
@@ -1605,23 +1609,25 @@
     if-lt v2, v6, :cond_4
 
     .line 306
+    nop
+
+    .line 309
+    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 306
     if-ltz v4, :cond_2
 
     .line 307
     iget-object v1, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget v7, p0, Lkotlin/collections/ArrayDeque;->head:I
 
-    invoke-static {v1, v6, v4, v7, v2}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v6, v1, v4, v7, v2}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     goto :goto_0
 
     .line 309
     :cond_2
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     array-length v6, v6
 
     add-int/2addr v4, v6
@@ -1641,23 +1647,25 @@
 
     .line 313
     .local v7, "shiftToBack":I
+    nop
+
+    .line 316
+    iget-object v8, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 313
     if-lt v7, v6, :cond_3
 
     .line 314
     iget-object v1, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v8, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget v9, p0, Lkotlin/collections/ArrayDeque;->head:I
 
-    invoke-static {v1, v8, v4, v9, v2}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v8, v1, v4, v9, v2}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     goto :goto_0
 
     .line 316
     :cond_3
-    iget-object v8, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget-object v9, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     iget v10, p0, Lkotlin/collections/ArrayDeque;->head:I
@@ -1698,11 +1706,15 @@
     invoke-static {v6, v7, v4, v8, v9}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     .line 322
+    nop
+
+    .line 325
+    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 322
     if-lt v3, v2, :cond_5
 
     .line 323
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     iget-object v8, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
@@ -1717,8 +1729,6 @@
 
     .line 325
     :cond_5
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     iget-object v8, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
@@ -1750,7 +1760,7 @@
     invoke-direct {p0, v1, p2}, Lkotlin/collections/ArrayDeque;->copyCollectionElements(ILjava/util/Collection;)V
 
     .end local v4    # "shiftedHead":I
-    goto/16 :goto_2
+    goto :goto_2
 
     .line 334
     :cond_6
@@ -1758,32 +1768,40 @@
 
     .line 336
     .local v4, "shiftedInternalIndex":I
+    nop
+
+    .line 349
+    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 336
     if-ge v2, v0, :cond_9
 
     .line 337
-    add-int v6, v0, v3
+    add-int v7, v0, v3
 
-    iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    array-length v6, v6
 
-    array-length v7, v7
+    .line 340
+    iget-object v8, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    if-gt v6, v7, :cond_7
+    .line 337
+    if-gt v7, v6, :cond_7
 
     .line 338
     iget-object v1, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
-    invoke-static {v1, v6, v4, v2, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v8, v1, v4, v2, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     goto :goto_1
 
     .line 340
     :cond_7
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    array-length v6, v8
 
-    array-length v6, v6
+    .line 343
+    iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
+    .line 340
     if-lt v4, v6, :cond_8
 
     .line 341
@@ -1791,21 +1809,17 @@
 
     iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    array-length v6, v6
 
-    array-length v7, v7
+    sub-int v6, v4, v6
 
-    sub-int v7, v4, v7
-
-    invoke-static {v1, v6, v7, v2, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v7, v1, v6, v2, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     goto :goto_1
 
     .line 343
     :cond_8
     add-int v6, v0, v3
-
-    iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     array-length v7, v7
 
@@ -1835,8 +1849,6 @@
 
     .line 349
     :cond_9
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     invoke-static {v6, v7, v3, v1, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
@@ -1846,6 +1858,10 @@
 
     array-length v6, v6
 
+    .line 353
+    iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 350
     if-lt v4, v6, :cond_a
 
     .line 351
@@ -1853,25 +1869,21 @@
 
     iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    array-length v6, v6
 
-    array-length v7, v7
-
-    sub-int v7, v4, v7
+    sub-int v6, v4, v6
 
     iget-object v8, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     array-length v8, v8
 
-    invoke-static {v1, v6, v7, v2, v8}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v7, v1, v6, v2, v8}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     goto :goto_1
 
     .line 353
     :cond_a
     iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
-    iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     iget-object v8, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
@@ -1883,7 +1895,7 @@
 
     array-length v9, v9
 
-    invoke-static {v6, v7, v1, v8, v9}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v7, v6, v1, v8, v9}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     .line 354
     iget-object v1, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
@@ -2561,7 +2573,11 @@
     .local v0, "tail":I
     iget v1, p0, Lkotlin/collections/ArrayDeque;->head:I
 
-    const/4 v2, -0x1
+    .line 407
+    iget v2, p0, Lkotlin/collections/ArrayDeque;->head:I
+
+    .line 403
+    const/4 v3, -0x1
 
     if-ge v1, v0, :cond_1
 
@@ -2569,9 +2585,7 @@
     add-int/lit8 v1, v0, -0x1
 
     .local v1, "index":I
-    iget v3, p0, Lkotlin/collections/ArrayDeque;->head:I
-
-    if-gt v3, v1, :cond_5
+    if-gt v2, v1, :cond_5
 
     .line 405
     :goto_0
@@ -2593,7 +2607,7 @@
 
     .line 404
     :cond_0
-    if-eq v1, v3, :cond_5
+    if-eq v1, v2, :cond_5
 
     add-int/lit8 v1, v1, -0x1
 
@@ -2602,27 +2616,27 @@
     .line 407
     .end local v1    # "index":I
     :cond_1
-    iget v1, p0, Lkotlin/collections/ArrayDeque;->head:I
-
-    if-le v1, v0, :cond_5
+    if-le v2, v0, :cond_5
 
     .line 408
     add-int/lit8 v1, v0, -0x1
 
+    .line 411
     .restart local v1    # "index":I
     :goto_1
-    if-ge v2, v1, :cond_3
+    iget-object v2, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 408
+    if-ge v3, v1, :cond_3
 
     .line 409
-    iget-object v3, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    aget-object v2, v2, v1
 
-    aget-object v3, v3, v1
+    invoke-static {p1, v2}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    invoke-static {p1, v3}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result v2
 
-    move-result v3
-
-    if-eqz v3, :cond_2
+    if-eqz v2, :cond_2
 
     iget-object v2, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
@@ -2645,16 +2659,14 @@
     .line 411
     .end local v1    # "index":I
     :cond_3
-    iget-object v1, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
-    invoke-static {v1}, Lkotlin/collections/ArraysKt;->getLastIndex([Ljava/lang/Object;)I
+    invoke-static {v2}, Lkotlin/collections/ArraysKt;->getLastIndex([Ljava/lang/Object;)I
 
     move-result v1
 
     .restart local v1    # "index":I
-    iget v3, p0, Lkotlin/collections/ArrayDeque;->head:I
+    iget v2, p0, Lkotlin/collections/ArrayDeque;->head:I
 
-    if-gt v3, v1, :cond_5
+    if-gt v2, v1, :cond_5
 
     .line 412
     :goto_2
@@ -2676,7 +2688,7 @@
 
     .line 411
     :cond_4
-    if-eq v1, v3, :cond_5
+    if-eq v1, v2, :cond_5
 
     add-int/lit8 v1, v1, -0x1
 
@@ -2685,7 +2697,7 @@
     .line 416
     .end local v1    # "index":I
     :cond_5
-    return v2
+    return v3
 .end method
 
 .method public final lastOrNull()Ljava/lang/Object;
@@ -2753,7 +2765,7 @@
 
     .line 422
     :cond_0
-    invoke-virtual {p0, v0}, Lkotlin/collections/ArrayDeque;->remove(I)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lkotlin/collections/ArrayDeque;->removeAt(I)Ljava/lang/Object;
 
     .line 423
     const/4 v1, 0x1
@@ -2768,9 +2780,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -2845,13 +2855,15 @@
     .line 673
     iget v5, v0, Lkotlin/collections/ArrayDeque;->head:I
 
+    .line 683
     .local v5, "index$iv":I
     :goto_1
+    iget-object v7, v0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 673
     if-ge v5, v2, :cond_3
 
     .line 674
-    iget-object v7, v0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     aget-object v7, v7, v5
 
     .line 677
@@ -2901,9 +2913,7 @@
     .line 683
     .end local v5    # "index$iv":I
     :cond_3
-    iget-object v5, v0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
-    invoke-static {v5, v6, v3, v2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-static {v7, v6, v3, v2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
 
     move v12, v4
 
@@ -3167,21 +3177,27 @@
 
     shr-int/2addr v2, v3
 
-    const/4 v4, 0x0
+    .line 454
+    iget v4, p0, Lkotlin/collections/ArrayDeque;->head:I
 
+    .line 440
     const/4 v5, 0x0
+
+    const/4 v6, 0x0
 
     if-ge p1, v2, :cond_3
 
     .line 442
-    iget v2, p0, Lkotlin/collections/ArrayDeque;->head:I
+    nop
 
-    if-lt v0, v2, :cond_2
-
-    .line 443
+    .line 445
     iget-object v2, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v5, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    .line 442
+    if-lt v0, v4, :cond_2
+
+    .line 443
+    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     iget v6, p0, Lkotlin/collections/ArrayDeque;->head:I
 
@@ -3189,22 +3205,20 @@
 
     iget v7, p0, Lkotlin/collections/ArrayDeque;->head:I
 
-    invoke-static {v2, v5, v6, v7, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v2, v4, v6, v7, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     goto :goto_0
 
     .line 445
     :cond_2
-    iget-object v2, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
-    invoke-static {v2, v6, v3, v5, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v2, v4, v3, v6, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     .line 446
     iget-object v2, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
@@ -3212,14 +3226,14 @@
 
     sub-int/2addr v7, v3
 
-    aget-object v6, v6, v7
+    aget-object v4, v4, v7
 
-    aput-object v6, v2, v5
+    aput-object v4, v2, v6
 
     .line 447
     iget-object v2, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget-object v5, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     iget v6, p0, Lkotlin/collections/ArrayDeque;->head:I
 
@@ -3233,15 +3247,15 @@
 
     sub-int/2addr v8, v3
 
-    invoke-static {v2, v5, v6, v7, v8}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v2, v4, v6, v7, v8}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     .line 450
     :goto_0
     iget-object v2, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    iget v5, p0, Lkotlin/collections/ArrayDeque;->head:I
+    iget v4, p0, Lkotlin/collections/ArrayDeque;->head:I
 
-    aput-object v4, v2, v5
+    aput-object v5, v2, v4
 
     .line 451
     iget v2, p0, Lkotlin/collections/ArrayDeque;->head:I
@@ -3256,43 +3270,43 @@
 
     .line 454
     :cond_3
-    iget v2, p0, Lkotlin/collections/ArrayDeque;->head:I
+    move-object v2, p0
 
-    move-object v6, p0
+    check-cast v2, Ljava/util/List;
 
-    check-cast v6, Ljava/util/List;
+    invoke-static {v2}, Lkotlin/collections/CollectionsKt;->getLastIndex(Ljava/util/List;)I
 
-    invoke-static {v6}, Lkotlin/collections/CollectionsKt;->getLastIndex(Ljava/util/List;)I
+    move-result v2
 
-    move-result v6
+    add-int/2addr v4, v2
 
-    add-int/2addr v2, v6
-
-    invoke-direct {p0, v2}, Lkotlin/collections/ArrayDeque;->positiveMod(I)I
+    invoke-direct {p0, v4}, Lkotlin/collections/ArrayDeque;->positiveMod(I)I
 
     move-result v2
 
     .line 456
     .local v2, "internalLastIndex":I
+    nop
+
+    .line 459
+    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 456
     if-gt v0, v2, :cond_4
 
     .line 457
-    iget-object v5, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     add-int/lit8 v7, v0, 0x1
 
     add-int/lit8 v8, v2, 0x1
 
-    invoke-static {v5, v6, v0, v7, v8}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v4, v6, v0, v7, v8}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     goto :goto_1
 
     .line 459
     :cond_4
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     add-int/lit8 v8, v0, 0x1
@@ -3301,10 +3315,10 @@
 
     array-length v9, v9
 
-    invoke-static {v6, v7, v0, v8, v9}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v4, v7, v0, v8, v9}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     .line 460
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
@@ -3314,24 +3328,24 @@
 
     iget-object v8, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    aget-object v8, v8, v5
+    aget-object v8, v8, v6
 
-    aput-object v8, v6, v7
+    aput-object v8, v4, v7
 
     .line 461
-    iget-object v6, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     iget-object v7, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
     add-int/lit8 v8, v2, 0x1
 
-    invoke-static {v6, v7, v5, v3, v8}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v4, v7, v6, v3, v8}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
     .line 464
     :goto_1
-    iget-object v5, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+    iget-object v4, p0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
 
-    aput-object v4, v5, v2
+    aput-object v5, v4, v2
 
     .line 466
     .end local v2    # "internalLastIndex":I
@@ -3593,7 +3607,7 @@
     if-ne v0, v1, :cond_2
 
     .line 575
-    invoke-virtual {p0, p1}, Lkotlin/collections/ArrayDeque;->remove(I)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Lkotlin/collections/ArrayDeque;->removeAt(I)Ljava/lang/Object;
 
     .line 576
     return-void
@@ -3684,9 +3698,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -3761,13 +3773,15 @@
     .line 726
     iget v5, v0, Lkotlin/collections/ArrayDeque;->head:I
 
+    .line 736
     .local v5, "index$iv":I
     :goto_1
+    iget-object v7, v0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
+
+    .line 726
     if-ge v5, v2, :cond_3
 
     .line 727
-    iget-object v7, v0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
     aget-object v7, v7, v5
 
     .line 730
@@ -3817,9 +3831,7 @@
     .line 736
     .end local v5    # "index$iv":I
     :cond_3
-    iget-object v5, v0, Lkotlin/collections/ArrayDeque;->elementData:[Ljava/lang/Object;
-
-    invoke-static {v5, v6, v3, v2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-static {v7, v6, v3, v2}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
 
     move v11, v4
 

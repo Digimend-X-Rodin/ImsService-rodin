@@ -34,7 +34,7 @@
         }
     .end annotation
 
-    .line 1707
+    .line 1711
     iput-object p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider$3;->this$0:Lcom/mediatek/ims/internal/ImsVTProvider;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -49,7 +49,7 @@
 
     monitor-enter p0
 
-    .line 1709
+    .line 1713
     :try_start_0
     const-string v0, "ImsVT"
 
@@ -85,13 +85,13 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1713
+    .line 1717
     const-wide/16 v0, 0x258
 
     :try_start_1
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 1714
+    .line 1718
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider$3;->this$0:Lcom/mediatek/ims/internal/ImsVTProvider;
 
     const/4 v1, 0x0
@@ -101,15 +101,15 @@
     .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 1716
+    .line 1720
     goto :goto_0
 
-    .line 1715
+    .line 1719
     .end local p0    # "this":Lcom/mediatek/ims/internal/ImsVTProvider$3;
     :catch_0
     move-exception v0
 
-    .line 1717
+    .line 1721
     :goto_0
     :try_start_2
     const-string v0, "ImsVT"
@@ -146,12 +146,12 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 1718
+    .line 1722
     monitor-exit p0
 
     return-void
 
-    .line 1708
+    .line 1712
     :catchall_0
     move-exception v0
 

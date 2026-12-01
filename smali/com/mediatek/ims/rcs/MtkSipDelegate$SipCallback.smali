@@ -55,11 +55,15 @@
 
     .line 422
     .local v0, "sipMessage":Landroid/telephony/ims/SipMessage;
+    nop
+
+    .line 425
+    iget-object v1, p0, Lcom/mediatek/ims/rcs/MtkSipDelegate$SipCallback;->this$0:Lcom/mediatek/ims/rcs/MtkSipDelegate;
+
+    .line 422
     if-nez v0, :cond_0
 
     .line 423
-    iget-object v1, p0, Lcom/mediatek/ims/rcs/MtkSipDelegate$SipCallback;->this$0:Lcom/mediatek/ims/rcs/MtkSipDelegate;
-
     const-string v2, "messageReceived >> sipMesage[null]"
 
     invoke-static {v1, v2}, Lcom/mediatek/ims/rcs/MtkSipDelegate;->-$$Nest$mlogE(Lcom/mediatek/ims/rcs/MtkSipDelegate;Ljava/lang/String;)V
@@ -68,8 +72,6 @@
 
     .line 425
     :cond_0
-    iget-object v1, p0, Lcom/mediatek/ims/rcs/MtkSipDelegate$SipCallback;->this$0:Lcom/mediatek/ims/rcs/MtkSipDelegate;
-
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V

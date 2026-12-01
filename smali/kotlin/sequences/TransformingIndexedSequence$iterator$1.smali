@@ -51,7 +51,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -94,10 +94,10 @@
 
     iput-object p1, p0, Lkotlin/sequences/TransformingIndexedSequence$iterator$1;->this$0:Lkotlin/sequences/TransformingIndexedSequence;
 
-    .line 230
+    .line 263
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 231
+    .line 264
     invoke-static {p1}, Lkotlin/sequences/TransformingIndexedSequence;->access$getSequence$p(Lkotlin/sequences/TransformingIndexedSequence;)Lkotlin/sequences/Sequence;
 
     move-result-object v0
@@ -108,7 +108,7 @@
 
     iput-object v0, p0, Lkotlin/sequences/TransformingIndexedSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
-    .line 230
+    .line 263
     return-void
 .end method
 
@@ -117,7 +117,7 @@
 .method public final getIndex()I
     .locals 1
 
-    .line 232
+    .line 265
     iget v0, p0, Lkotlin/sequences/TransformingIndexedSequence$iterator$1;->index:I
 
     return v0
@@ -133,7 +133,7 @@
         }
     .end annotation
 
-    .line 231
+    .line 264
     iget-object v0, p0, Lkotlin/sequences/TransformingIndexedSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     return-object v0
@@ -142,7 +142,7 @@
 .method public hasNext()Z
     .locals 1
 
-    .line 238
+    .line 271
     iget-object v0, p0, Lkotlin/sequences/TransformingIndexedSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -160,7 +160,7 @@
         }
     .end annotation
 
-    .line 234
+    .line 267
     iget-object v0, p0, Lkotlin/sequences/TransformingIndexedSequence$iterator$1;->this$0:Lkotlin/sequences/TransformingIndexedSequence;
 
     invoke-static {v0}, Lkotlin/sequences/TransformingIndexedSequence;->access$getTransformer$p(Lkotlin/sequences/TransformingIndexedSequence;)Lkotlin/jvm/functions/Function2;
@@ -211,7 +211,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 232
+    .line 265
     iput p1, p0, Lkotlin/sequences/TransformingIndexedSequence$iterator$1;->index:I
 
     return-void

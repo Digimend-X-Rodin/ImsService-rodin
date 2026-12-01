@@ -41,7 +41,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -52,7 +52,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 488
+    .line 492
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -71,7 +71,7 @@
     .param p0, "$this"    # Lkotlin/collections/builders/MapBuilder$Companion;
     .param p1, "capacity"    # I
 
-    .line 488
+    .line 492
     invoke-direct {p0, p1}, Lkotlin/collections/builders/MapBuilder$Companion;->computeHashSize(I)I
 
     move-result v0
@@ -84,7 +84,7 @@
     .param p0, "$this"    # Lkotlin/collections/builders/MapBuilder$Companion;
     .param p1, "hashSize"    # I
 
-    .line 488
+    .line 492
     invoke-direct {p0, p1}, Lkotlin/collections/builders/MapBuilder$Companion;->computeShift(I)I
 
     move-result v0
@@ -96,7 +96,7 @@
     .locals 1
     .param p1, "capacity"    # I
 
-    .line 496
+    .line 500
     const/4 v0, 0x1
 
     invoke-static {p1, v0}, Lkotlin/ranges/RangesKt;->coerceAtLeast(II)I
@@ -116,7 +116,7 @@
     .locals 1
     .param p1, "hashSize"    # I
 
-    .line 498
+    .line 502
     invoke-static {p1}, Ljava/lang/Integer;->numberOfLeadingZeros(I)I
 
     move-result v0
@@ -131,7 +131,7 @@
 .method public final getEmpty$kotlin_stdlib()Lkotlin/collections/builders/MapBuilder;
     .locals 1
 
-    .line 494
+    .line 498
     invoke-static {}, Lkotlin/collections/builders/MapBuilder;->access$getEmpty$cp()Lkotlin/collections/builders/MapBuilder;
 
     move-result-object v0

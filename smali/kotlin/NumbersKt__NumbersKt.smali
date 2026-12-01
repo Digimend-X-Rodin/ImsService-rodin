@@ -25,7 +25,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -46,7 +46,7 @@
     .locals 1
     .param p0, "$this$countLeadingZeroBits"    # B
 
-    .line 144
+    .line 140
     and-int/lit16 v0, p0, 0xff
 
     invoke-static {v0}, Ljava/lang/Integer;->numberOfLeadingZeros(I)I
@@ -62,7 +62,7 @@
     .locals 1
     .param p0, "$this$countLeadingZeroBits"    # S
 
-    .line 213
+    .line 207
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -80,7 +80,7 @@
     .locals 1
     .param p0, "$this$countOneBits"    # B
 
-    .line 137
+    .line 133
     and-int/lit16 v0, p0, 0xff
 
     invoke-static {v0}, Ljava/lang/Integer;->bitCount(I)I
@@ -94,7 +94,7 @@
     .locals 1
     .param p0, "$this$countOneBits"    # S
 
-    .line 205
+    .line 199
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -110,7 +110,7 @@
     .locals 1
     .param p0, "$this$countTrailingZeroBits"    # B
 
-    .line 151
+    .line 147
     or-int/lit16 v0, p0, 0x100
 
     invoke-static {v0}, Ljava/lang/Integer;->numberOfTrailingZeros(I)I
@@ -124,7 +124,7 @@
     .locals 1
     .param p0, "$this$countTrailingZeroBits"    # S
 
-    .line 220
+    .line 214
     const/high16 v0, 0x10000
 
     or-int/2addr v0, p0
@@ -141,7 +141,7 @@
     .param p0, "$this$rotateLeft"    # B
     .param p1, "bitCount"    # I
 
-    .line 183
+    .line 178
     and-int/lit8 v0, p1, 0x7
 
     shl-int v0, p0, v0
@@ -166,7 +166,7 @@
     .param p0, "$this$rotateLeft"    # S
     .param p1, "bitCount"    # I
 
-    .line 252
+    .line 245
     and-int/lit8 v0, p1, 0xf
 
     shl-int v0, p0, v0
@@ -193,7 +193,7 @@
     .param p0, "$this$rotateRight"    # B
     .param p1, "bitCount"    # I
 
-    .line 198
+    .line 192
     and-int/lit8 v0, p1, 0x7
 
     rsub-int/lit8 v0, v0, 0x8
@@ -218,7 +218,7 @@
     .param p0, "$this$rotateRight"    # S
     .param p1, "bitCount"    # I
 
-    .line 267
+    .line 259
     and-int/lit8 v0, p1, 0xf
 
     rsub-int/lit8 v0, v0, 0x10
@@ -244,7 +244,7 @@
     .locals 1
     .param p0, "$this$takeHighestOneBit"    # B
 
-    .line 159
+    .line 155
     and-int/lit16 v0, p0, 0xff
 
     invoke-static {v0}, Ljava/lang/Integer;->highestOneBit(I)I
@@ -260,7 +260,7 @@
     .locals 1
     .param p0, "$this$takeHighestOneBit"    # S
 
-    .line 228
+    .line 222
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -278,7 +278,7 @@
     .locals 1
     .param p0, "$this$takeLowestOneBit"    # B
 
-    .line 167
+    .line 163
     invoke-static {p0}, Ljava/lang/Integer;->lowestOneBit(I)I
 
     move-result v0
@@ -292,7 +292,7 @@
     .locals 1
     .param p0, "$this$takeLowestOneBit"    # S
 
-    .line 236
+    .line 230
     invoke-static {p0}, Ljava/lang/Integer;->lowestOneBit(I)I
 
     move-result v0

@@ -18,16 +18,16 @@
 # static fields
 .field public static final DESCRIPTOR:Ljava/lang/String;
 
-.field public static final HASH:Ljava/lang/String; = "5867b4f5be491ec815fafea8a3f268b0295427df"
+.field public static final HASH:Ljava/lang/String; = "d30e321bff565b6a44f81ce4113979c4844a61a3"
 
-.field public static final VERSION:I = 0x4
+.field public static final VERSION:I = 0x5
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 678
+    .line 767
     const/16 v0, 0x24
 
     const/16 v1, 0x2e
@@ -104,6 +104,14 @@
     .end annotation
 .end method
 
+.method public abstract displayNetworkTypeChanged(II)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
 .method public abstract emergencyNetworkScanResult(ILandroid/hardware/radio/network/EmergencyRegResult;)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -153,6 +161,22 @@
 .end method
 
 .method public abstract nitzTimeReceived(ILjava/lang/String;JJ)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract onNetworkSecurityEvents(I[Landroid/hardware/radio/network/NetworkSecurityEvent;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract prioritizedScanModeChanged(IZ)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;

@@ -32,7 +32,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 57
+    .line 62
     const/4 v0, 0x0
 
     return-object v0
@@ -48,7 +48,10 @@
         }
     .end annotation
 
-    .line 27
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 28
     return-void
 .end method
 
@@ -61,14 +64,17 @@
         }
     .end annotation
 
-    .line 31
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 33
     return-void
 .end method
 
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 53
+    .line 58
     const-string v0, ""
 
     return-object v0
@@ -77,7 +83,7 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 49
+    .line 54
     const/4 v0, 0x0
 
     return v0
@@ -93,7 +99,22 @@
         }
     .end annotation
 
-    .line 34
+    .line 36
+    return-void
+.end method
+
+.method public newSecureSms(I[BLandroid/hardware/radio/network/NetworkSecurityEvent;)V
+    .locals 0
+    .param p1, "type"    # I
+    .param p2, "pdu"    # [B
+    .param p3, "event"    # Landroid/hardware/radio/network/NetworkSecurityEvent;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 51
     return-void
 .end method
 
@@ -107,7 +128,7 @@
         }
     .end annotation
 
-    .line 37
+    .line 39
     return-void
 .end method
 
@@ -121,7 +142,7 @@
         }
     .end annotation
 
-    .line 40
+    .line 42
     return-void
 .end method
 
@@ -135,7 +156,7 @@
         }
     .end annotation
 
-    .line 43
+    .line 45
     return-void
 .end method
 
@@ -148,6 +169,6 @@
         }
     .end annotation
 
-    .line 46
+    .line 48
     return-void
 .end method

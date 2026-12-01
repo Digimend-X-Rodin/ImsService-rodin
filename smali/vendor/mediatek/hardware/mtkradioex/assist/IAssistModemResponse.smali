@@ -18,16 +18,16 @@
 # static fields
 .field public static final DESCRIPTOR:Ljava/lang/String;
 
-.field public static final HASH:Ljava/lang/String; = "91361cead660c3643947b66815e23ce8137d7efa"
+.field public static final HASH:Ljava/lang/String; = "c6cd0b5b3ab776749a516a4b485a5fc00dbc165c"
 
-.field public static final VERSION:I = 0x2
+.field public static final VERSION:I = 0x4
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 177
+    .line 226
     const/16 v0, 0x24
 
     const/16 v1, 0x2e
@@ -61,7 +61,23 @@
     .end annotation
 .end method
 
+.method public abstract setGnssMccResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
 .method public abstract syncAppEventStatusResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract syncLocationInfoResponse(Landroid/hardware/radio/RadioResponseInfo;)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;

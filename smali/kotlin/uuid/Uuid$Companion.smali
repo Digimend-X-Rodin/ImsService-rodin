@@ -13,13 +13,9 @@
     name = "Companion"
 .end annotation
 
-.annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nUuid.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Uuid.kt\nkotlin/uuid/Uuid$Companion\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,452:1\n1#2:453\n*E\n"
-.end annotation
-
 .annotation runtime Lkotlin/Metadata;
     d1 = {
-        "\u0000H\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u0008\n\u0002\u0008\u0003\n\u0002\u0010\t\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0010\u0012\n\u0002\u0008\u0002\n\u0002\u0010\u000e\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0016\u0010\u000b\u001a\u00020\u00052\u0006\u0010\u000c\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\rJ\u001d\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u000c\u001a\u00020\u00102\u0006\u0010\u000e\u001a\u00020\u0010\u00a2\u0006\u0004\u0008\u0011\u0010\u0012J\u000e\u0010\u0013\u001a\u00020\u00052\u0006\u0010\u0014\u001a\u00020\u0015J\u000e\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u0018J\u000e\u0010\u0019\u001a\u00020\u00052\u0006\u0010\u001a\u001a\u00020\u0018J\u0006\u0010\u001b\u001a\u00020\u0005R\u0011\u0010\u0004\u001a\u00020\u0005\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0006\u0010\u0007R\u000e\u0010\u0008\u001a\u00020\tX\u0086T\u00a2\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0086T\u00a2\u0006\u0002\n\u0000R#\u0010\u001c\u001a\u0012\u0012\u0004\u0012\u00020\u00050\u001dj\u0008\u0012\u0004\u0012\u00020\u0005`\u001e\u00a2\u0006\n\n\u0002\u0010!\u001a\u0004\u0008\u001f\u0010 \u00a8\u0006\""
+        "\u0000P\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u0008\n\u0002\u0008\u0003\n\u0002\u0010\t\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0010\u0012\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0010\u000e\n\u0002\u0008\u0006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0016\u0010\u000b\u001a\u00020\u00052\u0006\u0010\u000c\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\rJ\u001d\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u000c\u001a\u00020\u00102\u0006\u0010\u000e\u001a\u00020\u0010\u00a2\u0006\u0004\u0008\u0011\u0010\u0012J\u000e\u0010\u0013\u001a\u00020\u00052\u0006\u0010\u0014\u001a\u00020\u0015J\u0017\u0010\u0016\u001a\u00020\u00052\u0006\u0010\u0017\u001a\u00020\u0018H\u0007\u00a2\u0006\u0004\u0008\u0019\u0010\u001aJ\u000e\u0010\u001b\u001a\u00020\u00052\u0006\u0010\u001c\u001a\u00020\u001dJ\u0010\u0010\u001e\u001a\u00020\u00052\u0006\u0010\u001f\u001a\u00020\u001dH\u0007J\u000e\u0010 \u001a\u00020\u00052\u0006\u0010!\u001a\u00020\u001dJ\u0006\u0010\"\u001a\u00020\u0005R\u0011\u0010\u0004\u001a\u00020\u0005\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0006\u0010\u0007R\u000e\u0010\u0008\u001a\u00020\tX\u0086T\u00a2\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\tX\u0086T\u00a2\u0006\u0002\n\u0000R*\u0010#\u001a\u0012\u0012\u0004\u0012\u00020\u00050$j\u0008\u0012\u0004\u0012\u00020\u0005`%8FX\u0087\u0004\u00a2\u0006\u000c\u0012\u0004\u0008&\u0010\u0003\u001a\u0004\u0008\'\u0010(\u00a8\u0006)"
     }
     d2 = {
         "Lkotlin/uuid/Uuid$Companion;",
@@ -44,24 +40,31 @@
         "fromByteArray",
         "byteArray",
         "",
+        "fromUByteArray",
+        "ubyteArray",
+        "Lkotlin/UByteArray;",
+        "fromUByteArray-GBYM_sE",
+        "([B)Lkotlin/uuid/Uuid;",
         "parse",
         "uuidString",
         "",
+        "parseHexDash",
+        "hexDashString",
         "parseHex",
         "hexString",
         "random",
         "LEXICAL_ORDER",
         "Ljava/util/Comparator;",
         "Lkotlin/Comparator;",
+        "getLEXICAL_ORDER$annotations",
         "getLEXICAL_ORDER",
         "()Ljava/util/Comparator;",
-        "Ljava/util/Comparator;",
         "kotlin-stdlib"
     }
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -72,7 +75,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 205
+    .line 277
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -82,6 +85,25 @@
     .locals 0
 
     invoke-direct {p0}, Lkotlin/uuid/Uuid$Companion;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic getLEXICAL_ORDER$annotations()V
+    .locals 0
+    .annotation runtime Lkotlin/Deprecated;
+        message = "Use naturalOrder<Uuid>() instead"
+        replaceWith = .subannotation Lkotlin/ReplaceWith;
+            expression = "naturalOrder<Uuid>()"
+            imports = {
+                "kotlin.comparisons.naturalOrder"
+            }
+        .end subannotation
+    .end annotation
+
+    .annotation runtime Lkotlin/DeprecatedSinceKotlin;
+        warningSince = "2.1"
+    .end annotation
 
     return-void
 .end method
@@ -96,7 +118,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 269
+    .line 341
     array-length v0, p1
 
     const/16 v1, 0x10
@@ -115,14 +137,14 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    .line 271
-    invoke-static {p1, v2}, Lkotlin/uuid/UuidKt__UuidKt;->access$toLong([BI)J
+    .line 345
+    invoke-static {p1, v2}, Lkotlin/uuid/UuidKt;->getLongAt([BI)J
 
     move-result-wide v0
 
     const/16 v2, 0x8
 
-    invoke-static {p1, v2}, Lkotlin/uuid/UuidKt__UuidKt;->access$toLong([BI)J
+    invoke-static {p1, v2}, Lkotlin/uuid/UuidKt;->getLongAt([BI)J
 
     move-result-wide v2
 
@@ -132,34 +154,67 @@
 
     return-object v0
 
-    .line 453
+    .line 341
     :cond_1
     const/4 v0, 0x0
 
-    .line 269
+    .line 342
     .local v0, "$i$a$-require-Uuid$Companion$fromByteArray$1":I
-    nop
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    .end local v0    # "$i$a$-require-Uuid$Companion$fromByteArray$1":I
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "Expected exactly 16 bytes"
+    const-string v2, "Expected exactly 16 bytes, but was "
 
-    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    const/16 v2, 0x20
 
-    throw v0
+    invoke-static {p1, v2}, Lkotlin/uuid/UuidKt__UuidKt;->access$truncateForErrorMessage([BI)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v2, " of size "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    array-length v2, p1
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 341
+    .end local v0    # "$i$a$-require-Uuid$Companion$fromByteArray$1":I
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v1
 .end method
 
 .method public final fromLongs(JJ)Lkotlin/uuid/Uuid;
-    .locals 3
+    .locals 7
     .param p1, "mostSignificantBits"    # J
     .param p3, "leastSignificantBits"    # J
 
-    .line 233
+    .line 305
     const-wide/16 v0, 0x0
 
     cmp-long v2, p1, v0
@@ -170,21 +225,53 @@
 
     if-nez v0, :cond_0
 
-    .line 234
+    .line 306
     invoke-virtual {p0}, Lkotlin/uuid/Uuid$Companion;->getNIL()Lkotlin/uuid/Uuid;
 
     move-result-object v0
 
+    move-wide v2, p1
+
+    move-wide v4, p3
+
     goto :goto_0
 
-    .line 236
+    .line 308
     :cond_0
-    new-instance v0, Lkotlin/uuid/Uuid;
+    new-instance v1, Lkotlin/uuid/Uuid;
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lkotlin/uuid/Uuid;-><init>(JJ)V
+    const/4 v6, 0x0
 
-    .line 237
+    move-wide v2, p1
+
+    move-wide v4, p3
+
+    .end local p1    # "mostSignificantBits":J
+    .end local p3    # "leastSignificantBits":J
+    .local v2, "mostSignificantBits":J
+    .local v4, "leastSignificantBits":J
+    invoke-direct/range {v1 .. v6}, Lkotlin/uuid/Uuid;-><init>(JJLkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    move-object v0, v1
+
+    .line 309
     :goto_0
+    return-object v0
+.end method
+
+.method public final fromUByteArray-GBYM_sE([B)Lkotlin/uuid/Uuid;
+    .locals 1
+    .param p1, "ubyteArray"    # [B
+
+    const-string v0, "ubyteArray"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 365
+    invoke-virtual {p0, p1}, Lkotlin/uuid/Uuid$Companion;->fromByteArray([B)Lkotlin/uuid/Uuid;
+
+    move-result-object v0
+
     return-object v0
 .end method
 
@@ -193,7 +280,7 @@
     .param p1, "mostSignificantBits"    # J
     .param p3, "leastSignificantBits"    # J
 
-    .line 252
+    .line 324
     invoke-virtual {p0, p1, p2, p3, p4}, Lkotlin/uuid/Uuid$Companion;->fromLongs(JJ)Lkotlin/uuid/Uuid;
 
     move-result-object v0
@@ -212,8 +299,8 @@
         }
     .end annotation
 
-    .line 394
-    invoke-static {}, Lkotlin/uuid/Uuid;->access$getLEXICAL_ORDER$cp()Ljava/util/Comparator;
+    .line 519
+    invoke-static {}, Lkotlin/comparisons/ComparisonsKt;->naturalOrder()Ljava/util/Comparator;
 
     move-result-object v0
 
@@ -223,7 +310,7 @@
 .method public final getNIL()Lkotlin/uuid/Uuid;
     .locals 1
 
-    .line 212
+    .line 284
     invoke-static {}, Lkotlin/uuid/Uuid;->access$getNIL$cp()Lkotlin/uuid/Uuid;
 
     move-result-object v0
@@ -232,181 +319,109 @@
 .end method
 
 .method public final parse(Ljava/lang/String;)Lkotlin/uuid/Uuid;
-    .locals 16
+    .locals 3
     .param p1, "uuidString"    # Ljava/lang/String;
 
-    move-object/from16 v0, p1
+    const-string v0, "uuidString"
 
-    const-string v1, "uuidString"
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 391
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
 
-    .line 297
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
+    move-result v0
 
-    move-result v1
+    sparse-switch v0, :sswitch_data_0
 
-    const/16 v2, 0x24
+    .line 394
+    new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    if-ne v1, v2, :cond_0
+    .line 395
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const/4 v1, 0x1
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    goto :goto_0
+    const-string v2, "Expected either a 36-char string in the standard hex-and-dash UUID format or a 32-char hexadecimal string, but was \""
 
-    :cond_0
-    const/4 v1, 0x0
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    :goto_0
-    if-eqz v1, :cond_1
+    move-result-object v1
 
-    .line 299
-    const/4 v4, 0x4
+    .line 396
+    const/16 v2, 0x40
 
-    const/4 v5, 0x0
-
-    const/4 v1, 0x0
-
-    const/16 v2, 0x8
-
-    const/4 v3, 0x0
-
-    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
-
-    move-result-wide v6
-
-    .line 300
-    .local v6, "part1":J
-    const/16 v1, 0x8
-
-    invoke-static {v0, v1}, Lkotlin/uuid/UuidKt__UuidKt;->access$checkHyphenAt(Ljava/lang/String;I)V
-
-    .line 301
-    const/16 v1, 0x9
-
-    const/16 v2, 0xd
-
-    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
-
-    move-result-wide v8
-
-    .line 302
-    .local v8, "part2":J
-    const/16 v1, 0xd
-
-    invoke-static {v0, v1}, Lkotlin/uuid/UuidKt__UuidKt;->access$checkHyphenAt(Ljava/lang/String;I)V
-
-    .line 303
-    const/16 v1, 0xe
-
-    const/16 v2, 0x12
-
-    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
-
-    move-result-wide v10
-
-    .line 304
-    .local v10, "part3":J
-    const/16 v1, 0x12
-
-    invoke-static {v0, v1}, Lkotlin/uuid/UuidKt__UuidKt;->access$checkHyphenAt(Ljava/lang/String;I)V
-
-    .line 305
-    const/16 v1, 0x13
-
-    const/16 v2, 0x17
-
-    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
-
-    move-result-wide v12
-
-    .line 306
-    .local v12, "part4":J
-    const/16 v1, 0x17
-
-    invoke-static {v0, v1}, Lkotlin/uuid/UuidKt__UuidKt;->access$checkHyphenAt(Ljava/lang/String;I)V
-
-    .line 307
-    const/16 v1, 0x18
-
-    const/16 v2, 0x24
-
-    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
-
-    move-result-wide v1
-
-    .line 309
-    .local v1, "part5":J
-    const/16 v0, 0x20
-
-    shl-long v3, v6, v0
-
-    const/16 v0, 0x10
-
-    shl-long v14, v8, v0
-
-    or-long/2addr v3, v14
-
-    or-long/2addr v3, v10
-
-    .line 310
-    .local v3, "msb":J
-    const/16 v0, 0x30
-
-    shl-long v14, v12, v0
-
-    or-long/2addr v14, v1
-
-    .line 311
-    .local v14, "lsb":J
-    move-object/from16 v0, p0
-
-    invoke-virtual {v0, v3, v4, v14, v15}, Lkotlin/uuid/Uuid$Companion;->fromLongs(JJ)Lkotlin/uuid/Uuid;
-
-    move-result-object v5
-
-    return-object v5
-
-    .line 453
-    .end local v1    # "part5":J
-    .end local v3    # "msb":J
-    .end local v6    # "part1":J
-    .end local v8    # "part2":J
-    .end local v10    # "part3":J
-    .end local v12    # "part4":J
-    .end local v14    # "lsb":J
-    :cond_1
-    move-object/from16 v0, p0
-
-    const/4 v1, 0x0
-
-    .line 297
-    .local v1, "$i$a$-require-Uuid$Companion$parse$1":I
-    nop
-
-    .end local v1    # "$i$a$-require-Uuid$Companion$parse$1":I
-    new-instance v1, Ljava/lang/IllegalArgumentException;
-
-    const-string v2, "Expected a 36-char string in the standard uuid format."
-
-    invoke-virtual {v2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-static {p1, v2}, Lkotlin/uuid/UuidKt__UuidKt;->access$truncateForErrorMessage(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    .line 395
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    throw v1
+    move-result-object v1
+
+    .line 396
+    nop
+
+    .line 395
+    const-string v2, "\" of length "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    .line 396
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    .line 395
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 394
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    .line 392
+    :sswitch_0
+    invoke-static {p1}, Lkotlin/uuid/UuidKt;->uuidParseHexDash(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    .line 393
+    :sswitch_1
+    invoke-static {p1}, Lkotlin/uuid/UuidKt;->uuidParseHex(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+
+    move-result-object v0
+
+    .line 391
+    :goto_0
+    return-object v0
+
+    :sswitch_data_0
+    .sparse-switch
+        0x20 -> :sswitch_1
+        0x24 -> :sswitch_0
+    .end sparse-switch
 .end method
 
 .method public final parseHex(Ljava/lang/String;)Lkotlin/uuid/Uuid;
-    .locals 10
+    .locals 3
     .param p1, "hexString"    # Ljava/lang/String;
 
     const-string v0, "hexString"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 332
+    .line 448
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
     move-result v0
@@ -425,87 +440,187 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    .line 334
-    const/4 v5, 0x4
-
-    const/4 v6, 0x0
-
-    const/4 v2, 0x0
-
-    const/16 v3, 0x10
-
-    const/4 v4, 0x0
-
-    move-object v1, p1
-
-    .end local p1    # "hexString":Ljava/lang/String;
-    .local v1, "hexString":Ljava/lang/String;
-    invoke-static/range {v1 .. v6}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
-
-    move-result-wide v2
-
-    .line 335
-    .local v2, "msb":J
-    const/4 v8, 0x4
-
-    const/4 v9, 0x0
-
-    const/16 v5, 0x10
-
-    const/16 v6, 0x20
-
-    const/4 v7, 0x0
-
-    move-object v4, v1
-
-    .end local v1    # "hexString":Ljava/lang/String;
-    .local v4, "hexString":Ljava/lang/String;
-    invoke-static/range {v4 .. v9}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
-
-    move-result-wide v0
-
-    .line 336
-    .local v0, "lsb":J
-    invoke-virtual {p0, v2, v3, v0, v1}, Lkotlin/uuid/Uuid$Companion;->fromLongs(JJ)Lkotlin/uuid/Uuid;
-
-    move-result-object p1
-
-    return-object p1
-
-    .line 453
-    .end local v0    # "lsb":J
-    .end local v2    # "msb":J
-    .end local v4    # "hexString":Ljava/lang/String;
-    .restart local p1    # "hexString":Ljava/lang/String;
-    :cond_1
-    move-object v4, p1
-
-    .end local p1    # "hexString":Ljava/lang/String;
-    .restart local v4    # "hexString":Ljava/lang/String;
-    const/4 p1, 0x0
-
-    .line 332
-    .local p1, "$i$a$-require-Uuid$Companion$parseHex$1":I
-    nop
-
-    .end local p1    # "$i$a$-require-Uuid$Companion$parseHex$1":I
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    const-string v0, "Expected a 32-char hexadecimal string."
-
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    .line 452
+    invoke-static {p1}, Lkotlin/uuid/UuidKt;->uuidParseHex(Ljava/lang/String;)Lkotlin/uuid/Uuid;
 
     move-result-object v0
 
-    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    return-object v0
 
-    throw p1
+    .line 448
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 449
+    .local v0, "$i$a$-require-Uuid$Companion$parseHex$1":I
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "Expected a 32-char hexadecimal string, but was \""
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    .line 450
+    const/16 v2, 0x40
+
+    invoke-static {p1, v2}, Lkotlin/uuid/UuidKt__UuidKt;->access$truncateForErrorMessage(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 449
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    .line 450
+    nop
+
+    .line 449
+    const-string v2, "\" of length "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    .line 450
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    .line 449
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 450
+    nop
+
+    .line 448
+    .end local v0    # "$i$a$-require-Uuid$Companion$parseHex$1":I
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final parseHexDash(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+    .locals 3
+    .param p1, "hexDashString"    # Ljava/lang/String;
+
+    const-string v0, "hexDashString"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 424
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    const/16 v1, 0x24
+
+    if-ne v0, v1, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    if-eqz v0, :cond_1
+
+    .line 428
+    invoke-static {p1}, Lkotlin/uuid/UuidKt;->uuidParseHexDash(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+
+    move-result-object v0
+
+    return-object v0
+
+    .line 424
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 425
+    .local v0, "$i$a$-require-Uuid$Companion$parseHexDash$1":I
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "Expected a 36-char string in the standard hex-and-dash UUID format, but was \""
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    .line 426
+    const/16 v2, 0x40
+
+    invoke-static {p1, v2}, Lkotlin/uuid/UuidKt__UuidKt;->access$truncateForErrorMessage(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 425
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    .line 426
+    nop
+
+    .line 425
+    const-string v2, "\" of length "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    .line 426
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    .line 425
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 426
+    nop
+
+    .line 424
+    .end local v0    # "$i$a$-require-Uuid$Companion$parseHexDash$1":I
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
 .end method
 
 .method public final random()Lkotlin/uuid/Uuid;
     .locals 1
 
-    .line 374
+    .line 490
     invoke-static {}, Lkotlin/uuid/UuidKt;->secureRandomUuid()Lkotlin/uuid/Uuid;
 
     move-result-object v0

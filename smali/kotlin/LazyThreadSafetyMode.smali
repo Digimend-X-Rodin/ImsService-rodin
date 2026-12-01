@@ -29,7 +29,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -68,7 +68,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 68
+    .line 70
     new-instance v0, Lkotlin/LazyThreadSafetyMode;
 
     const-string v1, "SYNCHRONIZED"
@@ -79,7 +79,7 @@
 
     sput-object v0, Lkotlin/LazyThreadSafetyMode;->SYNCHRONIZED:Lkotlin/LazyThreadSafetyMode;
 
-    .line 76
+    .line 78
     new-instance v0, Lkotlin/LazyThreadSafetyMode;
 
     const-string v1, "PUBLICATION"
@@ -90,7 +90,7 @@
 
     sput-object v0, Lkotlin/LazyThreadSafetyMode;->PUBLICATION:Lkotlin/LazyThreadSafetyMode;
 
-    .line 84
+    .line 86
     new-instance v0, Lkotlin/LazyThreadSafetyMode;
 
     const-string v1, "NONE"
@@ -130,7 +130,7 @@
         }
     .end annotation
 
-    .line 59
+    .line 61
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     return-void
@@ -149,13 +149,11 @@
 
     sget-object v0, Lkotlin/LazyThreadSafetyMode;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 85
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/LazyThreadSafetyMode;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/LazyThreadSafetyMode;
 
@@ -163,7 +161,6 @@
 
     move-result-object v0
 
-    .line 85
     check-cast v0, Lkotlin/LazyThreadSafetyMode;
 
     return-object v0
@@ -178,7 +175,6 @@
 
     move-result-object v0
 
-    .line 85
     check-cast v0, [Lkotlin/LazyThreadSafetyMode;
 
     return-object v0

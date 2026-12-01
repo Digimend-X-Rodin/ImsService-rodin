@@ -39,7 +39,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -93,16 +93,16 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 449
+    .line 482
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 450
+    .line 483
     iput-object p1, p0, Lkotlin/sequences/TakeWhileSequence;->sequence:Lkotlin/sequences/Sequence;
 
-    .line 451
+    .line 484
     iput-object p2, p0, Lkotlin/sequences/TakeWhileSequence;->predicate:Lkotlin/jvm/functions/Function1;
 
-    .line 449
+    .line 482
     return-void
 .end method
 
@@ -110,7 +110,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/TakeWhileSequence;
 
-    .line 448
+    .line 481
     iget-object v0, p0, Lkotlin/sequences/TakeWhileSequence;->predicate:Lkotlin/jvm/functions/Function1;
 
     return-object v0
@@ -120,7 +120,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/TakeWhileSequence;
 
-    .line 448
+    .line 481
     iget-object v0, p0, Lkotlin/sequences/TakeWhileSequence;->sequence:Lkotlin/sequences/Sequence;
 
     return-object v0
@@ -138,13 +138,13 @@
         }
     .end annotation
 
-    .line 453
+    .line 486
     new-instance v0, Lkotlin/sequences/TakeWhileSequence$iterator$1;
 
     invoke-direct {v0, p0}, Lkotlin/sequences/TakeWhileSequence$iterator$1;-><init>(Lkotlin/sequences/TakeWhileSequence;)V
 
     check-cast v0, Ljava/util/Iterator;
 
-    .line 489
+    .line 522
     return-object v0
 .end method

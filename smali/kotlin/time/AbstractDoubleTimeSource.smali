@@ -14,6 +14,7 @@
 .end annotation
 
 .annotation runtime Lkotlin/Deprecated;
+    level = .enum Lkotlin/DeprecationLevel;->ERROR:Lkotlin/DeprecationLevel;
     message = "Using AbstractDoubleTimeSource is no longer recommended, use AbstractLongTimeSource instead."
 .end annotation
 
@@ -40,7 +41,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -60,7 +61,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 98
+    .line 101
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lkotlin/time/AbstractDoubleTimeSource;->unit:Lkotlin/time/DurationUnit;
@@ -73,7 +74,7 @@
 .method protected final getUnit()Lkotlin/time/DurationUnit;
     .locals 1
 
-    .line 98
+    .line 101
     iget-object v0, p0, Lkotlin/time/AbstractDoubleTimeSource;->unit:Lkotlin/time/DurationUnit;
 
     return-object v0
@@ -82,7 +83,7 @@
 .method public markNow()Lkotlin/time/ComparableTimeMark;
     .locals 7
 
-    .line 131
+    .line 139
     new-instance v0, Lkotlin/time/AbstractDoubleTimeSource$DoubleTimeMark;
 
     invoke-virtual {p0}, Lkotlin/time/AbstractDoubleTimeSource;->read()D

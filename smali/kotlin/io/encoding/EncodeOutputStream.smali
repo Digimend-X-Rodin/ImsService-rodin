@@ -43,7 +43,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -80,16 +80,16 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 245
+    .line 244
     invoke-direct {p0}, Ljava/io/OutputStream;-><init>()V
 
-    .line 243
+    .line 242
     iput-object p1, p0, Lkotlin/io/encoding/EncodeOutputStream;->output:Ljava/io/OutputStream;
 
-    .line 244
+    .line 243
     iput-object p2, p0, Lkotlin/io/encoding/EncodeOutputStream;->base64:Lkotlin/io/encoding/Base64;
 
-    .line 248
+    .line 247
     iget-object v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->base64:Lkotlin/io/encoding/Base64;
 
     invoke-virtual {v0}, Lkotlin/io/encoding/Base64;->isMimeScheme$kotlin_stdlib()Z
@@ -98,7 +98,11 @@
 
     if-eqz v0, :cond_0
 
-    const/16 v0, 0x4c
+    iget-object v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->base64:Lkotlin/io/encoding/Base64;
+
+    invoke-virtual {v0}, Lkotlin/io/encoding/Base64;->getMimeLineLength$kotlin_stdlib()I
+
+    move-result v0
 
     goto :goto_0
 
@@ -108,36 +112,36 @@
     :goto_0
     iput v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->lineLength:I
 
-    .line 250
+    .line 249
     const/16 v0, 0x400
 
     new-array v0, v0, [B
 
     iput-object v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->symbolBuffer:[B
 
-    .line 252
+    .line 251
     const/4 v0, 0x3
 
     new-array v0, v0, [B
 
     iput-object v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBuffer:[B
 
-    .line 242
+    .line 241
     return-void
 .end method
 
 .method private final checkOpen()V
     .locals 2
 
-    .line 351
+    .line 350
     iget-boolean v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->isClosed:Z
 
     if-nez v0, :cond_0
 
-    .line 352
+    .line 351
     return-void
 
-    .line 351
+    .line 350
     :cond_0
     new-instance v0, Ljava/io/IOException;
 
@@ -154,7 +158,7 @@
     .param p2, "startIndex"    # I
     .param p3, "endIndex"    # I
 
-    .line 317
+    .line 316
     iget v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
     const/4 v1, 0x3
@@ -167,7 +171,7 @@
 
     move-result v0
 
-    .line 318
+    .line 317
     .local v0, "bytesToCopy":I
     iget-object v2, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBuffer:[B
 
@@ -177,22 +181,22 @@
 
     invoke-static {p1, v2, v3, p2, v4}, Lkotlin/collections/ArraysKt;->copyInto([B[BIII)[B
 
-    .line 319
+    .line 318
     iget v2, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
     add-int/2addr v2, v0
 
     iput v2, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
-    .line 320
+    .line 319
     iget v2, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
     if-ne v2, v1, :cond_0
 
-    .line 321
+    .line 320
     invoke-direct {p0}, Lkotlin/io/encoding/EncodeOutputStream;->encodeByteBufferIntoOutput()V
 
-    .line 323
+    .line 322
     :cond_0
     return v0
 .end method
@@ -200,7 +204,7 @@
 .method private final encodeByteBufferIntoOutput()V
     .locals 3
 
-    .line 327
+    .line 326
     iget-object v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBuffer:[B
 
     iget v1, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
@@ -211,7 +215,7 @@
 
     move-result v0
 
-    .line 328
+    .line 327
     .local v0, "symbolsEncoded":I
     const/4 v1, 0x4
 
@@ -227,13 +231,13 @@
     :goto_0
     if-eqz v1, :cond_1
 
-    .line 329
+    .line 328
     iput v2, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
-    .line 330
+    .line 329
     return-void
 
-    .line 328
+    .line 327
     :cond_1
     new-instance v1, Ljava/lang/IllegalStateException;
 
@@ -250,14 +254,17 @@
     .param p2, "startIndex"    # I
     .param p3, "endIndex"    # I
 
-    .line 333
+    .line 332
     iget-object v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->base64:Lkotlin/io/encoding/Base64;
 
-    .line 334
+    .line 333
     nop
 
-    .line 335
+    .line 334
     iget-object v2, p0, Lkotlin/io/encoding/EncodeOutputStream;->symbolBuffer:[B
+
+    .line 335
+    nop
 
     .line 336
     nop
@@ -265,10 +272,7 @@
     .line 337
     nop
 
-    .line 338
-    nop
-
-    .line 333
+    .line 332
     const/4 v3, 0x0
 
     move-object v1, p1
@@ -287,7 +291,7 @@
 
     move-result p1
 
-    .line 340
+    .line 339
     .local p1, "symbolsEncoded":I
     iget p2, p0, Lkotlin/io/encoding/EncodeOutputStream;->lineLength:I
 
@@ -295,7 +299,7 @@
 
     if-nez p2, :cond_2
 
-    .line 341
+    .line 340
     iget-object p2, p0, Lkotlin/io/encoding/EncodeOutputStream;->output:Ljava/io/OutputStream;
 
     sget-object v0, Lkotlin/io/encoding/Base64;->Default:Lkotlin/io/encoding/Base64$Default;
@@ -306,12 +310,22 @@
 
     invoke-virtual {p2, v0}, Ljava/io/OutputStream;->write([B)V
 
-    .line 342
-    const/16 p2, 0x4c
+    .line 341
+    iget-object p2, p0, Lkotlin/io/encoding/EncodeOutputStream;->base64:Lkotlin/io/encoding/Base64;
+
+    invoke-virtual {p2}, Lkotlin/io/encoding/Base64;->getMimeLineLength$kotlin_stdlib()I
+
+    move-result p2
 
     iput p2, p0, Lkotlin/io/encoding/EncodeOutputStream;->lineLength:I
 
-    .line 343
+    .line 342
+    iget-object p2, p0, Lkotlin/io/encoding/EncodeOutputStream;->base64:Lkotlin/io/encoding/Base64;
+
+    invoke-virtual {p2}, Lkotlin/io/encoding/Base64;->getMimeLineLength$kotlin_stdlib()I
+
+    move-result p2
+
     if-gt p1, p2, :cond_0
 
     const/4 p2, 0x1
@@ -335,7 +349,7 @@
 
     throw p2
 
-    .line 345
+    .line 344
     :cond_2
     :goto_1
     iget-object p2, p0, Lkotlin/io/encoding/EncodeOutputStream;->output:Ljava/io/OutputStream;
@@ -344,14 +358,14 @@
 
     invoke-virtual {p2, v0, p3, p1}, Ljava/io/OutputStream;->write([BII)V
 
-    .line 346
+    .line 345
     iget p2, p0, Lkotlin/io/encoding/EncodeOutputStream;->lineLength:I
 
     sub-int/2addr p2, p1
 
     iput p2, p0, Lkotlin/io/encoding/EncodeOutputStream;->lineLength:I
 
-    .line 347
+    .line 346
     return p1
 .end method
 
@@ -360,31 +374,31 @@
 .method public close()V
     .locals 1
 
-    .line 305
+    .line 304
     iget-boolean v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->isClosed:Z
 
     if-nez v0, :cond_1
 
-    .line 306
+    .line 305
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->isClosed:Z
 
-    .line 307
+    .line 306
     iget v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
     if-eqz v0, :cond_0
 
-    .line 308
+    .line 307
     invoke-direct {p0}, Lkotlin/io/encoding/EncodeOutputStream;->encodeByteBufferIntoOutput()V
 
-    .line 310
+    .line 309
     :cond_0
     iget-object v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->output:Ljava/io/OutputStream;
 
     invoke-virtual {v0}, Ljava/io/OutputStream;->close()V
 
-    .line 312
+    .line 311
     :cond_1
     return-void
 .end method
@@ -392,15 +406,15 @@
 .method public flush()V
     .locals 1
 
-    .line 300
+    .line 299
     invoke-direct {p0}, Lkotlin/io/encoding/EncodeOutputStream;->checkOpen()V
 
-    .line 301
+    .line 300
     iget-object v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->output:Ljava/io/OutputStream;
 
     invoke-virtual {v0}, Ljava/io/OutputStream;->flush()V
 
-    .line 302
+    .line 301
     return-void
 .end method
 
@@ -408,10 +422,10 @@
     .locals 3
     .param p1, "b"    # I
 
-    .line 256
+    .line 255
     invoke-direct {p0}, Lkotlin/io/encoding/EncodeOutputStream;->checkOpen()V
 
-    .line 257
+    .line 256
     iget-object v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBuffer:[B
 
     iget v1, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
@@ -424,17 +438,17 @@
 
     aput-byte v2, v0, v1
 
-    .line 258
+    .line 257
     iget v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
     const/4 v1, 0x3
 
     if-ne v0, v1, :cond_0
 
-    .line 259
+    .line 258
     invoke-direct {p0}, Lkotlin/io/encoding/EncodeOutputStream;->encodeByteBufferIntoOutput()V
 
-    .line 261
+    .line 260
     :cond_0
     return-void
 .end method
@@ -449,10 +463,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 264
+    .line 263
     invoke-direct {p0}, Lkotlin/io/encoding/EncodeOutputStream;->checkOpen()V
 
-    .line 265
+    .line 264
     if-ltz p2, :cond_8
 
     if-ltz p3, :cond_8
@@ -463,13 +477,13 @@
 
     if-gt v0, v1, :cond_8
 
-    .line 268
+    .line 267
     if-nez p3, :cond_0
 
-    .line 269
+    .line 268
     return-void
 
-    .line 272
+    .line 271
     :cond_0
     iget v0, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
@@ -493,42 +507,42 @@
 
     if-eqz v0, :cond_7
 
-    .line 274
+    .line 273
     move v0, p2
 
-    .line 275
+    .line 274
     .local v0, "startIndex":I
     add-int v5, v0, p3
 
-    .line 277
+    .line 276
     .local v5, "endIndex":I
     iget v6, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
     if-eqz v6, :cond_2
 
-    .line 278
+    .line 277
     invoke-direct {p0, p1, v0, v5}, Lkotlin/io/encoding/EncodeOutputStream;->copyIntoByteBuffer([BII)I
 
     move-result v6
 
     add-int/2addr v0, v6
 
-    .line 279
+    .line 278
     iget v6, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
     if-eqz v6, :cond_2
 
-    .line 280
+    .line 279
     return-void
 
-    .line 284
+    .line 283
     :cond_2
     :goto_1
     add-int/lit8 v6, v0, 0x3
 
     if-gt v6, v5, :cond_6
 
-    .line 285
+    .line 284
     iget-object v6, p0, Lkotlin/io/encoding/EncodeOutputStream;->base64:Lkotlin/io/encoding/Base64;
 
     invoke-virtual {v6}, Lkotlin/io/encoding/Base64;->isMimeScheme$kotlin_stdlib()Z
@@ -549,7 +563,7 @@
     :goto_2
     div-int/lit8 v6, v6, 0x4
 
-    .line 286
+    .line 285
     .local v6, "groupCapacity":I
     sub-int v7, v5, v0
 
@@ -559,11 +573,11 @@
 
     move-result v7
 
-    .line 287
+    .line 286
     .local v7, "groupsToEncode":I
     mul-int/lit8 v8, v7, 0x3
 
-    .line 289
+    .line 288
     .local v8, "bytesToEncode":I
     add-int v9, v0, v8
 
@@ -571,7 +585,7 @@
 
     move-result v9
 
-    .line 290
+    .line 289
     .local v9, "symbolsEncoded":I
     mul-int/lit8 v10, v7, 0x4
 
@@ -587,7 +601,7 @@
     :goto_3
     if-eqz v10, :cond_5
 
-    .line 292
+    .line 291
     add-int/2addr v0, v8
 
     .end local v6    # "groupCapacity":I
@@ -596,7 +610,7 @@
     .end local v9    # "symbolsEncoded":I
     goto :goto_1
 
-    .line 290
+    .line 289
     .restart local v6    # "groupCapacity":I
     .restart local v7    # "groupsToEncode":I
     .restart local v8    # "bytesToEncode":I
@@ -608,7 +622,7 @@
 
     throw v1
 
-    .line 295
+    .line 294
     .end local v6    # "groupCapacity":I
     .end local v7    # "groupsToEncode":I
     .end local v8    # "bytesToEncode":I
@@ -618,15 +632,15 @@
 
     invoke-static {p1, v1, v2, v0, v5}, Lkotlin/collections/ArraysKt;->copyInto([B[BIII)[B
 
-    .line 296
+    .line 295
     sub-int v1, v5, v0
 
     iput v1, p0, Lkotlin/io/encoding/EncodeOutputStream;->byteBufferLength:I
 
-    .line 297
+    .line 296
     return-void
 
-    .line 272
+    .line 271
     .end local v0    # "startIndex":I
     .end local v5    # "endIndex":I
     :cond_7
@@ -636,7 +650,7 @@
 
     throw v0
 
-    .line 266
+    .line 265
     :cond_8
     new-instance v0, Ljava/lang/IndexOutOfBoundsException;
 

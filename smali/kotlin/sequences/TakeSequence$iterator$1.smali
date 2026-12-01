@@ -51,7 +51,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -83,17 +83,17 @@
         }
     .end annotation
 
-    .line 427
+    .line 460
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 428
+    .line 461
     invoke-static {p1}, Lkotlin/sequences/TakeSequence;->access$getCount$p(Lkotlin/sequences/TakeSequence;)I
 
     move-result v0
 
     iput v0, p0, Lkotlin/sequences/TakeSequence$iterator$1;->left:I
 
-    .line 429
+    .line 462
     invoke-static {p1}, Lkotlin/sequences/TakeSequence;->access$getSequence$p(Lkotlin/sequences/TakeSequence;)Lkotlin/sequences/Sequence;
 
     move-result-object v0
@@ -104,7 +104,7 @@
 
     iput-object v0, p0, Lkotlin/sequences/TakeSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
-    .line 427
+    .line 460
     return-void
 .end method
 
@@ -120,7 +120,7 @@
         }
     .end annotation
 
-    .line 429
+    .line 462
     iget-object v0, p0, Lkotlin/sequences/TakeSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     return-object v0
@@ -129,7 +129,7 @@
 .method public final getLeft()I
     .locals 1
 
-    .line 428
+    .line 461
     iget v0, p0, Lkotlin/sequences/TakeSequence$iterator$1;->left:I
 
     return v0
@@ -138,7 +138,7 @@
 .method public hasNext()Z
     .locals 1
 
-    .line 439
+    .line 472
     iget v0, p0, Lkotlin/sequences/TakeSequence$iterator$1;->left:I
 
     if-lez v0, :cond_0
@@ -170,19 +170,19 @@
         }
     .end annotation
 
-    .line 432
+    .line 465
     iget v0, p0, Lkotlin/sequences/TakeSequence$iterator$1;->left:I
 
     if-eqz v0, :cond_0
 
-    .line 434
+    .line 467
     iget v0, p0, Lkotlin/sequences/TakeSequence$iterator$1;->left:I
 
     add-int/lit8 v0, v0, -0x1
 
     iput v0, p0, Lkotlin/sequences/TakeSequence$iterator$1;->left:I
 
-    .line 435
+    .line 468
     iget-object v0, p0, Lkotlin/sequences/TakeSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
@@ -191,7 +191,7 @@
 
     return-object v0
 
-    .line 433
+    .line 466
     :cond_0
     new-instance v0, Ljava/util/NoSuchElementException;
 
@@ -216,7 +216,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 428
+    .line 461
     iput p1, p0, Lkotlin/sequences/TakeSequence$iterator$1;->left:I
 
     return-void

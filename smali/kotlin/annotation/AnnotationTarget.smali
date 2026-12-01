@@ -41,7 +41,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -128,7 +128,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 15
+    .line 17
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "CLASS"
@@ -139,7 +139,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->CLASS:Lkotlin/annotation/AnnotationTarget;
 
-    .line 17
+    .line 19
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "ANNOTATION_CLASS"
@@ -150,7 +150,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->ANNOTATION_CLASS:Lkotlin/annotation/AnnotationTarget;
 
-    .line 19
+    .line 21
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "TYPE_PARAMETER"
@@ -161,7 +161,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->TYPE_PARAMETER:Lkotlin/annotation/AnnotationTarget;
 
-    .line 21
+    .line 23
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "PROPERTY"
@@ -172,7 +172,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->PROPERTY:Lkotlin/annotation/AnnotationTarget;
 
-    .line 23
+    .line 25
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "FIELD"
@@ -183,7 +183,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->FIELD:Lkotlin/annotation/AnnotationTarget;
 
-    .line 25
+    .line 27
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "LOCAL_VARIABLE"
@@ -194,7 +194,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->LOCAL_VARIABLE:Lkotlin/annotation/AnnotationTarget;
 
-    .line 27
+    .line 29
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "VALUE_PARAMETER"
@@ -205,7 +205,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->VALUE_PARAMETER:Lkotlin/annotation/AnnotationTarget;
 
-    .line 29
+    .line 31
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "CONSTRUCTOR"
@@ -216,7 +216,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->CONSTRUCTOR:Lkotlin/annotation/AnnotationTarget;
 
-    .line 31
+    .line 33
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "FUNCTION"
@@ -227,7 +227,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->FUNCTION:Lkotlin/annotation/AnnotationTarget;
 
-    .line 33
+    .line 35
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "PROPERTY_GETTER"
@@ -238,7 +238,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->PROPERTY_GETTER:Lkotlin/annotation/AnnotationTarget;
 
-    .line 35
+    .line 37
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "PROPERTY_SETTER"
@@ -249,7 +249,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->PROPERTY_SETTER:Lkotlin/annotation/AnnotationTarget;
 
-    .line 37
+    .line 39
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "TYPE"
@@ -260,7 +260,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->TYPE:Lkotlin/annotation/AnnotationTarget;
 
-    .line 39
+    .line 41
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "EXPRESSION"
@@ -271,7 +271,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->EXPRESSION:Lkotlin/annotation/AnnotationTarget;
 
-    .line 41
+    .line 43
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "FILE"
@@ -282,7 +282,7 @@
 
     sput-object v0, Lkotlin/annotation/AnnotationTarget;->FILE:Lkotlin/annotation/AnnotationTarget;
 
-    .line 43
+    .line 45
     new-instance v0, Lkotlin/annotation/AnnotationTarget;
 
     const-string v1, "TYPEALIAS"
@@ -322,7 +322,7 @@
         }
     .end annotation
 
-    .line 13
+    .line 15
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     return-void
@@ -341,13 +341,11 @@
 
     sget-object v0, Lkotlin/annotation/AnnotationTarget;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 45
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/annotation/AnnotationTarget;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/annotation/AnnotationTarget;
 
@@ -355,7 +353,6 @@
 
     move-result-object v0
 
-    .line 45
     check-cast v0, Lkotlin/annotation/AnnotationTarget;
 
     return-object v0
@@ -370,7 +367,6 @@
 
     move-result-object v0
 
-    .line 45
     check-cast v0, [Lkotlin/annotation/AnnotationTarget;
 
     return-object v0

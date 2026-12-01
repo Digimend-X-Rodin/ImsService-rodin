@@ -59,7 +59,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -99,40 +99,40 @@
     .param p2, "endInclusive"    # I
     .param p3, "step"    # I
 
-    .line 79
+    .line 80
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 85
+    .line 86
     nop
 
-    .line 86
+    .line 87
     if-eqz p3, :cond_1
 
-    .line 87
+    .line 88
     const/high16 v0, -0x80000000
 
     if-eq p3, v0, :cond_0
 
-    .line 88
+    .line 89
     nop
 
-    .line 93
+    .line 94
     iput p1, p0, Lkotlin/ranges/IntProgression;->first:I
 
-    .line 98
+    .line 99
     invoke-static {p1, p2, p3}, Lkotlin/internal/ProgressionUtilKt;->getProgressionLastElement(III)I
 
     move-result v0
 
     iput v0, p0, Lkotlin/ranges/IntProgression;->last:I
 
-    .line 103
+    .line 104
     iput p3, p0, Lkotlin/ranges/IntProgression;->step:I
 
-    .line 79
+    .line 80
     return-void
 
-    .line 87
+    .line 88
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -142,7 +142,7 @@
 
     throw v0
 
-    .line 86
+    .line 87
     :cond_1
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -159,7 +159,7 @@
     .locals 2
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 116
+    .line 117
     instance-of v0, p1, Lkotlin/ranges/IntProgression;
 
     if-eqz v0, :cond_2
@@ -180,7 +180,7 @@
 
     if-nez v0, :cond_1
 
-    .line 117
+    .line 118
     :cond_0
     iget v0, p0, Lkotlin/ranges/IntProgression;->first:I
 
@@ -227,7 +227,7 @@
 .method public final getFirst()I
     .locals 1
 
-    .line 93
+    .line 94
     iget v0, p0, Lkotlin/ranges/IntProgression;->first:I
 
     return v0
@@ -236,7 +236,7 @@
 .method public final getLast()I
     .locals 1
 
-    .line 98
+    .line 99
     iget v0, p0, Lkotlin/ranges/IntProgression;->last:I
 
     return v0
@@ -245,7 +245,7 @@
 .method public final getStep()I
     .locals 1
 
-    .line 103
+    .line 104
     iget v0, p0, Lkotlin/ranges/IntProgression;->step:I
 
     return v0
@@ -254,7 +254,7 @@
 .method public hashCode()I
     .locals 2
 
-    .line 120
+    .line 121
     invoke-virtual {p0}, Lkotlin/ranges/IntProgression;->isEmpty()Z
 
     move-result v0
@@ -287,44 +287,42 @@
 .method public isEmpty()Z
     .locals 4
 
-    .line 113
+    .line 114
     iget v0, p0, Lkotlin/ranges/IntProgression;->step:I
 
-    const/4 v1, 0x1
+    iget v1, p0, Lkotlin/ranges/IntProgression;->first:I
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
 
     if-lez v0, :cond_0
 
-    iget v0, p0, Lkotlin/ranges/IntProgression;->first:I
+    iget v0, p0, Lkotlin/ranges/IntProgression;->last:I
 
-    iget v3, p0, Lkotlin/ranges/IntProgression;->last:I
-
-    if-le v0, v3, :cond_1
+    if-le v1, v0, :cond_1
 
     goto :goto_0
 
     :cond_0
-    iget v0, p0, Lkotlin/ranges/IntProgression;->first:I
+    iget v0, p0, Lkotlin/ranges/IntProgression;->last:I
 
-    iget v3, p0, Lkotlin/ranges/IntProgression;->last:I
-
-    if-ge v0, v3, :cond_1
+    if-ge v1, v0, :cond_1
 
     :goto_0
     goto :goto_1
 
     :cond_1
-    move v1, v2
+    move v2, v3
 
     :goto_1
-    return v1
+    return v2
 .end method
 
 .method public bridge synthetic iterator()Ljava/util/Iterator;
     .locals 1
 
-    .line 78
+    .line 79
     invoke-virtual {p0}, Lkotlin/ranges/IntProgression;->iterator()Lkotlin/collections/IntIterator;
 
     move-result-object v0
@@ -337,7 +335,7 @@
 .method public iterator()Lkotlin/collections/IntIterator;
     .locals 4
 
-    .line 105
+    .line 106
     new-instance v0, Lkotlin/ranges/IntProgressionIterator;
 
     iget v1, p0, Lkotlin/ranges/IntProgression;->first:I
@@ -356,7 +354,7 @@
 .method public toString()Ljava/lang/String;
     .locals 3
 
-    .line 122
+    .line 123
     iget v0, p0, Lkotlin/ranges/IntProgression;->step:I
 
     const-string v1, " step "

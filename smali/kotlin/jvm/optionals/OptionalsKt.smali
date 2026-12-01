@@ -36,7 +36,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -63,7 +63,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 73
+    .line 87
     invoke-virtual {p0}, Ljava/util/Optional;->isPresent()Z
 
     move-result v0
@@ -74,11 +74,7 @@
 
     move-result-object v0
 
-    filled-new-array {v0}, [Ljava/lang/Object;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lkotlin/sequences/SequencesKt;->sequenceOf([Ljava/lang/Object;)Lkotlin/sequences/Sequence;
+    invoke-static {v0}, Lkotlin/sequences/SequencesKt;->sequenceOf(Ljava/lang/Object;)Lkotlin/sequences/Sequence;
 
     move-result-object v0
 
@@ -111,7 +107,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 23
+    .line 27
     invoke-virtual {p0}, Ljava/util/Optional;->isPresent()Z
 
     move-result v0
@@ -157,7 +153,7 @@
 
     const/4 v0, 0x0
 
-    .line 34
+    .line 40
     .local v0, "$i$f$getOrElse":I
     invoke-virtual {p0}, Ljava/util/Optional;->isPresent()Z
 
@@ -197,7 +193,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 16
+    .line 18
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
@@ -231,14 +227,14 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 43
+    .line 51
     invoke-virtual {p0}, Ljava/util/Optional;->isPresent()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 44
+    .line 52
     invoke-virtual {p0}, Ljava/util/Optional;->get()Ljava/lang/Object;
 
     move-result-object v0
@@ -249,7 +245,7 @@
 
     invoke-interface {p1, v0}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    .line 46
+    .line 54
     :cond_0
     return-object p1
 .end method
@@ -273,7 +269,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 56
+    .line 66
     invoke-virtual {p0}, Ljava/util/Optional;->isPresent()Z
 
     move-result v0
@@ -318,7 +314,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 65
+    .line 77
     invoke-virtual {p0}, Ljava/util/Optional;->isPresent()Z
 
     move-result v0

@@ -104,7 +104,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 4
+    .locals 3
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -116,108 +116,92 @@
     .end annotation
 
     .line 70
-    sget-object v0, Lvendor/mediatek/hardware/mtkradioex/atci/IAtciIndication$Stub;->DESCRIPTOR:Ljava/lang/String;
+    const v0, 0xffffff
+
+    const/4 v1, 0x1
+
+    if-lt p1, v1, :cond_0
+
+    if-gt p1, v0, :cond_0
 
     .line 71
-    .local v0, "descriptor":Ljava/lang/String;
-    const v1, 0xffffff
+    sget-object v2, Lvendor/mediatek/hardware/mtkradioex/atci/IAtciIndication$Stub;->DESCRIPTOR:Ljava/lang/String;
 
-    const/4 v2, 0x1
+    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    if-lt p1, v2, :cond_0
-
-    if-gt p1, v1, :cond_0
-
-    .line 72
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    .line 73
+    :cond_0
+    if-ne p1, v0, :cond_1
 
     .line 74
-    :cond_0
-    const v3, 0x5f4e5446
-
-    if-ne p1, v3, :cond_1
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     .line 75
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/atci/IAtciIndication$Stub;->getInterfaceVersion()I
+
+    move-result v0
+
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 76
-    return v2
+    return v1
 
     .line 78
     :cond_1
-    if-ne p1, v1, :cond_2
+    const v0, 0xfffffe
+
+    if-ne p1, v0, :cond_2
 
     .line 79
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     .line 80
-    invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/atci/IAtciIndication$Stub;->getInterfaceVersion()I
+    invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/atci/IAtciIndication$Stub;->getInterfaceHash()Ljava/lang/String;
 
-    move-result v1
+    move-result-object v0
 
-    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 81
-    return v2
+    return v1
 
     .line 83
     :cond_2
-    const v1, 0xfffffe
-
-    if-ne p1, v1, :cond_3
-
-    .line 84
-    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
-
-    .line 85
-    invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/atci/IAtciIndication$Stub;->getInterfaceHash()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 86
-    return v2
-
-    .line 88
-    :cond_3
     packed-switch p1, :pswitch_data_0
 
-    .line 102
+    .line 97
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
-    move-result v1
+    move-result v0
 
-    return v1
+    return v0
 
-    .line 93
+    .line 88
     :pswitch_0
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 95
-    .local v1, "_arg0":I
+    .line 90
+    .local v0, "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object v3
+    move-result-object v2
 
-    .line 96
-    .local v3, "_arg1":[B
+    .line 91
+    .local v2, "_arg1":[B
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 97
-    invoke-virtual {p0, v1, v3}, Lvendor/mediatek/hardware/mtkradioex/atci/IAtciIndication$Stub;->atciInd(I[B)V
+    .line 92
+    invoke-virtual {p0, v0, v2}, Lvendor/mediatek/hardware/mtkradioex/atci/IAtciIndication$Stub;->atciInd(I[B)V
 
-    .line 98
+    .line 93
     nop
 
-    .line 105
-    .end local v1    # "_arg0":I
-    .end local v3    # "_arg1":[B
-    return v2
-
-    nop
+    .line 100
+    .end local v0    # "_arg0":I
+    .end local v2    # "_arg1":[B
+    return v1
 
     :pswitch_data_0
     .packed-switch 0x1

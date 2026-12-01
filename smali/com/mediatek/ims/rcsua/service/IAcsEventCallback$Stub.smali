@@ -101,7 +101,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 4
+    .locals 3
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -113,115 +113,103 @@
     .end annotation
 
     .line 59
-    const-string v0, "com.mediatek.ims.rcsua.service.IAcsEventCallback"
+    const/4 v0, 0x1
+
+    if-lt p1, v0, :cond_0
+
+    const v1, 0xffffff
+
+    if-gt p1, v1, :cond_0
 
     .line 60
-    .local v0, "descriptor":Ljava/lang/String;
-    const/4 v1, 0x1
+    const-string v1, "com.mediatek.ims.rcsua.service.IAcsEventCallback"
 
-    if-lt p1, v1, :cond_0
+    invoke-virtual {p2, v1}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    const v2, 0xffffff
-
-    if-gt p1, v2, :cond_0
-
-    .line 61
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 63
+    .line 62
     :cond_0
-    const v2, 0x5f4e5446
-
-    if-ne p1, v2, :cond_1
-
-    .line 64
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 65
-    return v1
-
-    .line 67
-    :cond_1
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
     packed-switch p1, :pswitch_data_0
 
-    .line 96
+    .line 91
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    move-result v0
+
+    return v0
+
+    .line 83
+    :pswitch_0
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v1
 
-    return v1
+    .line 85
+    .local v1, "_arg0":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    .line 88
-    :pswitch_0
+    move-result-object v2
+
+    .line 86
+    .local v2, "_arg1":Ljava/lang/String;
+    invoke-virtual {p0, v1, v2}, Lcom/mediatek/ims/rcsua/service/IAcsEventCallback$Stub;->onConfigErrorReceived(ILjava/lang/String;)V
+
+    .line 87
+    goto :goto_0
+
+    .line 76
+    .end local v1    # "_arg0":I
+    .end local v2    # "_arg1":Ljava/lang/String;
+    :pswitch_1
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 90
-    .local v2, "_arg0":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    if-eqz v2, :cond_1
 
-    move-result-object v3
+    move v1, v0
 
-    .line 91
-    .local v3, "_arg1":Ljava/lang/String;
-    invoke-virtual {p0, v2, v3}, Lcom/mediatek/ims/rcsua/service/IAcsEventCallback$Stub;->onConfigErrorReceived(ILjava/lang/String;)V
+    .line 77
+    .local v1, "_arg0":Z
+    :cond_1
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcsua/service/IAcsEventCallback$Stub;->onConnectionChanged(Z)V
 
-    .line 92
+    .line 78
     goto :goto_0
 
-    .line 81
-    .end local v2    # "_arg0":I
-    .end local v3    # "_arg1":Ljava/lang/String;
-    :pswitch_1
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result v3
-
-    if-eqz v3, :cond_2
-
-    move v2, v1
-
-    .line 82
-    .local v2, "_arg0":Z
-    :cond_2
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcsua/service/IAcsEventCallback$Stub;->onConnectionChanged(Z)V
-
-    .line 83
-    goto :goto_0
-
-    .line 72
-    .end local v2    # "_arg0":Z
+    .line 67
+    .end local v1    # "_arg0":Z
     :pswitch_2
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_3
+    if-eqz v2, :cond_2
 
-    move v2, v1
+    move v1, v0
 
-    .line 74
-    .restart local v2    # "_arg0":Z
-    :cond_3
+    .line 69
+    .restart local v1    # "_arg0":Z
+    :cond_2
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v3
+    move-result v2
 
-    .line 75
-    .local v3, "_arg1":I
-    invoke-virtual {p0, v2, v3}, Lcom/mediatek/ims/rcsua/service/IAcsEventCallback$Stub;->onConfigChanged(ZI)V
+    .line 70
+    .local v2, "_arg1":I
+    invoke-virtual {p0, v1, v2}, Lcom/mediatek/ims/rcsua/service/IAcsEventCallback$Stub;->onConfigChanged(ZI)V
 
-    .line 76
+    .line 71
     nop
 
-    .line 99
-    .end local v2    # "_arg0":Z
-    .end local v3    # "_arg1":I
+    .line 94
+    .end local v1    # "_arg0":Z
+    .end local v2    # "_arg1":I
     :goto_0
-    return v1
+    return v0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

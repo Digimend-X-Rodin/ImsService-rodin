@@ -337,7 +337,7 @@
     .locals 2
     .param p1, "msg"    # Ljava/lang/String;
 
-    .line 241
+    .line 237
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -372,11 +372,11 @@
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 242
+    .line 238
     return-void
 .end method
 
-.method private logI(Ljava/lang/String;)V
+.method private logW(Ljava/lang/String;)V
     .locals 2
     .param p1, "msg"    # Ljava/lang/String;
 
@@ -413,52 +413,9 @@
 
     const-string v1, "MtkRcsFeature"
 
-    invoke-static {v1, v0}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 234
-    return-void
-.end method
-
-.method private logW(Ljava/lang/String;)V
-    .locals 2
-    .param p1, "msg"    # Ljava/lang/String;
-
-    .line 237
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v1, "["
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    iget v1, p0, Lcom/mediatek/ims/feature/MtkRcsFeature;->mSlotId:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    const-string v1, "] "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "MtkRcsFeature"
-
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 238
+    .line 234
     return-void
 .end method
 

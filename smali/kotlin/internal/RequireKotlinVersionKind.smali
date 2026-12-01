@@ -29,7 +29,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -149,13 +149,11 @@
 
     sget-object v0, Lkotlin/internal/RequireKotlinVersionKind;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 105
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/internal/RequireKotlinVersionKind;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/internal/RequireKotlinVersionKind;
 
@@ -163,7 +161,6 @@
 
     move-result-object v0
 
-    .line 105
     check-cast v0, Lkotlin/internal/RequireKotlinVersionKind;
 
     return-object v0
@@ -178,7 +175,6 @@
 
     move-result-object v0
 
-    .line 105
     check-cast v0, [Lkotlin/internal/RequireKotlinVersionKind;
 
     return-object v0

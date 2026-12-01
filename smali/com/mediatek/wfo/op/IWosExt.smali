@@ -19,8 +19,5 @@
 .method public abstract setWfcRegErrorCode(II)V
 .end method
 
-.method public abstract showLocationTimeoutMessage()V
-.end method
-
 .method public abstract showPDNErrorMessages(I)V
 .end method

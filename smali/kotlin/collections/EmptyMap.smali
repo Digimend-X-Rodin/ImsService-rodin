@@ -57,7 +57,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -379,6 +379,18 @@
 .end method
 
 .method public remove(Ljava/lang/Object;)Ljava/lang/Void;
+    .locals 2
+
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    const-string v1, "Operation is not supported for read-only collection"
+
+    invoke-direct {v0, v1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public remove(Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 2
 
     new-instance v0, Ljava/lang/UnsupportedOperationException;

@@ -117,7 +117,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     pn = "kotlin.collections"

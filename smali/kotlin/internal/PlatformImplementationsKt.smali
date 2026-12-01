@@ -27,7 +27,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -42,7 +42,7 @@
 .method static constructor <clinit>()V
     .locals 6
 
-    .line 51
+    .line 58
     new-instance v0, Lkotlin/internal/jdk8/JDK8PlatformImplementations;
 
     invoke-direct {v0}, Lkotlin/internal/jdk8/JDK8PlatformImplementations;-><init>()V
@@ -125,7 +125,7 @@
     .param p1, "minor"    # I
     .param p2, "patch"    # I
 
-    .line 78
+    .line 85
     sget-object v0, Lkotlin/KotlinVersion;->CURRENT:Lkotlin/KotlinVersion;
 
     invoke-virtual {v0, p0, p1, p2}, Lkotlin/KotlinVersion;->isAtLeast(III)Z
@@ -148,10 +148,10 @@
         }
     .end annotation
 
-    .line 55
+    .line 62
     const-string v0, "T"
 
-    .line 56
+    .line 63
     const/4 v1, 0x1
 
     :try_start_0
@@ -165,11 +165,11 @@
 
     return-object v1
 
-    .line 57
+    .line 64
     :catch_0
     move-exception v1
 
-    .line 58
+    .line 65
     .local v1, "e":Ljava/lang/ClassCastException;
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -179,7 +179,7 @@
 
     move-result-object v2
 
-    .line 59
+    .line 66
     .local v2, "instanceCL":Ljava/lang/ClassLoader;
     const/4 v3, 0x4
 
@@ -195,7 +195,7 @@
 
     move-result-object v0
 
-    .line 60
+    .line 67
     .local v0, "baseTypeCL":Ljava/lang/ClassLoader;
     invoke-static {v2, v0}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -203,7 +203,7 @@
 
     if-nez v3, :cond_0
 
-    .line 61
+    .line 68
     new-instance v3, Ljava/lang/ClassNotFoundException;
 
     new-instance v4, Ljava/lang/StringBuilder;
@@ -242,7 +242,7 @@
 
     throw v3
 
-    .line 63
+    .line 70
     :cond_0
     throw v1
 .end method

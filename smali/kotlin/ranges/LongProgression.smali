@@ -60,7 +60,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -100,46 +100,46 @@
     .param p3, "endInclusive"    # J
     .param p5, "step"    # J
 
-    .line 141
+    .line 142
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 147
+    .line 148
     nop
 
-    .line 148
+    .line 149
     const-wide/16 v0, 0x0
 
     cmp-long v0, p5, v0
 
     if-eqz v0, :cond_1
 
-    .line 149
+    .line 150
     const-wide/high16 v0, -0x8000000000000000L
 
     cmp-long v0, p5, v0
 
     if-eqz v0, :cond_0
 
-    .line 150
+    .line 151
     nop
 
-    .line 155
+    .line 156
     iput-wide p1, p0, Lkotlin/ranges/LongProgression;->first:J
 
-    .line 160
+    .line 161
     invoke-static/range {p1 .. p6}, Lkotlin/internal/ProgressionUtilKt;->getProgressionLastElement(JJJ)J
 
     move-result-wide v0
 
     iput-wide v0, p0, Lkotlin/ranges/LongProgression;->last:J
 
-    .line 165
+    .line 166
     iput-wide p5, p0, Lkotlin/ranges/LongProgression;->step:J
 
-    .line 141
+    .line 142
     return-void
 
-    .line 149
+    .line 150
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -149,7 +149,7 @@
 
     throw v0
 
-    .line 148
+    .line 149
     :cond_1
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -166,7 +166,7 @@
     .locals 4
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 178
+    .line 179
     instance-of v0, p1, Lkotlin/ranges/LongProgression;
 
     if-eqz v0, :cond_2
@@ -187,7 +187,7 @@
 
     if-nez v0, :cond_1
 
-    .line 179
+    .line 180
     :cond_0
     iget-wide v0, p0, Lkotlin/ranges/LongProgression;->first:J
 
@@ -240,7 +240,7 @@
 .method public final getFirst()J
     .locals 2
 
-    .line 155
+    .line 156
     iget-wide v0, p0, Lkotlin/ranges/LongProgression;->first:J
 
     return-wide v0
@@ -249,7 +249,7 @@
 .method public final getLast()J
     .locals 2
 
-    .line 160
+    .line 161
     iget-wide v0, p0, Lkotlin/ranges/LongProgression;->last:J
 
     return-wide v0
@@ -258,7 +258,7 @@
 .method public final getStep()J
     .locals 2
 
-    .line 165
+    .line 166
     iget-wide v0, p0, Lkotlin/ranges/LongProgression;->step:J
 
     return-wide v0
@@ -267,7 +267,7 @@
 .method public hashCode()I
     .locals 9
 
-    .line 182
+    .line 183
     invoke-virtual {p0}, Lkotlin/ranges/LongProgression;->isEmpty()Z
 
     move-result v0
@@ -279,45 +279,43 @@
     goto :goto_0
 
     :cond_0
-    const/16 v0, 0x1f
-
-    int-to-long v0, v0
+    iget-wide v0, p0, Lkotlin/ranges/LongProgression;->first:J
 
     iget-wide v2, p0, Lkotlin/ranges/LongProgression;->first:J
 
-    iget-wide v4, p0, Lkotlin/ranges/LongProgression;->first:J
+    const/16 v4, 0x20
 
-    const/16 v6, 0x20
+    ushr-long/2addr v2, v4
 
-    ushr-long/2addr v4, v6
+    xor-long/2addr v0, v2
 
-    xor-long/2addr v2, v4
-
-    mul-long/2addr v2, v0
-
-    iget-wide v4, p0, Lkotlin/ranges/LongProgression;->last:J
-
-    iget-wide v7, p0, Lkotlin/ranges/LongProgression;->last:J
-
-    ushr-long/2addr v7, v6
-
-    xor-long/2addr v4, v7
-
-    add-long/2addr v2, v4
+    const-wide/16 v2, 0x1f
 
     mul-long/2addr v0, v2
 
-    iget-wide v2, p0, Lkotlin/ranges/LongProgression;->step:J
+    iget-wide v5, p0, Lkotlin/ranges/LongProgression;->last:J
 
-    iget-wide v4, p0, Lkotlin/ranges/LongProgression;->step:J
+    iget-wide v7, p0, Lkotlin/ranges/LongProgression;->last:J
 
-    ushr-long/2addr v4, v6
+    ushr-long/2addr v7, v4
 
-    xor-long/2addr v2, v4
+    xor-long/2addr v5, v7
 
-    add-long/2addr v0, v2
+    add-long/2addr v0, v5
 
-    long-to-int v0, v0
+    mul-long/2addr v2, v0
+
+    iget-wide v0, p0, Lkotlin/ranges/LongProgression;->step:J
+
+    iget-wide v5, p0, Lkotlin/ranges/LongProgression;->step:J
+
+    ushr-long v4, v5, v4
+
+    xor-long/2addr v0, v4
+
+    add-long/2addr v2, v0
+
+    long-to-int v0, v2
 
     :goto_0
     return v0
@@ -326,31 +324,31 @@
 .method public isEmpty()Z
     .locals 7
 
-    .line 175
+    .line 176
     iget-wide v0, p0, Lkotlin/ranges/LongProgression;->step:J
 
     const-wide/16 v2, 0x0
 
     cmp-long v0, v0, v2
 
-    const/4 v1, 0x1
+    iget-wide v1, p0, Lkotlin/ranges/LongProgression;->first:J
 
-    const/4 v2, 0x0
+    const/4 v3, 0x1
 
-    iget-wide v3, p0, Lkotlin/ranges/LongProgression;->first:J
+    const/4 v4, 0x0
 
     iget-wide v5, p0, Lkotlin/ranges/LongProgression;->last:J
 
     if-lez v0, :cond_0
 
-    cmp-long v0, v3, v5
+    cmp-long v0, v1, v5
 
     if-lez v0, :cond_1
 
     goto :goto_0
 
     :cond_0
-    cmp-long v0, v3, v5
+    cmp-long v0, v1, v5
 
     if-gez v0, :cond_1
 
@@ -358,16 +356,16 @@
     goto :goto_1
 
     :cond_1
-    move v1, v2
+    move v3, v4
 
     :goto_1
-    return v1
+    return v3
 .end method
 
 .method public bridge synthetic iterator()Ljava/util/Iterator;
     .locals 1
 
-    .line 140
+    .line 141
     invoke-virtual {p0}, Lkotlin/ranges/LongProgression;->iterator()Lkotlin/collections/LongIterator;
 
     move-result-object v0
@@ -380,7 +378,7 @@
 .method public iterator()Lkotlin/collections/LongIterator;
     .locals 7
 
-    .line 167
+    .line 168
     new-instance v0, Lkotlin/ranges/LongProgressionIterator;
 
     iget-wide v1, p0, Lkotlin/ranges/LongProgression;->first:J
@@ -399,7 +397,7 @@
 .method public toString()Ljava/lang/String;
     .locals 4
 
-    .line 184
+    .line 185
     iget-wide v0, p0, Lkotlin/ranges/LongProgression;->step:J
 
     const-wide/16 v2, 0x0

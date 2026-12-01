@@ -30,7 +30,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nListBuilder.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ListBuilder.kt\nkotlin/collections/builders/ListBuilder$Itr\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,718:1\n1#2:719\n*E\n"
+    value = "SMAP\nListBuilder.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ListBuilder.kt\nkotlin/collections/builders/ListBuilder$Itr\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,722:1\n1#2:723\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -69,7 +69,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -110,21 +110,21 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 250
+    .line 252
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 251
+    .line 253
     iput-object p1, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
-    .line 252
+    .line 254
     iput p2, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
-    .line 254
+    .line 256
     const/4 v0, -0x1
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
-    .line 255
+    .line 257
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getModCount$p$s-2084097795(Lkotlin/collections/builders/ListBuilder;)I
@@ -133,14 +133,14 @@
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->expectedModCount:I
 
-    .line 250
+    .line 252
     return-void
 .end method
 
 .method private final checkForComodification()V
     .locals 2
 
-    .line 300
+    .line 302
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getModCount$p$s-2084097795(Lkotlin/collections/builders/ListBuilder;)I
@@ -151,10 +151,10 @@
 
     if-ne v0, v1, :cond_0
 
-    .line 302
+    .line 304
     return-void
 
-    .line 301
+    .line 303
     :cond_0
     new-instance v0, Ljava/util/ConcurrentModificationException;
 
@@ -174,10 +174,10 @@
         }
     .end annotation
 
-    .line 284
+    .line 286
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder$Itr;->checkForComodification()V
 
-    .line 285
+    .line 287
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
@@ -188,12 +188,12 @@
 
     invoke-virtual {v0, v1, p1}, Lkotlin/collections/builders/ListBuilder;->add(ILjava/lang/Object;)V
 
-    .line 286
+    .line 288
     const/4 v0, -0x1
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
-    .line 287
+    .line 289
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getModCount$p$s-2084097795(Lkotlin/collections/builders/ListBuilder;)I
@@ -202,14 +202,14 @@
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->expectedModCount:I
 
-    .line 288
+    .line 290
     return-void
 .end method
 
 .method public hasNext()Z
     .locals 2
 
-    .line 258
+    .line 260
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
@@ -234,7 +234,7 @@
 .method public hasPrevious()Z
     .locals 1
 
-    .line 257
+    .line 259
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
     if-lez v0, :cond_0
@@ -258,10 +258,10 @@
         }
     .end annotation
 
-    .line 271
+    .line 273
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder$Itr;->checkForComodification()V
 
-    .line 272
+    .line 274
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
@@ -272,7 +272,7 @@
 
     if-ge v0, v1, :cond_0
 
-    .line 273
+    .line 275
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
     add-int/lit8 v1, v0, 0x1
@@ -281,7 +281,7 @@
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
-    .line 274
+    .line 276
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getBacking$p(Lkotlin/collections/builders/ListBuilder;)[Ljava/lang/Object;
@@ -294,7 +294,7 @@
 
     return-object v0
 
-    .line 272
+    .line 274
     :cond_0
     new-instance v0, Ljava/util/NoSuchElementException;
 
@@ -306,7 +306,7 @@
 .method public nextIndex()I
     .locals 1
 
-    .line 261
+    .line 263
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
     return v0
@@ -320,15 +320,15 @@
         }
     .end annotation
 
-    .line 264
+    .line 266
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder$Itr;->checkForComodification()V
 
-    .line 265
+    .line 267
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
     if-lez v0, :cond_0
 
-    .line 266
+    .line 268
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
     add-int/lit8 v0, v0, -0x1
@@ -339,7 +339,7 @@
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
-    .line 267
+    .line 269
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getBacking$p(Lkotlin/collections/builders/ListBuilder;)[Ljava/lang/Object;
@@ -352,7 +352,7 @@
 
     return-object v0
 
-    .line 265
+    .line 267
     :cond_0
     new-instance v0, Ljava/util/NoSuchElementException;
 
@@ -364,7 +364,7 @@
 .method public previousIndex()I
     .locals 1
 
-    .line 260
+    .line 262
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
     add-int/lit8 v0, v0, -0x1
@@ -375,10 +375,10 @@
 .method public remove()V
     .locals 3
 
-    .line 291
+    .line 293
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder$Itr;->checkForComodification()V
 
-    .line 292
+    .line 294
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
     const/4 v1, -0x1
@@ -395,22 +395,22 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    .line 293
+    .line 295
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
     iget v2, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
-    invoke-virtual {v0, v2}, Lkotlin/collections/builders/ListBuilder;->remove(I)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Lkotlin/collections/builders/ListBuilder;->removeAt(I)Ljava/lang/Object;
 
-    .line 294
+    .line 296
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->index:I
 
-    .line 295
+    .line 297
     iput v1, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
-    .line 296
+    .line 298
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/ListBuilder;->access$getModCount$p$s-2084097795(Lkotlin/collections/builders/ListBuilder;)I
@@ -419,14 +419,14 @@
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->expectedModCount:I
 
-    .line 297
+    .line 299
     return-void
 
-    .line 719
+    .line 723
     :cond_1
     const/4 v0, 0x0
 
-    .line 292
+    .line 294
     .local v0, "$i$a$-check-ListBuilder$Itr$remove$1":I
     nop
 
@@ -453,10 +453,10 @@
         }
     .end annotation
 
-    .line 278
+    .line 280
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder$Itr;->checkForComodification()V
 
-    .line 279
+    .line 281
     iget v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
     const/4 v1, -0x1
@@ -473,21 +473,21 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    .line 280
+    .line 282
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder$Itr;->list:Lkotlin/collections/builders/ListBuilder;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder$Itr;->lastIndex:I
 
     invoke-virtual {v0, v1, p1}, Lkotlin/collections/builders/ListBuilder;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
-    .line 281
+    .line 283
     return-void
 
-    .line 719
+    .line 723
     :cond_1
     const/4 v0, 0x0
 
-    .line 279
+    .line 281
     .local v0, "$i$a$-check-ListBuilder$Itr$set$1":I
     nop
 

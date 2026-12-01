@@ -47,7 +47,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 132
+    .line 141
     const/4 v0, 0x0
 
     return-object v0
@@ -88,7 +88,7 @@
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 128
+    .line 137
     const-string v0, ""
 
     return-object v0
@@ -97,7 +97,7 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 124
+    .line 133
     const/4 v0, 0x0
 
     return v0
@@ -349,6 +349,36 @@
     return-void
 .end method
 
+.method public setGnssMcc(ILjava/lang/String;BBI)V
+    .locals 0
+    .param p1, "serial"    # I
+    .param p2, "mcc"    # Ljava/lang/String;
+    .param p3, "mcc_cfg_idx"    # B
+    .param p4, "fbo_en"    # B
+    .param p5, "clientId"    # I
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 130
+    return-void
+.end method
+
+.method public setIndicationFunctionsAssist(Lvendor/mediatek/hardware/mtkradioex/assist/IAssistModemIndication;)V
+    .locals 0
+    .param p1, "radioIndication"    # Lvendor/mediatek/hardware/mtkradioex/assist/IAssistModemIndication;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 124
+    return-void
+.end method
+
 .method public setMaxUlSpeed(III)V
     .locals 0
     .param p1, "serial"    # I
@@ -548,6 +578,37 @@
     .end annotation
 
     .line 121
+    return-void
+.end method
+
+.method public syncLocationInfo(IIBBBJDDDDFFFFFFFBI)V
+    .locals 0
+    .param p1, "serial"    # I
+    .param p2, "srv_id"    # I
+    .param p3, "ntn_enable"    # B
+    .param p4, "fixed_loc_info"    # B
+    .param p5, "provider"    # B
+    .param p6, "utc"    # J
+    .param p8, "latitude"    # D
+    .param p10, "longitude"    # D
+    .param p12, "altitude"    # D
+    .param p14, "msl_altitude"    # D
+    .param p16, "speed"    # F
+    .param p17, "bearing"    # F
+    .param p18, "horizontal_acc"    # F
+    .param p19, "vertical_acc"    # F
+    .param p20, "msl_alt_acc"    # F
+    .param p21, "speed_acc"    # F
+    .param p22, "bearing_acc"    # F
+    .param p23, "unavailable_cause"    # B
+    .param p24, "clientId"    # I
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 127
     return-void
 .end method
 

@@ -40,7 +40,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -97,38 +97,38 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 157
+    .line 190
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 158
+    .line 191
     iput-object p1, p0, Lkotlin/sequences/FilteringSequence;->sequence:Lkotlin/sequences/Sequence;
 
-    .line 159
+    .line 192
     iput-boolean p2, p0, Lkotlin/sequences/FilteringSequence;->sendWhen:Z
 
-    .line 160
+    .line 193
     iput-object p3, p0, Lkotlin/sequences/FilteringSequence;->predicate:Lkotlin/jvm/functions/Function1;
 
-    .line 157
+    .line 190
     return-void
 .end method
 
 .method public synthetic constructor <init>(Lkotlin/sequences/Sequence;ZLkotlin/jvm/functions/Function1;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
-    .line 157
+    .line 190
     and-int/lit8 p4, p4, 0x2
 
     if-eqz p4, :cond_0
 
-    .line 159
+    .line 192
     const/4 p2, 0x1
 
-    .line 157
+    .line 190
     :cond_0
     invoke-direct {p0, p1, p2, p3}, Lkotlin/sequences/FilteringSequence;-><init>(Lkotlin/sequences/Sequence;ZLkotlin/jvm/functions/Function1;)V
 
-    .line 161
+    .line 194
     return-void
 .end method
 
@@ -136,7 +136,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/FilteringSequence;
 
-    .line 157
+    .line 190
     iget-object v0, p0, Lkotlin/sequences/FilteringSequence;->predicate:Lkotlin/jvm/functions/Function1;
 
     return-object v0
@@ -146,7 +146,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/FilteringSequence;
 
-    .line 157
+    .line 190
     iget-boolean v0, p0, Lkotlin/sequences/FilteringSequence;->sendWhen:Z
 
     return v0
@@ -156,7 +156,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/FilteringSequence;
 
-    .line 157
+    .line 190
     iget-object v0, p0, Lkotlin/sequences/FilteringSequence;->sequence:Lkotlin/sequences/Sequence;
 
     return-object v0
@@ -174,13 +174,13 @@
         }
     .end annotation
 
-    .line 163
+    .line 196
     new-instance v0, Lkotlin/sequences/FilteringSequence$iterator$1;
 
     invoke-direct {v0, p0}, Lkotlin/sequences/FilteringSequence$iterator$1;-><init>(Lkotlin/sequences/FilteringSequence;)V
 
     check-cast v0, Ljava/util/Iterator;
 
-    .line 197
+    .line 230
     return-object v0
 .end method

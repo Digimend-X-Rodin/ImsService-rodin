@@ -67,15 +67,15 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 256
+    .line 244
     sget-boolean v0, Lcom/mediatek/ims/MtkImsService;->ENGLOAD:Z
 
     if-eqz v0, :cond_0
 
-    .line 257
+    .line 245
     invoke-direct {p0, p1}, Lcom/mediatek/ims/MtkImsService;->log(Ljava/lang/String;)V
 
-    .line 259
+    .line 247
     :cond_0
     return-void
 .end method
@@ -84,12 +84,12 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 251
+    .line 239
     const-string v0, "MtkImsService"
 
     invoke-static {v0, p1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 253
+    .line 241
     return-void
 .end method
 
@@ -97,12 +97,12 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 266
+    .line 254
     const-string v0, "MtkImsService"
 
     invoke-static {v0, p1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 267
+    .line 255
     return-void
 .end method
 
@@ -110,12 +110,12 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 262
+    .line 250
     const-string v0, "MtkImsService"
 
     invoke-static {v0, p1}, Landroid/telephony/Rlog;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 263
+    .line 251
     return-void
 .end method
 
@@ -126,7 +126,7 @@
     .param p1, "phoneId"    # I
     .param p2, "listener"    # Landroid/telephony/ims/aidl/IImsSmsListener;
 
-    .line 272
+    .line 260
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.SEND_SMS"
@@ -135,12 +135,12 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 275
+    .line 263
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1, p2}, Lcom/mediatek/ims/ImsService;->onAddImsSmsListener(ILandroid/telephony/ims/aidl/IImsSmsListener;)V
 
-    .line 276
+    .line 264
     return-void
 .end method
 
@@ -149,7 +149,7 @@
     .param p1, "phoneId"    # I
     .param p2, "request"    # Landroid/telephony/ims/feature/CapabilityChangeRequest;
 
-    .line 330
+    .line 318
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -158,12 +158,12 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 333
+    .line 321
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1, p2}, Lcom/mediatek/ims/ImsService;->changeEnabledCapabilities(ILandroid/telephony/ims/feature/CapabilityChangeRequest;)V
 
-    .line 334
+    .line 322
     return-void
 .end method
 
@@ -174,7 +174,7 @@
     .param p3, "listener"    # Landroid/telephony/ims/aidl/IImsCallSessionListener;
     .param p4, "aospCallSessionImpl"    # Lcom/android/ims/internal/IImsCallSession;
 
-    .line 178
+    .line 166
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -183,7 +183,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 181
+    .line 169
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1, p2, p3, p4}, Lcom/mediatek/ims/ImsService;->onCreateMtkCallSession(ILandroid/telephony/ims/ImsCallProfile;Landroid/telephony/ims/aidl/IImsCallSessionListener;Lcom/android/ims/internal/IImsCallSession;)Lcom/mediatek/ims/internal/IMtkImsCallSession;
@@ -193,33 +193,11 @@
     return-object v0
 .end method
 
-.method public deregisterIms(I)V
-    .locals 3
-    .param p1, "phoneId"    # I
-
-    .line 135
-    iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
-
-    const-string v1, "android.permission.MODIFY_PHONE_STATE"
-
-    const-string v2, "deregisterIms"
-
-    invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 138
-    iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
-
-    invoke-virtual {v0, p1}, Lcom/mediatek/ims/ImsService;->deregisterIms(I)V
-
-    .line 139
-    return-void
-.end method
-
 .method public fallBackAospMTFlow(I)V
     .locals 3
     .param p1, "phoneId"    # I
 
-    .line 315
+    .line 303
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -228,12 +206,12 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 318
+    .line 306
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/ImsService;->fallBackAospMTFlow(I)V
 
-    .line 319
+    .line 307
     return-void
 .end method
 
@@ -241,35 +219,35 @@
     .locals 4
     .param p1, "phoneId"    # I
 
-    .line 155
+    .line 143
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
-    .line 156
+    .line 144
     const-string v1, "android.permission.READ_PRIVILEGED_PHONE_STATE"
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->checkCallingOrSelfPermission(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 158
+    .line 146
     .local v0, "permissionCheck":I
     if-eqz v0, :cond_0
 
-    .line 159
+    .line 147
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
-    .line 160
+    .line 148
     const-string v2, "android.permission.MODIFY_PHONE_STATE"
 
     invoke-virtual {v1, v2}, Landroid/content/Context;->checkCallingOrSelfPermission(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 163
+    .line 151
     :cond_0
     if-eqz v0, :cond_1
 
-    .line 164
+    .line 152
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v2, "android.permission.READ_PHONE_STATE"
@@ -278,13 +256,13 @@
 
     invoke-virtual {v1, v2, v3}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 169
+    .line 157
     :cond_1
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v1}, Lcom/mediatek/ims/ImsService;->bindAndRegisterWifiOffloadService()V
 
-    .line 171
+    .line 159
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v1}, Lcom/mediatek/ims/ImsService;->getImsConfigManager()Lcom/mediatek/ims/ImsConfigManager;
@@ -302,7 +280,7 @@
     .locals 1
     .param p1, "phoneId"    # I
 
-    .line 227
+    .line 215
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/ImsService;->getCurrentCallCount(I)I
@@ -316,21 +294,21 @@
     .locals 4
     .param p1, "capability"    # I
 
-    .line 232
+    .line 220
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
-    .line 233
+    .line 221
     const-string v1, "android.permission.READ_PRIVILEGED_PHONE_STATE"
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->checkCallingOrSelfPermission(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 235
+    .line 223
     .local v0, "permissionCheck":I
     if-eqz v0, :cond_0
 
-    .line 236
+    .line 224
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v2, "android.permission.READ_PHONE_STATE"
@@ -339,7 +317,7 @@
 
     invoke-virtual {v1, v2, v3}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 240
+    .line 228
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
@@ -354,21 +332,21 @@
     .locals 4
     .param p1, "phoneId"    # I
 
-    .line 365
+    .line 353
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
-    .line 366
+    .line 354
     const-string v1, "android.permission.READ_PRIVILEGED_PHONE_STATE"
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->checkCallingOrSelfPermission(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 368
+    .line 356
     .local v0, "permissionCheck":I
     if-eqz v0, :cond_0
 
-    .line 369
+    .line 357
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v2, "android.permission.READ_PHONE_STATE"
@@ -377,7 +355,7 @@
 
     invoke-virtual {v1, v2, v3}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 374
+    .line 362
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
@@ -429,21 +407,21 @@
 .method public getModemMultiImsCount()I
     .locals 4
 
-    .line 214
+    .line 202
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
-    .line 215
+    .line 203
     const-string v1, "android.permission.READ_PRIVILEGED_PHONE_STATE"
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->checkCallingOrSelfPermission(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 217
+    .line 205
     .local v0, "permissionCheck":I
     if-eqz v0, :cond_0
 
-    .line 218
+    .line 206
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v2, "android.permission.READ_PHONE_STATE"
@@ -452,7 +430,7 @@
 
     invoke-virtual {v1, v2, v3}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 222
+    .line 210
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
@@ -467,7 +445,7 @@
     .locals 1
     .param p1, "phoneId"    # I
 
-    .line 199
+    .line 187
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/ImsService;->onGetMtkUtInterface(I)Lcom/mediatek/ims/internal/IMtkImsUt;
@@ -482,21 +460,21 @@
     .param p1, "phoneId"    # I
     .param p2, "callId"    # Ljava/lang/String;
 
-    .line 186
+    .line 174
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
-    .line 187
+    .line 175
     const-string v1, "android.permission.READ_PRIVILEGED_PHONE_STATE"
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->checkCallingOrSelfPermission(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 189
+    .line 177
     .local v0, "permissionCheck":I
     if-eqz v0, :cond_0
 
-    .line 190
+    .line 178
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v2, "android.permission.READ_PHONE_STATE"
@@ -505,7 +483,7 @@
 
     invoke-virtual {v1, v2, v3}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 194
+    .line 182
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
@@ -520,21 +498,21 @@
     .locals 4
     .param p1, "phoneId"    # I
 
-    .line 344
+    .line 332
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
-    .line 345
+    .line 333
     const-string v1, "android.permission.READ_PRIVILEGED_PHONE_STATE"
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->checkCallingOrSelfPermission(Ljava/lang/String;)I
 
     move-result v0
 
-    .line 347
+    .line 335
     .local v0, "permissionCheck":I
     if-eqz v0, :cond_0
 
-    .line 348
+    .line 336
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v2, "android.permission.READ_PHONE_STATE"
@@ -543,7 +521,7 @@
 
     invoke-virtual {v1, v2, v3}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 352
+    .line 340
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
@@ -579,7 +557,7 @@
 .method public isCameraAvailable()Z
     .locals 3
 
-    .line 244
+    .line 232
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.CAMERA"
@@ -588,7 +566,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 246
+    .line 234
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->isCameraAvailable()Z
 
     move-result v0
@@ -603,7 +581,7 @@
     .param p3, "mtklistener"    # Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;
     .param p4, "notifyOnly"    # Z
 
-    .line 299
+    .line 287
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -612,7 +590,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 302
+    .line 290
     iget-object v3, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     const/4 v5, 0x1
@@ -635,7 +613,7 @@
     .local v8, "notifyOnly":Z
     invoke-virtual/range {v3 .. v8}, Lcom/mediatek/ims/ImsService;->onAddRegistrationListener(IILcom/android/ims/internal/IImsRegistrationListener;Lcom/mediatek/ims/internal/IMtkImsRegistrationListener;Z)V
 
-    .line 304
+    .line 292
     return-void
 .end method
 
@@ -647,7 +625,7 @@
     .param p4, "netId"    # I
     .param p5, "phoneId"    # I
 
-    .line 205
+    .line 193
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.ACCESS_NETWORK_STATE"
@@ -656,7 +634,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 208
+    .line 196
     iget-object v3, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     move-object v4, p1
@@ -696,7 +674,7 @@
     .param p6, "isRetry"    # Z
     .param p7, "pdu"    # [B
 
-    .line 281
+    .line 269
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.SEND_SMS"
@@ -705,7 +683,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 284
+    .line 272
     iget-object v3, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     move v4, p1
@@ -724,7 +702,7 @@
 
     invoke-virtual/range {v3 .. v10}, Lcom/mediatek/ims/ImsService;->sendSms(IIILjava/lang/String;Ljava/lang/String;Z[B)V
 
-    .line 285
+    .line 273
     return-void
 .end method
 
@@ -779,7 +757,7 @@
     .param p5, "extraHeaders"    # Ljava/util/Map;
     .param p6, "location"    # [Ljava/lang/String;
 
-    .line 357
+    .line 345
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -788,7 +766,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 360
+    .line 348
     iget-object v3, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     move-object v8, p5
@@ -807,7 +785,7 @@
 
     invoke-virtual/range {v3 .. v9}, Lcom/mediatek/ims/ImsService;->setImsPreCallInfo(IILjava/lang/String;Ljava/lang/String;Ljava/util/HashMap;[Ljava/lang/String;)V
 
-    .line 362
+    .line 350
     return-void
 .end method
 
@@ -816,7 +794,7 @@
     .param p1, "phoneId"    # I
     .param p2, "enable"    # Z
 
-    .line 308
+    .line 296
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -825,12 +803,12 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 311
+    .line 299
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1, p2}, Lcom/mediatek/ims/ImsService;->setMTRedirect(IZ)V
 
-    .line 312
+    .line 300
     return-void
 .end method
 
@@ -840,7 +818,7 @@
     .param p2, "extraHeaders"    # Ljava/util/Map;
     .param p3, "fromUri"    # Ljava/lang/String;
 
-    .line 322
+    .line 310
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -849,7 +827,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 325
+    .line 313
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     move-object v1, p2
@@ -858,7 +836,7 @@
 
     invoke-virtual {v0, p1, v1, p3}, Lcom/mediatek/ims/ImsService;->setSipHeader(ILjava/util/HashMap;Ljava/lang/String;)V
 
-    .line 326
+    .line 314
     return-void
 .end method
 
@@ -867,7 +845,7 @@
     .param p1, "phoneId"    # I
     .param p2, "errorCode"    # I
 
-    .line 337
+    .line 325
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -876,12 +854,12 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 340
+    .line 328
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1, p2}, Lcom/mediatek/ims/ImsService;->setWfcRegErrorCode(II)V
 
-    .line 341
+    .line 329
     return-void
 .end method
 
@@ -890,7 +868,7 @@
     .param p1, "radioState"    # I
     .param p2, "phoneId"    # I
 
-    .line 147
+    .line 135
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mContext:Landroid/content/Context;
 
     const-string v1, "android.permission.MODIFY_PHONE_STATE"
@@ -899,11 +877,11 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Context;->enforceCallingOrSelfPermission(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 150
+    .line 138
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsService;->mImsService:Lcom/mediatek/ims/ImsService;
 
     invoke-virtual {v0, p1, p2}, Lcom/mediatek/ims/ImsService;->updateRadioState(II)V
 
-    .line 151
+    .line 139
     return-void
 .end method

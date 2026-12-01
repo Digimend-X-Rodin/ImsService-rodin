@@ -5,12 +5,12 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nUuidJVM.kt\nKotlin\n*S Kotlin\n*F\n+ 1 UuidJVM.kt\nkotlin/uuid/UuidKt__UuidJVMKt\n*L\n1#1,257:1\n257#1:258\n257#1:259\n257#1:260\n257#1:261\n257#1:262\n257#1:263\n257#1:264\n257#1:265\n*S KotlinDebug\n*F\n+ 1 UuidJVM.kt\nkotlin/uuid/UuidKt__UuidJVMKt\n*L\n119#1:258\n120#1:259\n164#1:260\n165#1:261\n204#1:262\n205#1:263\n251#1:264\n252#1:265\n*E\n"
+    value = "SMAP\nUuidJVM.kt\nKotlin\n*S Kotlin\n*F\n+ 1 UuidJVM.kt\nkotlin/uuid/UuidKt__UuidJVMKt\n*L\n1#1,277:1\n277#1:278\n277#1:279\n277#1:280\n277#1:281\n277#1:282\n277#1:283\n277#1:284\n277#1:285\n*S KotlinDebug\n*F\n+ 1 UuidJVM.kt\nkotlin/uuid/UuidKt__UuidJVMKt\n*L\n139#1:278\n140#1:279\n184#1:280\n185#1:281\n224#1:282\n225#1:283\n271#1:284\n272#1:285\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
     d1 = {
-        "\u0000,\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\u0002\n\u0002\u0010\t\n\u0000\u001a\u0008\u0010\u0000\u001a\u00020\u0001H\u0001\u001a\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0001H\u0001\u001a\r\u0010\u0005\u001a\u00020\u0001*\u00020\u0006H\u0087\u0008\u001a\r\u0010\u0007\u001a\u00020\u0006*\u00020\u0001H\u0087\u0008\u001a\u000c\u0010\u0008\u001a\u00020\u0001*\u00020\tH\u0007\u001a\u0014\u0010\u0008\u001a\u00020\u0001*\u00020\t2\u0006\u0010\n\u001a\u00020\u000bH\u0007\u001a\u0014\u0010\u000c\u001a\u00020\t*\u00020\t2\u0006\u0010\u0004\u001a\u00020\u0001H\u0007\u001a\u001c\u0010\u000c\u001a\u00020\t*\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\u0004\u001a\u00020\u0001H\u0007\u001a\r\u0010\r\u001a\u00020\u000e*\u00020\u000eH\u0080\u0008\u00a8\u0006\u000f"
+        "\u0000@\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0010\t\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0008\n\u0002\u0010\u000e\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u001a\u0008\u0010\u0000\u001a\u00020\u0001H\u0001\u001a\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0001H\u0001\u001a\u0014\u0010\u0005\u001a\u00020\u0006*\u00020\u00072\u0006\u0010\u0008\u001a\u00020\tH\u0001\u001a,\u0010\n\u001a\u00020\u000b*\u00020\u00062\u0006\u0010\u000c\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\t2\u0006\u0010\u000e\u001a\u00020\t2\u0006\u0010\u000f\u001a\u00020\tH\u0001\u001a\u001c\u0010\u0010\u001a\u00020\u000b*\u00020\u00072\u0006\u0010\u0008\u001a\u00020\t2\u0006\u0010\u0011\u001a\u00020\u0006H\u0001\u001a\u0010\u0010\u0012\u001a\u00020\u00012\u0006\u0010\u0013\u001a\u00020\u0014H\u0001\u001a\u0010\u0010\u0015\u001a\u00020\u00012\u0006\u0010\u0016\u001a\u00020\u0014H\u0001\u001a\r\u0010\u0017\u001a\u00020\u0001*\u00020\u0018H\u0087\u0008\u001a\r\u0010\u0019\u001a\u00020\u0018*\u00020\u0001H\u0087\u0008\u001a\u000c\u0010\u001a\u001a\u00020\u0001*\u00020\u001bH\u0007\u001a\u0014\u0010\u001a\u001a\u00020\u0001*\u00020\u001b2\u0006\u0010\u0008\u001a\u00020\tH\u0007\u001a\u0014\u0010\u001c\u001a\u00020\u001b*\u00020\u001b2\u0006\u0010\u0004\u001a\u00020\u0001H\u0007\u001a\u001c\u0010\u001c\u001a\u00020\u001b*\u00020\u001b2\u0006\u0010\u0008\u001a\u00020\t2\u0006\u0010\u0004\u001a\u00020\u0001H\u0007\u001a\r\u0010\u001d\u001a\u00020\u0006*\u00020\u0006H\u0080\u0008\u00a8\u0006\u001e"
     }
     d2 = {
         "secureRandomUuid",
@@ -18,22 +18,37 @@
         "serializedUuid",
         "",
         "uuid",
+        "getLongAt",
+        "",
+        "",
+        "index",
+        "",
+        "formatBytesInto",
+        "",
+        "dst",
+        "dstOffset",
+        "startIndex",
+        "endIndex",
+        "setLongAt",
+        "value",
+        "uuidParseHexDash",
+        "hexDashString",
+        "",
+        "uuidParseHex",
+        "hexString",
         "toKotlinUuid",
         "Ljava/util/UUID;",
         "toJavaUuid",
         "getUuid",
         "Ljava/nio/ByteBuffer;",
-        "index",
-        "",
         "putUuid",
         "reverseBytes",
-        "",
         "kotlin-stdlib"
     }
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -50,6 +65,41 @@
     return-void
 .end method
 
+.method public static final formatBytesInto(J[BIII)V
+    .locals 1
+    .param p0, "$this$formatBytesInto"    # J
+    .param p2, "dst"    # [B
+    .param p3, "dstOffset"    # I
+    .param p4, "startIndex"    # I
+    .param p5, "endIndex"    # I
+
+    const-string v0, "dst"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 62
+    invoke-static/range {p0 .. p5}, Lkotlin/uuid/UuidKt;->formatBytesIntoCommonImpl(J[BIII)V
+
+    return-void
+.end method
+
+.method public static final getLongAt([BI)J
+    .locals 2
+    .param p0, "$this$getLongAt"    # [B
+    .param p1, "index"    # I
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 58
+    invoke-static {p0, p1}, Lkotlin/uuid/UuidKt;->getLongAtCommonImpl([BI)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
 .method public static final getUuid(Ljava/nio/ByteBuffer;)Lkotlin/uuid/Uuid;
     .locals 7
     .param p0, "$this$getUuid"    # Ljava/nio/ByteBuffer;
@@ -58,7 +108,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 113
+    .line 133
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->position()I
 
     move-result v0
@@ -71,18 +121,18 @@
 
     if-ge v0, v1, :cond_1
 
-    .line 116
+    .line 136
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->getLong()J
 
     move-result-wide v0
 
-    .line 117
+    .line 137
     .local v0, "msb":J
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->getLong()J
 
     move-result-wide v2
 
-    .line 118
+    .line 138
     .local v2, "lsb":J
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->order()Ljava/nio/ByteOrder;
 
@@ -96,41 +146,41 @@
 
     if-eqz v4, :cond_0
 
-    .line 119
+    .line 139
     move-wide v4, v0
 
     .local v4, "$this$reverseBytes$iv":J
     const/4 v6, 0x0
 
-    .line 258
+    .line 278
     .local v6, "$i$f$reverseBytes":I
     invoke-static {v4, v5}, Ljava/lang/Long;->reverseBytes(J)J
 
     move-result-wide v4
 
-    .line 119
+    .line 139
     .end local v4    # "$this$reverseBytes$iv":J
     .end local v6    # "$i$f$reverseBytes":I
     move-wide v0, v4
 
-    .line 120
+    .line 140
     move-wide v4, v2
 
     .restart local v4    # "$this$reverseBytes$iv":J
     const/4 v6, 0x0
 
-    .line 259
+    .line 279
     .restart local v6    # "$i$f$reverseBytes":I
     invoke-static {v4, v5}, Ljava/lang/Long;->reverseBytes(J)J
 
     move-result-wide v4
 
-    .line 120
+    .line 140
     .end local v4    # "$this$reverseBytes$iv":J
     .end local v6    # "$i$f$reverseBytes":I
     move-wide v2, v4
 
-    .line 122
+    .line 142
     :cond_0
     sget-object v4, Lkotlin/uuid/Uuid;->Companion:Lkotlin/uuid/Uuid$Companion;
 
@@ -140,7 +190,7 @@
 
     return-object v4
 
-    .line 114
+    .line 134
     .end local v0    # "msb":J
     .end local v2    # "lsb":J
     :cond_1
@@ -160,10 +210,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 156
+    .line 176
     if-ltz p1, :cond_2
 
-    .line 158
+    .line 178
     add-int/lit8 v0, p1, 0xf
 
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->limit()I
@@ -172,12 +222,12 @@
 
     if-ge v0, v1, :cond_1
 
-    .line 161
+    .line 181
     invoke-virtual {p0, p1}, Ljava/nio/ByteBuffer;->getLong(I)J
 
     move-result-wide v0
 
-    .line 162
+    .line 182
     .local v0, "msb":J
     add-int/lit8 v2, p1, 0x8
 
@@ -185,7 +235,7 @@
 
     move-result-wide v2
 
-    .line 163
+    .line 183
     .local v2, "lsb":J
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->order()Ljava/nio/ByteOrder;
 
@@ -199,41 +249,41 @@
 
     if-eqz v4, :cond_0
 
-    .line 164
+    .line 184
     move-wide v4, v0
 
     .local v4, "$this$reverseBytes$iv":J
     const/4 v6, 0x0
 
-    .line 260
+    .line 280
     .local v6, "$i$f$reverseBytes":I
     invoke-static {v4, v5}, Ljava/lang/Long;->reverseBytes(J)J
 
     move-result-wide v4
 
-    .line 164
+    .line 184
     .end local v4    # "$this$reverseBytes$iv":J
     .end local v6    # "$i$f$reverseBytes":I
     move-wide v0, v4
 
-    .line 165
+    .line 185
     move-wide v4, v2
 
     .restart local v4    # "$this$reverseBytes$iv":J
     const/4 v6, 0x0
 
-    .line 261
+    .line 281
     .restart local v6    # "$i$f$reverseBytes":I
     invoke-static {v4, v5}, Ljava/lang/Long;->reverseBytes(J)J
 
     move-result-wide v4
 
-    .line 165
+    .line 185
     .end local v4    # "$this$reverseBytes$iv":J
     .end local v6    # "$i$f$reverseBytes":I
     move-wide v2, v4
 
-    .line 167
+    .line 187
     :cond_0
     sget-object v4, Lkotlin/uuid/Uuid;->Companion:Lkotlin/uuid/Uuid$Companion;
 
@@ -243,7 +293,7 @@
 
     return-object v4
 
-    .line 159
+    .line 179
     .end local v0    # "msb":J
     .end local v2    # "lsb":J
     :cond_1
@@ -291,7 +341,7 @@
 
     throw v0
 
-    .line 157
+    .line 177
     :cond_2
     new-instance v0, Ljava/lang/IndexOutOfBoundsException;
 
@@ -332,7 +382,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 241
+    .line 261
     invoke-virtual {p2}, Lkotlin/uuid/Uuid;->getMostSignificantBits()J
 
     move-result-wide v0
@@ -345,11 +395,11 @@
     .local v2, "lsb":J
     const/4 v4, 0x0
 
-    .line 242
+    .line 262
     .local v4, "$i$a$-toLongs-UuidKt__UuidJVMKt$putUuid$2":I
     if-ltz p1, :cond_2
 
-    .line 244
+    .line 264
     add-int/lit8 v5, p1, 0xf
 
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->limit()I
@@ -358,7 +408,7 @@
 
     if-ge v5, v6, :cond_1
 
-    .line 247
+    .line 267
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->order()Ljava/nio/ByteOrder;
 
     move-result-object v5
@@ -371,10 +421,10 @@
 
     if-eqz v5, :cond_0
 
-    .line 248
+    .line 268
     invoke-virtual {p0, p1, v0, v1}, Ljava/nio/ByteBuffer;->putLong(IJ)Ljava/nio/ByteBuffer;
 
-    .line 249
+    .line 269
     add-int/lit8 v5, p1, 0x8
 
     invoke-virtual {p0, v5, v2, v3}, Ljava/nio/ByteBuffer;->putLong(IJ)Ljava/nio/ByteBuffer;
@@ -383,25 +433,25 @@
 
     goto :goto_0
 
-    .line 251
+    .line 271
     :cond_0
     move-wide v5, v0
 
     .local v5, "$this$reverseBytes$iv":J
     const/4 v7, 0x0
 
-    .line 264
+    .line 284
     .local v7, "$i$f$reverseBytes":I
     invoke-static {v5, v6}, Ljava/lang/Long;->reverseBytes(J)J
 
     move-result-wide v5
 
-    .line 251
+    .line 271
     .end local v5    # "$this$reverseBytes$iv":J
     .end local v7    # "$i$f$reverseBytes":I
     invoke-virtual {p0, p1, v5, v6}, Ljava/nio/ByteBuffer;->putLong(IJ)Ljava/nio/ByteBuffer;
 
-    .line 252
+    .line 272
     add-int/lit8 v5, p1, 0x8
 
     move-wide v6, v2
@@ -409,24 +459,24 @@
     .local v6, "$this$reverseBytes$iv":J
     const/4 v8, 0x0
 
-    .line 265
+    .line 285
     .local v8, "$i$f$reverseBytes":I
     invoke-static {v6, v7}, Ljava/lang/Long;->reverseBytes(J)J
 
     move-result-wide v6
 
-    .line 252
+    .line 272
     .end local v6    # "$this$reverseBytes$iv":J
     .end local v8    # "$i$f$reverseBytes":I
     invoke-virtual {p0, v5, v6, v7}, Ljava/nio/ByteBuffer;->putLong(IJ)Ljava/nio/ByteBuffer;
 
     move-result-object v5
 
-    .line 253
+    .line 273
     :goto_0
     nop
 
-    .line 241
+    .line 261
     .end local v0    # "msb":J
     .end local v2    # "lsb":J
     .end local v4    # "$i$a$-toLongs-UuidKt__UuidJVMKt$putUuid$2":I
@@ -434,10 +484,10 @@
 
     invoke-static {v5, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 254
+    .line 274
     return-object v5
 
-    .line 245
+    .line 265
     .restart local v0    # "msb":J
     .restart local v2    # "lsb":J
     .restart local v4    # "$i$a$-toLongs-UuidKt__UuidJVMKt$putUuid$2":I
@@ -486,7 +536,7 @@
 
     throw v5
 
-    .line 243
+    .line 263
     :cond_2
     new-instance v5, Ljava/lang/IndexOutOfBoundsException;
 
@@ -526,7 +576,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 196
+    .line 216
     invoke-virtual {p1}, Lkotlin/uuid/Uuid;->getMostSignificantBits()J
 
     move-result-wide v0
@@ -539,7 +589,7 @@
     .local v2, "lsb":J
     const/4 v4, 0x0
 
-    .line 197
+    .line 217
     .local v4, "$i$a$-toLongs-UuidKt__UuidJVMKt$putUuid$1":I
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->position()I
 
@@ -553,7 +603,7 @@
 
     if-ge v5, v6, :cond_1
 
-    .line 200
+    .line 220
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->order()Ljava/nio/ByteOrder;
 
     move-result-object v5
@@ -566,58 +616,58 @@
 
     if-eqz v5, :cond_0
 
-    .line 201
+    .line 221
     invoke-virtual {p0, v0, v1}, Ljava/nio/ByteBuffer;->putLong(J)Ljava/nio/ByteBuffer;
 
-    .line 202
+    .line 222
     invoke-virtual {p0, v2, v3}, Ljava/nio/ByteBuffer;->putLong(J)Ljava/nio/ByteBuffer;
 
     move-result-object v5
 
     goto :goto_0
 
-    .line 204
+    .line 224
     :cond_0
     move-wide v5, v0
 
     .local v5, "$this$reverseBytes$iv":J
     const/4 v7, 0x0
 
-    .line 262
+    .line 282
     .local v7, "$i$f$reverseBytes":I
     invoke-static {v5, v6}, Ljava/lang/Long;->reverseBytes(J)J
 
     move-result-wide v5
 
-    .line 204
+    .line 224
     .end local v5    # "$this$reverseBytes$iv":J
     .end local v7    # "$i$f$reverseBytes":I
     invoke-virtual {p0, v5, v6}, Ljava/nio/ByteBuffer;->putLong(J)Ljava/nio/ByteBuffer;
 
-    .line 205
+    .line 225
     move-wide v5, v2
 
     .restart local v5    # "$this$reverseBytes$iv":J
     const/4 v7, 0x0
 
-    .line 263
+    .line 283
     .restart local v7    # "$i$f$reverseBytes":I
     invoke-static {v5, v6}, Ljava/lang/Long;->reverseBytes(J)J
 
     move-result-wide v5
 
-    .line 205
+    .line 225
     .end local v5    # "$this$reverseBytes$iv":J
     .end local v7    # "$i$f$reverseBytes":I
     invoke-virtual {p0, v5, v6}, Ljava/nio/ByteBuffer;->putLong(J)Ljava/nio/ByteBuffer;
 
     move-result-object v5
 
-    .line 206
+    .line 226
     :goto_0
     nop
 
-    .line 196
+    .line 216
     .end local v0    # "msb":J
     .end local v2    # "lsb":J
     .end local v4    # "$i$a$-toLongs-UuidKt__UuidJVMKt$putUuid$1":I
@@ -625,10 +675,10 @@
 
     invoke-static {v5, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 207
+    .line 227
     return-object v5
 
-    .line 198
+    .line 218
     .restart local v0    # "msb":J
     .restart local v2    # "lsb":J
     .restart local v4    # "$i$a$-toLongs-UuidKt__UuidJVMKt$putUuid$1":I
@@ -646,7 +696,7 @@
 
     const/4 v0, 0x0
 
-    .line 257
+    .line 277
     .local v0, "$i$f$reverseBytes":I
     invoke-static {p0, p1}, Ljava/lang/Long;->reverseBytes(J)J
 
@@ -705,6 +755,22 @@
     return-object v0
 .end method
 
+.method public static final setLongAt([BIJ)V
+    .locals 1
+    .param p0, "$this$setLongAt"    # [B
+    .param p1, "index"    # I
+    .param p2, "value"    # J
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 66
+    invoke-static {p0, p1, p2, p3}, Lkotlin/uuid/UuidKt;->setLongAtCommonImpl([BIJ)V
+
+    return-void
+.end method
+
 .method public static final toJavaUuid(Lkotlin/uuid/Uuid;)Ljava/util/UUID;
     .locals 7
     .param p0, "$this$toJavaUuid"    # Lkotlin/uuid/Uuid;
@@ -715,7 +781,7 @@
 
     const/4 v0, 0x0
 
-    .line 82
+    .line 102
     .local v0, "$i$f$toJavaUuid":I
     invoke-virtual {p0}, Lkotlin/uuid/Uuid;->getMostSignificantBits()J
 
@@ -729,19 +795,19 @@
     .local v3, "leastSignificantBits":J
     const/4 v5, 0x0
 
-    .line 83
+    .line 103
     .local v5, "$i$a$-toLongs-UuidKt__UuidJVMKt$toJavaUuid$1":I
     new-instance v6, Ljava/util/UUID;
 
     invoke-direct {v6, v1, v2, v3, v4}, Ljava/util/UUID;-><init>(JJ)V
 
-    .line 82
+    .line 102
     .end local v1    # "mostSignificantBits":J
     .end local v3    # "leastSignificantBits":J
     .end local v5    # "$i$a$-toLongs-UuidKt__UuidJVMKt$toJavaUuid$1":I
     nop
 
-    .line 84
+    .line 104
     return-object v6
 .end method
 
@@ -755,7 +821,7 @@
 
     const/4 v0, 0x0
 
-    .line 69
+    .line 89
     .local v0, "$i$f$toKotlinUuid":I
     sget-object v1, Lkotlin/uuid/Uuid;->Companion:Lkotlin/uuid/Uuid$Companion;
 
@@ -772,4 +838,36 @@
     move-result-object v1
 
     return-object v1
+.end method
+
+.method public static final uuidParseHex(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+    .locals 1
+    .param p0, "hexString"    # Ljava/lang/String;
+
+    const-string v0, "hexString"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 74
+    invoke-static {p0}, Lkotlin/uuid/UuidKt;->uuidParseHexCommonImpl(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static final uuidParseHexDash(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+    .locals 1
+    .param p0, "hexDashString"    # Ljava/lang/String;
+
+    const-string v0, "hexDashString"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 70
+    invoke-static {p0}, Lkotlin/uuid/UuidKt;->uuidParseHexDashCommonImpl(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+
+    move-result-object v0
+
+    return-object v0
 .end method

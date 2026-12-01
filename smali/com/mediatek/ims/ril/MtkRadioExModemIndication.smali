@@ -61,7 +61,7 @@
     .locals 1
 
     .line 45
-    const-string v0, "2cdec96ea1c35ef811fd16a086f3b62c2811b3dd"
+    const-string v0, "343450221c89bcee3b0e260bb10c69390c3cb226"
 
     return-object v0
 .end method
@@ -70,7 +70,7 @@
     .locals 1
 
     .line 50
-    const/4 v0, 0x3
+    const/4 v0, 0x5
 
     return v0
 .end method

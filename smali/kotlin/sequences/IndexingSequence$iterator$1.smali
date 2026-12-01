@@ -52,7 +52,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -84,10 +84,10 @@
         }
     .end annotation
 
-    .line 249
+    .line 282
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 250
+    .line 283
     invoke-static {p1}, Lkotlin/sequences/IndexingSequence;->access$getSequence$p(Lkotlin/sequences/IndexingSequence;)Lkotlin/sequences/Sequence;
 
     move-result-object v0
@@ -98,7 +98,7 @@
 
     iput-object v0, p0, Lkotlin/sequences/IndexingSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
-    .line 249
+    .line 282
     return-void
 .end method
 
@@ -107,7 +107,7 @@
 .method public final getIndex()I
     .locals 1
 
-    .line 251
+    .line 284
     iget v0, p0, Lkotlin/sequences/IndexingSequence$iterator$1;->index:I
 
     return v0
@@ -123,7 +123,7 @@
         }
     .end annotation
 
-    .line 250
+    .line 283
     iget-object v0, p0, Lkotlin/sequences/IndexingSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     return-object v0
@@ -132,7 +132,7 @@
 .method public hasNext()Z
     .locals 1
 
-    .line 257
+    .line 290
     iget-object v0, p0, Lkotlin/sequences/IndexingSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -145,7 +145,7 @@
 .method public bridge synthetic next()Ljava/lang/Object;
     .locals 1
 
-    .line 249
+    .line 282
     invoke-virtual {p0}, Lkotlin/sequences/IndexingSequence$iterator$1;->next()Lkotlin/collections/IndexedValue;
 
     move-result-object v0
@@ -163,7 +163,7 @@
         }
     .end annotation
 
-    .line 253
+    .line 286
     new-instance v0, Lkotlin/collections/IndexedValue;
 
     iget v1, p0, Lkotlin/sequences/IndexingSequence$iterator$1;->index:I
@@ -204,7 +204,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 251
+    .line 284
     iput p1, p0, Lkotlin/sequences/IndexingSequence$iterator$1;->index:I
 
     return-void

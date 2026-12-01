@@ -40,7 +40,7 @@
 .method private static synthetic $values()[Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
     .locals 5
 
-    .line 332
+    .line 307
     sget-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->WFC_SETTING_WIFI_UEMAC:Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
     sget-object v1, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->WFC_SETTING_LOCATION_SETTING:Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
@@ -61,7 +61,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 333
+    .line 308
     new-instance v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
     const-string v1, "WFC_SETTING_WIFI_UEMAC"
@@ -72,7 +72,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->WFC_SETTING_WIFI_UEMAC:Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
-    .line 334
+    .line 309
     new-instance v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
     const-string v1, "WFC_SETTING_LOCATION_SETTING"
@@ -83,7 +83,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->WFC_SETTING_LOCATION_SETTING:Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
-    .line 335
+    .line 310
     new-instance v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
     const-string v1, "WFC_SETTING_WIFI_CONN_STATE"
@@ -94,7 +94,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->WFC_SETTING_WIFI_CONN_STATE:Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
-    .line 336
+    .line 311
     new-instance v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
     const-string v1, "WFC_SETTING_PACKET_FORWARD"
@@ -105,7 +105,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->WFC_SETTING_PACKET_FORWARD:Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
-    .line 337
+    .line 312
     new-instance v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
     const-string v1, "WFC_SETTING_WIFI_APM_STATE"
@@ -116,7 +116,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->WFC_SETTING_WIFI_APM_STATE:Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
-    .line 332
+    .line 307
     invoke-static {}, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->$values()[Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
     move-result-object v0
@@ -145,7 +145,7 @@
         }
     .end annotation
 
-    .line 332
+    .line 307
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     return-void
@@ -163,7 +163,7 @@
         }
     .end annotation
 
-    .line 332
+    .line 307
     const-class v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
     invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
@@ -178,7 +178,7 @@
 .method public static values()[Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
     .locals 1
 
-    .line 332
+    .line 307
     sget-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->$VALUES:[Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;
 
     invoke-virtual {v0}, [Lcom/mediatek/wfo/ril/MwiRIL$WfcConfigType;->clone()Ljava/lang/Object;

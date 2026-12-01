@@ -51,7 +51,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -80,15 +80,15 @@
         }
     .end annotation
 
-    .line 91
+    .line 96
     iput-object p1, p0, Lkotlin/collections/AbstractList$ListIteratorImpl;->this$0:Lkotlin/collections/AbstractList;
 
     invoke-direct {p0, p1}, Lkotlin/collections/AbstractList$IteratorImpl;-><init>(Lkotlin/collections/AbstractList;)V
 
-    .line 93
+    .line 98
     nop
 
-    .line 94
+    .line 99
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     iget-object v1, p0, Lkotlin/collections/AbstractList$ListIteratorImpl;->this$0:Lkotlin/collections/AbstractList;
@@ -99,13 +99,13 @@
 
     invoke-virtual {v0, p2, v1}, Lkotlin/collections/AbstractList$Companion;->checkPositionIndex$kotlin_stdlib(II)V
 
-    .line 95
+    .line 100
     invoke-virtual {p0, p2}, Lkotlin/collections/AbstractList$ListIteratorImpl;->setIndex(I)V
 
-    .line 96
+    .line 101
     nop
 
-    .line 91
+    .line 96
     return-void
 .end method
 
@@ -131,7 +131,7 @@
 .method public hasPrevious()Z
     .locals 1
 
-    .line 98
+    .line 103
     invoke-virtual {p0}, Lkotlin/collections/AbstractList$ListIteratorImpl;->getIndex()I
 
     move-result v0
@@ -152,7 +152,7 @@
 .method public nextIndex()I
     .locals 1
 
-    .line 100
+    .line 105
     invoke-virtual {p0}, Lkotlin/collections/AbstractList$ListIteratorImpl;->getIndex()I
 
     move-result v0
@@ -168,14 +168,14 @@
         }
     .end annotation
 
-    .line 103
+    .line 108
     invoke-virtual {p0}, Lkotlin/collections/AbstractList$ListIteratorImpl;->hasPrevious()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 104
+    .line 109
     iget-object v0, p0, Lkotlin/collections/AbstractList$ListIteratorImpl;->this$0:Lkotlin/collections/AbstractList;
 
     invoke-virtual {p0}, Lkotlin/collections/AbstractList$ListIteratorImpl;->getIndex()I
@@ -196,7 +196,7 @@
 
     return-object v0
 
-    .line 103
+    .line 108
     :cond_0
     new-instance v0, Ljava/util/NoSuchElementException;
 
@@ -208,7 +208,7 @@
 .method public previousIndex()I
     .locals 1
 
-    .line 107
+    .line 112
     invoke-virtual {p0}, Lkotlin/collections/AbstractList$ListIteratorImpl;->getIndex()I
 
     move-result v0

@@ -39,7 +39,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -396,7 +396,13 @@
     if-eqz p3, :cond_1
 
     .line 127
-    sget-object p2, Ljava/math/MathContext;->UNLIMITED:Ljava/math/MathContext;
+    sget-object p3, Ljava/math/MathContext;->UNLIMITED:Ljava/math/MathContext;
+
+    const-string p4, "UNLIMITED"
+
+    invoke-static {p3, p4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    move-object p2, p3
 
     .line 125
     :cond_1

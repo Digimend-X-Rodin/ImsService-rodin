@@ -31,7 +31,7 @@
         }
     .end annotation
 
-    .line 1474
+    .line 1606
     iput-object p1, p0, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
@@ -46,7 +46,7 @@
     .param p1, "context"    # Landroid/content/Context;
     .param p2, "intent"    # Landroid/content/Intent;
 
-    .line 1477
+    .line 1609
     move-object/from16 v1, p0
 
     move-object/from16 v2, p2
@@ -61,7 +61,7 @@
 
     goto/16 :goto_4
 
-    .line 1480
+    .line 1612
     :cond_0
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
@@ -89,7 +89,7 @@
 
     invoke-virtual {v0, v3}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->log(Ljava/lang/String;)V
 
-    .line 1481
+    .line 1613
     invoke-virtual {v2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
     move-result-object v0
@@ -102,17 +102,17 @@
 
     if-eqz v0, :cond_4
 
-    .line 1482
+    .line 1614
     const-string v0, "android.telephony.extra.NETWORK_COUNTRY"
 
-    .line 1483
+    .line 1615
     invoke-virtual {v2, v0}, Landroid/content/Intent;->getExtra(Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Ljava/lang/String;
 
-    .line 1484
+    .line 1616
     .local v0, "lowerCaseCountryCode":Ljava/lang/String;
     const/16 v3, 0xbbd
 
@@ -124,12 +124,12 @@
 
     if-nez v4, :cond_2
 
-    .line 1485
+    .line 1617
     invoke-virtual {v0}, Ljava/lang/String;->toUpperCase()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 1486
+    .line 1618
     .local v4, "isoCountryCode":Ljava/lang/String;
     const-string v5, "ImsLocationHandler"
 
@@ -153,7 +153,7 @@
 
     invoke-static {v5, v6}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1487
+    .line 1619
     iget-object v5, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-static {v5}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$misCtaNotAllow(Lcom/mediatek/wfo/impl/ImsLocationHandler;)Z
@@ -162,7 +162,7 @@
 
     if-nez v5, :cond_1
 
-    .line 1488
+    .line 1620
     iget-object v5, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-virtual {v5, v3, v4}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
@@ -171,12 +171,12 @@
 
     invoke-virtual {v3}, Landroid/os/Message;->sendToTarget()V
 
-    .line 1490
+    .line 1622
     .end local v4    # "isoCountryCode":Ljava/lang/String;
     :cond_1
     goto :goto_0
 
-    .line 1491
+    .line 1623
     :cond_2
     const-string v4, "ImsLocationHandler"
 
@@ -184,17 +184,17 @@
 
     invoke-static {v4, v5}, Landroid/telephony/Rlog;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1493
+    .line 1625
     const-string v4, "android.telephony.extra.LAST_KNOWN_NETWORK_COUNTRY"
 
-    .line 1494
+    .line 1626
     invoke-virtual {v2, v4}, Landroid/content/Intent;->getExtra(Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v4
 
     check-cast v4, Ljava/lang/String;
 
-    .line 1495
+    .line 1627
     .local v4, "lastKnownCountryCode":Ljava/lang/String;
     if-eqz v4, :cond_3
 
@@ -206,19 +206,19 @@
 
     iget-object v5, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
-    .line 1496
+    .line 1628
     invoke-static {v5}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$mgetAirplaneModeFromSettings(Lcom/mediatek/wfo/impl/ImsLocationHandler;)Z
 
     move-result v5
 
     if-eqz v5, :cond_3
 
-    .line 1497
+    .line 1629
     invoke-virtual {v4}, Ljava/lang/String;->toUpperCase()Ljava/lang/String;
 
     move-result-object v5
 
-    .line 1498
+    .line 1630
     .local v5, "isoCountryCode":Ljava/lang/String;
     const-string v6, "ImsLocationHandler"
 
@@ -242,7 +242,7 @@
 
     invoke-static {v6, v7}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1499
+    .line 1631
     iget-object v6, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-virtual {v6, v3, v5}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
@@ -251,7 +251,7 @@
 
     invoke-virtual {v3}, Landroid/os/Message;->sendToTarget()V
 
-    .line 1502
+    .line 1634
     .end local v0    # "lowerCaseCountryCode":Ljava/lang/String;
     .end local v4    # "lastKnownCountryCode":Ljava/lang/String;
     .end local v5    # "isoCountryCode":Ljava/lang/String;
@@ -272,14 +272,14 @@
 
     if-eqz v0, :cond_5
 
-    .line 1503
+    .line 1635
     const-string v0, "ImsLocationHandler"
 
     const-string v3, "LocationManager.MODE_CHANGED_ACTION"
 
     invoke-static {v0, v3}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1504
+    .line 1636
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     const/16 v3, 0xbc1
@@ -292,7 +292,7 @@
 
     goto/16 :goto_3
 
-    .line 1505
+    .line 1637
     :cond_5
     invoke-virtual {v2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
@@ -306,7 +306,7 @@
 
     if-eqz v0, :cond_8
 
-    .line 1506
+    .line 1638
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$fgetmLocationManager(Lcom/mediatek/wfo/impl/ImsLocationHandler;)Landroid/location/LocationManager;
@@ -315,12 +315,12 @@
 
     const-string v3, "network"
 
-    .line 1507
+    .line 1639
     invoke-virtual {v0, v3}, Landroid/location/LocationManager;->isProviderEnabled(Ljava/lang/String;)Z
 
     move-result v3
 
-    .line 1508
+    .line 1640
     .local v3, "isNlpEnabled":Z
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
@@ -330,7 +330,7 @@
 
     monitor-enter v4
 
-    .line 1509
+    .line 1641
     :try_start_0
     const-string v0, "ImsLocationHandler"
 
@@ -370,7 +370,7 @@
 
     invoke-static {v0, v5}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1511
+    .line 1643
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$fgetmLocationTimeout(Lcom/mediatek/wfo/impl/ImsLocationHandler;)Z
@@ -381,7 +381,7 @@
 
     if-eqz v3, :cond_7
 
-    .line 1513
+    .line 1645
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$fgetmLocationRequestRegistered(Lcom/mediatek/wfo/impl/ImsLocationHandler;)Z
@@ -390,16 +390,16 @@
 
     if-eqz v0, :cond_6
 
-    .line 1514
+    .line 1646
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$mcancelNetworkLocationRequest(Lcom/mediatek/wfo/impl/ImsLocationHandler;)V
 
-    .line 1517
+    .line 1649
     :cond_6
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
-    const/16 v5, 0xbc5
+    const/16 v5, 0xbc3
 
     invoke-virtual {v0, v5}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->obtainMessage(I)Landroid/os/Message;
 
@@ -407,15 +407,15 @@
 
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 1519
+    .line 1651
     :cond_7
     monitor-exit v4
 
-    .line 1521
+    .line 1653
     .end local v3    # "isNlpEnabled":Z
     goto/16 :goto_3
 
-    .line 1519
+    .line 1651
     .restart local v3    # "isNlpEnabled":Z
     :catchall_0
     move-exception v0
@@ -426,7 +426,7 @@
 
     throw v0
 
-    .line 1521
+    .line 1653
     .end local v3    # "isNlpEnabled":Z
     :cond_8
     invoke-virtual {v2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
@@ -447,14 +447,14 @@
 
     if-eqz v0, :cond_c
 
-    .line 1523
+    .line 1655
     const-string v0, "phone"
 
     invoke-virtual {v2, v0, v5}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
     move-result v8
 
-    .line 1524
+    .line 1656
     .local v8, "phoneId":I
     if-ltz v8, :cond_b
 
@@ -462,7 +462,7 @@
 
     goto :goto_1
 
-    .line 1527
+    .line 1659
     :cond_9
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
@@ -502,7 +502,7 @@
 
     invoke-virtual {v0, v4}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->log(Ljava/lang/String;)V
 
-    .line 1529
+    .line 1661
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$fgetmLocationRequestRegistered(Lcom/mediatek/wfo/impl/ImsLocationHandler;)Z
@@ -527,7 +527,7 @@
 
     if-nez v0, :cond_a
 
-    .line 1530
+    .line 1662
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     const-string v4, "mtk_carrier_wfc_get_location_always"
@@ -536,16 +536,16 @@
 
     move-result v0
 
-    .line 1531
+    .line 1663
     .local v0, "isGetLocAlways":Z
     if-eqz v0, :cond_a
 
-    .line 1532
+    .line 1664
     iget-object v3, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-static {v3}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$mcancelNetworkLocationRequest(Lcom/mediatek/wfo/impl/ImsLocationHandler;)V
 
-    .line 1533
+    .line 1665
     iget-object v3, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     new-instance v6, Lcom/mediatek/wfo/impl/ImsLocationHandler$LocationInfo;
@@ -566,19 +566,19 @@
 
     invoke-static {v3, v6}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$mdispatchLocationRequest(Lcom/mediatek/wfo/impl/ImsLocationHandler;Lcom/mediatek/wfo/impl/ImsLocationHandler$LocationInfo;)V
 
-    .line 1536
+    .line 1668
     .end local v0    # "isGetLocAlways":Z
     .end local v8    # "phoneId":I
     :cond_a
     goto/16 :goto_3
 
-    .line 1525
+    .line 1657
     .restart local v8    # "phoneId":I
     :cond_b
     :goto_1
     return-void
 
-    .line 1536
+    .line 1668
     .end local v8    # "phoneId":I
     :cond_c
     const-string v0, "com.android.intent.action.IMS_FEATURE_CHANGED"
@@ -595,21 +595,21 @@
 
     if-eqz v0, :cond_e
 
-    .line 1538
+    .line 1670
     const-string v0, "ImsLocationHandler"
 
     const-string v4, "Ims Config changed"
 
     invoke-static {v0, v4}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1539
+    .line 1671
     const-string v0, "item"
 
     invoke-virtual {v2, v0, v5}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
     move-result v0
 
-    .line 1540
+    .line 1672
     .local v0, "feature":I
     const-string v4, "phone_id"
 
@@ -617,7 +617,7 @@
 
     move-result v4
 
-    .line 1541
+    .line 1673
     .local v4, "phoneId":I
     const-string v7, "value"
 
@@ -625,21 +625,21 @@
 
     move-result v5
 
-    .line 1542
+    .line 1674
     .local v5, "status":I
     if-gez v4, :cond_d
 
-    .line 1543
+    .line 1675
     const-string v3, "ImsLocationHandler"
 
     const-string v6, "ignore it for invalid SIM id"
 
     invoke-static {v3, v6}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1544
+    .line 1676
     return-void
 
-    .line 1546
+    .line 1678
     :cond_d
     const/4 v7, 0x3
 
@@ -647,10 +647,10 @@
 
     if-ne v5, v6, :cond_f
 
-    .line 1548
+    .line 1680
     iget-object v6, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
-    const/16 v7, 0xbc6
+    const/16 v7, 0xbc4
 
     invoke-virtual {v6, v7, v4, v3}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->obtainMessage(III)Landroid/os/Message;
 
@@ -660,7 +660,7 @@
 
     goto :goto_2
 
-    .line 1551
+    .line 1683
     .end local v0    # "feature":I
     .end local v4    # "phoneId":I
     .end local v5    # "status":I
@@ -677,12 +677,12 @@
 
     if-eqz v0, :cond_f
 
-    .line 1552
+    .line 1684
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-static {v0, v6}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$msetRedialEcc(Lcom/mediatek/wfo/impl/ImsLocationHandler;Z)V
 
-    .line 1554
+    .line 1686
     iget-object v0, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/ImsLocationHandler;->-$$Nest$fgetmTelephonyManager(Lcom/mediatek/wfo/impl/ImsLocationHandler;)Landroid/telephony/TelephonyManager;
@@ -697,14 +697,14 @@
 
     move-result-object v0
 
-    .line 1555
+    .line 1687
     invoke-virtual {v0}, Landroid/telephony/TelephonyManager;->getCallState()I
 
     move-result v0
 
     if-ne v0, v4, :cond_10
 
-    .line 1556
+    .line 1688
     const-string v0, "incoming_number"
 
     invoke-virtual {v2, v0}, Landroid/content/Intent;->getExtra(Ljava/lang/String;)Ljava/lang/Object;
@@ -713,7 +713,7 @@
 
     check-cast v0, Ljava/lang/String;
 
-    .line 1557
+    .line 1689
     .local v0, "number":Ljava/lang/String;
     iget-object v3, v1, Lcom/mediatek/wfo/impl/ImsLocationHandler$4;->this$0:Lcom/mediatek/wfo/impl/ImsLocationHandler;
 
@@ -725,18 +725,18 @@
 
     goto :goto_3
 
-    .line 1551
+    .line 1683
     .end local v0    # "number":Ljava/lang/String;
     :cond_f
     :goto_2
     nop
 
-    .line 1560
+    .line 1692
     :cond_10
     :goto_3
     return-void
 
-    .line 1478
+    .line 1610
     :cond_11
     :goto_4
     return-void

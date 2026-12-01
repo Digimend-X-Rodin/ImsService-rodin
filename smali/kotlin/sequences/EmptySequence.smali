@@ -30,7 +30,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -57,7 +57,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 44
+    .line 77
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -69,7 +69,7 @@
     .locals 1
     .param p1, "n"    # I
 
-    .line 46
+    .line 79
     sget-object v0, Lkotlin/sequences/EmptySequence;->INSTANCE:Lkotlin/sequences/EmptySequence;
 
     return-object v0
@@ -79,7 +79,7 @@
     .locals 1
     .param p1, "n"    # I
 
-    .line 44
+    .line 77
     invoke-virtual {p0, p1}, Lkotlin/sequences/EmptySequence;->drop(I)Lkotlin/sequences/EmptySequence;
 
     move-result-object v0
@@ -92,7 +92,7 @@
 .method public iterator()Ljava/util/Iterator;
     .locals 1
 
-    .line 45
+    .line 78
     sget-object v0, Lkotlin/collections/EmptyIterator;->INSTANCE:Lkotlin/collections/EmptyIterator;
 
     check-cast v0, Ljava/util/Iterator;
@@ -104,7 +104,7 @@
     .locals 1
     .param p1, "n"    # I
 
-    .line 47
+    .line 80
     sget-object v0, Lkotlin/sequences/EmptySequence;->INSTANCE:Lkotlin/sequences/EmptySequence;
 
     return-object v0
@@ -114,7 +114,7 @@
     .locals 1
     .param p1, "n"    # I
 
-    .line 44
+    .line 77
     invoke-virtual {p0, p1}, Lkotlin/sequences/EmptySequence;->take(I)Lkotlin/sequences/EmptySequence;
 
     move-result-object v0

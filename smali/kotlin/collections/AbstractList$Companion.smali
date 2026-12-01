@@ -56,7 +56,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -67,7 +67,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 110
+    .line 115
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -89,20 +89,20 @@
     .param p2, "endIndex"    # I
     .param p3, "size"    # I
 
-    .line 133
+    .line 138
     const-string v0, "startIndex: "
 
     if-ltz p1, :cond_1
 
     if-gt p2, p3, :cond_1
 
-    .line 136
+    .line 141
     if-gt p1, p2, :cond_0
 
-    .line 139
+    .line 144
     return-void
 
-    .line 137
+    .line 142
     :cond_0
     new-instance v1, Ljava/lang/IllegalArgumentException;
 
@@ -136,7 +136,7 @@
 
     throw v1
 
-    .line 134
+    .line 139
     :cond_1
     new-instance v1, Ljava/lang/IndexOutOfBoundsException;
 
@@ -186,15 +186,15 @@
     .param p1, "index"    # I
     .param p2, "size"    # I
 
-    .line 112
+    .line 117
     if-ltz p1, :cond_0
 
     if-ge p1, p2, :cond_0
 
-    .line 115
+    .line 120
     return-void
 
-    .line 113
+    .line 118
     :cond_0
     new-instance v0, Ljava/lang/IndexOutOfBoundsException;
 
@@ -236,15 +236,15 @@
     .param p1, "index"    # I
     .param p2, "size"    # I
 
-    .line 118
+    .line 123
     if-ltz p1, :cond_0
 
     if-gt p1, p2, :cond_0
 
-    .line 121
+    .line 126
     return-void
 
-    .line 119
+    .line 124
     :cond_0
     new-instance v0, Ljava/lang/IndexOutOfBoundsException;
 
@@ -287,20 +287,20 @@
     .param p2, "toIndex"    # I
     .param p3, "size"    # I
 
-    .line 124
+    .line 129
     const-string v0, "fromIndex: "
 
     if-ltz p1, :cond_1
 
     if-gt p2, p3, :cond_1
 
-    .line 127
+    .line 132
     if-gt p1, p2, :cond_0
 
-    .line 130
+    .line 135
     return-void
 
-    .line 128
+    .line 133
     :cond_0
     new-instance v1, Ljava/lang/IllegalArgumentException;
 
@@ -334,7 +334,7 @@
 
     throw v1
 
-    .line 125
+    .line 130
     :cond_1
     new-instance v1, Ljava/lang/IndexOutOfBoundsException;
 
@@ -384,21 +384,21 @@
     .param p1, "oldCapacity"    # I
     .param p2, "minCapacity"    # I
 
-    .line 146
+    .line 151
     shr-int/lit8 v0, p1, 0x1
 
     add-int/2addr v0, p1
 
-    .line 147
+    .line 152
     .local v0, "newCapacity":I
     sub-int v1, v0, p2
 
     if-gez v1, :cond_0
 
-    .line 148
+    .line 153
     move v0, p2
 
-    .line 149
+    .line 154
     :cond_0
     const v1, 0x7ffffff7
 
@@ -406,7 +406,7 @@
 
     if-lez v2, :cond_2
 
-    .line 150
+    .line 155
     if-le p2, v1, :cond_1
 
     const v1, 0x7fffffff
@@ -414,7 +414,7 @@
     :cond_1
     move v0, v1
 
-    .line 151
+    .line 156
     :cond_2
     return v0
 .end method
@@ -441,7 +441,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 163
+    .line 168
     invoke-interface {p1}, Ljava/util/Collection;->size()I
 
     move-result v0
@@ -456,13 +456,13 @@
 
     return v2
 
-    .line 165
+    .line 170
     :cond_0
     invoke-interface {p2}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 166
+    .line 171
     .local v0, "otherIterator":Ljava/util/Iterator;
     invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -479,13 +479,13 @@
 
     move-result-object v3
 
-    .line 167
+    .line 172
     .local v3, "elem":Ljava/lang/Object;
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v4
 
-    .line 168
+    .line 173
     .local v4, "elemOther":Ljava/lang/Object;
     invoke-static {v3, v4}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -493,10 +493,10 @@
 
     if-nez v5, :cond_1
 
-    .line 169
+    .line 174
     return v2
 
-    .line 172
+    .line 177
     .end local v3    # "elem":Ljava/lang/Object;
     .end local v4    # "elemOther":Ljava/lang/Object;
     :cond_2
@@ -520,10 +520,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 155
+    .line 160
     const/4 v0, 0x1
 
-    .line 156
+    .line 161
     .local v0, "hashCode":I
     invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -540,7 +540,7 @@
 
     move-result-object v2
 
-    .line 157
+    .line 162
     .local v2, "e":Ljava/lang/Object;
     mul-int/lit8 v3, v0, 0x1f
 
@@ -561,7 +561,7 @@
     .end local v2    # "e":Ljava/lang/Object;
     goto :goto_0
 
-    .line 159
+    .line 164
     :cond_1
     return v0
 .end method

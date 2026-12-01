@@ -50,7 +50,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -80,7 +80,7 @@
         }
     .end annotation
 
-    .line 76
+    .line 81
     iput-object p1, p0, Lkotlin/collections/AbstractList$IteratorImpl;->this$0:Lkotlin/collections/AbstractList;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -93,7 +93,7 @@
 .method protected final getIndex()I
     .locals 1
 
-    .line 78
+    .line 83
     iget v0, p0, Lkotlin/collections/AbstractList$IteratorImpl;->index:I
 
     return v0
@@ -102,7 +102,7 @@
 .method public hasNext()Z
     .locals 2
 
-    .line 80
+    .line 85
     iget v0, p0, Lkotlin/collections/AbstractList$IteratorImpl;->index:I
 
     iget-object v1, p0, Lkotlin/collections/AbstractList$IteratorImpl;->this$0:Lkotlin/collections/AbstractList;
@@ -132,14 +132,14 @@
         }
     .end annotation
 
-    .line 83
+    .line 88
     invoke-virtual {p0}, Lkotlin/collections/AbstractList$IteratorImpl;->hasNext()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 84
+    .line 89
     iget-object v0, p0, Lkotlin/collections/AbstractList$IteratorImpl;->this$0:Lkotlin/collections/AbstractList;
 
     iget v1, p0, Lkotlin/collections/AbstractList$IteratorImpl;->index:I
@@ -154,7 +154,7 @@
 
     return-object v0
 
-    .line 83
+    .line 88
     :cond_0
     new-instance v0, Ljava/util/NoSuchElementException;
 
@@ -179,7 +179,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 78
+    .line 83
     iput p1, p0, Lkotlin/collections/AbstractList$IteratorImpl;->index:I
 
     return-void

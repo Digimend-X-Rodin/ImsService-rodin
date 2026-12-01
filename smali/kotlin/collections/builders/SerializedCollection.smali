@@ -14,7 +14,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nListBuilder.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ListBuilder.kt\nkotlin/collections/builders/SerializedCollection\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,718:1\n1#2:719\n*E\n"
+    value = "SMAP\nListBuilder.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ListBuilder.kt\nkotlin/collections/builders/SerializedCollection\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,722:1\n1#2:723\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -46,7 +46,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -94,7 +94,7 @@
 .method public constructor <init>()V
     .locals 2
 
-    .line 679
+    .line 683
     invoke-static {}, Lkotlin/collections/CollectionsKt;->emptyList()Ljava/util/List;
 
     move-result-object v0
@@ -124,23 +124,23 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 674
+    .line 678
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 675
+    .line 679
     iput-object p1, p0, Lkotlin/collections/builders/SerializedCollection;->collection:Ljava/util/Collection;
 
-    .line 676
+    .line 680
     iput p2, p0, Lkotlin/collections/builders/SerializedCollection;->tag:I
 
-    .line 674
+    .line 678
     return-void
 .end method
 
 .method private final readResolve()Ljava/lang/Object;
     .locals 1
 
-    .line 710
+    .line 714
     iget-object v0, p0, Lkotlin/collections/builders/SerializedCollection;->collection:Ljava/util/Collection;
 
     return-object v0
@@ -156,40 +156,40 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 690
+    .line 694
     invoke-interface {p1}, Ljava/io/ObjectInput;->readByte()B
 
     move-result v0
 
-    .line 691
+    .line 695
     .local v0, "flags":I
     and-int/lit8 v1, v0, 0x1
 
-    .line 692
+    .line 696
     .local v1, "tag":I
     and-int/lit8 v2, v0, -0x2
 
-    .line 693
+    .line 697
     .local v2, "other":I
     const/16 v3, 0x2e
 
     if-nez v2, :cond_3
 
-    .line 696
+    .line 700
     invoke-interface {p1}, Ljava/io/ObjectInput;->readInt()I
 
     move-result v4
 
-    .line 697
+    .line 701
     .local v4, "size":I
     if-ltz v4, :cond_2
 
-    .line 698
+    .line 702
     const/4 v5, 0x0
 
     packed-switch v1, :pswitch_data_0
 
-    .line 706
+    .line 710
     new-instance v5, Ljava/io/InvalidObjectException;
 
     new-instance v6, Ljava/lang/StringBuilder;
@@ -218,7 +218,7 @@
 
     throw v5
 
-    .line 702
+    .line 706
     :pswitch_0
     invoke-static {v4}, Lkotlin/collections/SetsKt;->createSetBuilder(I)Ljava/util/Set;
 
@@ -229,7 +229,7 @@
     .local v6, "$this$readExternal_u24lambda_u243":Ljava/util/Set;
     const/4 v7, 0x0
 
-    .line 703
+    .line 707
     .local v7, "$i$a$-buildSet-SerializedCollection$readExternal$2":I
     nop
 
@@ -238,11 +238,11 @@
 
     move v8, v5
 
-    .line 719
+    .line 723
     .local v8, "it":I
     const/4 v9, 0x0
 
-    .line 703
+    .line 707
     .local v9, "$i$a$-repeat-SerializedCollection$readExternal$2$1":I
     invoke-interface {p1}, Ljava/io/ObjectInput;->readObject()Ljava/lang/Object;
 
@@ -256,11 +256,11 @@
 
     goto :goto_0
 
-    .line 704
+    .line 708
     :cond_0
     nop
 
-    .line 702
+    .line 706
     .end local v6    # "$this$readExternal_u24lambda_u243":Ljava/util/Set;
     .end local v7    # "$i$a$-buildSet-SerializedCollection$readExternal$2":I
     invoke-static {v3}, Lkotlin/collections/SetsKt;->build(Ljava/util/Set;)Ljava/util/Set;
@@ -271,7 +271,7 @@
 
     goto :goto_2
 
-    .line 699
+    .line 703
     :pswitch_1
     invoke-static {v4}, Lkotlin/collections/CollectionsKt;->createListBuilder(I)Ljava/util/List;
 
@@ -282,7 +282,7 @@
     .local v6, "$this$readExternal_u24lambda_u241":Ljava/util/List;
     const/4 v7, 0x0
 
-    .line 700
+    .line 704
     .local v7, "$i$a$-buildList-SerializedCollection$readExternal$1":I
     nop
 
@@ -291,11 +291,11 @@
 
     move v8, v5
 
-    .line 719
+    .line 723
     .restart local v8    # "it":I
     const/4 v9, 0x0
 
-    .line 700
+    .line 704
     .local v9, "$i$a$-repeat-SerializedCollection$readExternal$1$1":I
     invoke-interface {p1}, Ljava/io/ObjectInput;->readObject()Ljava/lang/Object;
 
@@ -309,11 +309,11 @@
 
     goto :goto_1
 
-    .line 701
+    .line 705
     :cond_1
     nop
 
-    .line 699
+    .line 703
     .end local v6    # "$this$readExternal_u24lambda_u241":Ljava/util/List;
     .end local v7    # "$i$a$-buildList-SerializedCollection$readExternal$1":I
     invoke-static {v3}, Lkotlin/collections/CollectionsKt;->build(Ljava/util/List;)Ljava/util/List;
@@ -322,14 +322,14 @@
 
     check-cast v3, Ljava/util/Collection;
 
-    .line 698
+    .line 702
     :goto_2
     iput-object v3, p0, Lkotlin/collections/builders/SerializedCollection;->collection:Ljava/util/Collection;
 
-    .line 708
+    .line 712
     return-void
 
-    .line 697
+    .line 701
     :cond_2
     new-instance v5, Ljava/io/InvalidObjectException;
 
@@ -359,7 +359,7 @@
 
     throw v5
 
-    .line 694
+    .line 698
     .end local v4    # "size":I
     :cond_3
     new-instance v4, Ljava/io/InvalidObjectException;
@@ -405,12 +405,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 682
+    .line 686
     iget v0, p0, Lkotlin/collections/builders/SerializedCollection;->tag:I
 
     invoke-interface {p1, v0}, Ljava/io/ObjectOutput;->writeByte(I)V
 
-    .line 683
+    .line 687
     iget-object v0, p0, Lkotlin/collections/builders/SerializedCollection;->collection:Ljava/util/Collection;
 
     invoke-interface {v0}, Ljava/util/Collection;->size()I
@@ -419,7 +419,7 @@
 
     invoke-interface {p1, v0}, Ljava/io/ObjectOutput;->writeInt(I)V
 
-    .line 684
+    .line 688
     iget-object v0, p0, Lkotlin/collections/builders/SerializedCollection;->collection:Ljava/util/Collection;
 
     invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
@@ -437,14 +437,14 @@
 
     move-result-object v1
 
-    .line 685
+    .line 689
     .local v1, "element":Ljava/lang/Object;
     invoke-interface {p1, v1}, Ljava/io/ObjectOutput;->writeObject(Ljava/lang/Object;)V
 
     .end local v1    # "element":Ljava/lang/Object;
     goto :goto_0
 
-    .line 687
+    .line 691
     :cond_0
     return-void
 .end method

@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nUtils.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Utils.kt\nkotlin/io/FilesKt__UtilsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Sequences.kt\nkotlin/sequences/SequencesKt___SequencesKt\n*L\n1#1,473:1\n1#2:474\n1288#3,3:475\n*S KotlinDebug\n*F\n+ 1 Utils.kt\nkotlin/io/FilesKt__UtilsKt\n*L\n347#1:475,3\n*E\n"
+    value = "SMAP\nUtils.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Utils.kt\nkotlin/io/FilesKt__UtilsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Sequences.kt\nkotlin/sequences/SequencesKt___SequencesKt\n*L\n1#1,473:1\n1#2:474\n1292#3,3:475\n*S KotlinDebug\n*F\n+ 1 Utils.kt\nkotlin/io/FilesKt__UtilsKt\n*L\n347#1:475,3\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -61,7 +61,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -183,9 +183,9 @@
 
     move-result-object p0
 
-    new-instance v0, Lkotlin/io/FilesKt__UtilsKt$$ExternalSyntheticLambda0;
+    new-instance v0, Lkotlin/io/FilesKt__UtilsKt$$0;
 
-    invoke-direct {v0, p3}, Lkotlin/io/FilesKt__UtilsKt$$ExternalSyntheticLambda0;-><init>(Lkotlin/jvm/functions/Function2;)V
+    invoke-direct {v0, p3}, Lkotlin/io/FilesKt__UtilsKt$$0;-><init>(Lkotlin/jvm/functions/Function2;)V
 
     invoke-virtual {p0, v0}, Lkotlin/io/FileTreeWalk;->onFail(Lkotlin/jvm/functions/Function2;)Lkotlin/io/FileTreeWalk;
 
@@ -1475,7 +1475,6 @@
 
     move-result-object v1
 
-    :cond_0
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -1502,9 +1501,14 @@
 
     move-result v4
 
-    if-nez v4, :cond_0
+    if-eqz v4, :cond_0
+
+    sget-object v3, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    goto :goto_2
 
     .line 420
+    :cond_0
     const-string v4, ".."
 
     invoke-static {v3, v4}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
@@ -1543,17 +1547,33 @@
 
     invoke-interface {v0, v3}, Ljava/util/List;->remove(I)Ljava/lang/Object;
 
-    goto :goto_0
+    move-result-object v3
+
+    goto :goto_1
 
     :cond_1
     invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    move-result v3
+
+    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v3
+
+    :goto_1
+    check-cast v3, Ljava/lang/Comparable;
+
+    goto :goto_2
 
     .line 421
     :cond_2
     invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
+    move-result v3
+
+    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    :goto_2
     goto :goto_0
 
     .line 424

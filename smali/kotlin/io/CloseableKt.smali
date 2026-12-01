@@ -25,7 +25,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -38,28 +38,28 @@
     .param p0, "$this$closeFinally"    # Ljava/io/Closeable;
     .param p1, "cause"    # Ljava/lang/Throwable;
 
-    .line 54
+    .line 44
     nop
 
-    .line 55
+    .line 45
     if-eqz p0, :cond_1
 
-    .line 56
+    .line 46
     if-nez p1, :cond_0
 
-    .line 59
+    .line 49
     nop
 
-    .line 56
+    .line 46
     invoke-interface {p0}, Ljava/io/Closeable;->close()V
 
     goto :goto_0
 
-    .line 58
+    .line 48
     :cond_0
     nop
 
-    .line 59
+    .line 49
     :try_start_0
     invoke-interface {p0}, Ljava/io/Closeable;->close()V
     :try_end_0
@@ -67,15 +67,15 @@
 
     goto :goto_0
 
-    .line 60
+    .line 50
     :catchall_0
     move-exception v0
 
-    .line 61
+    .line 51
     .local v0, "closeException":Ljava/lang/Throwable;
     invoke-static {p1, v0}, Lkotlin/ExceptionsKt;->addSuppressed(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
-    .line 63
+    .line 53
     .end local v0    # "closeException":Ljava/lang/Throwable;
     :cond_1
     :goto_0
@@ -83,7 +83,7 @@
 .end method
 
 .method private static final use(Ljava/io/Closeable;Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
-    .locals 4
+    .locals 2
     .param p0, "$this$use"    # Ljava/io/Closeable;
     .param p1, "block"    # Lkotlin/jvm/functions/Function1;
     .annotation system Ldalvik/annotation/Signature;
@@ -110,58 +110,26 @@
     nop
 
     .line 27
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
     :try_start_0
     invoke-interface {p1, p0}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 32
-    nop
-
-    .line 33
-    invoke-static {v2, v2, v1}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
     invoke-static {p0, v0}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    goto :goto_0
-
-    .line 34
-    :cond_0
-    if-eqz p0, :cond_1
-
-    .line 35
-    nop
-
-    .line 38
-    nop
-
-    .line 35
-    invoke-interface {p0}, Ljava/io/Closeable;->close()V
-
-    :cond_1
-    :goto_0
-    nop
-
     .line 27
-    return-object v3
+    return-object v1
 
     .line 28
     :catchall_0
-    move-exception v3
+    move-exception v1
 
     .line 29
-    .local v3, "e":Ljava/lang/Throwable;
-    move-object v0, v3
+    .local v1, "e":Ljava/lang/Throwable;
+    move-object v0, v1
 
     .line 30
     nop
@@ -170,54 +138,19 @@
     .end local p0    # "$this$use":Ljava/io/Closeable;
     .end local p1    # "block":Lkotlin/jvm/functions/Function1;
     :try_start_1
-    throw v3
+    throw v1
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     .line 32
-    .end local v3    # "e":Ljava/lang/Throwable;
+    .end local v1    # "e":Ljava/lang/Throwable;
     .restart local v0    # "exception":Ljava/lang/Throwable;
     .restart local p0    # "$this$use":Ljava/io/Closeable;
     .restart local p1    # "block":Lkotlin/jvm/functions/Function1;
     :catchall_1
-    move-exception v3
-
-    .line 33
-    invoke-static {v2, v2, v1}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
-
-    .line 34
-    if-eqz p0, :cond_3
-
-    .line 35
-    nop
-
-    .line 37
-    nop
-
-    .line 38
-    :try_start_2
-    invoke-interface {p0}, Ljava/io/Closeable;->close()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    goto :goto_1
-
-    .line 39
-    :catchall_2
     move-exception v1
 
-    goto :goto_1
-
-    .line 33
-    :cond_2
     invoke-static {p0, v0}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    .line 39
-    :cond_3
-    :goto_1
-    throw v3
+    throw v1
 .end method

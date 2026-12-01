@@ -21,6 +21,8 @@
 
 .field public static final DATA_CALL_DORMANCY_CHANGED:I = 0x4
 
+.field public static final DISPLAY_NETWORK_TYPE_CHANGED:I = 0x80
+
 .field public static final FULL_NETWORK_STATE:I = 0x2
 
 .field public static final LINK_CAPACITY_ESTIMATE:I = 0x8

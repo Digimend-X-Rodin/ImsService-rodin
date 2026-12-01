@@ -11,14 +11,8 @@
 .end annotation
 
 
-# static fields
-.field private static final EVENT_RADIO_AVAILABLE:I = 0xa
-
-
 # instance fields
 .field private TAG:Ljava/lang/String;
-
-.field private mCi:[Lcom/android/internal/telephony/CommandsInterface;
 
 .field private mContext:Landroid/content/Context;
 

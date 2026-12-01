@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nDuration.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Duration.kt\nkotlin/time/DurationKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,1059:1\n1012#1,6:1061\n1015#1,3:1067\n1012#1,6:1070\n1012#1,6:1076\n1015#1,3:1085\n1#2:1060\n1734#3,3:1082\n*S KotlinDebug\n*F\n+ 1 Duration.kt\nkotlin/time/DurationKt\n*L\n936#1:1061,6\n970#1:1067,3\n973#1:1070,6\n976#1:1076,6\n1012#1:1085,3\n1001#1:1082,3\n*E\n"
+    value = "SMAP\nDuration.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Duration.kt\nkotlin/time/DurationKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,1062:1\n1015#1,6:1064\n1018#1,3:1070\n1015#1,6:1073\n1015#1,6:1079\n1018#1,3:1085\n1#2:1063\n*S KotlinDebug\n*F\n+ 1 Duration.kt\nkotlin/time/DurationKt\n*L\n930#1:1064,6\n964#1:1070,3\n967#1:1073,6\n970#1:1079,6\n1015#1:1085,3\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -66,7 +66,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -187,7 +187,7 @@
     .param p0, "normalValue"    # J
     .param p2, "unitDiscriminator"    # I
 
-    .line 1041
+    .line 1044
     const/4 v0, 0x1
 
     shl-long v0, p0, v0
@@ -207,7 +207,7 @@
     .locals 4
     .param p0, "normalMillis"    # J
 
-    .line 1040
+    .line 1043
     const/4 v0, 0x1
 
     shl-long v0, p0, v0
@@ -227,7 +227,7 @@
     .locals 8
     .param p0, "millis"    # J
 
-    .line 1050
+    .line 1053
     const-wide v0, -0x431bde82d7aL
 
     cmp-long v0, v0, p0
@@ -247,7 +247,7 @@
     :cond_0
     if-eqz v1, :cond_1
 
-    .line 1051
+    .line 1054
     invoke-static {p0, p1}, Lkotlin/time/DurationKt;->millisToNanos(J)J
 
     move-result-wide v0
@@ -260,7 +260,7 @@
 
     goto :goto_0
 
-    .line 1053
+    .line 1056
     :cond_1
     const-wide v4, -0x3fffffffffffffffL    # -2.0000000000000004
 
@@ -278,7 +278,7 @@
 
     move-result-wide v0
 
-    .line 1054
+    .line 1057
     :goto_0
     return-wide v0
 .end method
@@ -287,7 +287,7 @@
     .locals 2
     .param p0, "normalNanos"    # J
 
-    .line 1039
+    .line 1042
     const/4 v0, 0x1
 
     shl-long v0, p0, v0
@@ -303,7 +303,7 @@
     .locals 4
     .param p0, "nanos"    # J
 
-    .line 1043
+    .line 1046
     const-wide v0, -0x3ffffffffffa14bfL    # -2.0000000001722644
 
     cmp-long v0, v0, p0
@@ -323,14 +323,14 @@
     :cond_0
     if-eqz v1, :cond_1
 
-    .line 1044
+    .line 1047
     invoke-static {p0, p1}, Lkotlin/time/DurationKt;->durationOfNanos(J)J
 
     move-result-wide v0
 
     goto :goto_0
 
-    .line 1046
+    .line 1049
     :cond_1
     invoke-static {p0, p1}, Lkotlin/time/DurationKt;->nanosToMillis(J)J
 
@@ -340,7 +340,7 @@
 
     move-result-wide v0
 
-    .line 1047
+    .line 1050
     :goto_0
     return-wide v0
 .end method
@@ -349,10 +349,8 @@
     .locals 2
     .param p0, "millis"    # J
 
-    .line 1037
-    const v0, 0xf4240
-
-    int-to-long v0, v0
+    .line 1040
+    const-wide/32 v0, 0xf4240
 
     mul-long/2addr v0, p0
 
@@ -363,10 +361,8 @@
     .locals 2
     .param p0, "nanos"    # J
 
-    .line 1036
-    const v0, 0xf4240
-
-    int-to-long v0, v0
+    .line 1039
+    const-wide/32 v0, 0xf4240
 
     div-long v0, p0, v0
 
@@ -378,21 +374,21 @@
     .param p0, "value"    # Ljava/lang/String;
     .param p1, "strictIso"    # Z
 
-    .line 912
+    .line 906
     move-object/from16 v0, p0
 
     invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v6
 
-    .line 913
+    .line 907
     .local v6, "length":I
     if-eqz v6, :cond_2e
 
-    .line 914
+    .line 908
     const/4 v1, 0x0
 
-    .line 915
+    .line 909
     .local v1, "index":I
     sget-object v2, Lkotlin/time/Duration;->Companion:Lkotlin/time/Duration$Companion;
 
@@ -400,11 +396,11 @@
 
     move-result-wide v7
 
-    .line 916
+    .line 910
     .local v7, "result":J
     const-string v2, "Infinity"
 
-    .line 917
+    .line 911
     .local v2, "infinityString":Ljava/lang/String;
     invoke-virtual {v0, v1}, Ljava/lang/String;->charAt(I)C
 
@@ -415,11 +411,11 @@
     :pswitch_0
     goto :goto_0
 
-    .line 918
+    .line 912
     :pswitch_1
     add-int/lit8 v1, v1, 0x1
 
-    .line 920
+    .line 914
     :goto_0
     const/4 v9, 0x0
 
@@ -435,7 +431,7 @@
     :goto_1
     move v11, v3
 
-    .line 921
+    .line 915
     .local v11, "hasSign":Z
     const/4 v3, 0x0
 
@@ -465,16 +461,16 @@
     :goto_2
     move v12, v5
 
-    .line 922
+    .line 916
     .local v12, "isNegative":Z
     nop
 
-    .line 923
+    .line 917
     const-string v13, "No components"
 
     if-le v6, v1, :cond_2d
 
-    .line 925
+    .line 919
     invoke-virtual {v0, v1}, Ljava/lang/String;->charAt(I)C
 
     move-result v5
@@ -489,28 +485,28 @@
 
     if-ne v5, v14, :cond_12
 
-    .line 926
+    .line 920
     add-int/lit8 v1, v1, 0x1
 
     if-eq v1, v6, :cond_11
 
-    .line 927
+    .line 921
     const-string v5, "+-."
 
-    .line 928
+    .line 922
     .local v5, "nonDigitSymbols":Ljava/lang/String;
     const/4 v13, 0x0
 
-    .line 929
+    .line 923
     .local v13, "isTimeComponent":Z
     const/4 v14, 0x0
 
-    .line 930
+    .line 924
     .local v14, "prevUnit":Lkotlin/time/DurationUnit;
     :goto_3
     if-ge v1, v6, :cond_10
 
-    .line 931
+    .line 925
     invoke-virtual {v0, v1}, Ljava/lang/String;->charAt(I)C
 
     move-result v10
@@ -519,20 +515,20 @@
 
     if-ne v10, v3, :cond_3
 
-    .line 932
+    .line 926
     if-nez v13, :cond_2
 
     add-int/lit8 v1, v1, 0x1
 
     if-eq v1, v6, :cond_2
 
-    .line 933
+    .line 927
     const/4 v13, 0x1
 
-    .line 934
+    .line 928
     goto :goto_3
 
-    .line 932
+    .line 926
     :cond_2
     new-instance v3, Ljava/lang/IllegalArgumentException;
 
@@ -540,27 +536,27 @@
 
     throw v3
 
-    .line 936
+    .line 930
     :cond_3
     move-object/from16 v3, p0
 
     .local v3, "$this$substringWhile$iv":Ljava/lang/String;
     const/4 v10, 0x0
 
-    .line 1061
+    .line 1064
     .local v10, "$i$f$substringWhile":I
     move-object/from16 v19, v3
 
     .local v19, "$this$skipWhile$iv$iv":Ljava/lang/String;
     const/16 v20, 0x0
 
-    .line 1064
+    .line 1067
     .local v20, "$i$f$skipWhile":I
     move/from16 v21, v1
 
     move/from16 v0, v21
 
-    .line 1065
+    .line 1068
     .local v0, "i$iv$iv":I
     :goto_4
     move-object/from16 v21, v2
@@ -587,7 +583,7 @@
     .local v5, "it":C
     const/16 v22, 0x0
 
-    .line 936
+    .line 930
     .local v22, "$i$a$-substringWhile-DurationKt$parseDuration$component$1":I
     move-object/from16 v23, v2
 
@@ -672,7 +668,7 @@
     :goto_6
     const/4 v2, 0x1
 
-    .line 1065
+    .line 1068
     .end local v5    # "it":C
     .end local v22    # "$i$a$-substringWhile-DurationKt$parseDuration$component$1":I
     :goto_7
@@ -718,7 +714,7 @@
 
     move-object/from16 v19, v5
 
-    .line 1066
+    .line 1069
     .end local v5    # "nonDigitSymbols":Ljava/lang/String;
     .end local v6    # "length":I
     .end local v10    # "$i$f$substringWhile":I
@@ -731,7 +727,7 @@
     :cond_8
     nop
 
-    .line 1061
+    .line 1064
     .end local v0    # "i$iv$iv":I
     .end local v20    # "$i$f$skipWhile":I
     .end local v23    # "$this$skipWhile$iv$iv":Ljava/lang/String;
@@ -743,12 +739,12 @@
 
     invoke-static {v0, v4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 936
+    .line 930
     .end local v3    # "$this$substringWhile$iv":Ljava/lang/String;
     .end local v16    # "$i$f$substringWhile":I
     nop
 
-    .line 937
+    .line 931
     .local v0, "component":Ljava/lang/String;
     move-object v2, v0
 
@@ -770,14 +766,14 @@
     :goto_8
     if-nez v2, :cond_f
 
-    .line 938
+    .line 932
     invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v2
 
     add-int/2addr v1, v2
 
-    .line 939
+    .line 933
     move-object/from16 v2, p0
 
     check-cast v2, Ljava/lang/CharSequence;
@@ -804,16 +800,16 @@
 
     move-result v2
 
-    .line 940
+    .line 934
     .local v2, "unitChar":C
     add-int/lit8 v1, v1, 0x1
 
-    .line 941
+    .line 935
     invoke-static {v2, v13}, Lkotlin/time/DurationUnitKt;->durationUnitByIsoChar(CZ)Lkotlin/time/DurationUnit;
 
     move-result-object v3
 
-    .line 942
+    .line 936
     .local v3, "unit":Lkotlin/time/DurationUnit;
     if-eqz v14, :cond_c
 
@@ -836,12 +832,12 @@
 
     throw v4
 
-    .line 943
+    .line 937
     :cond_c
     :goto_a
     move-object v14, v3
 
-    .line 944
+    .line 938
     move-object/from16 v25, v0
 
     check-cast v25, Ljava/lang/CharSequence;
@@ -860,7 +856,7 @@
 
     move-result v5
 
-    .line 945
+    .line 939
     .local v5, "dotIndex":I
     sget-object v11, Lkotlin/time/DurationUnit;->SECONDS:Lkotlin/time/DurationUnit;
 
@@ -868,7 +864,7 @@
 
     if-lez v5, :cond_d
 
-    .line 946
+    .line 940
     invoke-static {v0, v9}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v11, 0x0
@@ -879,7 +875,7 @@
 
     invoke-static {v6, v4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 947
+    .line 941
     .local v6, "whole":Ljava/lang/String;
     invoke-static {v6}, Lkotlin/time/DurationKt;->parseOverLongIsoComponent(Ljava/lang/String;)J
 
@@ -893,7 +889,7 @@
 
     move-result-wide v7
 
-    .line 948
+    .line 942
     invoke-static {v0, v9}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {v0, v5}, Ljava/lang/String;->substring(I)Ljava/lang/String;
@@ -927,7 +923,7 @@
     .end local v6    # "whole":Ljava/lang/String;
     goto/16 :goto_3
 
-    .line 950
+    .line 944
     :cond_d
     invoke-static {v0}, Lkotlin/time/DurationKt;->parseOverLongIsoComponent(Ljava/lang/String;)J
 
@@ -957,16 +953,16 @@
     .end local v5    # "dotIndex":I
     goto/16 :goto_3
 
-    .line 939
+    .line 933
     .restart local v0    # "component":Ljava/lang/String;
     :cond_e
     move v2, v1
 
-    .line 1060
+    .line 1063
     .local v2, "it":I
     const/4 v3, 0x0
 
-    .line 939
+    .line 933
     .local v3, "$i$a$-getOrElse-DurationKt$parseDuration$unitChar$1":I
     new-instance v4, Ljava/lang/IllegalArgumentException;
 
@@ -992,7 +988,7 @@
 
     throw v4
 
-    .line 937
+    .line 931
     .end local v2    # "it":I
     .end local v3    # "$i$a$-getOrElse-DurationKt$parseDuration$unitChar$1":I
     :cond_f
@@ -1002,7 +998,7 @@
 
     throw v2
 
-    .line 930
+    .line 924
     .end local v0    # "component":Ljava/lang/String;
     .end local v17    # "hasSign":Z
     .end local v19    # "nonDigitSymbols":Ljava/lang/String;
@@ -1031,7 +1027,7 @@
     .restart local v24    # "length":I
     goto/16 :goto_18
 
-    .line 926
+    .line 920
     .end local v13    # "isTimeComponent":Z
     .end local v14    # "prevUnit":Lkotlin/time/DurationUnit;
     .end local v17    # "hasSign":Z
@@ -1048,7 +1044,7 @@
 
     throw v0
 
-    .line 954
+    .line 948
     :cond_12
     move-object/from16 v21, v2
 
@@ -1064,7 +1060,7 @@
     .restart local v24    # "length":I
     if-nez p1, :cond_2c
 
-    .line 956
+    .line 950
     sub-int v6, v24, v1
 
     invoke-virtual/range {v21 .. v21}, Ljava/lang/String;->length()I
@@ -1097,7 +1093,7 @@
 
     if-eqz v3, :cond_13
 
-    .line 957
+    .line 951
     sget-object v3, Lkotlin/time/Duration;->Companion:Lkotlin/time/Duration$Companion;
 
     invoke-virtual {v3}, Lkotlin/time/Duration$Companion;->getINFINITE-UwyO8pc()J
@@ -1110,15 +1106,15 @@
 
     goto/16 :goto_18
 
-    .line 961
+    .line 955
     :cond_13
     const/4 v3, 0x0
 
-    .line 962
+    .line 956
     .local v3, "prevUnit":Lkotlin/time/DurationUnit;
     const/4 v4, 0x0
 
-    .line 963
+    .line 957
     .local v4, "afterFirst":Z
     if-nez v17, :cond_14
 
@@ -1129,7 +1125,7 @@
     :cond_14
     const/4 v11, 0x0
 
-    .line 964
+    .line 958
     .local v11, "allowSpaces":Z
     :goto_b
     if-eqz v17, :cond_16
@@ -1154,10 +1150,10 @@
 
     if-ne v5, v14, :cond_16
 
-    .line 965
+    .line 959
     const/4 v11, 0x1
 
-    .line 966
+    .line 960
     add-int/lit8 v1, v1, 0x1
 
     add-int/lit8 v5, v24, -0x1
@@ -1175,7 +1171,7 @@
 
     throw v6
 
-    .line 968
+    .line 962
     .end local v5    # "length":I
     .restart local v24    # "length":I
     :cond_16
@@ -1186,24 +1182,24 @@
     :goto_c
     if-ge v1, v5, :cond_2a
 
-    .line 969
+    .line 963
     if-eqz v4, :cond_1a
 
     if-eqz v11, :cond_1a
 
-    .line 970
+    .line 964
     move-object/from16 v13, p0
 
     .local v13, "$this$skipWhile$iv":Ljava/lang/String;
     const/4 v14, 0x0
 
-    .line 1067
+    .line 1070
     .local v14, "$i$f$skipWhile":I
     move/from16 v16, v1
 
     move/from16 v6, v16
 
-    .line 1068
+    .line 1071
     .local v6, "i$iv":I
     :goto_d
     invoke-virtual {v13}, Ljava/lang/String;->length()I
@@ -1219,7 +1215,7 @@
     .local v0, "it":C
     const/16 v16, 0x0
 
-    .line 970
+    .line 964
     .local v16, "$i$a$-skipWhile-DurationKt$parseDuration$1":I
     move/from16 v19, v1
 
@@ -1236,7 +1232,7 @@
     :cond_17
     const/4 v0, 0x0
 
-    .line 1068
+    .line 1071
     .end local v0    # "it":C
     .end local v16    # "$i$a$-skipWhile-DurationKt$parseDuration$1":I
     :goto_e
@@ -1255,13 +1251,13 @@
     :cond_18
     move/from16 v19, v1
 
-    .line 1069
+    .line 1072
     .end local v1    # "index":I
     .restart local v19    # "index":I
     :cond_19
     nop
 
-    .line 970
+    .line 964
     .end local v6    # "i$iv":I
     .end local v13    # "$this$skipWhile$iv":Ljava/lang/String;
     .end local v14    # "$i$f$skipWhile":I
@@ -1271,11 +1267,11 @@
     .restart local v1    # "index":I
     goto :goto_f
 
-    .line 969
+    .line 963
     :cond_1a
     move/from16 v19, v1
 
-    .line 972
+    .line 966
     .end local v1    # "index":I
     .restart local v19    # "index":I
     move/from16 v1, v19
@@ -1285,20 +1281,20 @@
     :goto_f
     const/4 v4, 0x1
 
-    .line 973
+    .line 967
     move-object/from16 v0, p0
 
     .local v0, "$this$substringWhile$iv":Ljava/lang/String;
     const/4 v6, 0x0
 
-    .line 1070
+    .line 1073
     .local v6, "$i$f$substringWhile":I
     move-object v13, v0
 
     .local v13, "$this$skipWhile$iv$iv":Ljava/lang/String;
     const/4 v14, 0x0
 
-    .line 1073
+    .line 1076
     .restart local v14    # "$i$f$skipWhile":I
     move/from16 v16, v1
 
@@ -1306,7 +1302,7 @@
 
     move/from16 v2, v16
 
-    .line 1074
+    .line 1077
     .local v2, "i$iv$iv":I
     .restart local v21    # "infinityString":Ljava/lang/String;
     :goto_10
@@ -1327,7 +1323,7 @@
     .local v4, "it":C
     const/16 v19, 0x0
 
-    .line 973
+    .line 967
     .local v19, "$i$a$-substringWhile-DurationKt$parseDuration$component$2":I
     move/from16 v20, v6
 
@@ -1369,7 +1365,7 @@
     :goto_12
     const/4 v4, 0x1
 
-    .line 1074
+    .line 1077
     .end local v4    # "it":C
     .end local v19    # "$i$a$-substringWhile-DurationKt$parseDuration$component$2":I
     :goto_13
@@ -1388,13 +1384,13 @@
     :cond_1f
     move/from16 v20, v6
 
-    .line 1075
+    .line 1078
     .end local v6    # "$i$f$substringWhile":I
     .restart local v20    # "$i$f$substringWhile":I
     :cond_20
     nop
 
-    .line 1070
+    .line 1073
     .end local v2    # "i$iv$iv":I
     .end local v13    # "$this$skipWhile$iv$iv":Ljava/lang/String;
     .end local v14    # "$i$f$skipWhile":I
@@ -1406,12 +1402,12 @@
 
     invoke-static {v2, v10}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 973
+    .line 967
     .end local v0    # "$this$substringWhile$iv":Ljava/lang/String;
     .end local v20    # "$i$f$substringWhile":I
     nop
 
-    .line 974
+    .line 968
     .local v2, "component":Ljava/lang/String;
     move-object v0, v2
 
@@ -1433,31 +1429,31 @@
     :goto_14
     if-nez v0, :cond_29
 
-    .line 975
+    .line 969
     invoke-virtual {v2}, Ljava/lang/String;->length()I
 
     move-result v0
 
     add-int/2addr v1, v0
 
-    .line 976
+    .line 970
     move-object/from16 v0, p0
 
     .restart local v0    # "$this$substringWhile$iv":Ljava/lang/String;
     const/4 v4, 0x0
 
-    .line 1076
+    .line 1079
     .local v4, "$i$f$substringWhile":I
     move-object v6, v0
 
     .local v6, "$this$skipWhile$iv$iv":Ljava/lang/String;
     const/4 v13, 0x0
 
-    .line 1079
+    .line 1082
     .local v13, "$i$f$skipWhile":I
     move v14, v1
 
-    .line 1080
+    .line 1083
     .local v14, "i$iv$iv":I
     :goto_15
     move/from16 v19, v4
@@ -1477,7 +1473,7 @@
     .local v4, "it":C
     const/16 v20, 0x0
 
-    .line 976
+    .line 970
     .local v20, "$i$a$-substringWhile-DurationKt$parseDuration$unitName$1":I
     move-object/from16 v22, v6
 
@@ -1498,7 +1494,7 @@
     :cond_22
     const/4 v4, 0x0
 
-    .line 1080
+    .line 1083
     .end local v4    # "it":C
     .end local v20    # "$i$a$-substringWhile-DurationKt$parseDuration$unitName$1":I
     :goto_16
@@ -1517,13 +1513,13 @@
     :cond_23
     move-object/from16 v22, v6
 
-    .line 1081
+    .line 1084
     .end local v6    # "$this$skipWhile$iv$iv":Ljava/lang/String;
     .restart local v22    # "$this$skipWhile$iv$iv":Ljava/lang/String;
     :cond_24
     nop
 
-    .line 1076
+    .line 1079
     .end local v13    # "$i$f$skipWhile":I
     .end local v14    # "i$iv$iv":I
     .end local v22    # "$this$skipWhile$iv$iv":Ljava/lang/String;
@@ -1535,12 +1531,12 @@
 
     invoke-static {v4, v10}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 976
+    .line 970
     .end local v0    # "$this$substringWhile$iv":Ljava/lang/String;
     .end local v19    # "$i$f$substringWhile":I
     nop
 
-    .line 977
+    .line 971
     .local v4, "unitName":Ljava/lang/String;
     invoke-virtual {v4}, Ljava/lang/String;->length()I
 
@@ -1548,12 +1544,12 @@
 
     add-int/2addr v1, v0
 
-    .line 978
+    .line 972
     invoke-static {v4}, Lkotlin/time/DurationUnitKt;->durationUnitByShortName(Ljava/lang/String;)Lkotlin/time/DurationUnit;
 
     move-result-object v0
 
-    .line 979
+    .line 973
     .local v0, "unit":Lkotlin/time/DurationUnit;
     if-eqz v3, :cond_26
 
@@ -1576,12 +1572,12 @@
 
     throw v6
 
-    .line 980
+    .line 974
     :cond_26
     :goto_17
     move-object v3, v0
 
-    .line 981
+    .line 975
     move-object/from16 v22, v2
 
     check-cast v22, Ljava/lang/CharSequence;
@@ -1600,11 +1596,11 @@
 
     move-result v6
 
-    .line 982
+    .line 976
     .local v6, "dotIndex":I
     if-lez v6, :cond_28
 
-    .line 983
+    .line 977
     invoke-static {v2, v9}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v13, 0x0
@@ -1615,7 +1611,7 @@
 
     invoke-static {v14, v10}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 984
+    .line 978
     .local v14, "whole":Ljava/lang/String;
     move-object/from16 v19, v14
 
@@ -1633,7 +1629,7 @@
 
     move-result-wide v7
 
-    .line 985
+    .line 979
     invoke-static {v2, v9}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {v2, v6}, Ljava/lang/String;->substring(I)Ljava/lang/String;
@@ -1654,7 +1650,7 @@
 
     move-result-wide v7
 
-    .line 986
+    .line 980
     if-lt v1, v5, :cond_27
 
     const/16 v6, 0x30
@@ -1676,7 +1672,7 @@
 
     throw v9
 
-    .line 988
+    .line 982
     .end local v19    # "whole":Ljava/lang/String;
     :cond_28
     invoke-static {v2}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
@@ -1705,7 +1701,7 @@
     .end local v6    # "dotIndex":I
     goto/16 :goto_c
 
-    .line 974
+    .line 968
     .restart local v2    # "component":Ljava/lang/String;
     :cond_29
     new-instance v0, Ljava/lang/IllegalArgumentException;
@@ -1714,7 +1710,7 @@
 
     throw v0
 
-    .line 968
+    .line 962
     .end local v16    # "afterFirst":Z
     .end local v21    # "infinityString":Ljava/lang/String;
     .local v2, "infinityString":Ljava/lang/String;
@@ -1730,7 +1726,7 @@
     .restart local v21    # "infinityString":Ljava/lang/String;
     move v6, v5
 
-    .line 993
+    .line 987
     .end local v3    # "prevUnit":Lkotlin/time/DurationUnit;
     .end local v4    # "afterFirst":Z
     .end local v5    # "length":I
@@ -1753,7 +1749,7 @@
     :goto_19
     return-wide v2
 
-    .line 955
+    .line 949
     .end local v6    # "length":I
     .restart local v24    # "length":I
     :cond_2c
@@ -1763,7 +1759,7 @@
 
     throw v0
 
-    .line 924
+    .line 918
     .end local v17    # "hasSign":Z
     .end local v21    # "infinityString":Ljava/lang/String;
     .end local v24    # "length":I
@@ -1777,7 +1773,7 @@
 
     throw v0
 
-    .line 913
+    .line 907
     .end local v1    # "index":I
     .end local v2    # "infinityString":Ljava/lang/String;
     .end local v7    # "result":J
@@ -1806,16 +1802,16 @@
     .locals 14
     .param p0, "value"    # Ljava/lang/String;
 
-    .line 998
+    .line 992
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
     move-result v0
 
-    .line 999
+    .line 993
     .local v0, "length":I
     const/4 v1, 0x0
 
-    .line 1000
+    .line 994
     .local v1, "startIndex":I
     const/4 v2, 0x0
 
@@ -1841,123 +1837,81 @@
 
     add-int/lit8 v1, v1, 0x1
 
-    .line 1001
+    .line 995
     :cond_0
     sub-int v5, v0, v1
 
-    const/16 v6, 0x10
+    const/16 v6, 0x3a
 
-    const/4 v7, 0x1
+    const/16 v7, 0x30
 
-    if-le v5, v6, :cond_6
+    const/16 v8, 0x10
 
-    new-instance v5, Lkotlin/ranges/IntRange;
+    const/4 v9, 0x1
 
-    move-object v6, p0
+    if-le v5, v8, :cond_7
 
-    check-cast v6, Ljava/lang/CharSequence;
+    const/4 v5, 0x0
 
-    invoke-static {v6}, Lkotlin/text/StringsKt;->getLastIndex(Ljava/lang/CharSequence;)I
+    .line 996
+    .local v5, "$i$a$-run-DurationKt$parseOverLongIsoComponent$1":I
+    move v10, v1
 
-    move-result v6
+    .line 997
+    .local v10, "firstNonZero":I
+    move v11, v1
 
-    invoke-direct {v5, v1, v6}, Lkotlin/ranges/IntRange;-><init>(II)V
+    .local v11, "index":I
+    :goto_0
+    if-ge v11, v0, :cond_4
 
-    check-cast v5, Ljava/lang/Iterable;
-
-    .local v5, "$this$all$iv":Ljava/lang/Iterable;
-    const/4 v6, 0x0
-
-    .line 1082
-    .local v6, "$i$f$all":I
-    instance-of v8, v5, Ljava/util/Collection;
-
-    if-eqz v8, :cond_1
-
-    move-object v8, v5
-
-    check-cast v8, Ljava/util/Collection;
-
-    invoke-interface {v8}, Ljava/util/Collection;->isEmpty()Z
-
-    move-result v8
-
-    if-eqz v8, :cond_1
-
-    move v5, v7
-
-    goto :goto_1
-
-    .line 1083
-    :cond_1
-    invoke-interface {v5}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v8
-
-    :cond_2
-    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v9
-
-    if-eqz v9, :cond_4
-
-    move-object v9, v8
-
-    check-cast v9, Lkotlin/collections/IntIterator;
-
-    invoke-virtual {v9}, Lkotlin/collections/IntIterator;->nextInt()I
-
-    move-result v9
-
-    .local v9, "element$iv":I
-    move v10, v9
-
-    .local v10, "it":I
-    const/4 v11, 0x0
-
-    .line 1001
-    .local v11, "$i$a$-all-DurationKt$parseOverLongIsoComponent$1":I
-    invoke-virtual {p0, v10}, Ljava/lang/String;->charAt(I)C
+    .line 998
+    invoke-virtual {p0, v11}, Ljava/lang/String;->charAt(I)C
 
     move-result v12
 
-    const/16 v13, 0x30
+    .line 999
+    if-ne v12, v7, :cond_1
 
-    if-gt v13, v12, :cond_3
+    if-ne v10, v11, :cond_3
 
-    const/16 v13, 0x3a
+    add-int/lit8 v10, v10, 0x1
 
-    if-ge v12, v13, :cond_3
+    goto :goto_2
 
-    move v10, v7
+    .line 1000
+    :cond_1
+    const/16 v13, 0x31
 
-    goto :goto_0
+    if-gt v13, v12, :cond_2
 
-    :cond_3
-    move v10, v4
+    if-ge v12, v6, :cond_2
 
-    .line 1083
-    .end local v10    # "it":I
-    .end local v11    # "$i$a$-all-DurationKt$parseOverLongIsoComponent$1":I
-    :goto_0
-    if-nez v10, :cond_2
-
-    move v5, v4
+    move v12, v9
 
     goto :goto_1
 
-    .line 1084
-    .end local v9    # "element$iv":I
-    :cond_4
-    move v5, v7
+    :cond_2
+    move v12, v4
 
-    .line 1001
-    .end local v5    # "$this$all$iv":Ljava/lang/Iterable;
-    .end local v6    # "$i$f$all":I
     :goto_1
-    if-eqz v5, :cond_6
+    if-eqz v12, :cond_7
+
+    .line 997
+    :cond_3
+    :goto_2
+    add-int/lit8 v11, v11, 0x1
+
+    goto :goto_0
 
     .line 1003
+    .end local v11    # "index":I
+    :cond_4
+    sub-int v11, v0, v10
+
+    if-le v11, v8, :cond_6
+
+    .line 1005
     invoke-virtual {p0, v4}, Ljava/lang/String;->charAt(I)C
 
     move-result v2
@@ -1968,25 +1922,49 @@
 
     const-wide/high16 v2, -0x8000000000000000L
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_5
     const-wide v2, 0x7fffffffffffffffL
 
-    :goto_2
+    :goto_3
     return-wide v2
 
-    .line 1006
+    .line 1007
     :cond_6
+    nop
+
+    .line 995
+    .end local v5    # "$i$a$-run-DurationKt$parseOverLongIsoComponent$1":I
+    .end local v10    # "firstNonZero":I
+    :cond_7
+    nop
+
+    .line 1009
     const-string v5, "+"
 
     invoke-static {p0, v5, v4, v3, v2}, Lkotlin/text/StringsKt;->startsWith$default(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Z
 
     move-result v2
 
-    if-eqz v2, :cond_7
+    if-eqz v2, :cond_9
 
-    invoke-static {p0, v7}, Lkotlin/text/StringsKt;->drop(Ljava/lang/String;I)Ljava/lang/String;
+    if-le v0, v9, :cond_9
+
+    invoke-virtual {p0, v9}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    if-gt v7, v2, :cond_8
+
+    if-ge v2, v6, :cond_8
+
+    move v4, v9
+
+    :cond_8
+    if-eqz v4, :cond_9
+
+    invoke-static {p0, v9}, Lkotlin/text/StringsKt;->drop(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1994,14 +1972,14 @@
 
     move-result-wide v2
 
-    goto :goto_3
+    goto :goto_4
 
-    :cond_7
+    :cond_9
     invoke-static {p0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
     move-result-wide v2
 
-    :goto_3
+    :goto_4
     return-wide v2
 .end method
 
@@ -2025,11 +2003,11 @@
 
     const/4 v0, 0x0
 
-    .line 1015
+    .line 1018
     .local v0, "$i$f$skipWhile":I
     move v1, p1
 
-    .line 1016
+    .line 1019
     .local v1, "i":I
     :goto_0
     invoke-virtual {p0}, Ljava/lang/String;->length()I
@@ -2062,7 +2040,7 @@
 
     goto :goto_0
 
-    .line 1017
+    .line 1020
     :cond_0
     return v1
 .end method
@@ -2088,7 +2066,7 @@
 
     const/4 v0, 0x0
 
-    .line 1012
+    .line 1015
     .local v0, "$i$f$substringWhile":I
     move-object v1, p0
 
@@ -2136,7 +2114,7 @@
     :cond_0
     nop
 
-    .line 1012
+    .line 1015
     .end local v1    # "$this$skipWhile$iv":Ljava/lang/String;
     .end local v2    # "$i$f$skipWhile":I
     .end local v3    # "i$iv":I
@@ -2160,7 +2138,7 @@
     .param p0, "$this$times_u2dkIfJnKk"    # D
     .param p2, "duration"    # J
 
-    .line 907
+    .line 901
     invoke-static {p2, p3, p0, p1}, Lkotlin/time/Duration;->times-UwyO8pc(JD)J
 
     move-result-wide v0
@@ -2173,7 +2151,7 @@
     .param p0, "$this$times_u2dmvk6XK0"    # I
     .param p1, "duration"    # J
 
-    .line 895
+    .line 890
     invoke-static {p1, p2, p0}, Lkotlin/time/Duration;->times-UwyO8pc(JI)J
 
     move-result-wide v0
@@ -2190,14 +2168,14 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 879
+    .line 875
     sget-object v0, Lkotlin/time/DurationUnit;->NANOSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p0, p1, p2, v0}, Lkotlin/time/DurationUnitKt;->convertDurationUnit(DLkotlin/time/DurationUnit;Lkotlin/time/DurationUnit;)D
 
     move-result-wide v0
 
-    .line 880
+    .line 876
     .local v0, "valueInNs":D
     invoke-static {v0, v1}, Ljava/lang/Double;->isNaN(D)Z
 
@@ -2205,12 +2183,12 @@
 
     if-nez v2, :cond_2
 
-    .line 881
+    .line 877
     invoke-static {v0, v1}, Lkotlin/math/MathKt;->roundToLong(D)J
 
     move-result-wide v2
 
-    .line 882
+    .line 878
     .local v2, "nanos":J
     const-wide v4, -0x3ffffffffffa14bfL    # -2.0000000001722644
 
@@ -2231,14 +2209,14 @@
     :cond_0
     if-eqz v5, :cond_1
 
-    .line 883
+    .line 879
     invoke-static {v2, v3}, Lkotlin/time/DurationKt;->durationOfNanos(J)J
 
     move-result-wide v4
 
     goto :goto_0
 
-    .line 885
+    .line 881
     :cond_1
     sget-object v4, Lkotlin/time/DurationUnit;->MILLISECONDS:Lkotlin/time/DurationUnit;
 
@@ -2250,7 +2228,7 @@
 
     move-result-wide v4
 
-    .line 886
+    .line 882
     .local v4, "millis":J
     invoke-static {v4, v5}, Lkotlin/time/DurationKt;->durationOfMillisNormalized(J)J
 
@@ -2258,17 +2236,17 @@
 
     move-wide v4, v6
 
-    .line 882
+    .line 878
     .end local v4    # "millis":J
     :goto_0
     return-wide v4
 
-    .line 1060
+    .line 1063
     .end local v2    # "nanos":J
     :cond_2
     const/4 v2, 0x0
 
-    .line 880
+    .line 876
     .local v2, "$i$a$-require-DurationKt$toDuration$1":I
     nop
 
@@ -2295,7 +2273,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 850
+    .line 848
     sget-object v0, Lkotlin/time/DurationUnit;->SECONDS:Lkotlin/time/DurationUnit;
 
     check-cast v0, Ljava/lang/Enum;
@@ -2306,7 +2284,7 @@
 
     if-gtz v0, :cond_0
 
-    .line 851
+    .line 849
     int-to-long v0, p0
 
     sget-object v2, Lkotlin/time/DurationUnit;->NANOSECONDS:Lkotlin/time/DurationUnit;
@@ -2321,7 +2299,7 @@
 
     goto :goto_0
 
-    .line 853
+    .line 851
     :cond_0
     int-to-long v0, p0
 
@@ -2329,7 +2307,7 @@
 
     move-result-wide v0
 
-    .line 850
+    .line 848
     :goto_0
     return-wide v0
 .end method
@@ -2343,7 +2321,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 860
+    .line 857
     const-wide v0, 0x3ffffffffffa14bfL    # 1.9999999999138678
 
     sget-object v2, Lkotlin/time/DurationUnit;->NANOSECONDS:Lkotlin/time/DurationUnit;
@@ -2352,7 +2330,7 @@
 
     move-result-wide v0
 
-    .line 861
+    .line 858
     .local v0, "maxNsInUnit":J
     neg-long v2, v0
 
@@ -2371,7 +2349,7 @@
     :cond_0
     if-eqz v3, :cond_1
 
-    .line 862
+    .line 859
     sget-object v2, Lkotlin/time/DurationUnit;->NANOSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p0, p1, p2, v2}, Lkotlin/time/DurationUnitKt;->convertDurationUnitOverflow(JLkotlin/time/DurationUnit;Lkotlin/time/DurationUnit;)J
@@ -2384,7 +2362,7 @@
 
     return-wide v2
 
-    .line 864
+    .line 861
     :cond_1
     sget-object v2, Lkotlin/time/DurationUnit;->MILLISECONDS:Lkotlin/time/DurationUnit;
 
@@ -2392,7 +2370,7 @@
 
     move-result-wide v3
 
-    .line 865
+    .line 862
     .local v3, "millis":J
     const-wide v5, -0x3fffffffffffffffL    # -2.0000000000000004
 

@@ -541,7 +541,7 @@
 .end method
 
 .method private addFeature(Lcom/mediatek/ims/rcsua/Capability;)V
-    .locals 5
+    .locals 6
     .param p1, "capability"    # Lcom/mediatek/ims/rcsua/Capability;
 
     .line 424
@@ -601,12 +601,14 @@
 
     move-result v4
 
+    .line 432
+    iget-object v5, p0, Lcom/mediatek/ims/rcsua/Capability;->features:Ljava/util/LinkedHashMap;
+
+    .line 429
     if-eqz v4, :cond_0
 
     .line 430
-    iget-object v4, p0, Lcom/mediatek/ims/rcsua/Capability;->features:Ljava/util/LinkedHashMap;
-
-    invoke-virtual {v4, v2}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v2}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -618,9 +620,7 @@
 
     .line 432
     :cond_0
-    iget-object v4, p0, Lcom/mediatek/ims/rcsua/Capability;->features:Ljava/util/LinkedHashMap;
-
-    invoke-virtual {v4, v2, v3}, Ljava/util/LinkedHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v2, v3}, Ljava/util/LinkedHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 434
     .end local v1    # "entry":Ljava/util/Map$Entry;, "Ljava/util/Map$Entry<Ljava/lang/String;Lcom/mediatek/ims/rcsua/Capability$TagValueList;>;"
@@ -1146,12 +1146,14 @@
 
     move-result v7
 
+    .line 415
+    iget-object v9, p0, Lcom/mediatek/ims/rcsua/Capability;->features:Ljava/util/LinkedHashMap;
+
+    .line 411
     if-eqz v7, :cond_2
 
     .line 413
-    iget-object v7, p0, Lcom/mediatek/ims/rcsua/Capability;->features:Ljava/util/LinkedHashMap;
-
-    invoke-virtual {v7, v6}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v9, v6}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v7
 
@@ -1163,13 +1165,11 @@
 
     .line 415
     :cond_2
-    iget-object v7, p0, Lcom/mediatek/ims/rcsua/Capability;->features:Ljava/util/LinkedHashMap;
+    new-instance v7, Lcom/mediatek/ims/rcsua/Capability$TagValueList;
 
-    new-instance v9, Lcom/mediatek/ims/rcsua/Capability$TagValueList;
+    invoke-direct {v7, v8}, Lcom/mediatek/ims/rcsua/Capability$TagValueList;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v9, v8}, Lcom/mediatek/ims/rcsua/Capability$TagValueList;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v7, v6, v9}, Ljava/util/LinkedHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v9, v6, v7}, Ljava/util/LinkedHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 397
     .end local v4    # "feature":Ljava/lang/String;

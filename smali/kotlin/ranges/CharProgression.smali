@@ -61,7 +61,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -101,27 +101,27 @@
     .param p2, "endInclusive"    # C
     .param p3, "step"    # I
 
-    .line 17
+    .line 18
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 23
+    .line 24
     nop
 
-    .line 24
+    .line 25
     if-eqz p3, :cond_1
 
-    .line 25
+    .line 26
     const/high16 v0, -0x80000000
 
     if-eq p3, v0, :cond_0
 
-    .line 26
+    .line 27
     nop
 
-    .line 31
+    .line 32
     iput-char p1, p0, Lkotlin/ranges/CharProgression;->first:C
 
-    .line 36
+    .line 37
     invoke-static {p1, p2, p3}, Lkotlin/internal/ProgressionUtilKt;->getProgressionLastElement(III)I
 
     move-result v0
@@ -130,13 +130,13 @@
 
     iput-char v0, p0, Lkotlin/ranges/CharProgression;->last:C
 
-    .line 41
+    .line 42
     iput p3, p0, Lkotlin/ranges/CharProgression;->step:I
 
-    .line 17
+    .line 18
     return-void
 
-    .line 25
+    .line 26
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -146,7 +146,7 @@
 
     throw v0
 
-    .line 24
+    .line 25
     :cond_1
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -163,7 +163,7 @@
     .locals 2
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 54
+    .line 55
     instance-of v0, p1, Lkotlin/ranges/CharProgression;
 
     if-eqz v0, :cond_2
@@ -184,7 +184,7 @@
 
     if-nez v0, :cond_1
 
-    .line 55
+    .line 56
     :cond_0
     iget-char v0, p0, Lkotlin/ranges/CharProgression;->first:C
 
@@ -231,7 +231,7 @@
 .method public final getFirst()C
     .locals 1
 
-    .line 31
+    .line 32
     iget-char v0, p0, Lkotlin/ranges/CharProgression;->first:C
 
     return v0
@@ -240,7 +240,7 @@
 .method public final getLast()C
     .locals 1
 
-    .line 36
+    .line 37
     iget-char v0, p0, Lkotlin/ranges/CharProgression;->last:C
 
     return v0
@@ -249,7 +249,7 @@
 .method public final getStep()I
     .locals 1
 
-    .line 41
+    .line 42
     iget v0, p0, Lkotlin/ranges/CharProgression;->step:I
 
     return v0
@@ -258,7 +258,7 @@
 .method public hashCode()I
     .locals 2
 
-    .line 58
+    .line 59
     invoke-virtual {p0}, Lkotlin/ranges/CharProgression;->isEmpty()Z
 
     move-result v0
@@ -291,20 +291,20 @@
 .method public isEmpty()Z
     .locals 4
 
-    .line 51
+    .line 52
     iget v0, p0, Lkotlin/ranges/CharProgression;->step:I
 
-    const/4 v1, 0x1
+    iget-char v1, p0, Lkotlin/ranges/CharProgression;->first:C
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
 
     if-lez v0, :cond_0
 
-    iget-char v0, p0, Lkotlin/ranges/CharProgression;->first:C
+    iget-char v0, p0, Lkotlin/ranges/CharProgression;->last:C
 
-    iget-char v3, p0, Lkotlin/ranges/CharProgression;->last:C
-
-    invoke-static {v0, v3}, Lkotlin/jvm/internal/Intrinsics;->compare(II)I
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->compare(II)I
 
     move-result v0
 
@@ -313,11 +313,9 @@
     goto :goto_0
 
     :cond_0
-    iget-char v0, p0, Lkotlin/ranges/CharProgression;->first:C
+    iget-char v0, p0, Lkotlin/ranges/CharProgression;->last:C
 
-    iget-char v3, p0, Lkotlin/ranges/CharProgression;->last:C
-
-    invoke-static {v0, v3}, Lkotlin/jvm/internal/Intrinsics;->compare(II)I
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/Intrinsics;->compare(II)I
 
     move-result v0
 
@@ -327,16 +325,16 @@
     goto :goto_1
 
     :cond_1
-    move v1, v2
+    move v2, v3
 
     :goto_1
-    return v1
+    return v2
 .end method
 
 .method public bridge synthetic iterator()Ljava/util/Iterator;
     .locals 1
 
-    .line 16
+    .line 17
     invoke-virtual {p0}, Lkotlin/ranges/CharProgression;->iterator()Lkotlin/collections/CharIterator;
 
     move-result-object v0
@@ -349,7 +347,7 @@
 .method public iterator()Lkotlin/collections/CharIterator;
     .locals 4
 
-    .line 43
+    .line 44
     new-instance v0, Lkotlin/ranges/CharProgressionIterator;
 
     iget-char v1, p0, Lkotlin/ranges/CharProgression;->first:C
@@ -368,7 +366,7 @@
 .method public toString()Ljava/lang/String;
     .locals 3
 
-    .line 60
+    .line 61
     iget v0, p0, Lkotlin/ranges/CharProgression;->step:I
 
     const-string v1, " step "

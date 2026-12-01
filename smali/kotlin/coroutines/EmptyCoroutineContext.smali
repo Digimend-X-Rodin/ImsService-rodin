@@ -47,7 +47,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -76,7 +76,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 94
+    .line 96
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -85,7 +85,7 @@
 .method private final readResolve()Ljava/lang/Object;
     .locals 1
 
-    .line 97
+    .line 99
     sget-object v0, Lkotlin/coroutines/EmptyCoroutineContext;->INSTANCE:Lkotlin/coroutines/EmptyCoroutineContext;
 
     return-object v0
@@ -113,7 +113,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 100
+    .line 102
     return-object p1
 .end method
 
@@ -134,7 +134,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 99
+    .line 101
     const/4 v0, 0x0
 
     return-object v0
@@ -143,7 +143,7 @@
 .method public hashCode()I
     .locals 1
 
-    .line 103
+    .line 105
     const/4 v0, 0x0
 
     return v0
@@ -165,7 +165,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 102
+    .line 104
     move-object v0, p0
 
     check-cast v0, Lkotlin/coroutines/CoroutineContext;
@@ -181,14 +181,14 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 101
+    .line 103
     return-object p1
 .end method
 
 .method public toString()Ljava/lang/String;
     .locals 1
 
-    .line 104
+    .line 106
     const-string v0, "EmptyCoroutineContext"
 
     return-object v0

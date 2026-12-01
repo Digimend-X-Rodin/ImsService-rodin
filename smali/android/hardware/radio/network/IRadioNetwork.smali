@@ -18,16 +18,16 @@
 # static fields
 .field public static final DESCRIPTOR:Ljava/lang/String;
 
-.field public static final HASH:Ljava/lang/String; = "5867b4f5be491ec815fafea8a3f268b0295427df"
+.field public static final HASH:Ljava/lang/String; = "d30e321bff565b6a44f81ce4113979c4844a61a3"
 
-.field public static final VERSION:I = 0x4
+.field public static final VERSION:I = 0x5
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 1646
+    .line 1773
     const/16 v0, 0x24
 
     const/16 v1, 0x2e
@@ -46,6 +46,22 @@
 
 # virtual methods
 .method public abstract cancelEmergencyNetworkScan(IZ)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract disablePrioritizedNetworkScan(I)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract enablePrioritizedNetworkScan(ILandroid/hardware/radio/network/PrioritizedNetworkScanRequest;)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
@@ -167,6 +183,14 @@
 .end method
 
 .method public abstract getSignalStrength(I)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract getSupportedNetworkAlertCategories(I)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
@@ -407,11 +431,22 @@
     .end annotation
 .end method
 
+.method public abstract setSatelliteNetworkInfo(ILandroid/hardware/radio/network/SatelliteNetworkInfo;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
 .method public abstract setSatellitePlmn(I[Ljava/lang/String;[Ljava/lang/String;)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
         }
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 .end method
 

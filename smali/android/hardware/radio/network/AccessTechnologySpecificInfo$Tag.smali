@@ -28,5 +28,10 @@
 .field public static final geranDtmSupported:I = 0x4
 
 .field public static final ngranNrVopsInfo:I = 0x3
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
 
-.field public static final noinit:I
+.field public static final noinit:I = 0x0
+
+.field public static final nrInfo:I = 0x5

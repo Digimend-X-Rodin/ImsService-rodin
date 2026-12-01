@@ -31,7 +31,7 @@
         }
     .end annotation
 
-    .line 339
+    .line 336
     iput-object p1, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     invoke-direct {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub;-><init>()V
@@ -44,21 +44,21 @@
 .method public factoryReset()V
     .locals 2
 
-    .line 403
+    .line 389
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     const-string v1, "factoryReset()"
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 404
+    .line 390
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     iget-object v0, v0, Lcom/mediatek/wfo/impl/WfcHandler;->mWosExt:Lcom/mediatek/wfo/op/IWosExt;
 
     invoke-interface {v0}, Lcom/mediatek/wfo/op/IWosExt;->factoryReset()V
 
-    .line 405
+    .line 391
     return-void
 .end method
 
@@ -66,7 +66,7 @@
     .locals 2
     .param p1, "simIdx"    # I
 
-    .line 360
+    .line 351
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     const-string v1, "getDisconnectCause()"
@@ -77,12 +77,12 @@
 
     if-eqz v0, :cond_0
 
-    .line 361
+    .line 352
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 363
+    .line 354
     :cond_0
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
@@ -99,40 +99,23 @@
     .locals 2
     .param p1, "mode"    # I
 
-    .line 397
+    .line 383
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     const-string v1, "getMccMncAllowList() not supported"
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 398
+    .line 384
     const/4 v0, 0x0
 
     return-object v0
 .end method
 
-.method public getRatType(I)I
-    .locals 2
-    .param p1, "simIdx"    # I
-
-    .line 354
-    iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
-
-    const-string v1, "getRatType() not supported"
-
-    invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
-
-    .line 355
-    const/4 v0, 0x0
-
-    return v0
-.end method
-
 .method public isWifiConnected()Z
     .locals 1
 
-    .line 378
+    .line 364
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fgetmWifiPdnHandler(Lcom/mediatek/wfo/impl/WfcHandler;)Lcom/mediatek/wfo/impl/WifiPdnHandler;
@@ -150,7 +133,7 @@
     .locals 3
     .param p1, "listener"    # Lcom/mediatek/wfo/IWifiOffloadListener;
 
-    .line 342
+    .line 339
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -177,7 +160,7 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 343
+    .line 340
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fgetmListeners(Lcom/mediatek/wfo/impl/WfcHandler;)Landroid/os/RemoteCallbackList;
@@ -186,24 +169,7 @@
 
     invoke-virtual {v0, p1}, Landroid/os/RemoteCallbackList;->register(Landroid/os/IInterface;)Z
 
-    .line 344
-    return-void
-.end method
-
-.method public setEpdgFqdn(ILjava/lang/String;Z)V
-    .locals 2
-    .param p1, "simIdx"    # I
-    .param p2, "fqdn"    # Ljava/lang/String;
-    .param p3, "wfcEnabled"    # Z
-
-    .line 368
-    iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
-
-    const-string v1, "setEpdgFqdn() not supported"
-
-    invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
-
-    .line 369
+    .line 341
     return-void
 .end method
 
@@ -211,23 +177,14 @@
     .locals 2
     .param p1, "allowList"    # [Ljava/lang/String;
 
-    .line 391
+    .line 377
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     const-string v1, "setMccMncAllowList() not supported"
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 392
-    const/4 v0, 0x0
-
-    return v0
-.end method
-
-.method public setWifiOff()Z
-    .locals 1
-
-    .line 409
+    .line 378
     const/4 v0, 0x0
 
     return v0
@@ -237,7 +194,7 @@
     .locals 3
     .param p1, "listener"    # Lcom/mediatek/wfo/IWifiOffloadListener;
 
-    .line 348
+    .line 345
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -264,7 +221,7 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 349
+    .line 346
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fgetmListeners(Lcom/mediatek/wfo/impl/WfcHandler;)Landroid/os/RemoteCallbackList;
@@ -273,7 +230,7 @@
 
     invoke-virtual {v0, p1}, Landroid/os/RemoteCallbackList;->unregister(Landroid/os/IInterface;)Z
 
-    .line 350
+    .line 347
     return-void
 .end method
 
@@ -284,14 +241,14 @@
     .param p3, "callType"    # I
     .param p4, "callState"    # I
 
-    .line 373
+    .line 359
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     const-string v1, "updateCallState() not supported"
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 374
+    .line 360
     return-void
 .end method
 
@@ -300,7 +257,7 @@
     .param p1, "simIdx"    # I
     .param p2, "radioState"    # I
 
-    .line 383
+    .line 369
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -333,7 +290,7 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/impl/WfcHandler;->log(Ljava/lang/String;)V
 
-    .line 384
+    .line 370
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fgetmWifiPdnHandler(Lcom/mediatek/wfo/impl/WfcHandler;)Lcom/mediatek/wfo/impl/WifiPdnHandler;
@@ -342,7 +299,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 385
+    .line 371
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WfcHandler$1;->this$0:Lcom/mediatek/wfo/impl/WfcHandler;
 
     invoke-static {v0}, Lcom/mediatek/wfo/impl/WfcHandler;->-$$Nest$fgetmWifiPdnHandler(Lcom/mediatek/wfo/impl/WfcHandler;)Lcom/mediatek/wfo/impl/WifiPdnHandler;
@@ -351,7 +308,7 @@
 
     invoke-virtual {v0, p1, p2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->handleRadioStateChanged(II)V
 
-    .line 387
+    .line 373
     :cond_0
     return-void
 .end method

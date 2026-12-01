@@ -27,7 +27,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     pn = "kotlin.streams"
@@ -36,16 +36,6 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$jBRaOqrA5A8aZRswyILQO-7uCm8(Lkotlin/sequences/Sequence;)Ljava/util/Spliterator;
-    .locals 0
-
-    invoke-static {p0}, Lkotlin/streams/jdk8/StreamsKt;->asStream$lambda$4(Lkotlin/sequences/Sequence;)Ljava/util/Spliterator;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method public static final asSequence(Ljava/util/stream/DoubleStream;)Lkotlin/sequences/Sequence;
     .locals 1
     .param p0, "$this$asSequence"    # Ljava/util/stream/DoubleStream;
@@ -179,9 +169,9 @@
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 64
-    new-instance v0, Lkotlin/streams/jdk8/StreamsKt$$ExternalSyntheticLambda0;
+    new-instance v0, Lkotlin/streams/jdk8/StreamsKt$$0;
 
-    invoke-direct {v0, p0}, Lkotlin/streams/jdk8/StreamsKt$$ExternalSyntheticLambda0;-><init>(Lkotlin/sequences/Sequence;)V
+    invoke-direct {v0, p0}, Lkotlin/streams/jdk8/StreamsKt$$0;-><init>(Lkotlin/sequences/Sequence;)V
 
     const/16 v1, 0x10
 
@@ -198,7 +188,7 @@
     return-object v0
 .end method
 
-.method private static final asStream$lambda$4(Lkotlin/sequences/Sequence;)Ljava/util/Spliterator;
+.method static final asStream$lambda$4(Lkotlin/sequences/Sequence;)Ljava/util/Spliterator;
     .locals 2
     .param p0, "$this_asStream"    # Lkotlin/sequences/Sequence;
 

@@ -56,10 +56,6 @@
     .locals 1
 
     .line 97
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    if-nez v0, :cond_0
-
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mModemProxyMtk:Lvendor/mediatek/hardware/mtkradioex/modem/IMtkRadioExModem;
 
     if-nez v0, :cond_0
@@ -76,7 +72,7 @@
 .end method
 
 .method public responseAcknowledgementMtk()V
-    .locals 2
+    .locals 1
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
@@ -105,36 +101,13 @@
 
     invoke-interface {v0}, Lvendor/mediatek/hardware/mtkradioex/modem/IMtkRadioExModem;->responseAcknowledgementMtk()V
 
-    goto :goto_0
-
-    .line 109
-    :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
     .line 110
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 111
-    invoke-interface {v0}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->responseAcknowledgementMtk()V
-
-    .line 113
-    :cond_2
-    :goto_0
+    :cond_1
     return-void
 .end method
 
 .method public runGbaAuthentication(ILjava/lang/String;Ljava/lang/String;ZI)V
-    .locals 14
+    .locals 8
     .param p1, "serial"    # I
     .param p2, "nafFqdn"    # Ljava/lang/String;
     .param p3, "nafSecureProtocolId"    # Ljava/lang/String;
@@ -146,7 +119,7 @@
         }
     .end annotation
 
-    .line 117
+    .line 114
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->isEmpty()Z
 
     move-result v0
@@ -155,7 +128,7 @@
 
     return-void
 
-    .line 118
+    .line 115
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->isAidl()Z
 
@@ -163,59 +136,68 @@
 
     if-eqz v0, :cond_1
 
-    .line 119
+    .line 116
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mModemProxyMtk:Lvendor/mediatek/hardware/mtkradioex/modem/IMtkRadioExModem;
 
     const/4 v7, 0x1
 
     move v2, p1
 
-    move-object/from16 v3, p2
+    move-object v3, p2
 
-    move-object/from16 v4, p3
+    move-object v4, p3
 
-    move/from16 v5, p4
+    move v5, p4
 
-    move/from16 v6, p5
+    move v6, p5
 
+    .end local p1    # "serial":I
+    .end local p2    # "nafFqdn":Ljava/lang/String;
+    .end local p3    # "nafSecureProtocolId":Ljava/lang/String;
+    .end local p4    # "forceRun":Z
+    .end local p5    # "netId":I
+    .local v2, "serial":I
+    .local v3, "nafFqdn":Ljava/lang/String;
+    .local v4, "nafSecureProtocolId":Ljava/lang/String;
+    .local v5, "forceRun":Z
+    .local v6, "netId":I
     invoke-interface/range {v1 .. v7}, Lvendor/mediatek/hardware/mtkradioex/modem/IMtkRadioExModem;->runGbaAuthentication(ILjava/lang/String;Ljava/lang/String;ZII)V
 
     goto :goto_0
 
-    .line 121
+    .line 115
+    .end local v2    # "serial":I
+    .end local v3    # "nafFqdn":Ljava/lang/String;
+    .end local v4    # "nafSecureProtocolId":Ljava/lang/String;
+    .end local v5    # "forceRun":Z
+    .end local v6    # "netId":I
+    .restart local p1    # "serial":I
+    .restart local p2    # "nafFqdn":Ljava/lang/String;
+    .restart local p3    # "nafSecureProtocolId":Ljava/lang/String;
+    .restart local p4    # "forceRun":Z
+    .restart local p5    # "netId":I
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
+    move v2, p1
 
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
+    move-object v3, p2
 
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
+    move-object v4, p3
 
-    move-result v0
+    move v5, p4
 
-    if-eqz v0, :cond_2
+    move v6, p5
 
-    .line 122
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    move-object v8, v0
-
-    check-cast v8, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 123
-    move v9, p1
-
-    move-object/from16 v10, p2
-
-    move-object/from16 v11, p3
-
-    move/from16 v12, p4
-
-    move/from16 v13, p5
-
-    invoke-interface/range {v8 .. v13}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->runGbaAuthentication(ILjava/lang/String;Ljava/lang/String;ZI)V
-
-    .line 125
-    :cond_2
+    .line 119
+    .end local p1    # "serial":I
+    .end local p2    # "nafFqdn":Ljava/lang/String;
+    .end local p3    # "nafSecureProtocolId":Ljava/lang/String;
+    .end local p4    # "forceRun":Z
+    .end local p5    # "netId":I
+    .restart local v2    # "serial":I
+    .restart local v3    # "nafFqdn":Ljava/lang/String;
+    .restart local v4    # "nafSecureProtocolId":Ljava/lang/String;
+    .restart local v5    # "forceRun":Z
+    .restart local v6    # "netId":I
     :goto_0
     return-void
 .end method
@@ -373,7 +355,7 @@
         }
     .end annotation
 
-    .line 129
+    .line 123
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->isEmpty()Z
 
     move-result v0
@@ -382,7 +364,7 @@
 
     return-void
 
-    .line 130
+    .line 124
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->isAidl()Z
 
@@ -390,37 +372,14 @@
 
     if-eqz v0, :cond_1
 
-    .line 131
+    .line 125
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mModemProxyMtk:Lvendor/mediatek/hardware/mtkradioex/modem/IMtkRadioExModem;
 
     const/4 v1, 0x1
 
     invoke-interface {v0, p1, p2, p3, v1}, Lvendor/mediatek/hardware/mtkradioex/modem/IMtkRadioExModem;->setVendorSetting(IILjava/lang/String;I)V
 
-    goto :goto_0
-
-    .line 133
+    .line 128
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->MTK_RADIO_HAL_VERSION_3_0:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    .line 134
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExModemProxy;->mRadioProxyMtk:Landroid/hidl/base/V1_0/IBase;
-
-    check-cast v0, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;
-
-    .line 135
-    invoke-interface {v0, p1, p2, p3}, Lvendor/mediatek/hardware/mtkradioex/V3_0/IMtkRadioEx;->setVendorSetting(IILjava/lang/String;)V
-
-    .line 137
-    :cond_2
-    :goto_0
     return-void
 .end method

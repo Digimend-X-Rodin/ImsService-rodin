@@ -29,7 +29,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -67,7 +67,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 58
+    .line 61
     new-instance v0, Lkotlin/SynchronizedLazyImpl;
 
     invoke-direct {v0, p1, p0}, Lkotlin/SynchronizedLazyImpl;-><init>(Lkotlin/jvm/functions/Function0;Ljava/lang/Object;)V
@@ -102,7 +102,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 39
+    .line 42
     sget-object v0, Lkotlin/LazyKt__LazyJVMKt$WhenMappings;->$EnumSwitchMapping$0:[I
 
     invoke-virtual {p0}, Lkotlin/LazyThreadSafetyMode;->ordinal()I
@@ -119,7 +119,7 @@
 
     throw v0
 
-    .line 42
+    .line 45
     :pswitch_0
     new-instance v0, Lkotlin/UnsafeLazyImpl;
 
@@ -129,7 +129,7 @@
 
     goto :goto_0
 
-    .line 41
+    .line 44
     :pswitch_1
     new-instance v0, Lkotlin/SafePublicationLazyImpl;
 
@@ -139,7 +139,7 @@
 
     goto :goto_0
 
-    .line 40
+    .line 43
     :pswitch_2
     new-instance v0, Lkotlin/SynchronizedLazyImpl;
 
@@ -151,7 +151,7 @@
 
     check-cast v0, Lkotlin/Lazy;
 
-    .line 43
+    .line 46
     :goto_0
     return-object v0
 
@@ -184,7 +184,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 23
+    .line 26
     new-instance v0, Lkotlin/SynchronizedLazyImpl;
 
     const/4 v1, 0x0

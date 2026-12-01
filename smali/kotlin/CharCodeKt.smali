@@ -22,7 +22,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -34,19 +34,19 @@
     .locals 3
     .param p0, "code"    # I
 
-    .line 22
+    .line 21
     if-ltz p0, :cond_0
 
     const v0, 0xffff
 
     if-gt p0, v0, :cond_0
 
-    .line 25
+    .line 24
     int-to-char v0, p0
 
     return v0
 
-    .line 23
+    .line 22
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -77,7 +77,7 @@
     .locals 0
     .param p0, "$this$code"    # C
 
-    .line 49
+    .line 46
     return p0
 .end method
 

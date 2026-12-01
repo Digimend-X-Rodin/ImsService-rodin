@@ -103,7 +103,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 5
+    .locals 4
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -115,124 +115,108 @@
     .end annotation
 
     .line 66
-    const-string v0, "com.mediatek.ims.rcs.aidl.IMtkCapabilityExchangeEventListener"
+    const/4 v0, 0x1
+
+    if-lt p1, v0, :cond_0
+
+    const v1, 0xffffff
+
+    if-gt p1, v1, :cond_0
 
     .line 67
-    .local v0, "descriptor":Ljava/lang/String;
-    const/4 v1, 0x1
+    const-string v1, "com.mediatek.ims.rcs.aidl.IMtkCapabilityExchangeEventListener"
 
-    if-lt p1, v1, :cond_0
+    invoke-virtual {p2, v1}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    const v2, 0xffffff
-
-    if-gt p1, v2, :cond_0
-
-    .line 68
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 70
+    .line 69
     :cond_0
-    const v2, 0x5f4e5446
-
-    if-ne p1, v2, :cond_1
-
-    .line 71
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 72
-    return v1
-
-    .line 74
-    :cond_1
     packed-switch p1, :pswitch_data_0
 
-    .line 108
+    .line 103
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
-    move-result v1
+    move-result v0
 
-    return v1
+    return v0
 
-    .line 98
+    .line 93
     :pswitch_0
-    sget-object v2, Landroid/net/Uri;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v1, Landroid/net/Uri;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-static {p2, v2}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, v1}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/net/Uri;
+
+    .line 95
+    .local v1, "_arg0":Landroid/net/Uri;
+    invoke-virtual {p2}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
 
     move-result-object v2
 
-    check-cast v2, Landroid/net/Uri;
-
-    .line 100
-    .local v2, "_arg0":Landroid/net/Uri;
-    invoke-virtual {p2}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
+    .line 97
+    .local v2, "_arg1":Ljava/util/List;, "Ljava/util/List<Ljava/lang/String;>;"
+    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
     move-result-object v3
 
-    .line 102
-    .local v3, "_arg1":Ljava/util/List;, "Ljava/util/List<Ljava/lang/String;>;"
-    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
+    invoke-static {v3}, Landroid/telephony/ims/aidl/IOptionsRequestCallback$Stub;->asInterface(Landroid/os/IBinder;)Landroid/telephony/ims/aidl/IOptionsRequestCallback;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Landroid/telephony/ims/aidl/IOptionsRequestCallback$Stub;->asInterface(Landroid/os/IBinder;)Landroid/telephony/ims/aidl/IOptionsRequestCallback;
+    .line 98
+    .local v3, "_arg2":Landroid/telephony/ims/aidl/IOptionsRequestCallback;
+    invoke-virtual {p0, v1, v2, v3}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub;->onRemoteCapabilityRequest(Landroid/net/Uri;Ljava/util/List;Landroid/telephony/ims/aidl/IOptionsRequestCallback;)V
 
-    move-result-object v4
-
-    .line 103
-    .local v4, "_arg2":Landroid/telephony/ims/aidl/IOptionsRequestCallback;
-    invoke-virtual {p0, v2, v3, v4}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub;->onRemoteCapabilityRequest(Landroid/net/Uri;Ljava/util/List;Landroid/telephony/ims/aidl/IOptionsRequestCallback;)V
-
-    .line 104
+    .line 99
     goto :goto_0
 
-    .line 91
-    .end local v2    # "_arg0":Landroid/net/Uri;
-    .end local v3    # "_arg1":Ljava/util/List;, "Ljava/util/List<Ljava/lang/String;>;"
-    .end local v4    # "_arg2":Landroid/telephony/ims/aidl/IOptionsRequestCallback;
+    .line 86
+    .end local v1    # "_arg0":Landroid/net/Uri;
+    .end local v2    # "_arg1":Ljava/util/List;, "Ljava/util/List<Ljava/lang/String;>;"
+    .end local v3    # "_arg2":Landroid/telephony/ims/aidl/IOptionsRequestCallback;
     :pswitch_1
-    sget-object v2, Landroid/telephony/ims/SipDetails;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v1, Landroid/telephony/ims/SipDetails;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-static {p2, v2}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, v1}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    check-cast v2, Landroid/telephony/ims/SipDetails;
+    check-cast v1, Landroid/telephony/ims/SipDetails;
 
-    .line 92
-    .local v2, "_arg0":Landroid/telephony/ims/SipDetails;
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub;->onPublishUpdated(Landroid/telephony/ims/SipDetails;)V
+    .line 87
+    .local v1, "_arg0":Landroid/telephony/ims/SipDetails;
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub;->onPublishUpdated(Landroid/telephony/ims/SipDetails;)V
 
-    .line 93
+    .line 88
     goto :goto_0
 
-    .line 85
-    .end local v2    # "_arg0":Landroid/telephony/ims/SipDetails;
+    .line 80
+    .end local v1    # "_arg0":Landroid/telephony/ims/SipDetails;
     :pswitch_2
     invoke-virtual {p0}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub;->onUnpublish()V
 
-    .line 86
+    .line 81
     goto :goto_0
 
-    .line 79
+    .line 74
     :pswitch_3
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v2
+    move-result v1
 
-    .line 80
-    .local v2, "_arg0":I
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub;->onRequestPublishCapabilities(I)V
+    .line 75
+    .local v1, "_arg0":I
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcs/aidl/IMtkCapabilityExchangeEventListener$Stub;->onRequestPublishCapabilities(I)V
 
-    .line 81
+    .line 76
     nop
 
-    .line 111
-    .end local v2    # "_arg0":I
+    .line 106
+    .end local v1    # "_arg0":I
     :goto_0
-    return v1
-
-    nop
+    return v0
 
     :pswitch_data_0
     .packed-switch 0x1

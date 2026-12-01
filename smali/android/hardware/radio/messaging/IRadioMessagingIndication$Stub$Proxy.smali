@@ -1,4 +1,4 @@
-.class Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
+.class final Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
 .super Ljava/lang/Object;
 .source "IRadioMessagingIndication.java"
 
@@ -12,7 +12,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0xa
+    accessFlags = 0x1a
     name = "Proxy"
 .end annotation
 
@@ -30,23 +30,23 @@
     .locals 1
     .param p1, "remote"    # Landroid/os/IBinder;
 
-    .line 188
+    .line 200
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 191
+    .line 203
     const/4 v0, -0x1
 
     iput v0, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mCachedVersion:I
 
-    .line 192
+    .line 204
     const-string v0, "-1"
 
     iput-object v0, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mCachedHash:Ljava/lang/String;
 
-    .line 189
+    .line 201
     iput-object p1, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    .line 190
+    .line 202
     return-void
 .end method
 
@@ -55,7 +55,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 195
+    .line 207
     iget-object v0, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     return-object v0
@@ -71,7 +71,10 @@
         }
     .end annotation
 
-    .line 204
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 217
     invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -80,22 +83,22 @@
 
     move-result-object v0
 
-    .line 206
+    .line 219
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 207
+    .line 220
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 208
+    .line 221
     const/4 v1, 0x0
 
     invoke-virtual {v0, p2, v1}, Landroid/os/Parcel;->writeTypedObject(Landroid/os/Parcelable;I)V
 
-    .line 209
+    .line 222
     iget-object v1, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -108,27 +111,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 210
+    .line 223
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 215
+    .line 228
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 216
+    .line 229
     nop
 
-    .line 217
+    .line 230
     return-void
 
-    .line 211
+    .line 224
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method cdmaNewSms is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -140,7 +143,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 215
+    .line 228
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
@@ -151,7 +154,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 216
+    .line 229
     throw v1
 .end method
 
@@ -164,7 +167,10 @@
         }
     .end annotation
 
-    .line 221
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 235
     invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -173,17 +179,17 @@
 
     move-result-object v0
 
-    .line 223
+    .line 237
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 224
+    .line 238
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 225
+    .line 239
     iget-object v1, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -198,27 +204,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 226
+    .line 240
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 231
+    .line 245
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 232
+    .line 246
     nop
 
-    .line 233
+    .line 247
     return-void
 
-    .line 227
+    .line 241
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method cdmaRuimSmsStorageFull is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -229,7 +235,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 231
+    .line 245
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
@@ -239,14 +245,14 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 232
+    .line 246
     throw v1
 .end method
 
-.method public getInterfaceDescriptor()Ljava/lang/String;
+.method public final getInterfaceDescriptor()Ljava/lang/String;
     .locals 1
 
-    .line 199
+    .line 211
     sget-object v0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     return-object v0
@@ -262,7 +268,7 @@
 
     monitor-enter p0
 
-    .line 332
+    .line 363
     :try_start_0
     const-string v0, "-1"
 
@@ -274,7 +280,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 333
+    .line 364
     invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -283,7 +289,7 @@
 
     move-result-object v0
 
-    .line 334
+    .line 365
     .local v0, "data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
@@ -291,14 +297,14 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    .line 336
+    .line 367
     .local v1, "reply":Landroid/os/Parcel;
     :try_start_1
     sget-object v2, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 337
+    .line 368
     iget-object v2, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const v3, 0xfffffe
@@ -309,11 +315,11 @@
 
     move-result v2
 
-    .line 338
+    .line 369
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 339
+    .line 370
     invoke-virtual {v1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
@@ -322,31 +328,31 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 341
+    .line 372
     .end local v2    # "_status":Z
     :try_start_2
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 342
+    .line 373
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 343
+    .line 374
     goto :goto_0
 
-    .line 341
+    .line 372
     .end local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 342
+    .line 373
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 343
+    .line 374
     throw v2
 
-    .line 345
+    .line 376
     .end local v0    # "data":Landroid/os/Parcel;
     .end local v1    # "reply":Landroid/os/Parcel;
     :cond_0
@@ -359,7 +365,7 @@
 
     return-object v0
 
-    .line 331
+    .line 362
     :catchall_1
     move-exception v0
 
@@ -379,14 +385,14 @@
         }
     .end annotation
 
-    .line 315
+    .line 346
     iget v0, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mCachedVersion:I
 
     const/4 v1, -0x1
 
     if-ne v0, v1, :cond_0
 
-    .line 316
+    .line 347
     invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -395,20 +401,20 @@
 
     move-result-object v0
 
-    .line 317
+    .line 348
     .local v0, "data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 319
+    .line 350
     .local v1, "reply":Landroid/os/Parcel;
     :try_start_0
     sget-object v2, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 320
+    .line 351
     iget-object v2, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const v3, 0xffffff
@@ -419,11 +425,11 @@
 
     move-result v2
 
-    .line 321
+    .line 352
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 322
+    .line 353
     invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
@@ -432,29 +438,29 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 324
+    .line 355
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 325
+    .line 356
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 326
+    .line 357
     goto :goto_0
 
-    .line 324
+    .line 355
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 325
+    .line 356
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 326
+    .line 357
     throw v2
 
-    .line 328
+    .line 359
     .end local v0    # "data":Landroid/os/Parcel;
     .end local v1    # "reply":Landroid/os/Parcel;
     :cond_0
@@ -474,7 +480,7 @@
         }
     .end annotation
 
-    .line 236
+    .line 250
     invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -483,20 +489,20 @@
 
     move-result-object v0
 
-    .line 238
+    .line 252
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 239
+    .line 253
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 240
+    .line 254
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    .line 241
+    .line 255
     iget-object v1, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -511,27 +517,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 242
+    .line 256
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 247
+    .line 261
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 248
+    .line 262
     nop
 
-    .line 249
+    .line 263
     return-void
 
-    .line 243
+    .line 257
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method newBroadcastSms is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -543,7 +549,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 247
+    .line 261
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
@@ -554,7 +560,109 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 248
+    .line 262
+    throw v1
+.end method
+
+.method public newSecureSms(I[BLandroid/hardware/radio/network/NetworkSecurityEvent;)V
+    .locals 5
+    .param p1, "type"    # I
+    .param p2, "pdu"    # [B
+    .param p3, "event"    # Landroid/hardware/radio/network/NetworkSecurityEvent;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 329
+    invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
+
+    move-result-object v0
+
+    invoke-static {v0}, Landroid/os/Parcel;->obtain(Landroid/os/IBinder;)Landroid/os/Parcel;
+
+    move-result-object v0
+
+    .line 331
+    .local v0, "_data":Landroid/os/Parcel;
+    :try_start_0
+    sget-object v1, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
+
+    .line 332
+    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 333
+    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeByteArray([B)V
+
+    .line 334
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, p3, v1}, Landroid/os/Parcel;->writeTypedObject(Landroid/os/Parcelable;I)V
+
+    .line 335
+    iget-object v1, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    const/16 v4, 0x8
+
+    invoke-interface {v1, v4, v0, v2, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    move-result v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 336
+    .local v1, "_status":Z
+    if-eqz v1, :cond_0
+
+    .line 341
+    .end local v1    # "_status":Z
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 342
+    nop
+
+    .line 343
+    return-void
+
+    .line 337
+    .restart local v1    # "_status":Z
+    :cond_0
+    :try_start_1
+    new-instance v2, Landroid/os/RemoteException;
+
+    const-string v3, "Unimplemented"
+
+    invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
+
+    .end local v0    # "_data":Landroid/os/Parcel;
+    .end local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
+    .end local p1    # "type":I
+    .end local p2    # "pdu":[B
+    .end local p3    # "event":Landroid/hardware/radio/network/NetworkSecurityEvent;
+    throw v2
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 341
+    .end local v1    # "_status":Z
+    .restart local v0    # "_data":Landroid/os/Parcel;
+    .restart local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
+    .restart local p1    # "type":I
+    .restart local p2    # "pdu":[B
+    .restart local p3    # "event":Landroid/hardware/radio/network/NetworkSecurityEvent;
+    :catchall_0
+    move-exception v1
+
+    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+
+    .line 342
     throw v1
 .end method
 
@@ -568,7 +676,7 @@
         }
     .end annotation
 
-    .line 252
+    .line 266
     invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -577,20 +685,20 @@
 
     move-result-object v0
 
-    .line 254
+    .line 268
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 255
+    .line 269
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 256
+    .line 270
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    .line 257
+    .line 271
     iget-object v1, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -605,27 +713,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 258
+    .line 272
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 263
+    .line 277
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 264
+    .line 278
     nop
 
-    .line 265
+    .line 279
     return-void
 
-    .line 259
+    .line 273
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method newSms is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -637,7 +745,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 263
+    .line 277
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
@@ -648,7 +756,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 264
+    .line 278
     throw v1
 .end method
 
@@ -662,7 +770,7 @@
         }
     .end annotation
 
-    .line 268
+    .line 282
     invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -671,20 +779,20 @@
 
     move-result-object v0
 
-    .line 270
+    .line 284
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 271
+    .line 285
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 272
+    .line 286
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 273
+    .line 287
     iget-object v1, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -699,27 +807,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 274
+    .line 288
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 279
+    .line 293
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 280
+    .line 294
     nop
 
-    .line 281
+    .line 295
     return-void
 
-    .line 275
+    .line 289
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method newSmsOnSim is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -731,7 +839,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 279
+    .line 293
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
@@ -742,7 +850,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 280
+    .line 294
     throw v1
 .end method
 
@@ -756,7 +864,7 @@
         }
     .end annotation
 
-    .line 284
+    .line 298
     invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -765,20 +873,20 @@
 
     move-result-object v0
 
-    .line 286
+    .line 300
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 287
+    .line 301
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 288
+    .line 302
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    .line 289
+    .line 303
     iget-object v1, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -793,27 +901,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 290
+    .line 304
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 295
+    .line 309
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 296
+    .line 310
     nop
 
-    .line 297
+    .line 311
     return-void
 
-    .line 291
+    .line 305
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method newSmsStatusReport is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -825,7 +933,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 295
+    .line 309
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
@@ -836,7 +944,7 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 296
+    .line 310
     throw v1
 .end method
 
@@ -849,7 +957,7 @@
         }
     .end annotation
 
-    .line 300
+    .line 314
     invoke-virtual {p0}, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -858,17 +966,17 @@
 
     move-result-object v0
 
-    .line 302
+    .line 316
     .local v0, "_data":Landroid/os/Parcel;
     :try_start_0
     sget-object v1, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 303
+    .line 317
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 304
+    .line 318
     iget-object v1, p0, Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v2, 0x0
@@ -883,27 +991,27 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 305
+    .line 319
     .local v1, "_status":Z
     if-eqz v1, :cond_0
 
-    .line 310
+    .line 324
     .end local v1    # "_status":Z
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 311
+    .line 325
     nop
 
-    .line 312
+    .line 326
     return-void
 
-    .line 306
+    .line 320
     .restart local v1    # "_status":Z
     :cond_0
     :try_start_1
     new-instance v2, Landroid/os/RemoteException;
 
-    const-string v3, "Method simSmsStorageFull is unimplemented."
+    const-string v3, "Unimplemented"
 
     invoke-direct {v2, v3}, Landroid/os/RemoteException;-><init>(Ljava/lang/String;)V
 
@@ -914,7 +1022,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 310
+    .line 324
     .end local v1    # "_status":Z
     .restart local v0    # "_data":Landroid/os/Parcel;
     .restart local p0    # "this":Landroid/hardware/radio/messaging/IRadioMessagingIndication$Stub$Proxy;
@@ -924,6 +1032,6 @@
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 311
+    .line 325
     throw v1
 .end method

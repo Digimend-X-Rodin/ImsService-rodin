@@ -26,7 +26,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -39,7 +39,7 @@
     .param p0, "a"    # I
     .param p1, "b"    # I
 
-    .line 35
+    .line 32
     invoke-static {p0, p1}, Lkotlin/comparisons/UComparisonsKt;->maxOf-J1ME1BU(II)I
 
     move-result v0
@@ -52,7 +52,7 @@
     .param p0, "a"    # J
     .param p2, "b"    # J
 
-    .line 45
+    .line 41
     invoke-static {p0, p1, p2, p3}, Lkotlin/comparisons/UComparisonsKt;->maxOf-eb3DHEI(JJ)J
 
     move-result-wide v0
@@ -65,7 +65,7 @@
     .param p0, "a"    # I
     .param p1, "b"    # I
 
-    .line 15
+    .line 14
     invoke-static {p0, p1}, Lkotlin/comparisons/UComparisonsKt;->minOf-J1ME1BU(II)I
 
     move-result v0
@@ -78,7 +78,7 @@
     .param p0, "a"    # J
     .param p2, "b"    # J
 
-    .line 25
+    .line 23
     invoke-static {p0, p1, p2, p3}, Lkotlin/comparisons/UComparisonsKt;->minOf-eb3DHEI(JJ)J
 
     move-result-wide v0

@@ -99,7 +99,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 4
+    .locals 3
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -111,95 +111,79 @@
     .end annotation
 
     .line 61
-    const-string v0, "com.mediatek.ims.rcs.aidl.IMtkPublishResponseCallback"
+    const/4 v0, 0x1
+
+    if-lt p1, v0, :cond_0
+
+    const v1, 0xffffff
+
+    if-gt p1, v1, :cond_0
 
     .line 62
-    .local v0, "descriptor":Ljava/lang/String;
-    const/4 v1, 0x1
+    const-string v1, "com.mediatek.ims.rcs.aidl.IMtkPublishResponseCallback"
 
-    if-lt p1, v1, :cond_0
+    invoke-virtual {p2, v1}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    const v2, 0xffffff
-
-    if-gt p1, v2, :cond_0
-
-    .line 63
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 65
+    .line 64
     :cond_0
-    const v2, 0x5f4e5446
-
-    if-ne p1, v2, :cond_1
-
-    .line 66
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 67
-    return v1
-
-    .line 69
-    :cond_1
     packed-switch p1, :pswitch_data_0
 
-    .line 91
+    .line 86
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
-    move-result v1
+    move-result v0
 
-    return v1
+    return v0
 
-    .line 83
+    .line 78
     :pswitch_0
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v2
+    move-result v1
 
-    .line 85
-    .local v2, "_arg0":I
-    sget-object v3, Landroid/telephony/ims/SipDetails;->CREATOR:Landroid/os/Parcelable$Creator;
+    .line 80
+    .local v1, "_arg0":I
+    sget-object v2, Landroid/telephony/ims/SipDetails;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-static {p2, v3}, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-static {p2, v2}, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/telephony/ims/SipDetails;
+    check-cast v2, Landroid/telephony/ims/SipDetails;
 
-    .line 86
-    .local v3, "_arg1":Landroid/telephony/ims/SipDetails;
-    invoke-virtual {p0, v2, v3}, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub;->onNetworkResponse(ILandroid/telephony/ims/SipDetails;)V
+    .line 81
+    .local v2, "_arg1":Landroid/telephony/ims/SipDetails;
+    invoke-virtual {p0, v1, v2}, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub;->onNetworkResponse(ILandroid/telephony/ims/SipDetails;)V
 
-    .line 87
+    .line 82
     goto :goto_0
 
-    .line 74
-    .end local v2    # "_arg0":I
-    .end local v3    # "_arg1":Landroid/telephony/ims/SipDetails;
+    .line 69
+    .end local v1    # "_arg0":I
+    .end local v2    # "_arg1":Landroid/telephony/ims/SipDetails;
     :pswitch_1
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v2
+    move-result v1
 
-    .line 76
-    .restart local v2    # "_arg0":I
+    .line 71
+    .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v3
+    move-result v2
 
-    .line 77
-    .local v3, "_arg1":I
-    invoke-virtual {p0, v2, v3}, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub;->onCommandError(II)V
+    .line 72
+    .local v2, "_arg1":I
+    invoke-virtual {p0, v1, v2}, Lcom/mediatek/ims/rcs/aidl/IMtkPublishResponseCallback$Stub;->onCommandError(II)V
 
-    .line 78
+    .line 73
     nop
 
-    .line 94
-    .end local v2    # "_arg0":I
-    .end local v3    # "_arg1":I
+    .line 89
+    .end local v1    # "_arg0":I
+    .end local v2    # "_arg1":I
     :goto_0
-    return v1
-
-    nop
+    return v0
 
     :pswitch_data_0
     .packed-switch 0x1

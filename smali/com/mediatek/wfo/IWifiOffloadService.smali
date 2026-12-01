@@ -44,14 +44,6 @@
     .end annotation
 .end method
 
-.method public abstract getRatType(I)I
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-.end method
-
 .method public abstract isWifiConnected()Z
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -68,23 +60,7 @@
     .end annotation
 .end method
 
-.method public abstract setEpdgFqdn(ILjava/lang/String;Z)V
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-.end method
-
 .method public abstract setMccMncAllowList([Ljava/lang/String;)Z
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-.end method
-
-.method public abstract setWifiOff()Z
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;

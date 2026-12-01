@@ -32,7 +32,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 25
+    .line 28
     const/4 v0, 0x0
 
     return-object v0
@@ -65,4 +65,18 @@
     const/4 v0, 0x0
 
     return v0
+.end method
+
+.method public requestSmsLocation(ILjava/lang/String;)V
+    .locals 0
+    .param p1, "phoneId"    # I
+    .param p2, "destAddress"    # Ljava/lang/String;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 25
+    return-void
 .end method

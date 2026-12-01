@@ -53,7 +53,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -76,7 +76,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 534
+    .line 538
     invoke-direct {p0, p1}, Lkotlin/collections/builders/MapBuilder$Itr;-><init>(Lkotlin/collections/builders/MapBuilder;)V
 
     return-void
@@ -92,10 +92,10 @@
         }
     .end annotation
 
-    .line 536
+    .line 540
     invoke-virtual {p0}, Lkotlin/collections/builders/MapBuilder$KeysItr;->checkForComodification$kotlin_stdlib()V
 
-    .line 537
+    .line 541
     invoke-virtual {p0}, Lkotlin/collections/builders/MapBuilder$KeysItr;->getIndex$kotlin_stdlib()I
 
     move-result v0
@@ -110,7 +110,7 @@
 
     if-ge v0, v1, :cond_0
 
-    .line 538
+    .line 542
     invoke-virtual {p0}, Lkotlin/collections/builders/MapBuilder$KeysItr;->getIndex$kotlin_stdlib()I
 
     move-result v0
@@ -121,7 +121,7 @@
 
     invoke-virtual {p0, v0}, Lkotlin/collections/builders/MapBuilder$KeysItr;->setLastIndex$kotlin_stdlib(I)V
 
-    .line 539
+    .line 543
     invoke-virtual {p0}, Lkotlin/collections/builders/MapBuilder$KeysItr;->getMap$kotlin_stdlib()Lkotlin/collections/builders/MapBuilder;
 
     move-result-object v0
@@ -136,14 +136,14 @@
 
     aget-object v0, v0, v1
 
-    .line 540
+    .line 544
     .local v0, "result":Ljava/lang/Object;
     invoke-virtual {p0}, Lkotlin/collections/builders/MapBuilder$KeysItr;->initNext$kotlin_stdlib()V
 
-    .line 541
+    .line 545
     return-object v0
 
-    .line 537
+    .line 541
     .end local v0    # "result":Ljava/lang/Object;
     :cond_0
     new-instance v0, Ljava/util/NoSuchElementException;

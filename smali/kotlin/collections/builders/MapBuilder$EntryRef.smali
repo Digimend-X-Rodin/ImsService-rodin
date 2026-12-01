@@ -69,7 +69,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -108,16 +108,16 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 588
+    .line 592
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 589
+    .line 593
     iput-object p1, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->map:Lkotlin/collections/builders/MapBuilder;
 
-    .line 590
+    .line 594
     iput p2, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->index:I
 
-    .line 592
+    .line 596
     iget-object v0, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->map:Lkotlin/collections/builders/MapBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/MapBuilder;->access$getModCount$p(Lkotlin/collections/builders/MapBuilder;)I
@@ -126,14 +126,14 @@
 
     iput v0, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->expectedModCount:I
 
-    .line 588
+    .line 592
     return-void
 .end method
 
 .method private final checkForComodification()V
     .locals 2
 
-    .line 625
+    .line 629
     iget-object v0, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->map:Lkotlin/collections/builders/MapBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/MapBuilder;->access$getModCount$p(Lkotlin/collections/builders/MapBuilder;)I
@@ -144,10 +144,10 @@
 
     if-ne v0, v1, :cond_0
 
-    .line 627
+    .line 631
     return-void
 
-    .line 626
+    .line 630
     :cond_0
     new-instance v0, Ljava/util/ConcurrentModificationException;
 
@@ -164,12 +164,12 @@
     .locals 2
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 616
+    .line 620
     instance-of v0, p1, Ljava/util/Map$Entry;
 
     if-eqz v0, :cond_0
 
-    .line 617
+    .line 621
     move-object v0, p1
 
     check-cast v0, Ljava/util/Map$Entry;
@@ -188,7 +188,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 618
+    .line 622
     move-object v0, p1
 
     check-cast v0, Ljava/util/Map$Entry;
@@ -226,10 +226,10 @@
         }
     .end annotation
 
-    .line 596
+    .line 600
     invoke-direct {p0}, Lkotlin/collections/builders/MapBuilder$EntryRef;->checkForComodification()V
 
-    .line 597
+    .line 601
     iget-object v0, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->map:Lkotlin/collections/builders/MapBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/MapBuilder;->access$getKeysArray$p(Lkotlin/collections/builders/MapBuilder;)[Ljava/lang/Object;
@@ -251,10 +251,10 @@
         }
     .end annotation
 
-    .line 602
+    .line 606
     invoke-direct {p0}, Lkotlin/collections/builders/MapBuilder$EntryRef;->checkForComodification()V
 
-    .line 603
+    .line 607
     iget-object v0, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->map:Lkotlin/collections/builders/MapBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/MapBuilder;->access$getValuesArray$p(Lkotlin/collections/builders/MapBuilder;)[Ljava/lang/Object;
@@ -273,7 +273,7 @@
 .method public hashCode()I
     .locals 3
 
-    .line 620
+    .line 624
     invoke-virtual {p0}, Lkotlin/collections/builders/MapBuilder$EntryRef;->getKey()Ljava/lang/Object;
 
     move-result-object v0
@@ -317,41 +317,41 @@
         }
     .end annotation
 
-    .line 607
+    .line 611
     invoke-direct {p0}, Lkotlin/collections/builders/MapBuilder$EntryRef;->checkForComodification()V
 
-    .line 608
+    .line 612
     iget-object v0, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->map:Lkotlin/collections/builders/MapBuilder;
 
     invoke-virtual {v0}, Lkotlin/collections/builders/MapBuilder;->checkIsMutable$kotlin_stdlib()V
 
-    .line 609
+    .line 613
     iget-object v0, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->map:Lkotlin/collections/builders/MapBuilder;
 
     invoke-static {v0}, Lkotlin/collections/builders/MapBuilder;->access$allocateValuesArray(Lkotlin/collections/builders/MapBuilder;)[Ljava/lang/Object;
 
     move-result-object v0
 
-    .line 610
+    .line 614
     .local v0, "valuesArray":[Ljava/lang/Object;
     iget v1, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->index:I
 
     aget-object v1, v0, v1
 
-    .line 611
+    .line 615
     .local v1, "oldValue":Ljava/lang/Object;
     iget v2, p0, Lkotlin/collections/builders/MapBuilder$EntryRef;->index:I
 
     aput-object p1, v0, v2
 
-    .line 612
+    .line 616
     return-object v1
 .end method
 
 .method public toString()Ljava/lang/String;
     .locals 2
 
-    .line 622
+    .line 626
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V

@@ -14,7 +14,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nPlatformImplementations.kt\nKotlin\n*S Kotlin\n*F\n+ 1 PlatformImplementations.kt\nkotlin/internal/PlatformImplementations$ReflectThrowable\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,79:1\n1#2:80\n*E\n"
+    value = "SMAP\nPlatformImplementations.kt\nKotlin\n*S Kotlin\n*F\n+ 1 PlatformImplementations.kt\nkotlin/internal/PlatformImplementations$ReflectThrowable\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,86:1\n1#2:87\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -34,7 +34,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -59,19 +59,19 @@
 
     sput-object v0, Lkotlin/internal/PlatformImplementations$ReflectThrowable;->INSTANCE:Lkotlin/internal/PlatformImplementations$ReflectThrowable;
 
-    .line 21
+    .line 23
     nop
 
-    .line 22
+    .line 24
     const-class v0, Ljava/lang/Throwable;
 
-    .line 23
+    .line 25
     .local v0, "throwableClass":Ljava/lang/Class;
     invoke-virtual {v0}, Ljava/lang/Class;->getMethods()[Ljava/lang/reflect/Method;
 
     move-result-object v1
 
-    .line 24
+    .line 26
     .local v1, "throwableMethods":[Ljava/lang/reflect/Method;
     invoke-static {v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
 
@@ -93,7 +93,7 @@
     .local v7, "it":Ljava/lang/reflect/Method;
     const/4 v8, 0x0
 
-    .line 25
+    .line 27
     .local v8, "$i$a$-find-PlatformImplementations$ReflectThrowable$1":I
     invoke-virtual {v7}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
 
@@ -134,7 +134,7 @@
     :cond_0
     move v9, v3
 
-    .line 24
+    .line 26
     .end local v7    # "it":Ljava/lang/reflect/Method;
     .end local v8    # "$i$a$-find-PlatformImplementations$ReflectThrowable$1":I
     :goto_1
@@ -153,7 +153,7 @@
     :goto_2
     sput-object v6, Lkotlin/internal/PlatformImplementations$ReflectThrowable;->addSuppressed:Ljava/lang/reflect/Method;
 
-    .line 27
+    .line 29
     array-length v2, v1
 
     :goto_3
@@ -163,11 +163,11 @@
 
     move-object v6, v4
 
-    .line 80
+    .line 87
     .local v6, "it":Ljava/lang/reflect/Method;
     const/4 v7, 0x0
 
-    .line 27
+    .line 29
     .local v7, "$i$a$-find-PlatformImplementations$ReflectThrowable$2":I
     invoke-virtual {v6}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
 
@@ -196,7 +196,7 @@
     :goto_4
     sput-object v5, Lkotlin/internal/PlatformImplementations$ReflectThrowable;->getSuppressed:Ljava/lang/reflect/Method;
 
-    .line 28
+    .line 30
     .end local v0    # "throwableClass":Ljava/lang/Class;
     .end local v1    # "throwableMethods":[Ljava/lang/reflect/Method;
     return-void
@@ -205,7 +205,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 15
+    .line 17
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void

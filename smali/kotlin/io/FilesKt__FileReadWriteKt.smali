@@ -10,7 +10,7 @@
 
 .annotation runtime Lkotlin/Metadata;
     d1 = {
-        "\u0000\u008c\u0001\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u000e\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u001a\u0017\u0010\u0000\u001a\u00020\u0001*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004H\u0087\u0008\u001a!\u0010\u0005\u001a\u00020\u0006*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u00042\u0008\u0008\u0002\u0010\u0007\u001a\u00020\u0008H\u0087\u0008\u001a\u0017\u0010\t\u001a\u00020\n*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004H\u0087\u0008\u001a!\u0010\u000b\u001a\u00020\u000c*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u00042\u0008\u0008\u0002\u0010\u0007\u001a\u00020\u0008H\u0087\u0008\u001a\u0017\u0010\r\u001a\u00020\u000e*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004H\u0087\u0008\u001a\n\u0010\u000f\u001a\u00020\u0010*\u00020\u0002\u001a\u0012\u0010\u0011\u001a\u00020\u0012*\u00020\u00022\u0006\u0010\u0013\u001a\u00020\u0010\u001a\u0012\u0010\u0014\u001a\u00020\u0012*\u00020\u00022\u0006\u0010\u0013\u001a\u00020\u0010\u001a\u0014\u0010\u0015\u001a\u00020\u0016*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004\u001a\u001c\u0010\u0017\u001a\u00020\u0012*\u00020\u00022\u0006\u0010\u0018\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004\u001a\u001c\u0010\u0019\u001a\u00020\u0012*\u00020\u00022\u0006\u0010\u0018\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004\u001a\u001c\u0010\u001a\u001a\u00020\u0012*\u00020\u001b2\u0006\u0010\u0018\u001a\u00020\u00162\u0006\u0010\u0003\u001a\u00020\u0004H\u0000\u001a\u0019\u0010\u001c\u001a\n \u001e*\u0004\u0018\u00010\u001d0\u001d*\u00020\u0004H\u0000\u00a2\u0006\u0002\u0010\u001f\u001a\u0018\u0010 \u001a\u00020!2\u0006\u0010\"\u001a\u00020\u00082\u0006\u0010#\u001a\u00020\u001dH\u0000\u001aB\u0010$\u001a\u00020\u0012*\u00020\u000226\u0010%\u001a2\u0012\u0013\u0012\u00110\u0010\u00a2\u0006\u000c\u0008\'\u0012\u0008\u0008(\u0012\u0004\u0008\u0008()\u0012\u0013\u0012\u00110\u0008\u00a2\u0006\u000c\u0008\'\u0012\u0008\u0008(\u0012\u0004\u0008\u0008(*\u0012\u0004\u0012\u00020\u00120&\u001aJ\u0010$\u001a\u00020\u0012*\u00020\u00022\u0006\u0010+\u001a\u00020\u000826\u0010%\u001a2\u0012\u0013\u0012\u00110\u0010\u00a2\u0006\u000c\u0008\'\u0012\u0008\u0008(\u0012\u0004\u0008\u0008()\u0012\u0013\u0012\u00110\u0008\u00a2\u0006\u000c\u0008\'\u0012\u0008\u0008(\u0012\u0004\u0008\u0008(*\u0012\u0004\u0012\u00020\u00120&\u001a7\u0010,\u001a\u00020\u0012*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u00042!\u0010%\u001a\u001d\u0012\u0013\u0012\u00110\u0016\u00a2\u0006\u000c\u0008\'\u0012\u0008\u0008(\u0012\u0004\u0008\u0008(.\u0012\u0004\u0012\u00020\u00120-\u001a\r\u0010/\u001a\u000200*\u00020\u0002H\u0087\u0008\u001a\r\u00101\u001a\u000202*\u00020\u0002H\u0087\u0008\u001a\u001a\u00103\u001a\u0008\u0012\u0004\u0012\u00020\u001604*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004\u001aL\u00105\u001a\u0002H6\"\u0004\u0008\u0000\u00106*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u00042\u0018\u00107\u001a\u0014\u0012\n\u0012\u0008\u0012\u0004\u0012\u00020\u001608\u0012\u0004\u0012\u0002H60-H\u0086\u0008\u00f8\u0001\u0000\u0082\u0002\n\n\u0008\u0008\u0001\u0012\u0002\u0010\u0002 \u0001\u00a2\u0006\u0002\u00109\u0082\u0002\u0007\n\u0005\u0008\u009920\u0001\u00a8\u0006:"
+        "\u0000\u008c\u0001\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u000e\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010 \n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u001a\u0017\u0010\u0000\u001a\u00020\u0001*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004H\u0087\u0008\u001a!\u0010\u0005\u001a\u00020\u0006*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u00042\u0008\u0008\u0002\u0010\u0007\u001a\u00020\u0008H\u0087\u0008\u001a\u0017\u0010\t\u001a\u00020\n*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004H\u0087\u0008\u001a!\u0010\u000b\u001a\u00020\u000c*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u00042\u0008\u0008\u0002\u0010\u0007\u001a\u00020\u0008H\u0087\u0008\u001a\u0017\u0010\r\u001a\u00020\u000e*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004H\u0087\u0008\u001a\n\u0010\u000f\u001a\u00020\u0010*\u00020\u0002\u001a\u0012\u0010\u0011\u001a\u00020\u0012*\u00020\u00022\u0006\u0010\u0013\u001a\u00020\u0010\u001a\u0012\u0010\u0014\u001a\u00020\u0012*\u00020\u00022\u0006\u0010\u0013\u001a\u00020\u0010\u001a\u0014\u0010\u0015\u001a\u00020\u0016*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004\u001a\u001c\u0010\u0017\u001a\u00020\u0012*\u00020\u00022\u0006\u0010\u0018\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004\u001a\u001c\u0010\u0019\u001a\u00020\u0012*\u00020\u00022\u0006\u0010\u0018\u001a\u00020\u00162\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004\u001a\u001c\u0010\u001a\u001a\u00020\u0012*\u00020\u001b2\u0006\u0010\u0018\u001a\u00020\u00162\u0006\u0010\u0003\u001a\u00020\u0004H\u0000\u001a\u0014\u0010\u001c\u001a\n \u001e*\u0004\u0018\u00010\u001d0\u001d*\u00020\u0004H\u0000\u001a\u0018\u0010\u001f\u001a\u00020 2\u0006\u0010!\u001a\u00020\u00082\u0006\u0010\"\u001a\u00020\u001dH\u0000\u001aB\u0010#\u001a\u00020\u0012*\u00020\u000226\u0010$\u001a2\u0012\u0013\u0012\u00110\u0010\u00a2\u0006\u000c\u0008&\u0012\u0008\u0008\'\u0012\u0004\u0008\u0008((\u0012\u0013\u0012\u00110\u0008\u00a2\u0006\u000c\u0008&\u0012\u0008\u0008\'\u0012\u0004\u0008\u0008()\u0012\u0004\u0012\u00020\u00120%\u001aJ\u0010#\u001a\u00020\u0012*\u00020\u00022\u0006\u0010*\u001a\u00020\u000826\u0010$\u001a2\u0012\u0013\u0012\u00110\u0010\u00a2\u0006\u000c\u0008&\u0012\u0008\u0008\'\u0012\u0004\u0008\u0008((\u0012\u0013\u0012\u00110\u0008\u00a2\u0006\u000c\u0008&\u0012\u0008\u0008\'\u0012\u0004\u0008\u0008()\u0012\u0004\u0012\u00020\u00120%\u001a7\u0010+\u001a\u00020\u0012*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u00042!\u0010$\u001a\u001d\u0012\u0013\u0012\u00110\u0016\u00a2\u0006\u000c\u0008&\u0012\u0008\u0008\'\u0012\u0004\u0008\u0008(-\u0012\u0004\u0012\u00020\u00120,\u001a\r\u0010.\u001a\u00020/*\u00020\u0002H\u0087\u0008\u001a\r\u00100\u001a\u000201*\u00020\u0002H\u0087\u0008\u001a\u001a\u00102\u001a\u0008\u0012\u0004\u0012\u00020\u001603*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u0004\u001aL\u00104\u001a\u0002H5\"\u0004\u0008\u0000\u00105*\u00020\u00022\u0008\u0008\u0002\u0010\u0003\u001a\u00020\u00042\u0018\u00106\u001a\u0014\u0012\n\u0012\u0008\u0012\u0004\u0012\u00020\u001607\u0012\u0004\u0012\u0002H50,H\u0086\u0008\u00f8\u0001\u0000\u0082\u0002\n\n\u0008\u0008\u0001\u0012\u0002\u0010\u0002 \u0001\u00a2\u0006\u0002\u00108\u0082\u0002\u0007\n\u0005\u0008\u009920\u0001\u00a8\u00069"
     }
     d2 = {
         "reader",
@@ -44,7 +44,6 @@
         "newReplaceEncoder",
         "Ljava/nio/charset/CharsetEncoder;",
         "kotlin.jvm.PlatformType",
-        "(Ljava/nio/charset/Charset;)Ljava/nio/charset/CharsetEncoder;",
         "byteBufferForEncoding",
         "Ljava/nio/ByteBuffer;",
         "chunkSize",
@@ -76,7 +75,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -1296,9 +1295,9 @@
 
     .line 273
     .local v0, "result":Ljava/util/ArrayList;
-    new-instance v1, Lkotlin/io/FilesKt__FileReadWriteKt$$ExternalSyntheticLambda0;
+    new-instance v1, Lkotlin/io/FilesKt__FileReadWriteKt$$0;
 
-    invoke-direct {v1, v0}, Lkotlin/io/FilesKt__FileReadWriteKt$$ExternalSyntheticLambda0;-><init>(Ljava/util/ArrayList;)V
+    invoke-direct {v1, v0}, Lkotlin/io/FilesKt__FileReadWriteKt$$0;-><init>(Ljava/util/ArrayList;)V
 
     invoke-static {p0, p1, v1}, Lkotlin/io/FilesKt;->forEachLine(Ljava/io/File;Ljava/nio/charset/Charset;Lkotlin/jvm/functions/Function1;)V
 
@@ -1503,7 +1502,7 @@
 .end method
 
 .method public static final useLines(Ljava/io/File;Ljava/nio/charset/Charset;Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
-    .locals 7
+    .locals 5
     .param p0, "$this$useLines"    # Ljava/io/File;
     .param p1, "charset"    # Ljava/nio/charset/Charset;
     .param p2, "block"    # Lkotlin/jvm/functions/Function1;
@@ -1570,60 +1569,44 @@
     :goto_0
     check-cast v1, Ljava/io/Closeable;
 
-    const/4 v2, 0x0
-
-    const/4 v3, 0x1
-
     :try_start_0
-    move-object v4, v1
+    move-object v2, v1
 
-    check-cast v4, Ljava/io/BufferedReader;
+    check-cast v2, Ljava/io/BufferedReader;
 
     .line 291
-    .local v4, "it":Ljava/io/BufferedReader;
-    const/4 v5, 0x0
+    .local v2, "it":Ljava/io/BufferedReader;
+    const/4 v3, 0x0
 
     .line 288
-    .local v5, "$i$a$-use-FilesKt__FileReadWriteKt$useLines$1":I
-    invoke-static {v4}, Lkotlin/io/TextStreamsKt;->lineSequence(Ljava/io/BufferedReader;)Lkotlin/sequences/Sequence;
+    .local v3, "$i$a$-use-FilesKt__FileReadWriteKt$useLines$1":I
+    invoke-static {v2}, Lkotlin/io/TextStreamsKt;->lineSequence(Ljava/io/BufferedReader;)Lkotlin/sequences/Sequence;
 
-    move-result-object v6
+    move-result-object v4
 
-    invoke-interface {p2, v6}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v4
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .end local v4    # "it":Ljava/io/BufferedReader;
-    .end local v5    # "$i$a$-use-FilesKt__FileReadWriteKt$useLines$1":I
-    invoke-static {v3, v3, v2}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
+    .end local v2    # "it":Ljava/io/BufferedReader;
+    .end local v3    # "$i$a$-use-FilesKt__FileReadWriteKt$useLines$1":I
     const/4 v2, 0x0
 
     invoke-static {v1, v2}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    goto :goto_1
-
-    :cond_1
-    invoke-interface {v1}, Ljava/io/Closeable;->close()V
-
-    :goto_1
-    return-object v6
+    return-object v4
 
     :catchall_0
-    move-exception v4
+    move-exception v2
 
     .end local v0    # "$i$f$useLines":I
     .end local p0    # "$this$useLines":Ljava/io/File;
     .end local p1    # "charset":Ljava/nio/charset/Charset;
     .end local p2    # "block":Lkotlin/jvm/functions/Function1;
     :try_start_1
-    throw v4
+    throw v2
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1632,43 +1615,21 @@
     .restart local p1    # "charset":Ljava/nio/charset/Charset;
     .restart local p2    # "block":Lkotlin/jvm/functions/Function1;
     :catchall_1
-    move-exception v5
+    move-exception v3
 
-    invoke-static {v3, v3, v2}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
+    invoke-static {v1, v2}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    move-result v2
-
-    if-nez v2, :cond_2
-
-    :try_start_2
-    invoke-interface {v1}, Ljava/io/Closeable;->close()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    goto :goto_2
-
-    :catchall_2
-    move-exception v1
-
-    goto :goto_2
-
-    :cond_2
-    invoke-static {v1, v4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    :goto_2
-    throw v5
+    throw v3
 .end method
 
 .method public static synthetic useLines$default(Ljava/io/File;Ljava/nio/charset/Charset;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/Object;
-    .locals 5
+    .locals 3
     .param p0, "$this$useLines_u24default"    # Ljava/io/File;
     .param p1, "charset"    # Ljava/nio/charset/Charset;
     .param p2, "block"    # Lkotlin/jvm/functions/Function1;
 
     .line 284
-    const/4 p4, 0x1
-
-    and-int/2addr p3, p4
+    and-int/lit8 p3, p3, 0x1
 
     if-eqz p3, :cond_0
 
@@ -1691,90 +1652,76 @@
 
     .line 288
     .local p3, "$i$f$useLines":I
-    new-instance v0, Ljava/io/InputStreamReader;
+    new-instance p4, Ljava/io/InputStreamReader;
 
-    new-instance v1, Ljava/io/FileInputStream;
+    new-instance v0, Ljava/io/FileInputStream;
 
-    invoke-direct {v1, p0}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
+    invoke-direct {v0, p0}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
 
-    check-cast v1, Ljava/io/InputStream;
+    check-cast v0, Ljava/io/InputStream;
 
-    invoke-direct {v0, v1, p1}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V
+    invoke-direct {p4, v0, p1}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V
 
-    check-cast v0, Ljava/io/Reader;
+    check-cast p4, Ljava/io/Reader;
 
-    instance-of v1, v0, Ljava/io/BufferedReader;
+    instance-of v0, p4, Ljava/io/BufferedReader;
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
-    check-cast v0, Ljava/io/BufferedReader;
+    check-cast p4, Ljava/io/BufferedReader;
 
     goto :goto_0
 
     :cond_1
-    new-instance v1, Ljava/io/BufferedReader;
+    new-instance v0, Ljava/io/BufferedReader;
 
-    const/16 v2, 0x2000
+    const/16 v1, 0x2000
 
-    invoke-direct {v1, v0, v2}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;I)V
+    invoke-direct {v0, p4, v1}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;I)V
 
-    move-object v0, v1
+    move-object p4, v0
 
     :goto_0
-    check-cast v0, Ljava/io/Closeable;
-
-    const/4 v1, 0x0
+    check-cast p4, Ljava/io/Closeable;
 
     :try_start_0
-    move-object v2, v0
+    move-object v0, p4
 
-    check-cast v2, Ljava/io/BufferedReader;
+    check-cast v0, Ljava/io/BufferedReader;
 
     .line 291
-    .local v2, "it":Ljava/io/BufferedReader;
-    const/4 v3, 0x0
+    .local v0, "it":Ljava/io/BufferedReader;
+    const/4 v1, 0x0
 
     .line 288
-    .local v3, "$i$a$-use-FilesKt__FileReadWriteKt$useLines$1":I
-    invoke-static {v2}, Lkotlin/io/TextStreamsKt;->lineSequence(Ljava/io/BufferedReader;)Lkotlin/sequences/Sequence;
+    .local v1, "$i$a$-use-FilesKt__FileReadWriteKt$useLines$1":I
+    invoke-static {v0}, Lkotlin/io/TextStreamsKt;->lineSequence(Ljava/io/BufferedReader;)Lkotlin/sequences/Sequence;
 
-    move-result-object v4
+    move-result-object v2
 
-    invoke-interface {p2, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v2}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v2
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .end local v2    # "it":Ljava/io/BufferedReader;
-    .end local v3    # "$i$a$-use-FilesKt__FileReadWriteKt$useLines$1":I
-    invoke-static {p4, p4, v1}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
+    .end local v0    # "it":Ljava/io/BufferedReader;
+    .end local v1    # "$i$a$-use-FilesKt__FileReadWriteKt$useLines$1":I
+    const/4 v0, 0x0
 
-    move-result p4
+    invoke-static {p4, v0}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    if-eqz p4, :cond_2
-
-    const/4 p4, 0x0
-
-    invoke-static {v0, p4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    goto :goto_1
-
-    :cond_2
-    invoke-interface {v0}, Ljava/io/Closeable;->close()V
-
-    :goto_1
-    return-object v4
+    return-object v2
 
     :catchall_0
-    move-exception v2
+    move-exception v0
 
     .end local p0    # "$this$useLines_u24default":Ljava/io/File;
     .end local p1    # "charset":Ljava/nio/charset/Charset;
     .end local p2    # "block":Lkotlin/jvm/functions/Function1;
     .end local p3    # "$i$f$useLines":I
     :try_start_1
-    throw v2
+    throw v0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1783,31 +1730,11 @@
     .restart local p2    # "block":Lkotlin/jvm/functions/Function1;
     .restart local p3    # "$i$f$useLines":I
     :catchall_1
-    move-exception v3
+    move-exception v1
 
-    invoke-static {p4, p4, v1}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
+    invoke-static {p4, v0}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    move-result p4
-
-    if-nez p4, :cond_3
-
-    :try_start_2
-    invoke-interface {v0}, Ljava/io/Closeable;->close()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    goto :goto_2
-
-    :catchall_2
-    move-exception p4
-
-    goto :goto_2
-
-    :cond_3
-    invoke-static {v0, v2}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    :goto_2
-    throw v3
+    throw v1
 .end method
 
 .method public static final writeBytes(Ljava/io/File;[B)V

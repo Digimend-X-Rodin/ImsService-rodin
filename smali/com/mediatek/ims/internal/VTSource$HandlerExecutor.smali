@@ -26,13 +26,13 @@
     .locals 0
     .param p1, "handler"    # Landroid/os/Handler;
 
-    .line 114
+    .line 116
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 115
+    .line 117
     iput-object p1, p0, Lcom/mediatek/ims/internal/VTSource$HandlerExecutor;->mHandler:Landroid/os/Handler;
 
-    .line 116
+    .line 118
     return-void
 .end method
 
@@ -42,11 +42,11 @@
     .locals 1
     .param p1, "runCmd"    # Ljava/lang/Runnable;
 
-    .line 120
+    .line 122
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$HandlerExecutor;->mHandler:Landroid/os/Handler;
 
     invoke-virtual {v0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    .line 121
+    .line 123
     return-void
 .end method

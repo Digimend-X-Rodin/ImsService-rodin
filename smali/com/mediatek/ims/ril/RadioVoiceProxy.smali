@@ -30,7 +30,7 @@
     .locals 1
     .param p0, "x$0"    # I
 
-    .line 150
+    .line 144
     new-array v0, p0, [Ljava/lang/String;
 
     return-object v0
@@ -69,16 +69,8 @@
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->acceptCall(I)V
 
-    goto :goto_0
-
     .line 95
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->acceptCall(I)V
-
-    .line 97
-    :goto_0
     return-void
 .end method
 
@@ -106,7 +98,7 @@
         }
     .end annotation
 
-    .line 105
+    .line 103
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -115,7 +107,7 @@
 
     return-void
 
-    .line 106
+    .line 104
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -123,21 +115,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 107
+    .line 105
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->conference(I)V
 
-    goto :goto_0
-
-    .line 109
+    .line 107
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->conference(I)V
-
-    .line 111
-    :goto_0
     return-void
 .end method
 
@@ -153,7 +137,7 @@
         }
     .end annotation
 
-    .line 123
+    .line 119
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -162,7 +146,7 @@
 
     return-void
 
-    .line 124
+    .line 120
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -170,7 +154,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 125
+    .line 121
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-static {p2, p3, p4}, Lcom/android/internal/telephony/RILUtils;->convertToHalDialAidl(Ljava/lang/String;ILcom/android/internal/telephony/UUSInfo;)Landroid/hardware/radio/voice/Dial;
@@ -179,25 +163,13 @@
 
     invoke-interface {v0, p1, v1}, Landroid/hardware/radio/voice/IRadioVoice;->dial(ILandroid/hardware/radio/voice/Dial;)V
 
-    goto :goto_0
-
-    .line 127
+    .line 123
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-static {p2, p3, p4}, Lcom/android/internal/telephony/RILUtils;->convertToHalDial(Ljava/lang/String;ILcom/android/internal/telephony/UUSInfo;)Landroid/hardware/radio/V1_0/Dial;
-
-    move-result-object v1
-
-    invoke-interface {v0, p1, v1}, Landroid/hardware/radio/V1_0/IRadio;->dial(ILandroid/hardware/radio/V1_0/Dial;)V
-
-    .line 129
-    :goto_0
     return-void
 .end method
 
 .method public emergencyDial(ILjava/lang/String;Landroid/telephony/ims/ImsCallProfile;ILcom/android/internal/telephony/UUSInfo;)V
-    .locals 21
+    .locals 9
     .param p1, "serial"    # I
     .param p2, "address"    # Ljava/lang/String;
     .param p3, "callprofile"    # Landroid/telephony/ims/ImsCallProfile;
@@ -209,258 +181,127 @@
         }
     .end annotation
 
-    .line 144
-    move-object/from16 v0, p0
+    .line 138
+    invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
-    move-object/from16 v1, p2
+    move-result v0
 
-    move/from16 v2, p4
+    if-nez v0, :cond_3
 
-    move-object/from16 v3, p5
+    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
 
-    invoke-virtual {v0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
+    sget-object v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->RADIO_HAL_VERSION_1_4:Lcom/android/internal/telephony/HalVersion;
 
-    move-result v4
+    invoke-virtual {v0, v1}, Lcom/android/internal/telephony/HalVersion;->less(Lcom/android/internal/telephony/HalVersion;)Z
 
-    if-nez v4, :cond_6
+    move-result v0
 
-    iget-object v4, v0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
+    if-eqz v0, :cond_0
 
-    sget-object v5, Lcom/mediatek/ims/ril/ImsRILAdapter;->RADIO_HAL_VERSION_1_4:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v4, v5}, Lcom/android/internal/telephony/HalVersion;->less(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_0
-
-    goto/16 :goto_4
-
-    .line 145
-    :cond_0
-    invoke-virtual {v0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
-
-    move-result v4
-
-    if-eqz v4, :cond_2
-
-    .line 146
-    iget-object v5, v0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
-
-    .line 147
-    invoke-static {v1, v2, v3}, Lcom/android/internal/telephony/RILUtils;->convertToHalDialAidl(Ljava/lang/String;ILcom/android/internal/telephony/UUSInfo;)Landroid/hardware/radio/voice/Dial;
-
-    move-result-object v7
-
-    .line 148
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyServiceCategories()I
-
-    move-result v8
-
-    .line 149
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
-
-    move-result-object v4
-
-    if-eqz v4, :cond_1
-
-    .line 150
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
-
-    move-result-object v4
-
-    invoke-interface {v4}, Ljava/util/List;->stream()Ljava/util/stream/Stream;
-
-    move-result-object v4
-
-    new-instance v6, Lcom/mediatek/ims/ril/RadioVoiceProxy$$ExternalSyntheticLambda0;
-
-    invoke-direct {v6}, Lcom/mediatek/ims/ril/RadioVoiceProxy$$ExternalSyntheticLambda0;-><init>()V
-
-    invoke-interface {v4, v6}, Ljava/util/stream/Stream;->toArray(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, [Ljava/lang/String;
-
-    move-object v9, v4
-
-    goto :goto_0
-
-    .line 151
-    :cond_1
-    const/4 v4, 0x0
-
-    move-object v9, v4
-
-    .line 152
-    :goto_0
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyCallRouting()I
-
-    move-result v10
-
-    .line 155
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->isEmergencyCallTesting()Z
-
-    move-result v12
-
-    .line 146
-    const/4 v11, 0x0
-
-    move/from16 v6, p1
-
-    invoke-interface/range {v5 .. v12}, Landroid/hardware/radio/voice/IRadioVoice;->emergencyDial(ILandroid/hardware/radio/voice/Dial;I[Ljava/lang/String;IZZ)V
-
-    goto/16 :goto_3
-
-    .line 156
-    :cond_2
-    iget-object v4, v0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mHalVersion:Lcom/android/internal/telephony/HalVersion;
-
-    sget-object v5, Lcom/mediatek/ims/ril/ImsRILAdapter;->RADIO_HAL_VERSION_1_6:Lcom/android/internal/telephony/HalVersion;
-
-    invoke-virtual {v4, v5}, Lcom/android/internal/telephony/HalVersion;->greaterOrEqual(Lcom/android/internal/telephony/HalVersion;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_4
-
-    .line 157
-    iget-object v4, v0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    move-object v13, v4
-
-    check-cast v13, Landroid/hardware/radio/V1_6/IRadio;
-
-    .line 158
-    invoke-static {v1, v2, v3}, Lcom/android/internal/telephony/RILUtils;->convertToHalDial(Ljava/lang/String;ILcom/android/internal/telephony/UUSInfo;)Landroid/hardware/radio/V1_0/Dial;
-
-    move-result-object v15
-
-    .line 159
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyServiceCategories()I
-
-    move-result v16
-
-    .line 160
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
-
-    move-result-object v4
-
-    if-eqz v4, :cond_3
-
-    .line 161
-    new-instance v4, Ljava/util/ArrayList;
-
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
-
-    move-result-object v5
-
-    invoke-direct {v4, v5}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-
-    move-object/from16 v17, v4
-
-    goto :goto_1
-
-    .line 162
-    :cond_3
-    new-instance v4, Ljava/util/ArrayList;
-
-    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
-
-    move-object/from16 v17, v4
-
-    .line 163
-    :goto_1
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyCallRouting()I
-
-    move-result v18
-
-    .line 166
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->isEmergencyCallTesting()Z
-
-    move-result v20
-
-    .line 157
-    const/16 v19, 0x0
-
-    move/from16 v14, p1
-
-    invoke-interface/range {v13 .. v20}, Landroid/hardware/radio/V1_6/IRadio;->emergencyDial_1_6(ILandroid/hardware/radio/V1_0/Dial;ILjava/util/ArrayList;IZZ)V
-
-    goto :goto_3
-
-    .line 169
-    :cond_4
-    iget-object v4, v0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    move-object v13, v4
-
-    check-cast v13, Landroid/hardware/radio/V1_4/IRadio;
-
-    .line 170
-    invoke-static {v1, v2, v3}, Lcom/android/internal/telephony/RILUtils;->convertToHalDial(Ljava/lang/String;ILcom/android/internal/telephony/UUSInfo;)Landroid/hardware/radio/V1_0/Dial;
-
-    move-result-object v15
-
-    .line 171
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyServiceCategories()I
-
-    move-result v16
-
-    .line 172
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
-
-    move-result-object v4
-
-    if-eqz v4, :cond_5
-
-    .line 173
-    new-instance v4, Ljava/util/ArrayList;
-
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
-
-    move-result-object v5
-
-    invoke-direct {v4, v5}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
-
-    move-object/from16 v17, v4
+    move v2, p1
 
     goto :goto_2
 
-    .line 174
-    :cond_5
-    new-instance v4, Ljava/util/ArrayList;
+    .line 139
+    :cond_0
+    invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
-    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+    move-result v0
 
-    move-object/from16 v17, v4
+    if-eqz v0, :cond_2
 
-    .line 175
-    :goto_2
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyCallRouting()I
+    .line 140
+    iget-object v1, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
-    move-result v18
+    .line 141
+    invoke-static {p2, p4, p5}, Lcom/android/internal/telephony/RILUtils;->convertToHalDialAidl(Ljava/lang/String;ILcom/android/internal/telephony/UUSInfo;)Landroid/hardware/radio/voice/Dial;
 
-    .line 178
-    invoke-virtual/range {p3 .. p3}, Landroid/telephony/ims/ImsCallProfile;->isEmergencyCallTesting()Z
+    move-result-object v3
 
-    move-result v20
+    .line 142
+    invoke-virtual {p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyServiceCategories()I
 
-    .line 169
-    const/16 v19, 0x0
+    move-result v4
 
-    move/from16 v14, p1
+    .line 143
+    invoke-virtual {p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
 
-    invoke-interface/range {v13 .. v20}, Landroid/hardware/radio/V1_4/IRadio;->emergencyDial(ILandroid/hardware/radio/V1_0/Dial;ILjava/util/ArrayList;IZZ)V
+    move-result-object v0
 
-    .line 180
-    :goto_3
-    return-void
+    if-eqz v0, :cond_1
 
     .line 144
-    :cond_6
-    :goto_4
+    invoke-virtual {p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyUrns()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/List;->stream()Ljava/util/stream/Stream;
+
+    move-result-object v0
+
+    new-instance v2, Lcom/mediatek/ims/ril/RadioVoiceProxy$$0;
+
+    invoke-direct {v2}, Lcom/mediatek/ims/ril/RadioVoiceProxy$$0;-><init>()V
+
+    invoke-interface {v0, v2}, Ljava/util/stream/Stream;->toArray(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Ljava/lang/String;
+
+    move-object v5, v0
+
+    goto :goto_0
+
+    .line 145
+    :cond_1
+    const/4 v0, 0x0
+
+    move-object v5, v0
+
+    .line 146
+    :goto_0
+    invoke-virtual {p3}, Landroid/telephony/ims/ImsCallProfile;->getEmergencyCallRouting()I
+
+    move-result v6
+
+    .line 149
+    invoke-virtual {p3}, Landroid/telephony/ims/ImsCallProfile;->isEmergencyCallTesting()Z
+
+    move-result v8
+
+    .line 140
+    const/4 v7, 0x0
+
+    move v2, p1
+
+    .end local p1    # "serial":I
+    .local v2, "serial":I
+    invoke-interface/range {v1 .. v8}, Landroid/hardware/radio/voice/IRadioVoice;->emergencyDial(ILandroid/hardware/radio/voice/Dial;I[Ljava/lang/String;IZZ)V
+
+    goto :goto_1
+
+    .line 139
+    .end local v2    # "serial":I
+    .restart local p1    # "serial":I
+    :cond_2
+    move v2, p1
+
+    .line 151
+    .end local p1    # "serial":I
+    .restart local v2    # "serial":I
+    :goto_1
+    return-void
+
+    .line 138
+    .end local v2    # "serial":I
+    .restart local p1    # "serial":I
+    :cond_3
+    move v2, p1
+
+    .end local p1    # "serial":I
+    .restart local v2    # "serial":I
+    :goto_2
     return-void
 .end method
 
@@ -473,7 +314,7 @@
         }
     .end annotation
 
-    .line 188
+    .line 159
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -482,7 +323,7 @@
 
     return-void
 
-    .line 189
+    .line 160
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -490,21 +331,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 190
+    .line 161
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->exitEmergencyCallbackMode(I)V
 
-    goto :goto_0
-
-    .line 192
+    .line 163
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->exitEmergencyCallbackMode(I)V
-
-    .line 194
-    :goto_0
     return-void
 .end method
 
@@ -517,7 +350,7 @@
         }
     .end annotation
 
-    .line 202
+    .line 171
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -526,7 +359,7 @@
 
     return-void
 
-    .line 203
+    .line 172
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -534,21 +367,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 204
+    .line 173
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->explicitCallTransfer(I)V
 
-    goto :goto_0
-
-    .line 206
+    .line 175
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->explicitCallTransfer(I)V
-
-    .line 208
-    :goto_0
     return-void
 .end method
 
@@ -562,7 +387,7 @@
 .end method
 
 .method public getCallForwardStatus(IIILjava/lang/String;)V
-    .locals 3
+    .locals 2
     .param p1, "serial"    # I
     .param p2, "cfReason"    # I
     .param p3, "serviceClass"    # I
@@ -573,7 +398,7 @@
         }
     .end annotation
 
-    .line 220
+    .line 187
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -582,92 +407,53 @@
 
     return-void
 
-    .line 221
+    .line 188
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
     move-result v0
 
-    const/4 v1, 0x0
-
     if-eqz v0, :cond_1
 
-    .line 222
+    .line 189
     new-instance v0, Landroid/hardware/radio/voice/CallForwardInfo;
 
     invoke-direct {v0}, Landroid/hardware/radio/voice/CallForwardInfo;-><init>()V
 
-    .line 224
+    .line 191
     .local v0, "cfInfo":Landroid/hardware/radio/voice/CallForwardInfo;
     iput p2, v0, Landroid/hardware/radio/voice/CallForwardInfo;->reason:I
 
-    .line 225
+    .line 192
     iput p3, v0, Landroid/hardware/radio/voice/CallForwardInfo;->serviceClass:I
 
-    .line 226
+    .line 193
     invoke-static {p4}, Landroid/telephony/PhoneNumberUtils;->toaFromString(Ljava/lang/String;)I
 
-    move-result v2
+    move-result v1
 
-    iput v2, v0, Landroid/hardware/radio/voice/CallForwardInfo;->toa:I
+    iput v1, v0, Landroid/hardware/radio/voice/CallForwardInfo;->toa:I
 
-    .line 227
+    .line 194
     invoke-static {p4}, Lcom/android/internal/telephony/RILUtils;->convertNullToEmptyString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v1
 
-    iput-object v2, v0, Landroid/hardware/radio/voice/CallForwardInfo;->number:Ljava/lang/String;
+    iput-object v1, v0, Landroid/hardware/radio/voice/CallForwardInfo;->number:Ljava/lang/String;
 
-    .line 228
+    .line 195
+    const/4 v1, 0x0
+
     iput v1, v0, Landroid/hardware/radio/voice/CallForwardInfo;->timeSeconds:I
 
-    .line 229
+    .line 196
     iget-object v1, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v1, p1, v0}, Landroid/hardware/radio/voice/IRadioVoice;->getCallForwardStatus(ILandroid/hardware/radio/voice/CallForwardInfo;)V
 
-    .line 230
+    .line 198
     .end local v0    # "cfInfo":Landroid/hardware/radio/voice/CallForwardInfo;
-    goto :goto_0
-
-    .line 231
     :cond_1
-    new-instance v0, Landroid/hardware/radio/V1_0/CallForwardInfo;
-
-    invoke-direct {v0}, Landroid/hardware/radio/V1_0/CallForwardInfo;-><init>()V
-
-    .line 233
-    .local v0, "cfInfo":Landroid/hardware/radio/V1_0/CallForwardInfo;
-    iput p2, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->reason:I
-
-    .line 234
-    iput p3, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->serviceClass:I
-
-    .line 235
-    invoke-static {p4}, Landroid/telephony/PhoneNumberUtils;->toaFromString(Ljava/lang/String;)I
-
-    move-result v2
-
-    iput v2, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->toa:I
-
-    .line 236
-    invoke-static {p4}, Lcom/android/internal/telephony/RILUtils;->convertNullToEmptyString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v2
-
-    iput-object v2, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->number:Ljava/lang/String;
-
-    .line 237
-    iput v1, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->timeSeconds:I
-
-    .line 238
-    iget-object v1, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v1, p1, v0}, Landroid/hardware/radio/V1_0/IRadio;->getCallForwardStatus(ILandroid/hardware/radio/V1_0/CallForwardInfo;)V
-
-    .line 240
-    .end local v0    # "cfInfo":Landroid/hardware/radio/V1_0/CallForwardInfo;
-    :goto_0
     return-void
 .end method
 
@@ -681,7 +467,7 @@
         }
     .end annotation
 
-    .line 249
+    .line 207
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -690,7 +476,7 @@
 
     return-void
 
-    .line 250
+    .line 208
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -698,21 +484,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 251
+    .line 209
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1, p2}, Landroid/hardware/radio/voice/IRadioVoice;->getCallWaiting(II)V
 
-    goto :goto_0
-
-    .line 253
+    .line 211
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1, p2}, Landroid/hardware/radio/V1_0/IRadio;->getCallWaiting(II)V
-
-    .line 255
-    :goto_0
     return-void
 .end method
 
@@ -725,7 +503,7 @@
         }
     .end annotation
 
-    .line 263
+    .line 219
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -734,7 +512,7 @@
 
     return-void
 
-    .line 264
+    .line 220
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -742,21 +520,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 265
+    .line 221
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->getClip(I)V
 
-    goto :goto_0
-
-    .line 267
+    .line 223
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->getClip(I)V
-
-    .line 269
-    :goto_0
     return-void
 .end method
 
@@ -769,7 +539,7 @@
         }
     .end annotation
 
-    .line 277
+    .line 231
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -778,7 +548,7 @@
 
     return-void
 
-    .line 278
+    .line 232
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -786,21 +556,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 279
+    .line 233
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->getClir(I)V
 
-    goto :goto_0
-
-    .line 281
+    .line 235
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->getClir(I)V
-
-    .line 283
-    :goto_0
     return-void
 .end method
 
@@ -813,7 +575,7 @@
         }
     .end annotation
 
-    .line 291
+    .line 243
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -822,7 +584,7 @@
 
     return-void
 
-    .line 292
+    .line 244
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -830,21 +592,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 293
+    .line 245
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->getLastCallFailCause(I)V
 
-    goto :goto_0
-
-    .line 295
+    .line 247
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->getLastCallFailCause(I)V
-
-    .line 297
-    :goto_0
     return-void
 .end method
 
@@ -857,7 +611,7 @@
         }
     .end annotation
 
-    .line 305
+    .line 255
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -866,7 +620,7 @@
 
     return-void
 
-    .line 306
+    .line 256
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -874,21 +628,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 307
+    .line 257
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->getPreferredVoicePrivacy(I)V
 
-    goto :goto_0
-
-    .line 309
+    .line 259
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->getPreferredVoicePrivacy(I)V
-
-    .line 311
-    :goto_0
     return-void
 .end method
 
@@ -901,7 +647,7 @@
         }
     .end annotation
 
-    .line 319
+    .line 267
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -910,7 +656,7 @@
 
     return-void
 
-    .line 320
+    .line 268
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -918,21 +664,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 321
+    .line 269
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->getTtyMode(I)V
 
-    goto :goto_0
-
-    .line 323
+    .line 271
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->getTTYMode(I)V
-
-    .line 325
-    :goto_0
     return-void
 .end method
 
@@ -946,7 +684,7 @@
         }
     .end annotation
 
-    .line 334
+    .line 280
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -955,7 +693,7 @@
 
     return-void
 
-    .line 335
+    .line 281
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -963,21 +701,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 336
+    .line 282
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1, p2}, Landroid/hardware/radio/voice/IRadioVoice;->hangup(II)V
 
-    goto :goto_0
-
-    .line 338
+    .line 284
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1, p2}, Landroid/hardware/radio/V1_0/IRadio;->hangup(II)V
-
-    .line 340
-    :goto_0
     return-void
 .end method
 
@@ -985,10 +715,6 @@
     .locals 1
 
     .line 82
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    if-nez v0, :cond_0
-
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     if-nez v0, :cond_0
@@ -1012,7 +738,7 @@
         }
     .end annotation
 
-    .line 360
+    .line 304
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1021,7 +747,7 @@
 
     return-void
 
-    .line 361
+    .line 305
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1029,21 +755,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 362
+    .line 306
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0}, Landroid/hardware/radio/voice/IRadioVoice;->responseAcknowledgement()V
 
-    goto :goto_0
-
-    .line 364
+    .line 308
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0}, Landroid/hardware/radio/V1_0/IRadio;->responseAcknowledgement()V
-
-    .line 366
-    :goto_0
     return-void
 .end method
 
@@ -1057,7 +775,7 @@
         }
     .end annotation
 
-    .line 375
+    .line 317
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1066,7 +784,7 @@
 
     return-void
 
-    .line 376
+    .line 318
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1074,21 +792,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 377
+    .line 319
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1, p2}, Landroid/hardware/radio/voice/IRadioVoice;->sendDtmf(ILjava/lang/String;)V
 
-    goto :goto_0
-
-    .line 379
+    .line 321
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1, p2}, Landroid/hardware/radio/V1_0/IRadio;->sendDtmf(ILjava/lang/String;)V
-
-    .line 381
-    :goto_0
     return-void
 .end method
 
@@ -1102,7 +812,7 @@
         }
     .end annotation
 
-    .line 390
+    .line 330
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1111,7 +821,7 @@
 
     return-void
 
-    .line 391
+    .line 331
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1119,21 +829,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 392
+    .line 332
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1, p2}, Landroid/hardware/radio/voice/IRadioVoice;->separateConnection(II)V
 
-    goto :goto_0
-
-    .line 394
+    .line 334
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1, p2}, Landroid/hardware/radio/V1_0/IRadio;->separateConnection(II)V
-
-    .line 396
-    :goto_0
     return-void
 .end method
 
@@ -1224,7 +926,7 @@
         }
     .end annotation
 
-    .line 410
+    .line 348
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1233,7 +935,7 @@
 
     return-void
 
-    .line 411
+    .line 349
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1241,88 +943,46 @@
 
     if-eqz v0, :cond_1
 
-    .line 412
+    .line 350
     new-instance v0, Landroid/hardware/radio/voice/CallForwardInfo;
 
     invoke-direct {v0}, Landroid/hardware/radio/voice/CallForwardInfo;-><init>()V
 
-    .line 414
+    .line 352
     .local v0, "cfInfo":Landroid/hardware/radio/voice/CallForwardInfo;
     iput p2, v0, Landroid/hardware/radio/voice/CallForwardInfo;->status:I
 
-    .line 415
+    .line 353
     iput p3, v0, Landroid/hardware/radio/voice/CallForwardInfo;->reason:I
 
-    .line 416
+    .line 354
     iput p4, v0, Landroid/hardware/radio/voice/CallForwardInfo;->serviceClass:I
 
-    .line 417
+    .line 355
     invoke-static {p5}, Landroid/telephony/PhoneNumberUtils;->toaFromString(Ljava/lang/String;)I
 
     move-result v1
 
     iput v1, v0, Landroid/hardware/radio/voice/CallForwardInfo;->toa:I
 
-    .line 418
+    .line 356
     invoke-static {p5}, Lcom/android/internal/telephony/RILUtils;->convertNullToEmptyString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     iput-object v1, v0, Landroid/hardware/radio/voice/CallForwardInfo;->number:Ljava/lang/String;
 
-    .line 419
+    .line 357
     iput p6, v0, Landroid/hardware/radio/voice/CallForwardInfo;->timeSeconds:I
 
-    .line 420
+    .line 358
     iget-object v1, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v1, p1, v0}, Landroid/hardware/radio/voice/IRadioVoice;->setCallForward(ILandroid/hardware/radio/voice/CallForwardInfo;)V
 
-    .line 421
+    .line 360
     .end local v0    # "cfInfo":Landroid/hardware/radio/voice/CallForwardInfo;
-    goto :goto_0
-
-    .line 422
     :cond_1
-    new-instance v0, Landroid/hardware/radio/V1_0/CallForwardInfo;
-
-    invoke-direct {v0}, Landroid/hardware/radio/V1_0/CallForwardInfo;-><init>()V
-
-    .line 424
-    .local v0, "cfInfo":Landroid/hardware/radio/V1_0/CallForwardInfo;
-    iput p2, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->status:I
-
-    .line 425
-    iput p3, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->reason:I
-
-    .line 426
-    iput p4, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->serviceClass:I
-
-    .line 427
-    invoke-static {p5}, Landroid/telephony/PhoneNumberUtils;->toaFromString(Ljava/lang/String;)I
-
-    move-result v1
-
-    iput v1, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->toa:I
-
-    .line 428
-    invoke-static {p5}, Lcom/android/internal/telephony/RILUtils;->convertNullToEmptyString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    iput-object v1, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->number:Ljava/lang/String;
-
-    .line 429
-    iput p6, v0, Landroid/hardware/radio/V1_0/CallForwardInfo;->timeSeconds:I
-
-    .line 430
-    iget-object v1, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v1, p1, v0}, Landroid/hardware/radio/V1_0/IRadio;->setCallForward(ILandroid/hardware/radio/V1_0/CallForwardInfo;)V
-
-    .line 432
-    .end local v0    # "cfInfo":Landroid/hardware/radio/V1_0/CallForwardInfo;
-    :goto_0
     return-void
 .end method
 
@@ -1337,7 +997,7 @@
         }
     .end annotation
 
-    .line 443
+    .line 371
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1346,7 +1006,7 @@
 
     return-void
 
-    .line 444
+    .line 372
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1354,21 +1014,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 445
+    .line 373
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1, p2, p3}, Landroid/hardware/radio/voice/IRadioVoice;->setCallWaiting(IZI)V
 
-    goto :goto_0
-
-    .line 447
+    .line 375
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1, p2, p3}, Landroid/hardware/radio/V1_0/IRadio;->setCallWaiting(IZI)V
-
-    .line 449
-    :goto_0
     return-void
 .end method
 
@@ -1382,7 +1034,7 @@
         }
     .end annotation
 
-    .line 458
+    .line 384
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1391,7 +1043,7 @@
 
     return-void
 
-    .line 459
+    .line 385
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1399,21 +1051,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 460
+    .line 386
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1, p2}, Landroid/hardware/radio/voice/IRadioVoice;->setClir(II)V
 
-    goto :goto_0
-
-    .line 462
+    .line 388
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1, p2}, Landroid/hardware/radio/V1_0/IRadio;->setClir(II)V
-
-    .line 464
-    :goto_0
     return-void
 .end method
 
@@ -1427,7 +1071,7 @@
         }
     .end annotation
 
-    .line 473
+    .line 397
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1436,7 +1080,7 @@
 
     return-void
 
-    .line 474
+    .line 398
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1444,21 +1088,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 475
+    .line 399
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1, p2}, Landroid/hardware/radio/voice/IRadioVoice;->setMute(IZ)V
 
-    goto :goto_0
-
-    .line 477
+    .line 401
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1, p2}, Landroid/hardware/radio/V1_0/IRadio;->setMute(IZ)V
-
-    .line 479
-    :goto_0
     return-void
 .end method
 
@@ -1472,7 +1108,7 @@
         }
     .end annotation
 
-    .line 501
+    .line 423
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1481,7 +1117,7 @@
 
     return-void
 
-    .line 502
+    .line 424
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1489,21 +1125,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 503
+    .line 425
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1, p2}, Landroid/hardware/radio/voice/IRadioVoice;->startDtmf(ILjava/lang/String;)V
 
-    goto :goto_0
-
-    .line 505
+    .line 427
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1, p2}, Landroid/hardware/radio/V1_0/IRadio;->startDtmf(ILjava/lang/String;)V
-
-    .line 507
-    :goto_0
     return-void
 .end method
 
@@ -1516,7 +1144,7 @@
         }
     .end annotation
 
-    .line 515
+    .line 435
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1525,7 +1153,7 @@
 
     return-void
 
-    .line 516
+    .line 436
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1533,21 +1161,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 517
+    .line 437
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->stopDtmf(I)V
 
-    goto :goto_0
-
-    .line 519
+    .line 439
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->stopDtmf(I)V
-
-    .line 521
-    :goto_0
     return-void
 .end method
 
@@ -1560,7 +1180,7 @@
         }
     .end annotation
 
-    .line 529
+    .line 447
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isEmpty()Z
 
     move-result v0
@@ -1569,7 +1189,7 @@
 
     return-void
 
-    .line 530
+    .line 448
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/ril/RadioVoiceProxy;->isAidl()Z
 
@@ -1577,20 +1197,12 @@
 
     if-eqz v0, :cond_1
 
-    .line 531
+    .line 449
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mVoiceProxy:Landroid/hardware/radio/voice/IRadioVoice;
 
     invoke-interface {v0, p1}, Landroid/hardware/radio/voice/IRadioVoice;->switchWaitingOrHoldingAndActive(I)V
 
-    goto :goto_0
-
-    .line 533
+    .line 451
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioVoiceProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0, p1}, Landroid/hardware/radio/V1_0/IRadio;->switchWaitingOrHoldingAndActive(I)V
-
-    .line 535
-    :goto_0
     return-void
 .end method

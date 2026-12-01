@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nListBuilder.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ListBuilder.kt\nkotlin/collections/builders/ListBuilderKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,718:1\n1#2:719\n*E\n"
+    value = "SMAP\nListBuilder.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ListBuilder.kt\nkotlin/collections/builders/ListBuilderKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,722:1\n1#2:723\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -50,7 +50,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -113,7 +113,7 @@
         }
     .end annotation
 
-    .line 616
+    .line 620
     if-ltz p0, :cond_0
 
     const/4 v0, 0x1
@@ -126,16 +126,16 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    .line 618
+    .line 622
     new-array v0, p0, [Ljava/lang/Object;
 
     return-object v0
 
-    .line 719
+    .line 723
     :cond_1
     const/4 v0, 0x0
 
-    .line 616
+    .line 620
     .local v0, "$i$a$-require-ListBuilderKt$arrayOfUninitializedElements$1":I
     nop
 
@@ -169,7 +169,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 662
+    .line 666
     invoke-static {p0, p1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
     move-result-object v0
@@ -197,12 +197,12 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 667
+    .line 671
     const/4 v0, 0x0
 
     aput-object v0, p0, p1
 
-    .line 668
+    .line 672
     return-void
 .end method
 
@@ -223,7 +223,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 671
+    .line 675
     move v0, p1
 
     .local v0, "index":I
@@ -236,7 +236,7 @@
 
     goto :goto_0
 
-    .line 672
+    .line 676
     .end local v0    # "index":I
     :cond_0
     return-void
@@ -258,7 +258,7 @@
         }
     .end annotation
 
-    .line 651
+    .line 655
     invoke-interface {p3}, Ljava/util/List;->size()I
 
     move-result v0
@@ -269,16 +269,16 @@
 
     return v1
 
-    .line 652
+    .line 656
     :cond_0
     const/4 v0, 0x0
 
-    .line 653
+    .line 657
     .local v0, "i":I
     :goto_0
     if-ge v0, p2, :cond_2
 
-    .line 654
+    .line 658
     add-int v2, p1, v0
 
     aget-object v2, p0, v2
@@ -295,13 +295,13 @@
 
     return v1
 
-    .line 655
+    .line 659
     :cond_1
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 657
+    .line 661
     :cond_2
     const/4 v1, 0x1
 
@@ -321,24 +321,24 @@
         }
     .end annotation
 
-    .line 640
+    .line 644
     const/4 v0, 0x1
 
-    .line 641
+    .line 645
     .local v0, "result":I
     const/4 v1, 0x0
 
-    .line 642
+    .line 646
     .local v1, "i":I
     :goto_0
     if-ge v1, p2, :cond_1
 
-    .line 643
+    .line 647
     add-int v2, p1, v1
 
     aget-object v2, p0, v2
 
-    .line 644
+    .line 648
     .local v2, "nextElement":Ljava/lang/Object;
     mul-int/lit8 v3, v0, 0x1f
 
@@ -356,7 +356,7 @@
     :goto_1
     add-int v0, v3, v4
 
-    .line 645
+    .line 649
     nop
 
     .end local v2    # "nextElement":Ljava/lang/Object;
@@ -364,7 +364,7 @@
 
     goto :goto_0
 
-    .line 647
+    .line 651
     :cond_1
     return v0
 .end method
@@ -386,7 +386,7 @@
         }
     .end annotation
 
-    .line 622
+    .line 626
     new-instance v0, Ljava/lang/StringBuilder;
 
     mul-int/lit8 v1, p2, 0x3
@@ -395,49 +395,49 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
 
-    .line 623
+    .line 627
     .local v0, "sb":Ljava/lang/StringBuilder;
     const-string v1, "["
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 624
+    .line 628
     const/4 v1, 0x0
 
-    .line 625
+    .line 629
     .local v1, "i":I
     :goto_0
     if-ge v1, p2, :cond_2
 
-    .line 626
+    .line 630
     if-lez v1, :cond_0
 
     const-string v2, ", "
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 627
+    .line 631
     :cond_0
     add-int v2, p1, v1
 
     aget-object v2, p0, v2
 
-    .line 628
+    .line 632
     .local v2, "nextElement":Ljava/lang/Object;
     if-ne v2, p3, :cond_1
 
-    .line 629
+    .line 633
     const-string v3, "(this Collection)"
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     goto :goto_1
 
-    .line 631
+    .line 635
     :cond_1
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    .line 633
+    .line 637
     :goto_1
     nop
 
@@ -446,13 +446,13 @@
 
     goto :goto_0
 
-    .line 635
+    .line 639
     :cond_2
     const-string v2, "]"
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 636
+    .line 640
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2

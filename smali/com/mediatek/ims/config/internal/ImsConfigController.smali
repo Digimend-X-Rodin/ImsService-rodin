@@ -27,8 +27,6 @@
 
 .field private static final DEBUG:Z
 
-.field static final EVENT_IMS_CFG_CONFIG_CHANGED:I = 0x3eb
-
 .field static final EVENT_IMS_CFG_CONFIG_LOADED:I = 0x3ec
 
 .field static final EVENT_IMS_CFG_DYNAMIC_IMS_SWITCH_COMPLETE:I = 0x3e9
@@ -525,15 +523,6 @@
 
     invoke-interface {v4, v5, v6, v1}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->registerForImsCfgDynamicImsSwitchComplete(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 155
-    iget-object v4, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    iget-object v5, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mHandler:Landroid/os/Handler;
-
-    const/16 v6, 0x3eb
-
-    invoke-interface {v4, v5, v6, v1}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->registerForImsCfgConfigChanged(Landroid/os/Handler;ILjava/lang/Object;)V
-
     .line 157
     iget-object v4, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -562,107 +551,17 @@
 .method private initImsCapabilities()V
     .locals 3
 
-    .line 687
+    .line 699
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
 
     const/4 v1, 0x0
 
-    .line 688
+    .line 700
     invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object v2
 
-    .line 687
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    .line 688
-    nop
-
-    .line 687
-    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 689
-    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
-
-    const/4 v1, 0x1
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    .line 690
-    nop
-
-    .line 689
-    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 691
-    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
-
-    const/4 v1, 0x2
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    .line 692
-    nop
-
-    .line 691
-    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 693
-    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
-
-    const/4 v1, 0x3
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    .line 694
-    nop
-
-    .line 693
-    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 695
-    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
-
-    const/4 v1, 0x4
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    .line 696
-    nop
-
-    .line 695
-    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 697
-    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
-
-    const/4 v1, 0x5
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    .line 698
-    nop
-
-    .line 697
-    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 699
-    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
-
-    const/4 v1, 0x6
-
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
@@ -676,7 +575,7 @@
     .line 701
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
 
-    const/4 v1, 0x7
+    const/4 v1, 0x1
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -689,6 +588,96 @@
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 703
+    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
+
+    const/4 v1, 0x2
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    .line 704
+    nop
+
+    .line 703
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 705
+    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
+
+    const/4 v1, 0x3
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    .line 706
+    nop
+
+    .line 705
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 707
+    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
+
+    const/4 v1, 0x4
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    .line 708
+    nop
+
+    .line 707
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 709
+    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
+
+    const/4 v1, 0x5
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    .line 710
+    nop
+
+    .line 709
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 711
+    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
+
+    const/4 v1, 0x6
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    .line 712
+    nop
+
+    .line 711
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 713
+    iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
+
+    const/4 v1, 0x7
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    .line 714
+    nop
+
+    .line 713
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 715
     return-void
 .end method
 
@@ -696,23 +685,23 @@
     .locals 1
     .param p0, "reason"    # I
 
-    .line 581
+    .line 591
     const/4 v0, 0x0
 
-    .line 582
+    .line 592
     .local v0, "isSuccess":Z
     packed-switch p0, :pswitch_data_0
 
     goto :goto_0
 
-    .line 584
+    .line 594
     :pswitch_0
     const/4 v0, 0x1
 
-    .line 585
+    .line 595
     nop
 
-    .line 590
+    .line 600
     :goto_0
     return v0
 
@@ -756,78 +745,73 @@
 
     return-object v0
 
-    .line 186
-    :sswitch_1
-    const-string v0, "EVENT_IMS_CFG_CONFIG_CHANGED"
-
-    return-object v0
-
     .line 184
-    :sswitch_2
+    :sswitch_1
     const-string v0, "EVENT_IMS_CFG_FEATURE_CHANGED"
 
     return-object v0
 
     .line 182
-    :sswitch_3
+    :sswitch_2
     const-string v0, "EVENT_IMS_CFG_DYNAMIC_IMS_SWITCH_COMPLETE"
 
     return-object v0
 
     .line 180
-    :sswitch_4
+    :sswitch_3
     const-string v0, "MSG_RESET_WFC_MODE_FLAG"
 
     return-object v0
 
     .line 178
-    :sswitch_5
+    :sswitch_4
     const-string v0, "MSG_IMS_SET_MDCFG_DONE"
 
     return-object v0
 
     .line 176
-    :sswitch_6
+    :sswitch_5
     const-string v0, "MSG_IMS_GET_RESOURCE_DONE"
 
     return-object v0
 
     .line 174
-    :sswitch_7
+    :sswitch_6
     const-string v0, "MSG_IMS_SET_FEATURE_DONE"
 
     return-object v0
 
     .line 172
-    :sswitch_8
+    :sswitch_7
     const-string v0, "MSG_IMS_GET_FEATURE_DONE"
 
     return-object v0
 
     .line 170
-    :sswitch_9
+    :sswitch_8
     const-string v0, "MSG_IMS_SET_PROVISION_DONE"
 
     return-object v0
 
     .line 168
-    :sswitch_a
+    :sswitch_9
     const-string v0, "MSG_IMS_GET_PROVISION_DONE"
 
     return-object v0
 
+    nop
+
     :sswitch_data_0
     .sparse-switch
-        0x65 -> :sswitch_a
-        0x66 -> :sswitch_9
-        0x67 -> :sswitch_8
-        0x68 -> :sswitch_7
-        0x6a -> :sswitch_6
-        0x6b -> :sswitch_5
-        0x6c -> :sswitch_4
-        0x3e9 -> :sswitch_3
-        0x3ea -> :sswitch_2
-        0x3eb -> :sswitch_1
+        0x65 -> :sswitch_9
+        0x66 -> :sswitch_8
+        0x67 -> :sswitch_7
+        0x68 -> :sswitch_6
+        0x6a -> :sswitch_5
+        0x6b -> :sswitch_4
+        0x6c -> :sswitch_3
+        0x3e9 -> :sswitch_2
+        0x3ea -> :sswitch_1
         0x3ec -> :sswitch_0
     .end sparse-switch
 .end method
@@ -835,31 +819,31 @@
 .method private resetWfcModeFlag()V
     .locals 2
 
-    .line 650
+    .line 662
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
 
     const-string v1, "resetWfcModeFlag()"
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 651
+    .line 663
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mWfcLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 652
+    .line 664
     const/4 v1, -0x1
 
     :try_start_0
     iput v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mCurWfcMode:I
 
-    .line 653
+    .line 665
     monitor-exit v0
 
-    .line 654
+    .line 666
     return-void
 
-    .line 653
+    .line 665
     :catchall_0
     move-exception v1
 
@@ -932,7 +916,7 @@
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 425
+    .line 427
     goto :goto_0
 
     .line 422
@@ -950,13 +934,20 @@
     iput v5, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->featureResult:I
 
     .line 426
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/Thread;->interrupt()V
+
+    .line 428
     .end local v4    # "e":Ljava/lang/InterruptedException;
     :goto_0
     monitor-exit v3
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 428
+    .line 430
     :try_start_4
     iget v3, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->featureResult:I
 
@@ -966,14 +957,14 @@
 
     if-eqz v3, :cond_0
 
-    .line 432
+    .line 434
     iget v3, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->featureValue:I
 
     monitor-exit v0
 
     return v3
 
-    .line 429
+    .line 431
     :cond_0
     new-instance v3, Lcom/android/ims/ImsException;
 
@@ -1008,7 +999,7 @@
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
-    .line 426
+    .line 428
     .restart local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
     .restart local p1    # "featureId":I
     .restart local p2    # "network":I
@@ -1026,7 +1017,7 @@
     :try_start_6
     throw v4
 
-    .line 433
+    .line 435
     .end local v1    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
     .end local v2    # "msg":Landroid/os/Message;
     .restart local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
@@ -1053,7 +1044,7 @@
 
     monitor-enter p0
 
-    .line 547
+    .line 555
     :try_start_0
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mResourceValueLock:Ljava/lang/Object;
 
@@ -1061,7 +1052,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_3
 
-    .line 548
+    .line 556
     :try_start_1
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
 
@@ -1081,12 +1072,12 @@
 
     if-eqz v1, :cond_1
 
-    .line 549
+    .line 557
     sget-boolean v1, Lcom/mediatek/ims/config/internal/ImsConfigController;->DEBUG:Z
 
     if-eqz v1, :cond_0
 
-    .line 550
+    .line 558
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -1111,7 +1102,7 @@
 
     invoke-static {v1, v2}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 552
+    .line 560
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilities:Ljava/util/HashMap;
 
@@ -1137,7 +1128,7 @@
 
     return v1
 
-    .line 554
+    .line 562
     :cond_1
     :try_start_2
     new-instance v1, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
@@ -1146,7 +1137,7 @@
 
     invoke-direct {v1, p0, v2}, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;-><init>(Lcom/mediatek/ims/config/internal/ImsConfigController;Lcom/mediatek/ims/config/internal/ImsConfigController-IA;)V
 
-    .line 555
+    .line 563
     .local v1, "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
     iget-object v2, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mHandler:Landroid/os/Handler;
 
@@ -1156,7 +1147,7 @@
 
     move-result-object v2
 
-    .line 557
+    .line 565
     .local v2, "msg":Landroid/os/Message;
     iget-object v3, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->lockObj:Ljava/lang/Object;
 
@@ -1164,7 +1155,7 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    .line 558
+    .line 566
     :try_start_3
     iget-object v4, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -1172,7 +1163,7 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 560
+    .line 568
     :try_start_4
     iget-object v4, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->lockObj:Ljava/lang/Object;
 
@@ -1183,31 +1174,38 @@
     .catch Ljava/lang/InterruptedException; {:try_start_4 .. :try_end_4} :catch_0
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    .line 564
+    .line 574
     goto :goto_0
 
-    .line 561
+    .line 569
     :catch_0
     move-exception v4
 
-    .line 562
+    .line 570
     .local v4, "e":Ljava/lang/InterruptedException;
     :try_start_5
     invoke-virtual {v4}, Ljava/lang/InterruptedException;->printStackTrace()V
 
-    .line 563
+    .line 571
     const/4 v5, 0x4
 
     iput v5, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->featureResult:I
 
-    .line 565
+    .line 573
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/Thread;->interrupt()V
+
+    .line 575
     .end local v4    # "e":Ljava/lang/InterruptedException;
     :goto_0
     monitor-exit v3
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
-    .line 567
+    .line 577
     :try_start_6
     iget v3, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->featureResult:I
 
@@ -1217,7 +1215,7 @@
 
     if-eqz v3, :cond_2
 
-    .line 571
+    .line 581
     iget-object v3, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilities:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -1232,7 +1230,7 @@
 
     invoke-virtual {v3, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 572
+    .line 582
     iget-object v3, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mImsCapabilitiesIsCache:Ljava/util/HashMap;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -1247,7 +1245,7 @@
 
     invoke-virtual {v3, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 575
+    .line 585
     iget v3, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->featureValue:I
 
     monitor-exit v0
@@ -1258,7 +1256,7 @@
 
     return v3
 
-    .line 568
+    .line 578
     :cond_2
     :try_start_7
     new-instance v3, Lcom/android/ims/ImsException;
@@ -1293,7 +1291,7 @@
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_1
 
-    .line 565
+    .line 575
     .restart local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
     .restart local p1    # "featureId":I
     :catchall_0
@@ -1311,7 +1309,7 @@
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_1
 
-    .line 577
+    .line 587
     .end local v1    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
     .end local v2    # "msg":Landroid/os/Message;
     .restart local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
@@ -1334,7 +1332,7 @@
 
     goto :goto_1
 
-    .line 546
+    .line 554
     .end local p1    # "featureId":I
     :catchall_3
     move-exception p1
@@ -1355,12 +1353,12 @@
         }
     .end annotation
 
-    .line 479
+    .line 483
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mProvisionedValueLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 480
+    .line 484
     :try_start_0
     new-instance v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;
 
@@ -1368,7 +1366,7 @@
 
     invoke-direct {v1, p0, v2}, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;-><init>(Lcom/mediatek/ims/config/internal/ImsConfigController;Lcom/mediatek/ims/config/internal/ImsConfigController-IA;)V
 
-    .line 482
+    .line 486
     .local v1, "result":Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;
     iget-object v2, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mHandler:Landroid/os/Handler;
 
@@ -1378,7 +1376,7 @@
 
     move-result-object v2
 
-    .line 483
+    .line 487
     .local v2, "msg":Landroid/os/Message;
     iget-object v4, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;->lockObj:Ljava/lang/Object;
 
@@ -1386,7 +1384,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    .line 484
+    .line 488
     :try_start_1
     iget-object v5, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -1394,7 +1392,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 486
+    .line 490
     :try_start_2
     iget-object v5, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;->lockObj:Ljava/lang/Object;
 
@@ -1405,31 +1403,38 @@
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 490
+    .line 496
     goto :goto_0
 
-    .line 487
+    .line 491
     :catch_0
     move-exception v5
 
-    .line 488
+    .line 492
     .local v5, "e":Ljava/lang/InterruptedException;
     :try_start_3
     invoke-virtual {v5}, Ljava/lang/InterruptedException;->printStackTrace()V
 
-    .line 489
+    .line 493
     const/4 v6, 0x4
 
     iput v6, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;->provisionResult:I
 
-    .line 491
+    .line 495
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ljava/lang/Thread;->interrupt()V
+
+    .line 497
     .end local v5    # "e":Ljava/lang/InterruptedException;
     :goto_0
     monitor-exit v4
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 492
+    .line 498
     :try_start_4
     iget v4, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;->provisionResult:I
 
@@ -1439,14 +1444,14 @@
 
     if-eqz v4, :cond_0
 
-    .line 496
+    .line 502
     iget-object v3, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;->provisionInfo:Ljava/lang/String;
 
     monitor-exit v0
 
     return-object v3
 
-    .line 493
+    .line 499
     :cond_0
     new-instance v4, Lcom/android/ims/ImsException;
 
@@ -1478,7 +1483,7 @@
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
-    .line 491
+    .line 497
     .restart local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
     .restart local p1    # "configId":I
     :catchall_0
@@ -1494,7 +1499,7 @@
     :try_start_6
     throw v3
 
-    .line 497
+    .line 503
     .end local v1    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;
     .end local v2    # "msg":Landroid/os/Message;
     .restart local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
@@ -1513,12 +1518,12 @@
     .locals 4
     .param p1, "rilWfcMode"    # I
 
-    .line 660
+    .line 672
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mWfcLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 661
+    .line 673
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
 
@@ -1554,26 +1559,26 @@
 
     invoke-static {v1, v2}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 663
+    .line 675
     iget v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mCurWfcMode:I
 
     if-eq p1, v1, :cond_5
 
-    .line 664
+    .line 676
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     const/4 v2, 0x0
 
     invoke-interface {v1, p1, v2}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->sendWfcProfileInfo(ILandroid/os/Message;)V
 
-    .line 666
+    .line 678
     const/4 v1, 0x3
 
     const/4 v2, 0x0
 
     if-ne p1, v1, :cond_3
 
-    .line 667
+    .line 679
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mContext:Landroid/content/Context;
 
     iget v3, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mPhoneId:I
@@ -1584,7 +1589,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 668
+    .line 680
     sget-boolean v1, Lcom/mediatek/ims/config/internal/ImsConfigController;->DEBUG:Z
 
     if-eqz v1, :cond_0
@@ -1595,7 +1600,7 @@
 
     invoke-static {v1, v2}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 670
+    .line 682
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mContext:Landroid/content/Context;
 
@@ -1607,7 +1612,7 @@
 
     goto :goto_0
 
-    .line 672
+    .line 684
     :cond_1
     sget-boolean v1, Lcom/mediatek/ims/config/internal/ImsConfigController;->DEBUG:Z
 
@@ -1619,7 +1624,7 @@
 
     invoke-static {v1, v3}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 674
+    .line 686
     :cond_2
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mContext:Landroid/content/Context;
 
@@ -1629,7 +1634,7 @@
 
     goto :goto_0
 
-    .line 677
+    .line 689
     :cond_3
     sget-boolean v1, Lcom/mediatek/ims/config/internal/ImsConfigController;->DEBUG:Z
 
@@ -1641,7 +1646,7 @@
 
     invoke-static {v1, v3}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 678
+    .line 690
     :cond_4
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mContext:Landroid/content/Context;
 
@@ -1649,18 +1654,18 @@
 
     invoke-static {v1, v3, v2}, Lcom/mediatek/ims/config/internal/ImsConfigUtils;->sendWifiOnlyModeIntent(Landroid/content/Context;IZ)V
 
-    .line 681
+    .line 693
     :goto_0
     iput p1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mCurWfcMode:I
 
-    .line 683
+    .line 695
     :cond_5
     monitor-exit v0
 
-    .line 684
+    .line 696
     return-void
 
-    .line 683
+    .line 695
     :catchall_0
     move-exception v1
 
@@ -1683,12 +1688,12 @@
         }
     .end annotation
 
-    .line 448
+    .line 450
     iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mFeatureValueLock:Ljava/lang/Object;
 
     monitor-enter v1
 
-    .line 449
+    .line 451
     :try_start_0
     new-instance v0, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
 
@@ -1698,7 +1703,7 @@
 
     move-object v2, v0
 
-    .line 450
+    .line 452
     .local v2, "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mHandler:Landroid/os/Handler;
 
@@ -1710,7 +1715,7 @@
 
     move-object v8, v0
 
-    .line 451
+    .line 453
     .local v8, "msg":Landroid/os/Message;
     iget-object v9, v2, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->lockObj:Ljava/lang/Object;
 
@@ -1718,7 +1723,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
-    .line 452
+    .line 454
     :try_start_1
     iget-object v3, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
     :try_end_1
@@ -1745,7 +1750,7 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 454
+    .line 456
     :try_start_3
     iget-object p1, v2, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->lockObj:Ljava/lang/Object;
 
@@ -1756,26 +1761,33 @@
     .catch Ljava/lang/InterruptedException; {:try_start_3 .. :try_end_3} :catch_0
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 458
+    .line 462
     goto :goto_0
 
-    .line 455
+    .line 457
     :catch_0
     move-exception v0
 
     move-object p1, v0
 
-    .line 456
+    .line 458
     .local p1, "e":Ljava/lang/InterruptedException;
     :try_start_4
     invoke-virtual {p1}, Ljava/lang/InterruptedException;->printStackTrace()V
 
-    .line 457
+    .line 459
     const/4 p2, 0x4
 
     iput p2, v2, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->featureResult:I
 
-    .line 460
+    .line 461
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ljava/lang/Thread;->interrupt()V
+
+    .line 464
     .end local p1    # "e":Ljava/lang/InterruptedException;
     :goto_0
     iget p1, v2, Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;->featureResult:I
@@ -1786,12 +1798,12 @@
 
     if-eqz p1, :cond_0
 
-    .line 464
+    .line 468
     monitor-exit v9
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    .line 465
+    .line 469
     .end local v2    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
     .end local v8    # "msg":Landroid/os/Message;
     :try_start_5
@@ -1799,10 +1811,10 @@
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_3
 
-    .line 466
+    .line 470
     return-void
 
-    .line 461
+    .line 465
     .restart local v2    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
     .restart local v8    # "msg":Landroid/os/Message;
     :cond_0
@@ -1842,7 +1854,7 @@
     .end local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
     throw p1
 
-    .line 464
+    .line 468
     .restart local v2    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
     .restart local v4    # "featureId":I
     .restart local v5    # "network":I
@@ -1899,7 +1911,7 @@
     :try_start_7
     throw p1
 
-    .line 465
+    .line 469
     .end local v2    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$FeatureResult;
     .end local v8    # "msg":Landroid/os/Message;
     .restart local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
@@ -1949,29 +1961,29 @@
     .param p2, "values"    # [Ljava/lang/String;
     .param p3, "type"    # I
 
-    .line 604
+    .line 614
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mMdCfgLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 605
+    .line 615
     const/4 v1, 0x0
 
-    .line 606
+    .line 616
     .local v1, "keysStr":Ljava/lang/String;
     const/4 v2, 0x0
 
-    .line 607
+    .line 617
     .local v2, "valuesStr":Ljava/lang/String;
     const/4 v3, 0x0
 
-    .line 610
+    .line 620
     .local v3, "resultArray":[I
     const/4 v4, 0x0
 
     if-nez p1, :cond_0
 
-    .line 611
+    .line 621
     :try_start_0
     iget-object v5, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
 
@@ -1979,12 +1991,12 @@
 
     invoke-static {v5, v6}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 612
+    .line 622
     monitor-exit v0
 
     return-object v4
 
-    .line 615
+    .line 625
     :cond_0
     array-length v5, p1
 
@@ -1998,34 +2010,39 @@
 
     goto :goto_1
 
-    .line 620
+    .line 630
     :cond_1
     array-length v5, p1
 
     array-length v6, p2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
+    .line 654
+    iget-object v7, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
+
+    .line 630
     if-ne v5, v6, :cond_2
 
-    .line 621
-    iget-object v5, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
+    .line 631
+    :try_start_1
+    const-string v5, "keys and values length equals"
 
-    const-string v6, "keys and values length equals"
+    invoke-static {v7, v5}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-static {v5, v6}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 622
+    .line 632
     invoke-static {p1}, Lcom/mediatek/ims/config/internal/ImsConfigUtils;->arrayToString([Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v5
 
-    .line 623
+    .line 633
     .end local v1    # "keysStr":Ljava/lang/String;
     .local v5, "keysStr":Ljava/lang/String;
     invoke-static {p2}, Lcom/mediatek/ims/config/internal/ImsConfigUtils;->arrayToString([Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 624
+    .line 634
     .end local v2    # "valuesStr":Ljava/lang/String;
     .local v1, "valuesStr":Ljava/lang/String;
     iget-object v2, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
@@ -2060,18 +2077,18 @@
 
     invoke-static {v2, v6}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 626
+    .line 636
     new-instance v2, Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;
 
     invoke-direct {v2, p0, v4}, Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;-><init>(Lcom/mediatek/ims/config/internal/ImsConfigController;Lcom/mediatek/ims/config/internal/ImsConfigController-IA;)V
 
-    .line 627
+    .line 637
     .local v2, "cfgResult":Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;
     array-length v4, p1
 
     iput v4, v2, Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;->requestConfigNum:I
 
-    .line 629
+    .line 639
     iget-object v4, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mHandler:Landroid/os/Handler;
 
     const/16 v6, 0x6b
@@ -2080,76 +2097,83 @@
 
     move-result-object v4
 
-    .line 630
+    .line 640
     .local v4, "msg":Landroid/os/Message;
     iget-object v6, v2, Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;->lockObj:Ljava/lang/Object;
 
     monitor-enter v6
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    .line 632
-    :try_start_1
+    .line 642
+    :try_start_2
     iget-object v7, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     invoke-interface {v7, v5, v1, p3, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setModemImsCfg(Ljava/lang/String;Ljava/lang/String;ILandroid/os/Message;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 634
-    :try_start_2
+    .line 644
+    :try_start_3
     iget-object v7, v2, Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;->lockObj:Ljava/lang/Object;
 
     const-wide/16 v8, 0x7d0
 
     invoke-virtual {v7, v8, v9}, Ljava/lang/Object;->wait(J)V
-    :try_end_2
-    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    :try_end_3
+    .catch Ljava/lang/InterruptedException; {:try_start_3 .. :try_end_3} :catch_0
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 638
+    .line 650
     goto :goto_0
 
-    .line 635
+    .line 645
     :catch_0
     move-exception v7
 
-    .line 636
+    .line 646
     .local v7, "e":Ljava/lang/InterruptedException;
-    :try_start_3
+    :try_start_4
     invoke-virtual {v7}, Ljava/lang/InterruptedException;->printStackTrace()V
 
-    .line 637
+    .line 647
     const/4 v8, 0x4
 
     iput v8, v2, Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;->configResult:I
 
-    .line 639
+    .line 649
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/Thread;->interrupt()V
+
+    .line 651
     .end local v7    # "e":Ljava/lang/InterruptedException;
     :goto_0
     monitor-exit v6
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    .line 640
-    :try_start_4
+    .line 652
+    :try_start_5
     iget-object v6, v2, Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;->resultArray:[I
 
-    .line 641
+    .line 653
     .end local v2    # "cfgResult":Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;
     .end local v3    # "resultArray":[I
     .end local v4    # "msg":Landroid/os/Message;
     .local v6, "resultArray":[I
     nop
 
-    .line 645
+    .line 657
     monitor-exit v0
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
     return-object v6
 
-    .line 639
+    .line 651
     .end local v6    # "resultArray":[I
     .restart local v2    # "cfgResult":Lcom/mediatek/ims/config/internal/ImsConfigController$MdConfigResult;
     .restart local v3    # "resultArray":[I
@@ -2157,19 +2181,19 @@
     :catchall_0
     move-exception v7
 
-    :try_start_5
+    :try_start_6
     monitor-exit v6
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_0
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_0
 
     .end local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
     .end local p1    # "keys":[Ljava/lang/String;
     .end local p2    # "values":[Ljava/lang/String;
     .end local p3    # "type":I
-    :try_start_6
+    :try_start_7
     throw v7
 
-    .line 642
+    .line 654
     .end local v4    # "msg":Landroid/os/Message;
     .end local v5    # "keysStr":Ljava/lang/String;
     .local v1, "keysStr":Ljava/lang/String;
@@ -2179,18 +2203,16 @@
     .restart local p2    # "values":[Ljava/lang/String;
     .restart local p3    # "type":I
     :cond_2
-    iget-object v5, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
+    const-string v5, "keys and values length not equals"
 
-    const-string v6, "keys and values length not equals"
+    invoke-static {v7, v5}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-static {v5, v6}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 643
+    .line 655
     monitor-exit v0
 
     return-object v4
 
-    .line 616
+    .line 626
     :cond_3
     :goto_1
     iget-object v5, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
@@ -2199,12 +2221,12 @@
 
     invoke-static {v5, v6}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 617
+    .line 627
     monitor-exit v0
 
     return-object v4
 
-    .line 646
+    .line 658
     .end local v1    # "keysStr":Ljava/lang/String;
     .end local v2    # "valuesStr":Ljava/lang/String;
     .end local v3    # "resultArray":[I
@@ -2212,8 +2234,8 @@
     move-exception v1
 
     monitor-exit v0
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
 
     throw v1
 .end method
@@ -2228,10 +2250,10 @@
         }
     .end annotation
 
-    .line 543
+    .line 551
     invoke-virtual {p0, p1, p2}, Lcom/mediatek/ims/config/internal/ImsConfigController;->setProvisionedValue(ILjava/lang/String;)V
 
-    .line 544
+    .line 552
     return-void
 .end method
 
@@ -2245,12 +2267,12 @@
         }
     .end annotation
 
-    .line 512
+    .line 518
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mProvisionedValueLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 513
+    .line 519
     :try_start_0
     new-instance v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;
 
@@ -2258,7 +2280,7 @@
 
     invoke-direct {v1, p0, v2}, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;-><init>(Lcom/mediatek/ims/config/internal/ImsConfigController;Lcom/mediatek/ims/config/internal/ImsConfigController-IA;)V
 
-    .line 514
+    .line 520
     .local v1, "result":Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;
     iget-object v2, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mHandler:Landroid/os/Handler;
 
@@ -2268,7 +2290,7 @@
 
     move-result-object v2
 
-    .line 515
+    .line 521
     .local v2, "msg":Landroid/os/Message;
     iget-object v3, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;->lockObj:Ljava/lang/Object;
 
@@ -2276,7 +2298,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    .line 516
+    .line 522
     :try_start_1
     iget-object v4, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -2284,7 +2306,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 518
+    .line 524
     :try_start_2
     iget-object v4, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;->lockObj:Ljava/lang/Object;
 
@@ -2295,31 +2317,38 @@
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 522
+    .line 530
     goto :goto_0
 
-    .line 519
+    .line 525
     :catch_0
     move-exception v4
 
-    .line 520
+    .line 526
     .local v4, "e":Ljava/lang/InterruptedException;
     :try_start_3
     invoke-virtual {v4}, Ljava/lang/InterruptedException;->printStackTrace()V
 
-    .line 521
+    .line 527
     const/4 v5, 0x4
 
     iput v5, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;->provisionResult:I
 
-    .line 523
+    .line 529
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/Thread;->interrupt()V
+
+    .line 531
     .end local v4    # "e":Ljava/lang/InterruptedException;
     :goto_0
     monitor-exit v3
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 524
+    .line 532
     :try_start_4
     iget v3, v1, Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;->provisionResult:I
 
@@ -2329,15 +2358,15 @@
 
     if-eqz v3, :cond_0
 
-    .line 528
+    .line 536
     .end local v1    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;
     .end local v2    # "msg":Landroid/os/Message;
     monitor-exit v0
 
-    .line 529
+    .line 537
     return-void
 
-    .line 525
+    .line 533
     .restart local v1    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;
     .restart local v2    # "msg":Landroid/os/Message;
     :cond_0
@@ -2374,7 +2403,7 @@
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
-    .line 523
+    .line 531
     .restart local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
     .restart local p1    # "configId":I
     .restart local p2    # "value":Ljava/lang/String;
@@ -2392,7 +2421,7 @@
     :try_start_6
     throw v4
 
-    .line 528
+    .line 536
     .end local v1    # "result":Lcom/mediatek/ims/config/internal/ImsConfigController$ProvisioningResult;
     .end local v2    # "msg":Landroid/os/Message;
     .restart local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
@@ -2414,7 +2443,7 @@
 
     monitor-enter p0
 
-    .line 599
+    .line 609
     :try_start_0
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mLogTag:Ljava/lang/String;
 
@@ -2450,7 +2479,7 @@
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 600
+    .line 610
     iget-object v0, p0, Lcom/mediatek/ims/config/internal/ImsConfigController;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
     const/4 v1, 0x0
@@ -2459,12 +2488,12 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 601
+    .line 611
     monitor-exit p0
 
     return-void
 
-    .line 598
+    .line 608
     .end local p0    # "this":Lcom/mediatek/ims/config/internal/ImsConfigController;
     .end local p1    # "mode":I
     :catchall_0

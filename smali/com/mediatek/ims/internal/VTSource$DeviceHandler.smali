@@ -224,70 +224,70 @@
         }
     .end annotation
 
-    .line 795
+    .line 804
     iput-object p1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
-    .line 796
+    .line 805
     invoke-direct {p0, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 780
+    .line 789
     new-instance p1, Landroid/os/ConditionVariable;
 
     invoke-direct {p1}, Landroid/os/ConditionVariable;-><init>()V
 
     iput-object p1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceConditionVariable:Landroid/os/ConditionVariable;
 
-    .line 784
+    .line 793
     const/high16 p1, 0x3f800000    # 1.0f
 
     iput p1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mZoomValue:F
 
-    .line 785
+    .line 794
     const/4 p1, 0x0
 
     iput-boolean p1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mHasAddTarget:Z
 
-    .line 787
+    .line 796
     new-instance v0, Landroid/os/ConditionVariable;
 
     invoke-direct {v0}, Landroid/os/ConditionVariable;-><init>()V
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionConditionVariable:Landroid/os/ConditionVariable;
 
-    .line 788
+    .line 797
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionUsedSurfaceList:Ljava/util/List;
 
-    .line 789
+    .line 798
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mOutputConfigurations:Ljava/util/List;
 
-    .line 790
+    .line 799
     const/4 v0, 0x0
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mVTsource:Lcom/mediatek/ims/internal/VTSource;
 
-    .line 792
+    .line 801
     new-instance v0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler$CameraDeviceCallback;
 
     invoke-direct {v0, p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler$CameraDeviceCallback;-><init>(Lcom/mediatek/ims/internal/VTSource$DeviceHandler;)V
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceCallback:Lcom/mediatek/ims/internal/VTSource$DeviceHandler$CameraDeviceCallback;
 
-    .line 793
+    .line 802
     new-instance v0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler$CameraSessionCallback;
 
     invoke-direct {v0, p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler$CameraSessionCallback;-><init>(Lcom/mediatek/ims/internal/VTSource$DeviceHandler;)V
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionCallback:Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
 
-    .line 797
+    .line 806
     new-instance v0, Landroid/os/HandlerThread;
 
     const-string v1, "VTSource-Respond"
@@ -296,28 +296,28 @@
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
 
-    .line 798
+    .line 807
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v0}, Landroid/os/HandlerThread;->start()V
 
-    .line 799
+    .line 808
     iput p1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceDegree:I
 
-    .line 800
+    .line 809
     iput-object p3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
-    .line 801
+    .line 810
     iput-object p4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mVTsource:Lcom/mediatek/ims/internal/VTSource;
 
-    .line 802
+    .line 811
     return-void
 .end method
 
 .method private calculateAeFpsRange()Landroid/util/Range;
     .locals 9
 
-    .line 1170
+    .line 1191
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -328,7 +328,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1172
+    .line 1193
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->isVideoQualityTestMode()Z
 
     move-result v0
@@ -339,7 +339,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 1173
+    .line 1194
     new-instance v0, Landroid/util/Range;
 
     const/16 v3, 0x1e
@@ -354,7 +354,7 @@
 
     invoke-direct {v0, v4, v3}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
 
-    .line 1174
+    .line 1195
     .local v0, "preSetFps":Landroid/util/Range;, "Landroid/util/Range<Ljava/lang/Integer;>;"
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -372,7 +372,7 @@
 
     move-result-object v4
 
-    .line 1175
+    .line 1196
     invoke-virtual {v0}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
 
     move-result-object v5
@@ -401,24 +401,24 @@
 
     move-result-object v1
 
-    .line 1174
+    .line 1195
     invoke-static {v3, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1176
+    .line 1197
     return-object v0
 
-    .line 1178
+    .line 1199
     .end local v0    # "preSetFps":Landroid/util/Range;, "Landroid/util/Range<Ljava/lang/Integer;>;"
     :cond_0
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->getPreConfigureFPS()I
 
     move-result v0
 
-    .line 1179
+    .line 1200
     .local v0, "FpsInEM":I
     if-lez v0, :cond_1
 
-    .line 1180
+    .line 1201
     new-instance v3, Landroid/util/Range;
 
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -431,7 +431,7 @@
 
     invoke-direct {v3, v4, v5}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
 
-    .line 1181
+    .line 1202
     .local v3, "preSetFps":Landroid/util/Range;, "Landroid/util/Range<Ljava/lang/Integer;>;"
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -449,7 +449,7 @@
 
     move-result-object v5
 
-    .line 1182
+    .line 1203
     invoke-virtual {v3}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
 
     move-result-object v6
@@ -478,16 +478,27 @@
 
     move-result-object v1
 
-    .line 1181
+    .line 1202
     invoke-static {v4, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1183
+    .line 1204
     return-object v3
 
-    .line 1187
+    .line 1207
     .end local v0    # "FpsInEM":I
     .end local v3    # "preSetFps":Landroid/util/Range;, "Landroid/util/Range<Ljava/lang/Integer;>;"
     :cond_1
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
+
+    if-nez v0, :cond_2
+
+    .line 1208
+    const/4 v0, 0x0
+
+    return-object v0
+
+    .line 1211
+    :cond_2
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
 
     sget-object v1, Landroid/hardware/camera2/CameraCharacteristics;->CONTROL_AE_AVAILABLE_TARGET_FPS_RANGES:Landroid/hardware/camera2/CameraCharacteristics$Key;
@@ -498,23 +509,23 @@
 
     check-cast v0, [Landroid/util/Range;
 
-    .line 1192
+    .line 1216
     .local v0, "availableFpsRange":[Landroid/util/Range;, "[Landroid/util/Range<Ljava/lang/Integer;>;"
     const/4 v1, 0x0
 
     aget-object v3, v0, v1
 
-    .line 1193
+    .line 1217
     .local v3, "bestRange":Landroid/util/Range;, "Landroid/util/Range<Ljava/lang/Integer;>;"
     const/4 v4, 0x0
 
-    .line 1194
+    .line 1218
     .local v4, "finalFps":I
     invoke-static {}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$sfgetmOemFps()I
 
     move-result v5
 
-    if-eqz v5, :cond_3
+    if-eqz v5, :cond_4
 
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -522,9 +533,9 @@
 
     move-result v5
 
-    if-eqz v5, :cond_3
+    if-eqz v5, :cond_4
 
-    .line 1196
+    .line 1220
     invoke-static {}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$sfgetmOemFps()I
 
     move-result v5
@@ -535,7 +546,7 @@
 
     move-result v6
 
-    if-gt v5, v6, :cond_2
+    if-gt v5, v6, :cond_3
 
     invoke-static {}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$sfgetmOemFps()I
 
@@ -543,7 +554,7 @@
 
     goto :goto_0
 
-    :cond_2
+    :cond_3
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v5}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmMaxFps(Lcom/mediatek/ims/internal/VTSource;)I
@@ -555,10 +566,10 @@
     :goto_0
     goto :goto_1
 
-    .line 1199
+    .line 1223
     .end local v5    # "finalFps":I
     .restart local v4    # "finalFps":I
-    :cond_3
+    :cond_4
     invoke-static {}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$sfgetmOemFps()I
 
     move-result v5
@@ -569,7 +580,7 @@
 
     move-result v6
 
-    if-gt v5, v6, :cond_4
+    if-gt v5, v6, :cond_5
 
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -579,25 +590,25 @@
 
     goto :goto_1
 
-    :cond_4
+    :cond_5
     invoke-static {}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$sfgetmOemFps()I
 
     move-result v5
 
-    .line 1201
+    .line 1225
     .end local v4    # "finalFps":I
     .restart local v5    # "finalFps":I
     :goto_1
     array-length v4, v0
 
     :goto_2
-    if-ge v1, v4, :cond_8
+    if-ge v1, v4, :cond_9
 
     aget-object v6, v0, v1
 
-    .line 1202
+    .line 1226
     .local v6, "r":Landroid/util/Range;, "Landroid/util/Range<Ljava/lang/Integer;>;"
-    if-eqz v5, :cond_5
+    if-eqz v5, :cond_6
 
     invoke-virtual {v3}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
 
@@ -609,9 +620,9 @@
 
     move-result v7
 
-    if-lt v5, v7, :cond_5
+    if-lt v5, v7, :cond_6
 
-    .line 1203
+    .line 1227
     invoke-virtual {v3}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
 
     move-result-object v7
@@ -622,9 +633,9 @@
 
     move-result v7
 
-    if-gt v5, v7, :cond_5
+    if-gt v5, v7, :cond_6
 
-    .line 1204
+    .line 1228
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -657,7 +668,7 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1205
+    .line 1229
     new-instance v1, Landroid/util/Range;
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -670,13 +681,13 @@
 
     invoke-direct {v1, v2, v4}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
 
-    .line 1206
+    .line 1230
     .local v1, "finalRange":Landroid/util/Range;, "Landroid/util/Range<Ljava/lang/Integer;>;"
     return-object v1
 
-    .line 1209
+    .line 1233
     .end local v1    # "finalRange":Landroid/util/Range;, "Landroid/util/Range<Ljava/lang/Integer;>;"
-    :cond_5
+    :cond_6
     invoke-virtual {v3}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
 
     move-result-object v7
@@ -697,15 +708,15 @@
 
     move-result v8
 
-    if-ge v7, v8, :cond_6
+    if-ge v7, v8, :cond_7
 
-    .line 1210
+    .line 1234
     move-object v3, v6
 
     goto :goto_3
 
-    .line 1211
-    :cond_6
+    .line 1235
+    :cond_7
     invoke-virtual {v3}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
 
     move-result-object v7
@@ -714,9 +725,9 @@
 
     move-result-object v8
 
-    if-ne v7, v8, :cond_7
+    if-ne v7, v8, :cond_8
 
-    .line 1212
+    .line 1236
     invoke-virtual {v3}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
 
     move-result-object v7
@@ -737,21 +748,21 @@
 
     move-result v8
 
-    if-le v7, v8, :cond_7
+    if-le v7, v8, :cond_8
 
-    .line 1213
+    .line 1237
     move-object v3, v6
 
-    .line 1201
+    .line 1225
     .end local v6    # "r":Landroid/util/Range;, "Landroid/util/Range<Ljava/lang/Integer;>;"
-    :cond_7
+    :cond_8
     :goto_3
     add-int/lit8 v1, v1, 0x1
 
     goto/16 :goto_2
 
-    .line 1217
-    :cond_8
+    .line 1241
+    :cond_9
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -768,7 +779,7 @@
 
     move-result-object v4
 
-    .line 1218
+    .line 1242
     invoke-virtual {v3}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
 
     move-result-object v6
@@ -799,10 +810,10 @@
 
     move-result-object v2
 
-    .line 1217
+    .line 1241
     invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1220
+    .line 1244
     return-object v3
 .end method
 
@@ -810,7 +821,7 @@
     .locals 5
     .param p1, "zoomValue"    # F
 
-    .line 1151
+    .line 1169
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -837,14 +848,25 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1153
+    .line 1171
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
+
+    if-nez v0, :cond_0
+
+    .line 1172
+    const/4 v0, 0x0
+
+    return-object v0
+
+    .line 1174
+    :cond_0
     new-instance v0, Landroid/graphics/PointF;
 
     const/high16 v1, 0x3f000000    # 0.5f
 
     invoke-direct {v0, v1, v1}, Landroid/graphics/PointF;-><init>(FF)V
 
-    .line 1154
+    .line 1175
     .local v0, "center":Landroid/graphics/PointF;
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
 
@@ -860,7 +882,7 @@
 
     move-result v1
 
-    .line 1156
+    .line 1177
     .local v1, "maxZoom":F
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
 
@@ -872,7 +894,7 @@
 
     check-cast v2, Landroid/graphics/Rect;
 
-    .line 1159
+    .line 1180
     .local v2, "sensorArraySize":Landroid/graphics/Rect;
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -884,7 +906,7 @@
 
     invoke-static {v3, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1161
+    .line 1182
     invoke-direct {p0, p1, v0, v1, v2}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->getCropRegionForZoom(FLandroid/graphics/PointF;FLandroid/graphics/Rect;)Landroid/graphics/Rect;
 
     move-result-object v3
@@ -895,7 +917,7 @@
 .method private closeSession()V
     .locals 4
 
-    .line 1128
+    .line 1146
     const-string v0, "[HDR] [closeSession] exception"
 
     const-string v1, "VT SRC"
@@ -910,23 +932,23 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1130
+    .line 1148
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
 
     if-eqz v2, :cond_0
 
-    .line 1132
+    .line 1150
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
 
     invoke-virtual {v2}, Landroid/hardware/camera2/CameraCaptureSession;->abortCaptures()V
 
-    .line 1133
+    .line 1151
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
 
     invoke-virtual {v2}, Landroid/hardware/camera2/CameraCaptureSession;->close()V
 
-    .line 1134
+    .line 1152
     const/4 v2, 0x0
 
     iput-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
@@ -936,34 +958,34 @@
 
     goto :goto_0
 
-    .line 1137
+    .line 1155
     :catch_0
     move-exception v2
 
-    .line 1138
+    .line 1156
     .local v2, "e":Ljava/lang/IllegalStateException;
     invoke-static {v1, v0, v2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    .line 1139
+    .line 1157
     invoke-virtual {v2}, Ljava/lang/IllegalStateException;->printStackTrace()V
 
     .end local v2    # "e":Ljava/lang/IllegalStateException;
     goto :goto_0
 
-    .line 1135
+    .line 1153
     :catch_1
     move-exception v2
 
-    .line 1136
+    .line 1154
     .local v2, "e":Landroid/hardware/camera2/CameraAccessException;
     invoke-static {v1, v0, v2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    .line 1140
+    .line 1158
     .end local v2    # "e":Landroid/hardware/camera2/CameraAccessException;
     :goto_0
     goto :goto_1
 
-    .line 1143
+    .line 1161
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -975,7 +997,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1146
+    .line 1164
     :goto_1
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -987,14 +1009,14 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1147
+    .line 1165
     return-void
 .end method
 
 .method private createSession()V
     .locals 7
 
-    .line 1055
+    .line 1073
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -1005,12 +1027,12 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1057
+    .line 1075
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
     if-nez v0, :cond_0
 
-    .line 1058
+    .line 1076
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -1021,16 +1043,16 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1059
+    .line 1077
     return-void
 
-    .line 1061
+    .line 1079
     :cond_0
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->prepareOutputConfiguration()Z
 
     move-result v0
 
-    .line 1063
+    .line 1081
     .local v0, "ret":Z
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1052,7 +1074,7 @@
 
     goto/16 :goto_1
 
-    .line 1069
+    .line 1087
     :cond_1
     new-instance v1, Landroid/hardware/camera2/params/SessionConfiguration;
 
@@ -1064,7 +1086,7 @@
 
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
 
-    .line 1072
+    .line 1090
     invoke-virtual {v5}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
     move-result-object v5
@@ -1079,7 +1101,7 @@
 
     invoke-direct {v1, v5, v2, v3, v4}, Landroid/hardware/camera2/params/SessionConfiguration;-><init>(ILjava/util/List;Ljava/util/concurrent/Executor;Landroid/hardware/camera2/CameraCaptureSession$StateCallback;)V
 
-    .line 1074
+    .line 1092
     .local v1, "sessionConfigByOutput":Landroid/hardware/camera2/params/SessionConfiguration;
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1091,16 +1113,16 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1076
+    .line 1094
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->makeRequestBuilder()Landroid/hardware/camera2/CaptureRequest$Builder;
 
     move-result-object v2
 
-    .line 1077
+    .line 1095
     .local v2, "requestBuilder":Landroid/hardware/camera2/CaptureRequest$Builder;
     if-nez v2, :cond_3
 
-    .line 1078
+    .line 1096
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -1111,21 +1133,21 @@
 
     invoke-static {v3, v4}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1079
+    .line 1097
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     if-eqz v3, :cond_2
 
-    .line 1080
+    .line 1098
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     invoke-interface {v3}, Lcom/mediatek/ims/internal/VTSource$EventCallback;->onError()V
 
-    .line 1082
+    .line 1100
     :cond_2
     return-void
 
-    .line 1084
+    .line 1102
     :cond_3
     invoke-virtual {v2}, Landroid/hardware/camera2/CaptureRequest$Builder;->build()Landroid/hardware/camera2/CaptureRequest;
 
@@ -1133,12 +1155,12 @@
 
     invoke-virtual {v1, v3}, Landroid/hardware/camera2/params/SessionConfiguration;->setSessionParameters(Landroid/hardware/camera2/CaptureRequest;)V
 
-    .line 1086
+    .line 1104
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionConditionVariable:Landroid/os/ConditionVariable;
 
     invoke-virtual {v3}, Landroid/os/ConditionVariable;->close()V
 
-    .line 1088
+    .line 1106
     :try_start_0
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
@@ -1146,15 +1168,15 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1101
+    .line 1119
     nop
 
-    .line 1102
+    .line 1120
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionConditionVariable:Landroid/os/ConditionVariable;
 
     invoke-virtual {v3}, Landroid/os/ConditionVariable;->block()V
 
-    .line 1104
+    .line 1122
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -1165,14 +1187,14 @@
 
     invoke-static {v3, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1106
+    .line 1124
     return-void
 
-    .line 1089
+    .line 1107
     :catch_0
     move-exception v3
 
-    .line 1091
+    .line 1109
     .local v3, "e":Ljava/lang/Exception;
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1200,7 +1222,7 @@
 
     invoke-static {v4, v5}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1093
+    .line 1111
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmIsWaitRelease(Lcom/mediatek/ims/internal/VTSource;)Z
@@ -1209,19 +1231,19 @@
 
     if-nez v4, :cond_4
 
-    .line 1094
+    .line 1112
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     if-eqz v4, :cond_5
 
-    .line 1095
+    .line 1113
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     invoke-interface {v4}, Lcom/mediatek/ims/internal/VTSource$EventCallback;->onError()V
 
     goto :goto_0
 
-    .line 1098
+    .line 1116
     :cond_4
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1233,12 +1255,12 @@
 
     invoke-static {v4, v5}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1100
+    .line 1118
     :cond_5
     :goto_0
     return-void
 
-    .line 1064
+    .line 1082
     .end local v1    # "sessionConfigByOutput":Landroid/hardware/camera2/params/SessionConfiguration;
     .end local v2    # "requestBuilder":Landroid/hardware/camera2/CaptureRequest$Builder;
     .end local v3    # "e":Ljava/lang/Exception;
@@ -1254,14 +1276,14 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1066
+    .line 1084
     return-void
 .end method
 
 .method private createVirtualDisplay()V
     .locals 10
 
-    .line 1641
+    .line 1686
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -1272,16 +1294,16 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1642
+    .line 1687
     const-string v0, "ScreenShare"
 
-    .line 1643
+    .line 1688
     .local v0, "displayName":Ljava/lang/String;
     new-instance v1, Landroid/view/DisplayInfo;
 
     invoke-direct {v1}, Landroid/view/DisplayInfo;-><init>()V
 
-    .line 1644
+    .line 1689
     .local v1, "displayInfo":Landroid/view/DisplayInfo;
     sget-object v2, Lcom/mediatek/ims/internal/VTSource;->sContext:Landroid/content/Context;
 
@@ -1291,7 +1313,7 @@
 
     invoke-virtual {v2, v1}, Landroid/view/Display;->getDisplayInfo(Landroid/view/DisplayInfo;)Z
 
-    .line 1646
+    .line 1691
     sget-object v2, Lcom/mediatek/ims/internal/VTSource;->sContext:Landroid/content/Context;
 
     const-class v3, Landroid/hardware/display/DisplayManager;
@@ -1304,7 +1326,7 @@
 
     check-cast v3, Landroid/hardware/display/DisplayManager;
 
-    .line 1648
+    .line 1693
     .local v3, "displayManager":Landroid/hardware/display/DisplayManager;
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1338,7 +1360,7 @@
 
     invoke-static {v2, v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmVirtualDisplay(Lcom/mediatek/ims/internal/VTSource;Landroid/hardware/display/VirtualDisplay;)V
 
-    .line 1651
+    .line 1696
     return-void
 .end method
 
@@ -1346,7 +1368,7 @@
     .locals 2
     .param p1, "needWaitComplete"    # Z
 
-    .line 1362
+    .line 1397
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -1357,41 +1379,41 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1364
+    .line 1399
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
     if-eqz v0, :cond_1
 
-    .line 1366
+    .line 1401
     if-eqz p1, :cond_0
 
-    .line 1367
+    .line 1402
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceConditionVariable:Landroid/os/ConditionVariable;
 
     invoke-virtual {v0}, Landroid/os/ConditionVariable;->close()V
 
-    .line 1370
+    .line 1405
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
     invoke-virtual {v0}, Landroid/hardware/camera2/CameraDevice;->close()V
 
-    .line 1371
+    .line 1406
     const/4 v0, 0x0
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
-    .line 1373
+    .line 1408
     if-eqz p1, :cond_2
 
-    .line 1374
+    .line 1409
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceConditionVariable:Landroid/os/ConditionVariable;
 
     invoke-virtual {v0}, Landroid/os/ConditionVariable;->block()V
 
     goto :goto_0
 
-    .line 1378
+    .line 1413
     :cond_1
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1403,7 +1425,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1381
+    .line 1416
     :cond_2
     :goto_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -1416,7 +1438,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1382
+    .line 1417
     return-void
 .end method
 
@@ -1424,7 +1446,7 @@
     .locals 4
     .param p1, "cameraId"    # Ljava/lang/String;
 
-    .line 1488
+    .line 1533
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -1435,7 +1457,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1491
+    .line 1536
     :try_start_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1449,26 +1471,26 @@
 
     iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
 
-    .line 1493
+    .line 1538
     invoke-virtual {v3}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
     move-result-object v3
 
     invoke-direct {v2, v3}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 1491
+    .line 1536
     invoke-virtual {v0, p1, v1, v2}, Landroid/hardware/camera2/CameraManager;->openCamera(Ljava/lang/String;Landroid/hardware/camera2/CameraDevice$StateCallback;Landroid/os/Handler;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1500
+    .line 1545
     goto :goto_0
 
-    .line 1494
+    .line 1539
     :catch_0
     move-exception v0
 
-    .line 1495
+    .line 1540
     .local v0, "e":Ljava/lang/Exception;
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1496,22 +1518,22 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1496
+    .line 1541
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceConditionVariable:Landroid/os/ConditionVariable;
 
     invoke-virtual {v1}, Landroid/os/ConditionVariable;->open()V
 
-    .line 1497
+    .line 1542
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     if-eqz v1, :cond_0
 
-    .line 1498
+    .line 1543
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     invoke-interface {v1}, Lcom/mediatek/ims/internal/VTSource$EventCallback;->onError()V
 
-    .line 1502
+    .line 1547
     .end local v0    # "e":Ljava/lang/Exception;
     :cond_0
     :goto_0
@@ -1525,7 +1547,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1503
+    .line 1548
     return-void
 .end method
 
@@ -1533,7 +1555,7 @@
     .locals 11
     .param p1, "uri"    # Landroid/net/Uri;
 
-    .line 1567
+    .line 1612
     const-string v0, "can not close imageStream"
 
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -1546,7 +1568,7 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1569
+    .line 1614
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedPauseImageSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
@@ -1555,7 +1577,7 @@
 
     if-nez v1, :cond_0
 
-    .line 1570
+    .line 1615
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -1566,15 +1588,15 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1572
+    .line 1617
     :cond_0
     const/4 v1, 0x0
 
-    .line 1573
+    .line 1618
     .local v1, "bitmap":Landroid/graphics/Bitmap;
     const/4 v2, 0x0
 
-    .line 1576
+    .line 1621
     .local v2, "imageStream":Ljava/io/InputStream;
     :try_start_0
     sget-object v3, Lcom/mediatek/ims/internal/VTSource;->sContext:Landroid/content/Context;
@@ -1589,10 +1611,10 @@
 
     move-object v2, v3
 
-    .line 1577
+    .line 1622
     if-eqz v2, :cond_3
 
-    .line 1578
+    .line 1623
     invoke-static {v2}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;)Landroid/graphics/Bitmap;
 
     move-result-object v3
@@ -1600,26 +1622,26 @@
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_2
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1587
+    .line 1632
     .end local v1    # "bitmap":Landroid/graphics/Bitmap;
     .local v3, "bitmap":Landroid/graphics/Bitmap;
     if-eqz v2, :cond_1
 
-    .line 1589
+    .line 1634
     :try_start_1
     invoke-virtual {v2}, Ljava/io/InputStream;->close()V
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 1592
+    .line 1637
     :goto_0
     goto :goto_1
 
-    .line 1590
+    .line 1635
     :catch_0
     move-exception v1
 
-    .line 1591
+    .line 1636
     .local v1, "e":Ljava/io/IOException;
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1632,7 +1654,7 @@
     .end local v1    # "e":Ljava/io/IOException;
     goto :goto_0
 
-    .line 1595
+    .line 1640
     :cond_1
     :goto_1
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -1641,12 +1663,14 @@
 
     move-result-object v0
 
+    .line 1646
+    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    .line 1640
     if-nez v0, :cond_2
 
-    .line 1596
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+    .line 1641
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1654,14 +1678,12 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1597
+    .line 1642
     return-void
 
-    .line 1601
+    .line 1646
     :cond_2
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedPauseImageSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedPauseImageSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
 
     move-result-object v0
 
@@ -1671,19 +1693,19 @@
 
     move-result-object v0
 
-    .line 1602
+    .line 1647
     .local v0, "canvas":Landroid/graphics/Canvas;
     invoke-virtual {v0}, Landroid/graphics/Canvas;->getWidth()I
 
     move-result v4
 
-    .line 1603
+    .line 1648
     .local v4, "cavasWidth":I
     invoke-virtual {v0}, Landroid/graphics/Canvas;->getHeight()I
 
     move-result v5
 
-    .line 1604
+    .line 1649
     .local v5, "cavasHeight":I
     iget-object v6, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1781,7 +1803,7 @@
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1607
+    .line 1652
     new-instance v6, Landroid/graphics/Rect;
 
     invoke-virtual {v3}, Landroid/graphics/Bitmap;->getWidth()I
@@ -1796,7 +1818,7 @@
 
     invoke-direct {v6, v9, v9, v7, v8}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    .line 1608
+    .line 1653
     .local v6, "srcRect":Landroid/graphics/Rect;
     new-instance v7, Landroid/graphics/Rect;
 
@@ -1814,11 +1836,11 @@
 
     invoke-direct {v7, v9, v9, v8, v10}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    .line 1609
+    .line 1654
     .local v7, "dstRect":Landroid/graphics/Rect;
     invoke-virtual {v0, v3, v6, v7, v1}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
 
-    .line 1610
+    .line 1655
     iget-object v8, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v8}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedPauseImageSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
@@ -1827,7 +1849,7 @@
 
     invoke-virtual {v8, v0}, Landroid/view/Surface;->unlockCanvasAndPost(Landroid/graphics/Canvas;)V
 
-    .line 1611
+    .line 1656
     iget-object v8, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v8}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedPauseImageSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
@@ -1836,12 +1858,12 @@
 
     invoke-virtual {v8}, Landroid/view/Surface;->release()V
 
-    .line 1612
+    .line 1657
     iget-object v8, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v8, v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedPauseImageSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
 
-    .line 1613
+    .line 1658
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -1852,10 +1874,10 @@
 
     invoke-static {v1, v8}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1615
+    .line 1660
     return-void
 
-    .line 1580
+    .line 1625
     .end local v0    # "canvas":Landroid/graphics/Canvas;
     .end local v3    # "bitmap":Landroid/graphics/Bitmap;
     .end local v4    # "cavasWidth":I
@@ -1878,23 +1900,23 @@
     .catch Ljava/io/FileNotFoundException; {:try_start_2 .. :try_end_2} :catch_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 1587
+    .line 1632
     if-eqz v2, :cond_4
 
-    .line 1589
+    .line 1634
     :try_start_3
     invoke-virtual {v2}, Ljava/io/InputStream;->close()V
     :try_end_3
     .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_1
 
-    .line 1592
+    .line 1637
     goto :goto_2
 
-    .line 1590
+    .line 1635
     :catch_1
     move-exception v3
 
-    .line 1591
+    .line 1636
     .local v3, "e":Ljava/io/IOException;
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1904,23 +1926,23 @@
 
     invoke-static {v4, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1581
+    .line 1626
     .end local v3    # "e":Ljava/io/IOException;
     :cond_4
     :goto_2
     return-void
 
-    .line 1587
+    .line 1632
     :catchall_0
     move-exception v3
 
     goto :goto_4
 
-    .line 1583
+    .line 1628
     :catch_2
     move-exception v3
 
-    .line 1584
+    .line 1629
     .local v3, "e":Ljava/io/FileNotFoundException;
     :try_start_4
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -1935,23 +1957,23 @@
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    .line 1587
+    .line 1632
     if-eqz v2, :cond_5
 
-    .line 1589
+    .line 1634
     :try_start_5
     invoke-virtual {v2}, Ljava/io/InputStream;->close()V
     :try_end_5
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_3
 
-    .line 1592
+    .line 1637
     goto :goto_3
 
-    .line 1590
+    .line 1635
     :catch_3
     move-exception v4
 
-    .line 1591
+    .line 1636
     .local v4, "e":Ljava/io/IOException;
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1961,31 +1983,31 @@
 
     invoke-static {v5, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1585
+    .line 1630
     .end local v4    # "e":Ljava/io/IOException;
     :cond_5
     :goto_3
     return-void
 
-    .line 1587
+    .line 1632
     .end local v3    # "e":Ljava/io/FileNotFoundException;
     :goto_4
     if-eqz v2, :cond_6
 
-    .line 1589
+    .line 1634
     :try_start_6
     invoke-virtual {v2}, Ljava/io/InputStream;->close()V
     :try_end_6
     .catch Ljava/io/IOException; {:try_start_6 .. :try_end_6} :catch_4
 
-    .line 1592
+    .line 1637
     goto :goto_5
 
-    .line 1590
+    .line 1635
     :catch_4
     move-exception v4
 
-    .line 1591
+    .line 1636
     .restart local v4    # "e":Ljava/io/IOException;
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -1995,7 +2017,7 @@
 
     invoke-static {v5, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1594
+    .line 1639
     .end local v4    # "e":Ljava/io/IOException;
     :cond_6
     :goto_5
@@ -2005,7 +2027,7 @@
 .method private doStartShareScreen()V
     .locals 2
 
-    .line 1618
+    .line 1663
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -2016,40 +2038,40 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1620
+    .line 1665
     :try_start_0
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->prepareShareScreen()V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1625
+    .line 1670
     :goto_0
     goto :goto_1
 
-    .line 1623
+    .line 1668
     :catch_0
     move-exception v0
 
-    .line 1624
+    .line 1669
     .local v0, "e":Landroid/os/RemoteException;
     invoke-virtual {v0}, Landroid/os/RemoteException;->printStackTrace()V
 
     goto :goto_1
 
-    .line 1621
+    .line 1666
     .end local v0    # "e":Landroid/os/RemoteException;
     :catch_1
     move-exception v0
 
-    .line 1622
+    .line 1667
     .local v0, "e":Ljava/io/IOException;
     invoke-virtual {v0}, Ljava/io/IOException;->printStackTrace()V
 
     .end local v0    # "e":Ljava/io/IOException;
     goto :goto_0
 
-    .line 1626
+    .line 1671
     :goto_1
     return-void
 .end method
@@ -2057,7 +2079,7 @@
 .method private doStopShareScreen()V
     .locals 3
 
-    .line 1654
+    .line 1699
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -2068,19 +2090,21 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1656
+    .line 1701
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmVirtualDisplay(Lcom/mediatek/ims/internal/VTSource;)Landroid/hardware/display/VirtualDisplay;
 
     move-result-object v0
 
+    .line 1706
+    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    .line 1701
     if-nez v0, :cond_0
 
-    .line 1657
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+    .line 1702
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2088,42 +2112,40 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1658
+    .line 1703
     return-void
 
-    .line 1661
+    .line 1706
     :cond_0
     :try_start_0
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmVirtualDisplay(Lcom/mediatek/ims/internal/VTSource;)Landroid/hardware/display/VirtualDisplay;
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmVirtualDisplay(Lcom/mediatek/ims/internal/VTSource;)Landroid/hardware/display/VirtualDisplay;
 
     move-result-object v0
 
     invoke-virtual {v0}, Landroid/hardware/display/VirtualDisplay;->release()V
 
-    .line 1662
+    .line 1707
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     const/4 v1, 0x0
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmVirtualDisplay(Lcom/mediatek/ims/internal/VTSource;Landroid/hardware/display/VirtualDisplay;)V
 
-    .line 1663
+    .line 1708
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedScreenRecordingSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1667
+    .line 1712
     goto :goto_0
 
-    .line 1664
+    .line 1709
     :catch_0
     move-exception v0
 
-    .line 1665
+    .line 1710
     .local v0, "e":Ljava/lang/RuntimeException;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -2151,10 +2173,10 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1666
+    .line 1711
     invoke-virtual {v0}, Ljava/lang/RuntimeException;->printStackTrace()V
 
-    .line 1668
+    .line 1713
     .end local v0    # "e":Ljava/lang/RuntimeException;
     :goto_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -2167,7 +2189,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1669
+    .line 1714
     return-void
 .end method
 
@@ -2178,7 +2200,7 @@
     .param p3, "maxZoom"    # F
     .param p4, "activeArray"    # Landroid/graphics/Rect;
 
-    .line 1508
+    .line 1553
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -2235,7 +2257,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1513
+    .line 1558
     float-to-double v0, p1
 
     const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
@@ -2246,7 +2268,7 @@
 
     if-ltz v0, :cond_7
 
-    .line 1517
+    .line 1562
     iget v0, p2, Landroid/graphics/PointF;->x:F
 
     float-to-double v4, v0
@@ -2265,7 +2287,7 @@
 
     if-ltz v0, :cond_6
 
-    .line 1521
+    .line 1566
     iget v0, p2, Landroid/graphics/PointF;->y:F
 
     float-to-double v6, v0
@@ -2280,17 +2302,17 @@
 
     if-ltz v0, :cond_5
 
-    .line 1525
+    .line 1570
     float-to-double v6, p3
 
     cmpg-double v0, v6, v2
 
     if-ltz v0, :cond_4
 
-    .line 1529
+    .line 1574
     if-eqz p4, :cond_3
 
-    .line 1533
+    .line 1578
     iget v0, p2, Landroid/graphics/PointF;->x:F
 
     iget v1, p2, Landroid/graphics/PointF;->x:F
@@ -2309,39 +2331,39 @@
 
     sub-float/2addr v2, v3
 
-    .line 1534
+    .line 1579
     invoke-static {v1, v2}, Ljava/lang/Math;->min(FF)F
 
     move-result v1
 
-    .line 1533
+    .line 1578
     invoke-static {v0, v1}, Ljava/lang/Math;->min(FF)F
 
     move-result v0
 
-    .line 1536
+    .line 1581
     .local v0, "minCenterLength":F
     cmpl-float v1, v0, v5
 
     if-eqz v1, :cond_2
 
-    .line 1539
+    .line 1584
     const/high16 v1, 0x3f000000    # 0.5f
 
     div-float/2addr v1, v0
 
-    .line 1540
+    .line 1585
     .local v1, "minEffectiveZoom":F
     cmpl-float v2, v1, p3
 
     if-gtz v2, :cond_1
 
-    .line 1546
+    .line 1591
     cmpg-float v2, p1, v1
 
     if-gez v2, :cond_0
 
-    .line 1547
+    .line 1592
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -2388,10 +2410,10 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1549
+    .line 1594
     move p1, v1
 
-    .line 1552
+    .line 1597
     :cond_0
     invoke-virtual {p4}, Landroid/graphics/Rect;->width()I
 
@@ -2405,7 +2427,7 @@
 
     float-to-int v2, v2
 
-    .line 1553
+    .line 1598
     .local v2, "cropCenterX":I
     invoke-virtual {p4}, Landroid/graphics/Rect;->height()I
 
@@ -2419,7 +2441,7 @@
 
     float-to-int v3, v3
 
-    .line 1554
+    .line 1599
     .local v3, "cropCenterY":I
     invoke-virtual {p4}, Landroid/graphics/Rect;->width()I
 
@@ -2431,7 +2453,7 @@
 
     float-to-int v4, v4
 
-    .line 1555
+    .line 1600
     .local v4, "cropWidth":I
     invoke-virtual {p4}, Landroid/graphics/Rect;->height()I
 
@@ -2443,7 +2465,7 @@
 
     float-to-int v5, v5
 
-    .line 1557
+    .line 1602
     .local v5, "cropHeight":I
     iget-object v6, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -2455,7 +2477,7 @@
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1559
+    .line 1604
     new-instance v6, Landroid/graphics/Rect;
 
     div-int/lit8 v7, v4, 0x2
@@ -2482,7 +2504,7 @@
 
     return-object v6
 
-    .line 1541
+    .line 1586
     .end local v2    # "cropCenterX":I
     .end local v3    # "cropCenterY":I
     .end local v4    # "cropWidth":I
@@ -2536,7 +2558,7 @@
 
     throw v2
 
-    .line 1537
+    .line 1582
     .end local v1    # "minEffectiveZoom":F
     :cond_2
     new-instance v1, Ljava/lang/IllegalArgumentException;
@@ -2547,7 +2569,7 @@
 
     throw v1
 
-    .line 1530
+    .line 1575
     .end local v0    # "minCenterLength":F
     :cond_3
     new-instance v0, Ljava/lang/IllegalArgumentException;
@@ -2558,7 +2580,7 @@
 
     throw v0
 
-    .line 1526
+    .line 1571
     :cond_4
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -2588,7 +2610,7 @@
 
     throw v0
 
-    .line 1522
+    .line 1567
     :cond_5
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -2620,7 +2642,7 @@
 
     throw v0
 
-    .line 1518
+    .line 1563
     :cond_6
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -2652,7 +2674,7 @@
 
     throw v0
 
-    .line 1514
+    .line 1559
     :cond_7
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -2687,7 +2709,7 @@
     .locals 3
     .param p1, "rotation"    # I
 
-    .line 1110
+    .line 1128
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -2714,33 +2736,33 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1112
+    .line 1130
     const/4 v0, 0x0
 
     sparse-switch p1, :sswitch_data_0
 
-    .line 1122
+    .line 1140
     return v0
 
-    .line 1120
+    .line 1138
     :sswitch_0
     const/4 v0, 0x3
 
     return v0
 
-    .line 1118
+    .line 1136
     :sswitch_1
     const/4 v0, 0x2
 
     return v0
 
-    .line 1116
+    .line 1134
     :sswitch_2
     const/4 v0, 0x1
 
     return v0
 
-    .line 1114
+    .line 1132
     :sswitch_3
     return v0
 
@@ -2756,7 +2778,7 @@
 .method private makeRequestBuilder()Landroid/hardware/camera2/CaptureRequest$Builder;
     .locals 8
 
-    .line 1225
+    .line 1249
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -2767,15 +2789,15 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1227
+    .line 1251
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mHasAddTarget:Z
 
-    .line 1228
+    .line 1252
     const/4 v1, 0x0
 
-    .line 1231
+    .line 1255
     .local v1, "builder":Landroid/hardware/camera2/CaptureRequest$Builder;
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
@@ -2788,49 +2810,57 @@
 
     move-object v1, v2
 
-    .line 1233
+    .line 1257
     iget v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mZoomValue:F
 
     invoke-direct {p0, v2}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->calculateCropRegionByZoomValue(F)Landroid/graphics/Rect;
 
     move-result-object v2
 
-    .line 1234
+    .line 1258
     .local v2, "cropRegion":Landroid/graphics/Rect;
+    if-eqz v2, :cond_0
+
+    .line 1259
     sget-object v3, Landroid/hardware/camera2/CaptureRequest;->SCALER_CROP_REGION:Landroid/hardware/camera2/CaptureRequest$Key;
 
     invoke-virtual {v1, v3, v2}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
 
-    .line 1236
+    .line 1262
+    :cond_0
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->calculateAeFpsRange()Landroid/util/Range;
 
     move-result-object v3
 
-    .line 1237
+    .line 1263
     .local v3, "aeFps":Landroid/util/Range;
+    if-eqz v3, :cond_1
+
+    .line 1264
     sget-object v4, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AE_TARGET_FPS_RANGE:Landroid/hardware/camera2/CaptureRequest$Key;
 
     invoke-virtual {v1, v4, v3}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
 
-    .line 1239
+    .line 1267
+    :cond_1
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->is512mbProject()Z
 
     move-result v4
 
     const/4 v5, 0x1
 
-    if-nez v4, :cond_1
+    if-nez v4, :cond_3
 
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->isVideoQualityTestMode()Z
 
     move-result v4
 
-    if-eqz v4, :cond_0
+    if-eqz v4, :cond_2
 
     goto :goto_0
 
-    .line 1243
-    :cond_0
+    .line 1271
+    :cond_2
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -2841,7 +2871,7 @@
 
     invoke-static {v4, v6}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1244
+    .line 1272
     sget-object v4, Landroid/hardware/camera2/CaptureRequest;->CONTROL_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
 
     const/4 v6, 0x2
@@ -2852,7 +2882,7 @@
 
     invoke-virtual {v1, v4, v6}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
 
-    .line 1245
+    .line 1273
     sget-object v4, Landroid/hardware/camera2/CaptureRequest;->CONTROL_SCENE_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -2863,8 +2893,8 @@
 
     goto :goto_1
 
-    .line 1240
-    :cond_1
+    .line 1268
+    :cond_3
     :goto_0
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -2876,7 +2906,7 @@
 
     invoke-static {v4, v6}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1248
+    .line 1276
     :goto_1
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -2942,14 +2972,14 @@
 
     invoke-static {v4, v6}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1253
+    .line 1281
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;)Z
 
     move-result v4
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_4
 
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -2957,7 +2987,7 @@
 
     move-result-object v4
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_4
 
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionUsedSurfaceList:Ljava/util/List;
 
@@ -2967,14 +2997,14 @@
 
     move-result-object v6
 
-    .line 1254
+    .line 1282
     invoke-interface {v4, v6}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
     move-result v4
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_4
 
-    .line 1255
+    .line 1283
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedRecordSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
@@ -2983,18 +3013,18 @@
 
     invoke-virtual {v1, v4}, Landroid/hardware/camera2/CaptureRequest$Builder;->addTarget(Landroid/view/Surface;)V
 
-    .line 1256
+    .line 1284
     iput-boolean v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mHasAddTarget:Z
 
-    .line 1259
-    :cond_2
+    .line 1287
+    :cond_4
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedPreviewSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
 
     move-result-object v4
 
-    if-eqz v4, :cond_3
+    if-eqz v4, :cond_5
 
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionUsedSurfaceList:Ljava/util/List;
 
@@ -3004,14 +3034,14 @@
 
     move-result-object v6
 
-    .line 1260
+    .line 1288
     invoke-interface {v4, v6}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
     move-result v4
 
-    if-eqz v4, :cond_3
+    if-eqz v4, :cond_5
 
-    .line 1261
+    .line 1289
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedPreviewSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
@@ -3020,18 +3050,18 @@
 
     invoke-virtual {v1, v4}, Landroid/hardware/camera2/CaptureRequest$Builder;->addTarget(Landroid/view/Surface;)V
 
-    .line 1262
+    .line 1290
     iput-boolean v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mHasAddTarget:Z
 
-    .line 1266
-    :cond_3
+    .line 1294
+    :cond_5
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->isVideoQualityTestMode()Z
 
     move-result v4
 
-    if-eqz v4, :cond_4
+    if-eqz v4, :cond_6
 
-    .line 1267
+    .line 1295
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3042,43 +3072,43 @@
 
     invoke-static {v4, v5}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1269
+    .line 1297
     sget-object v4, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AF_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
 
-    .line 1270
+    .line 1298
     const/4 v5, 0x4
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v5
 
-    .line 1269
+    .line 1297
     invoke-virtual {v1, v4, v5}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
 
-    .line 1273
-    :cond_4
+    .line 1301
+    :cond_6
     sget-object v4, Landroid/hardware/camera2/CaptureRequest;->CONTROL_VIDEO_STABILIZATION_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
 
-    .line 1274
+    .line 1302
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
-    .line 1273
+    .line 1301
     invoke-virtual {v1, v4, v0}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1283
+    .line 1311
     .end local v2    # "cropRegion":Landroid/graphics/Rect;
     .end local v3    # "aeFps":Landroid/util/Range;
     goto :goto_2
 
-    .line 1276
+    .line 1304
     :catch_0
     move-exception v0
 
-    .line 1278
+    .line 1306
     .local v0, "e":Ljava/lang/Exception;
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -3106,22 +3136,22 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1279
+    .line 1307
     invoke-virtual {v0}, Ljava/lang/Exception;->printStackTrace()V
 
-    .line 1280
+    .line 1308
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
-    if-eqz v2, :cond_5
+    if-eqz v2, :cond_7
 
-    .line 1281
+    .line 1309
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     invoke-interface {v2}, Lcom/mediatek/ims/internal/VTSource$EventCallback;->onError()V
 
-    .line 1285
+    .line 1313
     .end local v0    # "e":Ljava/lang/Exception;
-    :cond_5
+    :cond_7
     :goto_2
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -3133,7 +3163,7 @@
 
     invoke-static {v0, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1287
+    .line 1315
     return-object v1
 .end method
 
@@ -3141,7 +3171,7 @@
     .locals 2
     .param p1, "cameraId"    # Ljava/lang/String;
 
-    .line 1468
+    .line 1513
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3152,7 +3182,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1470
+    .line 1515
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
     if-eqz v0, :cond_0
@@ -3169,7 +3199,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 1471
+    .line 1516
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3180,39 +3210,39 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1472
+    .line 1517
     return-void
 
-    .line 1476
+    .line 1521
     :cond_0
     invoke-direct {p0, p1}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->prepareForOpenCamera(Ljava/lang/String;)V
 
-    .line 1477
+    .line 1522
     const/4 v0, 0x0
 
     iput v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRetryCount:I
 
-    .line 1478
+    .line 1523
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1, v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmStopPreviewAndRecord(Lcom/mediatek/ims/internal/VTSource;Z)V
 
-    .line 1479
+    .line 1524
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceConditionVariable:Landroid/os/ConditionVariable;
 
     invoke-virtual {v0}, Landroid/os/ConditionVariable;->close()V
 
-    .line 1480
+    .line 1525
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraId:Ljava/lang/String;
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doOpenCamera(Ljava/lang/String;)V
 
-    .line 1481
+    .line 1526
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceConditionVariable:Landroid/os/ConditionVariable;
 
     invoke-virtual {v0}, Landroid/os/ConditionVariable;->block()V
 
-    .line 1483
+    .line 1528
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3223,7 +3253,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1484
+    .line 1529
     return-void
 .end method
 
@@ -3231,7 +3261,7 @@
     .locals 4
     .param p1, "cameraId"    # Ljava/lang/String;
 
-    .line 1340
+    .line 1375
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3258,7 +3288,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1342
+    .line 1377
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
     if-eqz v0, :cond_0
@@ -3275,19 +3305,19 @@
 
     if-nez v0, :cond_0
 
-    .line 1343
+    .line 1378
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
 
-    .line 1344
+    .line 1379
     const/4 v0, 0x1
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doCloseCamera(Z)V
 
-    .line 1346
+    .line 1381
     :cond_0
     iput-object p1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraId:Ljava/lang/String;
 
-    .line 1348
+    .line 1383
     :try_start_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -3305,14 +3335,14 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1355
+    .line 1390
     goto :goto_0
 
-    .line 1349
+    .line 1384
     :catch_0
     move-exception v0
 
-    .line 1350
+    .line 1385
     .local v0, "e":Ljava/lang/Exception;
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -3340,17 +3370,17 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1352
+    .line 1387
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     if-eqz v1, :cond_1
 
-    .line 1353
+    .line 1388
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     invoke-interface {v1}, Lcom/mediatek/ims/internal/VTSource$EventCallback;->onError()V
 
-    .line 1357
+    .line 1392
     .end local v0    # "e":Ljava/lang/Exception;
     :cond_1
     :goto_0
@@ -3364,14 +3394,14 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1358
+    .line 1393
     return-void
 .end method
 
 .method private prepareOutputConfiguration()Z
-    .locals 8
+    .locals 12
 
-    .line 1386
+    .line 1421
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3382,17 +3412,17 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1388
+    .line 1423
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionUsedSurfaceList:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
-    .line 1389
+    .line 1424
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mOutputConfigurations:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
-    .line 1391
+    .line 1426
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedPreviewSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
@@ -3405,9 +3435,9 @@
 
     const-string v3, "[HDR] [prepareOutputConfiguration] Finish"
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_3
 
-    .line 1393
+    .line 1428
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3418,7 +3448,7 @@
 
     invoke-static {v0, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1395
+    .line 1430
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionUsedSurfaceList:Ljava/util/List;
 
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -3429,7 +3459,7 @@
 
     invoke-interface {v0, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    .line 1398
+    .line 1433
     :try_start_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mOutputConfigurations:Ljava/util/List;
 
@@ -3444,17 +3474,146 @@
     invoke-direct {v4, v5}, Landroid/hardware/camera2/params/OutputConfiguration;-><init>(Landroid/view/Surface;)V
 
     invoke-interface {v0, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 1434
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mOutputConfigurations:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/hardware/camera2/params/OutputConfiguration;
+
+    .line 1435
+    .local v4, "outputConfig":Landroid/hardware/camera2/params/OutputConfiguration;
+    invoke-virtual {v4}, Landroid/hardware/camera2/params/OutputConfiguration;->getConfiguredSize()Landroid/util/Size;
+
+    move-result-object v5
+
+    .line 1436
+    .local v5, "configuredSize":Landroid/util/Size;
+    invoke-virtual {v4}, Landroid/hardware/camera2/params/OutputConfiguration;->getSurfaces()Ljava/util/List;
+
+    move-result-object v6
+
+    invoke-interface {v6}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v6
+
+    :goto_1
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_0
+
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, Landroid/view/Surface;
+
+    .line 1437
+    .local v7, "surface":Landroid/view/Surface;
+    invoke-static {v7}, Landroid/hardware/camera2/utils/SurfaceUtils;->getSurfaceSize(Landroid/view/Surface;)Landroid/util/Size;
+
+    move-result-object v8
+
+    .line 1438
+    .local v8, "surfaceSize":Landroid/util/Size;
+    iget-object v9, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v9}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+
+    move-result-object v9
+
+    new-instance v10, Ljava/lang/StringBuilder;
+
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v11, "[HDR] [prepareOutputConfiguration][Preview]configuredSize:"
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v10
+
+    invoke-virtual {v10, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v10
+
+    const-string v11, ", surfaceSize:"
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v10
+
+    invoke-virtual {v10, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v10
+
+    const-string v11, ", mCachedPreviewSurfaceSize:"
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v10
+
+    iget-object v11, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v11}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedPreviewSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
+
+    move-result-object v11
+
+    .line 1441
+    invoke-virtual {v11}, Landroid/view/Surface;->getDefaultSize()Landroid/graphics/Point;
+
+    move-result-object v11
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v10
+
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 1438
+    invoke-static {v9, v10}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1412
+    .line 1442
+    nop
+
+    .end local v7    # "surface":Landroid/view/Surface;
+    .end local v8    # "surfaceSize":Landroid/util/Size;
+    goto :goto_1
+
+    .line 1443
+    .end local v4    # "outputConfig":Landroid/hardware/camera2/params/OutputConfiguration;
+    .end local v5    # "configuredSize":Landroid/util/Size;
+    :cond_0
     goto :goto_0
 
-    .line 1400
+    .line 1457
+    :cond_1
+    goto :goto_2
+
+    .line 1445
     :catch_0
     move-exception v0
 
-    .line 1401
+    .line 1446
     .local v0, "ex":Ljava/lang/Exception;
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -3482,7 +3641,7 @@
 
     invoke-static {v4, v5}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1403
+    .line 1448
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionUsedSurfaceList:Ljava/util/List;
 
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -3493,23 +3652,23 @@
 
     invoke-interface {v4, v5}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    .line 1404
+    .line 1449
     iget-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v4, v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedPreviewSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
 
-    .line 1405
+    .line 1450
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
-    if-eqz v2, :cond_0
+    if-eqz v2, :cond_2
 
-    .line 1406
+    .line 1451
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     invoke-interface {v2}, Lcom/mediatek/ims/internal/VTSource$EventCallback;->onError()V
 
-    .line 1409
-    :cond_0
+    .line 1454
+    :cond_2
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3518,13 +3677,13 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1411
+    .line 1456
     return v1
 
-    .line 1415
+    .line 1460
     .end local v0    # "ex":Ljava/lang/Exception;
-    :cond_1
-    :goto_0
+    :cond_3
+    :goto_2
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedRecordSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
@@ -3533,9 +3692,9 @@
 
     const/4 v4, 0x1
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_a
 
-    .line 1417
+    .line 1462
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3546,7 +3705,7 @@
 
     invoke-static {v0, v5}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1419
+    .line 1464
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionUsedSurfaceList:Ljava/util/List;
 
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -3557,21 +3716,21 @@
 
     invoke-interface {v0, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    .line 1421
+    .line 1466
     const/4 v0, 0x0
 
-    .line 1423
+    .line 1468
     .local v0, "cameraToRotate":I
     sget-boolean v5, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->sIsCameraRotate:Z
 
-    if-eqz v5, :cond_6
+    if-eqz v5, :cond_8
 
-    .line 1424
+    .line 1469
     sget-object v5, Lcom/mediatek/ims/internal/VTSource;->sCameraResolutions:[Lcom/mediatek/ims/internal/VTSource$Resolution;
 
-    if-nez v5, :cond_2
+    if-nez v5, :cond_4
 
-    .line 1425
+    .line 1470
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v5}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3582,14 +3741,14 @@
 
     invoke-static {v5, v6}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1426
+    .line 1471
     invoke-static {}, Lcom/mediatek/ims/internal/VTSource;->getAllCameraResolutions()[Lcom/mediatek/ims/internal/VTSource$Resolution;
 
     move-result-object v5
 
-    if-nez v5, :cond_2
+    if-nez v5, :cond_4
 
-    .line 1427
+    .line 1472
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3600,25 +3759,25 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1428
+    .line 1473
     return v4
 
-    .line 1431
-    :cond_2
+    .line 1476
+    :cond_4
     const/4 v5, 0x0
 
     .local v5, "i":I
-    :goto_1
+    :goto_3
     sget-object v6, Lcom/mediatek/ims/internal/VTSource;->sCameraResolutions:[Lcom/mediatek/ims/internal/VTSource$Resolution;
 
     array-length v6, v6
 
-    if-ge v5, v6, :cond_5
+    if-ge v5, v6, :cond_7
 
-    .line 1432
+    .line 1477
     iget-object v6, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraId:Ljava/lang/String;
 
-    if-eqz v6, :cond_4
+    if-eqz v6, :cond_6
 
     iget-object v6, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraId:Ljava/lang/String;
 
@@ -3636,48 +3795,48 @@
 
     move-result v6
 
-    if-eqz v6, :cond_4
+    if-eqz v6, :cond_6
 
-    .line 1433
+    .line 1478
     sget-object v6, Lcom/mediatek/ims/internal/VTSource;->sCameraResolutions:[Lcom/mediatek/ims/internal/VTSource$Resolution;
 
     aget-object v6, v6, v5
 
     iget v6, v6, Lcom/mediatek/ims/internal/VTSource$Resolution;->mDegree:I
 
-    .line 1434
+    .line 1479
     .local v6, "cameraDegree":I
     const/16 v7, 0x5a
 
-    if-ne v6, v7, :cond_3
-
-    .line 1435
-    const/4 v0, 0x3
-
-    goto :goto_2
-
-    .line 1436
-    :cond_3
-    const/16 v7, 0x10e
-
     if-ne v6, v7, :cond_5
 
-    .line 1437
+    .line 1480
+    const/4 v0, 0x3
+
+    goto :goto_4
+
+    .line 1481
+    :cond_5
+    const/16 v7, 0x10e
+
+    if-ne v6, v7, :cond_7
+
+    .line 1482
     const/4 v0, 0x1
 
-    goto :goto_2
+    goto :goto_4
 
-    .line 1431
+    .line 1476
     .end local v6    # "cameraDegree":I
-    :cond_4
+    :cond_6
     add-int/lit8 v5, v5, 0x1
 
-    goto :goto_1
+    goto :goto_3
 
-    .line 1442
+    .line 1487
     .end local v5    # "i":I
-    :cond_5
-    :goto_2
+    :cond_7
+    :goto_4
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v5}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3716,8 +3875,8 @@
 
     invoke-static {v5, v6}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1445
-    :cond_6
+    .line 1490
+    :cond_8
     :try_start_1
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mOutputConfigurations:Ljava/util/List;
 
@@ -3735,14 +3894,14 @@
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
-    .line 1459
-    goto :goto_3
+    .line 1504
+    goto :goto_5
 
-    .line 1448
+    .line 1493
     :catch_1
     move-exception v4
 
-    .line 1449
+    .line 1494
     .local v4, "ex":Ljava/lang/Exception;
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -3770,7 +3929,7 @@
 
     invoke-static {v5, v6}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1451
+    .line 1496
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionUsedSurfaceList:Ljava/util/List;
 
     iget-object v6, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -3781,23 +3940,23 @@
 
     invoke-interface {v5, v6}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    .line 1452
+    .line 1497
     iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v5, v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedRecordSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
 
-    .line 1453
+    .line 1498
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
-    if-eqz v2, :cond_7
+    if-eqz v2, :cond_9
 
-    .line 1454
+    .line 1499
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     invoke-interface {v2}, Lcom/mediatek/ims/internal/VTSource$EventCallback;->onError()V
 
-    .line 1456
-    :cond_7
+    .line 1501
+    :cond_9
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3806,14 +3965,14 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1458
+    .line 1503
     return v1
 
-    .line 1462
+    .line 1507
     .end local v0    # "cameraToRotate":I
     .end local v4    # "ex":Ljava/lang/Exception;
-    :cond_8
-    :goto_3
+    :cond_a
+    :goto_5
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3822,7 +3981,7 @@
 
     invoke-static {v0, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1464
+    .line 1509
     return v4
 .end method
 
@@ -3835,7 +3994,7 @@
         }
     .end annotation
 
-    .line 1629
+    .line 1674
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3846,19 +4005,21 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1631
+    .line 1676
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedScreenRecordingSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
 
     move-result-object v0
 
+    .line 1680
+    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    .line 1676
     if-nez v0, :cond_0
 
-    .line 1632
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+    .line 1677
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3866,14 +4027,12 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1633
+    .line 1678
     return-void
 
-    .line 1635
+    .line 1680
     :cond_0
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3919,17 +4078,17 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1637
+    .line 1682
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->createVirtualDisplay()V
 
-    .line 1638
+    .line 1683
     return-void
 .end method
 
 .method private submitRepeatingRequest()V
-    .locals 6
+    .locals 7
 
-    .line 1292
+    .line 1320
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3940,7 +4099,14 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1294
+    .line 1323
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    const/4 v1, 0x0
+
+    invoke-static {v0, v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmSetRepeatingRequestFail(Lcom/mediatek/ims/internal/VTSource;Z)V
+
+    .line 1325
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
     if-eqz v0, :cond_6
@@ -3951,17 +4117,17 @@
 
     goto/16 :goto_1
 
-    .line 1299
+    .line 1330
     :cond_0
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->makeRequestBuilder()Landroid/hardware/camera2/CaptureRequest$Builder;
 
     move-result-object v0
 
-    .line 1300
+    .line 1331
     .local v0, "requestBuilder":Landroid/hardware/camera2/CaptureRequest$Builder;
     if-nez v0, :cond_2
 
-    .line 1301
+    .line 1332
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -3972,158 +4138,158 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1302
+    .line 1333
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     if-eqz v1, :cond_1
 
-    .line 1303
+    .line 1334
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
     invoke-interface {v1}, Lcom/mediatek/ims/internal/VTSource$EventCallback;->onError()V
 
-    .line 1305
+    .line 1336
     :cond_1
     return-void
 
-    .line 1309
+    .line 1340
     :cond_2
+    const/4 v1, 0x1
+
     :try_start_0
-    iget-boolean v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mHasAddTarget:Z
+    iget-boolean v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mHasAddTarget:Z
 
-    const/4 v2, 0x0
+    const/4 v3, 0x0
 
-    if-eqz v1, :cond_3
+    if-eqz v2, :cond_3
 
-    .line 1310
-    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
+    .line 1341
+    iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
 
-    .line 1311
+    .line 1342
     invoke-virtual {v0}, Landroid/hardware/camera2/CaptureRequest$Builder;->build()Landroid/hardware/camera2/CaptureRequest;
 
-    move-result-object v3
+    move-result-object v4
 
-    new-instance v4, Landroid/os/Handler;
+    new-instance v5, Landroid/os/Handler;
 
-    iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
+    iget-object v6, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
 
-    .line 1313
-    invoke-virtual {v5}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+    .line 1344
+    invoke-virtual {v6}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-direct {v4, v5}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    invoke-direct {v5, v6}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 1310
-    invoke-virtual {v1, v3, v2, v4}, Landroid/hardware/camera2/CameraCaptureSession;->setRepeatingRequest(Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;Landroid/os/Handler;)I
+    .line 1341
+    invoke-virtual {v2, v4, v3, v5}, Landroid/hardware/camera2/CameraCaptureSession;->setRepeatingRequest(Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;Landroid/os/Handler;)I
 
-    .line 1317
+    .line 1348
     :cond_3
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->isVideoQualityTestMode()Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_4
+    if-eqz v2, :cond_4
 
-    .line 1318
-    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v3, "[HDR] [submitRepeatingRequest] trigger set focus once"
-
-    invoke-static {v1, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 1319
-    sget-object v1, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AF_TRIGGER:Landroid/hardware/camera2/CaptureRequest$Key;
-
-    .line 1320
-    const/4 v3, 0x1
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v3
-
-    .line 1319
-    invoke-virtual {v0, v1, v3}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
-
-    .line 1321
-    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
-
-    .line 1322
-    invoke-virtual {v0}, Landroid/hardware/camera2/CaptureRequest$Builder;->build()Landroid/hardware/camera2/CaptureRequest;
-
-    move-result-object v3
-
-    new-instance v4, Landroid/os/Handler;
-
-    iget-object v5, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
-
-    .line 1324
-    invoke-virtual {v5}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
-
-    move-result-object v5
-
-    invoke-direct {v4, v5}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    .line 1321
-    invoke-virtual {v1, v3, v2, v4}, Landroid/hardware/camera2/CameraCaptureSession;->capture(Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;Landroid/os/Handler;)I
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 1333
-    :cond_4
-    goto :goto_0
-
-    .line 1326
-    :catch_0
-    move-exception v1
-
-    .line 1328
-    .local v1, "e":Ljava/lang/Exception;
+    .line 1349
     iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
 
     move-result-object v2
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    const-string v4, "[HDR] [submitRepeatingRequest] trigger set focus once"
 
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-static {v2, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    const-string v4, "[HDR] [submitRepeatingRequest] exception: "
+    .line 1350
+    sget-object v2, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AF_TRIGGER:Landroid/hardware/camera2/CaptureRequest$Key;
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 1351
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    .line 1350
+    invoke-virtual {v0, v2, v4}, Landroid/hardware/camera2/CaptureRequest$Builder;->set(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V
+
+    .line 1352
+    iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
+
+    .line 1353
+    invoke-virtual {v0}, Landroid/hardware/camera2/CaptureRequest$Builder;->build()Landroid/hardware/camera2/CaptureRequest;
+
+    move-result-object v4
+
+    new-instance v5, Landroid/os/Handler;
+
+    iget-object v6, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
+
+    .line 1355
+    invoke-virtual {v6}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+
+    move-result-object v6
+
+    invoke-direct {v5, v6}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 1352
+    invoke-virtual {v2, v4, v3, v5}, Landroid/hardware/camera2/CameraCaptureSession;->capture(Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;Landroid/os/Handler;)I
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 1368
+    :cond_4
+    goto :goto_0
+
+    .line 1357
+    :catch_0
+    move-exception v2
+
+    .line 1359
+    .local v2, "e":Ljava/lang/Exception;
+    iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string v5, "[HDR] [submitRepeatingRequest] exception: "
 
-    move-result-object v3
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    move-result-object v4
 
-    .line 1329
-    invoke-virtual {v1}, Ljava/lang/Exception;->printStackTrace()V
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    .line 1330
-    iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
+    move-result-object v4
 
-    if-eqz v2, :cond_5
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 1331
-    iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
+    move-result-object v4
 
-    invoke-interface {v2}, Lcom/mediatek/ims/internal/VTSource$EventCallback;->onError()V
+    invoke-static {v3, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1335
-    .end local v1    # "e":Ljava/lang/Exception;
+    .line 1360
+    invoke-virtual {v2}, Ljava/lang/Exception;->printStackTrace()V
+
+    .line 1361
+    iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
+
+    if-eqz v3, :cond_5
+
+    .line 1362
+    iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v3, v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmSetRepeatingRequestFail(Lcom/mediatek/ims/internal/VTSource;Z)V
+
+    .line 1370
+    .end local v2    # "e":Ljava/lang/Exception;
     :cond_5
     :goto_0
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -4136,10 +4302,10 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1336
+    .line 1371
     return-void
 
-    .line 1295
+    .line 1326
     .end local v0    # "requestBuilder":Landroid/hardware/camera2/CaptureRequest$Builder;
     :cond_6
     :goto_1
@@ -4153,7 +4319,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1296
+    .line 1327
     return-void
 .end method
 
@@ -4163,12 +4329,12 @@
     .locals 7
     .param p1, "msg"    # Landroid/os/Message;
 
-    .line 807
+    .line 816
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
 
     if-nez v0, :cond_0
 
-    .line 808
+    .line 817
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -4179,18 +4345,18 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 809
+    .line 818
     return-void
 
-    .line 812
+    .line 821
     :cond_0
     iget v0, p1, Landroid/os/Message;->what:I
 
     const/high16 v1, 0x3f800000    # 1.0f
 
-    const/4 v2, 0x1
+    const/4 v2, 0x0
 
-    const/4 v3, 0x0
+    const/4 v3, 0x1
 
     const/4 v4, 0x0
 
@@ -4198,7 +4364,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    .line 1048
+    .line 1066
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -4245,7 +4411,7 @@
 
     goto/16 :goto_5
 
-    .line 1036
+    .line 1054
     :pswitch_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4279,7 +4445,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1038
+    .line 1056
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/Integer;
@@ -4290,7 +4456,7 @@
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$sfputmOemFps(I)V
 
-    .line 1039
+    .line 1057
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
     if-eqz v0, :cond_2
@@ -4301,14 +4467,14 @@
 
     goto :goto_0
 
-    .line 1044
+    .line 1062
     :cond_1
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->submitRepeatingRequest()V
 
-    .line 1045
+    .line 1063
     goto/16 :goto_5
 
-    .line 1040
+    .line 1058
     :cond_2
     :goto_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -4321,10 +4487,10 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1042
+    .line 1060
     return-void
 
-    .line 1031
+    .line 1049
     :pswitch_1
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4358,13 +4524,13 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1032
+    .line 1050
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doStopShareScreen()V
 
-    .line 1033
+    .line 1051
     goto/16 :goto_5
 
-    .line 1026
+    .line 1044
     :pswitch_2
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4398,13 +4564,13 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1027
+    .line 1045
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doStartShareScreen()V
 
-    .line 1028
+    .line 1046
     goto/16 :goto_5
 
-    .line 1020
+    .line 1038
     :pswitch_3
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4438,19 +4604,19 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1021
+    .line 1039
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/net/Uri;
 
-    .line 1022
+    .line 1040
     .local v0, "uri":Landroid/net/Uri;
     invoke-direct {p0, v0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doSetPauseImage(Landroid/net/Uri;)V
 
-    .line 1023
+    .line 1041
     goto/16 :goto_5
 
-    .line 937
+    .line 946
     .end local v0    # "uri":Landroid/net/Uri;
     :pswitch_4
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -4463,60 +4629,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "[HDR] [handleMessage] MSG_STOP_RECORDING_PREVIEW ["
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    iget v2, p1, Landroid/os/Message;->arg1:I
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 940
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_10
-
-    .line 941
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0, v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
-
-    .line 942
-    invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
-
-    goto/16 :goto_5
-
-    .line 1012
-    :pswitch_5
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
-
-    move-result-object v0
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "[HDR] [handleMessage] MSG_RESTART_CAMERA ["
+    const-string v3, "[HDR] [handleMessage] MSG_STOP_RECORDING_PREVIEW ["
 
     invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -4538,21 +4651,74 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1014
+    .line 949
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_11
+
+    .line 950
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v0, v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
+
+    .line 951
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
 
-    .line 1015
-    invoke-direct {p0, v2}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doCloseCamera(Z)V
+    goto/16 :goto_5
 
-    .line 1016
+    .line 1030
+    :pswitch_5
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "[HDR] [handleMessage] MSG_RESTART_CAMERA ["
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    iget v2, p1, Landroid/os/Message;->arg1:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 1032
+    invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
+
+    .line 1033
+    invoke-direct {p0, v3}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doCloseCamera(Z)V
+
+    .line 1034
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraId:Ljava/lang/String;
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->openCamera(Ljava/lang/String;)V
 
-    .line 1017
+    .line 1035
     goto/16 :goto_5
 
-    .line 1000
+    .line 1018
     :pswitch_6
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4586,7 +4752,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1003
+    .line 1021
     iget v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceDegree:I
 
     iget-object v1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -4597,9 +4763,9 @@
 
     move-result v1
 
-    if-eq v0, v1, :cond_10
+    if-eq v0, v1, :cond_11
 
-    .line 1004
+    .line 1022
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -4632,7 +4798,7 @@
 
     check-cast v2, Ljava/lang/Integer;
 
-    .line 1005
+    .line 1023
     invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
 
     move-result v2
@@ -4645,10 +4811,10 @@
 
     move-result-object v1
 
-    .line 1004
+    .line 1022
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1006
+    .line 1024
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/Integer;
@@ -4661,7 +4827,7 @@
 
     goto/16 :goto_5
 
-    .line 981
+    .line 992
     :pswitch_7
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4695,56 +4861,68 @@
 
     invoke-static {v0, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 984
-    iput-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
-
-    .line 985
+    .line 995
     iput v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mZoomValue:F
 
-    .line 986
+    .line 997
+    invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
+
+    .line 998
     invoke-direct {p0, v3}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doCloseCamera(Z)V
 
-    .line 987
+    .line 1000
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doStopShareScreen()V
 
-    .line 988
+    .line 1001
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionUsedSurfaceList:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
-    .line 989
+    .line 1002
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mOutputConfigurations:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
-    .line 990
+    .line 1003
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0, v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedRecordSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
 
-    .line 991
+    .line 1004
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0, v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedPreviewSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
 
-    .line 992
+    .line 1006
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
+
+    if-eqz v0, :cond_3
+
+    .line 1007
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v0}, Landroid/os/HandlerThread;->quitSafely()Z
 
-    .line 993
+    .line 1008
+    iput-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mRespondThread:Landroid/os/HandlerThread;
+
+    .line 1010
+    :cond_3
     iput-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mEventCallBack:Lcom/mediatek/ims/internal/VTSource$EventCallback;
 
-    .line 994
+    .line 1011
     iput-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mDeviceCallback:Lcom/mediatek/ims/internal/VTSource$DeviceHandler$CameraDeviceCallback;
 
-    .line 995
+    .line 1012
     iput-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mSessionCallback:Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
 
-    .line 996
+    .line 1013
+    iput-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
+
+    .line 1014
     goto/16 :goto_5
 
-    .line 971
+    .line 980
     :pswitch_8
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4752,45 +4930,56 @@
 
     move-result-object v0
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "[HDR] [handleMessage] MSG_CLOSE_CAMERA ["
+    const-string v4, "[HDR] [handleMessage] MSG_CLOSE_CAMERA ["
 
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v2
+    move-result-object v3
 
-    iget v6, p1, Landroid/os/Message;->arg1:I
+    iget v4, p1, Landroid/os/Message;->arg1:I
 
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-static {v0, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v0, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 974
-    iput-object v4, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
+    .line 983
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
-    .line 975
+    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v3, "close session first for fd leak"
+
+    invoke-static {v0, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 984
+    invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
+
+    .line 986
     iput v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mZoomValue:F
 
-    .line 976
-    invoke-direct {p0, v3}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doCloseCamera(Z)V
+    .line 987
+    invoke-direct {p0, v2}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->doCloseCamera(Z)V
 
-    .line 977
+    .line 988
     goto/16 :goto_5
 
-    .line 962
+    .line 971
     :pswitch_9
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4802,15 +4991,15 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "[HDR] [handleMessage] MSG_GET_CAMERA_CHARACTERISTICS ["
+    const-string v3, "[HDR] [handleMessage] MSG_GET_CAMERA_CHARACTERISTICS ["
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
-    iget v2, p1, Landroid/os/Message;->arg1:I
+    iget v3, p1, Landroid/os/Message;->arg1:I
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -4824,21 +5013,21 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 965
+    .line 974
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, [Landroid/hardware/camera2/CameraCharacteristics;
 
-    .line 966
+    .line 975
     .local v0, "characteristicses":[Landroid/hardware/camera2/CameraCharacteristics;
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCharacteristics:Landroid/hardware/camera2/CameraCharacteristics;
 
-    aput-object v1, v0, v3
+    aput-object v1, v0, v2
 
-    .line 967
+    .line 976
     goto/16 :goto_5
 
-    .line 948
+    .line 957
     .end local v0    # "characteristicses":[Landroid/hardware/camera2/CameraCharacteristics;
     :pswitch_a
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -4873,19 +5062,19 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 950
+    .line 959
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_5
 
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_4
 
     goto :goto_1
 
-    .line 956
-    :cond_3
+    .line 965
+    :cond_4
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/Float;
@@ -4896,14 +5085,14 @@
 
     iput v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mZoomValue:F
 
-    .line 957
+    .line 966
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->submitRepeatingRequest()V
 
-    .line 958
+    .line 967
     goto/16 :goto_5
 
-    .line 951
-    :cond_4
+    .line 960
+    :cond_5
     :goto_1
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4915,10 +5104,10 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 954
+    .line 963
     return-void
 
-    .line 845
+    .line 854
     :pswitch_b
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4952,26 +5141,26 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 847
+    .line 856
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_7
 
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
 
-    if-nez v0, :cond_5
+    if-nez v0, :cond_6
 
     goto :goto_2
 
-    .line 852
-    :cond_5
+    .line 861
+    :cond_6
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->submitRepeatingRequest()V
 
-    .line 853
+    .line 862
     goto/16 :goto_5
 
-    .line 848
-    :cond_6
+    .line 857
+    :cond_7
     :goto_2
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4983,10 +5172,10 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 850
+    .line 859
     return-void
 
-    .line 918
+    .line 927
     :pswitch_c
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -4998,100 +5187,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "[HDR] [handleMessage] MSG_STOP_RECORDING ["
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    iget v2, p1, Landroid/os/Message;->arg1:I
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 920
-    iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
-
-    check-cast v0, Ljava/lang/Boolean;
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v0
-
-    .line 922
-    .local v0, "keepSession":Z
-    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_10
-
-    .line 923
-    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v1, v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
-
-    .line 924
-    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedRecordSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_10
-
-    .line 925
-    invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
-
-    .line 926
-    if-eqz v0, :cond_7
-
-    .line 927
-    invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->createSession()V
-
-    goto/16 :goto_5
-
-    .line 929
-    :cond_7
-    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "no need keep session, skip create sessoin"
-
-    invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    goto/16 :goto_5
-
-    .line 891
-    .end local v0    # "keepSession":Z
-    :pswitch_d
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
-
-    move-result-object v0
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "[HDR] [handleMessage] MSG_START_RECORDING ["
+    const-string v3, "[HDR] [handleMessage] MSG_STOP_RECORDING ["
 
     invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -5113,10 +5209,103 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 894
+    .line 929
+    iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    .line 931
+    .local v0, "keepSession":Z
+    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_11
+
+    .line 932
+    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v1, v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
+
+    .line 933
+    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedRecordSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_11
+
+    .line 934
+    invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
+
+    .line 935
+    if-eqz v0, :cond_8
+
+    .line 936
+    invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->createSession()V
+
+    goto/16 :goto_5
+
+    .line 938
+    :cond_8
+    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "no need keep session, skip create sessoin"
+
+    invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    goto/16 :goto_5
+
+    .line 900
+    .end local v0    # "keepSession":Z
+    :pswitch_d
+    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "[HDR] [handleMessage] MSG_START_RECORDING ["
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    iget v2, p1, Landroid/os/Message;->arg1:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 903
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_b
 
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -5124,7 +5313,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_a
+    if-nez v0, :cond_b
 
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -5132,20 +5321,22 @@
 
     move-result-object v0
 
-    if-nez v0, :cond_8
+    if-nez v0, :cond_9
 
     goto :goto_3
 
-    .line 905
-    :cond_8
+    .line 914
+    :cond_9
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
 
-    if-nez v0, :cond_9
+    .line 921
+    iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
-    .line 906
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+    .line 914
+    if-nez v0, :cond_a
 
-    invoke-static {v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
+    .line 915
+    invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -5153,31 +5344,29 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 907
+    .line 916
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
-    invoke-static {v0, v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
+    invoke-static {v0, v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
 
-    .line 908
+    .line 917
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->createSession()V
 
-    .line 909
+    .line 918
     return-void
 
-    .line 912
-    :cond_9
-    iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+    .line 921
+    :cond_a
+    invoke-static {v1, v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
 
-    invoke-static {v0, v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
-
-    .line 913
+    .line 922
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->submitRepeatingRequest()V
 
-    .line 914
+    .line 923
     goto/16 :goto_5
 
-    .line 895
-    :cond_a
+    .line 904
+    :cond_b
     :goto_3
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -5189,59 +5378,59 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "[HDR] [handleMessage] start recording status error, device:"
+    const-string v2, "[HDR] [handleMessage] start recording status error, device:"
 
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
-    const-string v3, ", session:"
+    iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
-    const-string v3, ", record status:"
+    const-string v2, ", session:"
 
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
-
-    invoke-static {v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;)Z
-
-    move-result v3
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
-    const-string v3, ", mCachedRecordSurface:"
+    iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraCaptureSession:Landroid/hardware/camera2/CameraCaptureSession;
 
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
-    iget-object v3, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+    const-string v2, ", record status:"
 
-    invoke-static {v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedRecordSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;)Z
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v2, ", mCachedRecordSurface:"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
+
+    invoke-static {v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmCachedRecordSurface(Lcom/mediatek/ims/internal/VTSource;)Landroid/view/Surface;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -5251,15 +5440,15 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 901
+    .line 910
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
-    invoke-static {v0, v2}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
+    invoke-static {v0, v3}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmNeedRecordStream(Lcom/mediatek/ims/internal/VTSource;Z)V
 
-    .line 902
+    .line 911
     return-void
 
-    .line 867
+    .line 876
     :pswitch_e
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -5293,14 +5482,14 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 870
+    .line 879
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/view/Surface;
 
-    .line 871
+    .line 880
     .local v0, "newSurface":Landroid/view/Surface;
-    if-nez v0, :cond_b
+    if-nez v0, :cond_c
 
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -5308,21 +5497,21 @@
 
     move-result-object v1
 
-    if-nez v1, :cond_b
+    if-nez v1, :cond_c
 
-    .line 872
+    .line 881
     return-void
 
-    .line 875
-    :cond_b
+    .line 884
+    :cond_c
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1, v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedRecordSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
 
-    .line 877
-    if-nez v0, :cond_c
+    .line 886
+    if-nez v0, :cond_d
 
-    .line 880
+    .line 889
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -5333,20 +5522,20 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 882
+    .line 891
     return-void
 
-    .line 884
-    :cond_c
+    .line 893
+    :cond_d
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
 
-    .line 885
+    .line 894
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->createSession()V
 
-    .line 886
+    .line 895
     goto/16 :goto_5
 
-    .line 857
+    .line 866
     .end local v0    # "newSurface":Landroid/view/Surface;
     :pswitch_f
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -5381,18 +5570,18 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 859
+    .line 868
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v0, v4}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedPreviewSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
 
-    .line 860
+    .line 869
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
 
-    .line 863
+    .line 872
     goto/16 :goto_5
 
-    .line 823
+    .line 832
     :pswitch_10
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -5426,44 +5615,44 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 825
+    .line 834
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/view/Surface;
 
-    .line 826
+    .line 835
     .restart local v0    # "newSurface":Landroid/view/Surface;
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->mCameraDevice:Landroid/hardware/camera2/CameraDevice;
 
-    if-eqz v1, :cond_e
+    if-eqz v1, :cond_f
 
-    if-eqz v0, :cond_e
+    if-eqz v0, :cond_f
 
     invoke-virtual {v0}, Landroid/view/Surface;->isValid()Z
 
     move-result v1
 
-    if-nez v1, :cond_d
+    if-nez v1, :cond_e
 
     goto :goto_4
 
-    .line 837
-    :cond_d
+    .line 846
+    :cond_e
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1, v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedPreviewSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
 
-    .line 838
+    .line 847
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->closeSession()V
 
-    .line 839
+    .line 848
     invoke-direct {p0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->createSession()V
 
-    .line 840
+    .line 849
     goto :goto_5
 
-    .line 827
-    :cond_e
+    .line 836
+    :cond_f
     :goto_4
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
@@ -5503,16 +5692,16 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 829
-    if-eqz v0, :cond_f
+    .line 838
+    if-eqz v0, :cond_10
 
     invoke-virtual {v0}, Landroid/view/Surface;->isValid()Z
 
     move-result v1
 
-    if-eqz v1, :cond_f
+    if-eqz v1, :cond_10
 
-    .line 830
+    .line 839
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fgetmTAG(Lcom/mediatek/ims/internal/VTSource;)Ljava/lang/String;
@@ -5523,16 +5712,16 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 832
+    .line 841
     iget-object v1, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-static {v1, v0}, Lcom/mediatek/ims/internal/VTSource;->-$$Nest$fputmCachedPreviewSurface(Lcom/mediatek/ims/internal/VTSource;Landroid/view/Surface;)V
 
-    .line 834
-    :cond_f
+    .line 843
+    :cond_10
     return-void
 
-    .line 815
+    .line 824
     .end local v0    # "newSurface":Landroid/view/Surface;
     :pswitch_11
     iget-object v0, p0, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->this$0:Lcom/mediatek/ims/internal/VTSource;
@@ -5567,25 +5756,23 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 817
+    .line 826
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/String;
 
-    .line 818
+    .line 827
     .local v0, "cameraId":Ljava/lang/String;
     invoke-direct {p0, v0}, Lcom/mediatek/ims/internal/VTSource$DeviceHandler;->openCamera(Ljava/lang/String;)V
 
-    .line 819
+    .line 828
     nop
 
-    .line 1051
+    .line 1069
     .end local v0    # "cameraId":Ljava/lang/String;
-    :cond_10
+    :cond_11
     :goto_5
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x0

@@ -34,7 +34,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -45,7 +45,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 62
+    .line 63
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -67,7 +67,7 @@
     .param p2, "rangeEnd"    # C
     .param p3, "step"    # I
 
-    .line 71
+    .line 72
     new-instance v0, Lkotlin/ranges/CharProgression;
 
     invoke-direct {v0, p1, p2, p3}, Lkotlin/ranges/CharProgression;-><init>(CCI)V

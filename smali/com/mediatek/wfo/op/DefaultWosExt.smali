@@ -48,14 +48,14 @@
 .method public dispose()V
     .locals 2
 
-    .line 67
+    .line 63
     const-string v0, "DefaultWosExt"
 
     const-string v1, "dispose is empty"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 68
+    .line 64
     return-void
 .end method
 
@@ -77,14 +77,14 @@
     .locals 2
     .param p1, "context"    # Landroid/content/Context;
 
-    .line 63
+    .line 59
     const-string v0, "DefaultWosExt"
 
     const-string v1, "initialize is empty"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 64
+    .line 60
     return-void
 .end method
 
@@ -93,28 +93,14 @@
     .param p1, "mainErr"    # I
     .param p2, "simIdx"    # I
 
-    .line 71
+    .line 67
     const-string v0, "DefaultWosExt"
 
     const-string v1, "setWfcRegErrorCode is empty"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 72
-    return-void
-.end method
-
-.method public showLocationTimeoutMessage()V
-    .locals 2
-
-    .line 59
-    const-string v0, "DefaultWosExt"
-
-    const-string v1, "showLocationTimeoutMessage is empty"
-
-    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 60
+    .line 68
     return-void
 .end method
 

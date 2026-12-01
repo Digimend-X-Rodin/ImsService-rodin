@@ -29,7 +29,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -68,7 +68,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 23
+    .line 25
     new-instance v0, Lkotlin/reflect/KVariance;
 
     const-string v1, "INVARIANT"
@@ -79,7 +79,7 @@
 
     sput-object v0, Lkotlin/reflect/KVariance;->INVARIANT:Lkotlin/reflect/KVariance;
 
-    .line 28
+    .line 30
     new-instance v0, Lkotlin/reflect/KVariance;
 
     const-string v1, "IN"
@@ -90,7 +90,7 @@
 
     sput-object v0, Lkotlin/reflect/KVariance;->IN:Lkotlin/reflect/KVariance;
 
-    .line 33
+    .line 35
     new-instance v0, Lkotlin/reflect/KVariance;
 
     const-string v1, "OUT"
@@ -130,7 +130,7 @@
         }
     .end annotation
 
-    .line 18
+    .line 20
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     return-void
@@ -149,13 +149,11 @@
 
     sget-object v0, Lkotlin/reflect/KVariance;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 34
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/reflect/KVariance;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/reflect/KVariance;
 
@@ -163,7 +161,6 @@
 
     move-result-object v0
 
-    .line 34
     check-cast v0, Lkotlin/reflect/KVariance;
 
     return-object v0
@@ -178,7 +175,6 @@
 
     move-result-object v0
 
-    .line 34
     check-cast v0, [Lkotlin/reflect/KVariance;
 
     return-object v0

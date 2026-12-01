@@ -32,7 +32,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 59
+    .line 48
     const/4 v0, 0x0
 
     return-object v0
@@ -46,7 +46,7 @@
         }
     .end annotation
 
-    .line 52
+    .line 45
     return-void
 .end method
 
@@ -59,7 +59,7 @@
         }
     .end annotation
 
-    .line 27
+    .line 23
     const/4 v0, 0x0
 
     return-object v0
@@ -74,25 +74,10 @@
         }
     .end annotation
 
-    .line 48
+    .line 41
     const/4 v0, 0x0
 
     return-object v0
-.end method
-
-.method public getRatType(I)I
-    .locals 1
-    .param p1, "simIdx"    # I
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-
-    .line 23
-    const/4 v0, 0x0
-
-    return v0
 .end method
 
 .method public isWifiConnected()Z
@@ -103,7 +88,7 @@
         }
     .end annotation
 
-    .line 37
+    .line 30
     const/4 v0, 0x0
 
     return v0
@@ -122,21 +107,6 @@
     return-void
 .end method
 
-.method public setEpdgFqdn(ILjava/lang/String;Z)V
-    .locals 0
-    .param p1, "simIdx"    # I
-    .param p2, "fqdn"    # Ljava/lang/String;
-    .param p3, "wfcEnabled"    # Z
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-
-    .line 31
-    return-void
-.end method
-
 .method public setMccMncAllowList([Ljava/lang/String;)Z
     .locals 1
     .param p1, "allowList"    # [Ljava/lang/String;
@@ -146,21 +116,7 @@
         }
     .end annotation
 
-    .line 44
-    const/4 v0, 0x0
-
-    return v0
-.end method
-
-.method public setWifiOff()Z
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-
-    .line 55
+    .line 37
     const/4 v0, 0x0
 
     return v0
@@ -191,7 +147,7 @@
         }
     .end annotation
 
-    .line 34
+    .line 27
     return-void
 .end method
 
@@ -205,6 +161,6 @@
         }
     .end annotation
 
-    .line 41
+    .line 34
     return-void
 .end method

@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nRandom.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Random.kt\nkotlin/random/RandomKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,383:1\n1#2:384\n*E\n"
+    value = "SMAP\nRandom.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Random.kt\nkotlin/random/RandomKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,387:1\n1#2:388\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -40,7 +40,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -52,7 +52,7 @@
     .locals 2
     .param p0, "seed"    # I
 
-    .line 318
+    .line 322
     new-instance v0, Lkotlin/random/XorWowRandom;
 
     shr-int/lit8 v1, p0, 0x1f
@@ -68,7 +68,7 @@
     .locals 4
     .param p0, "seed"    # J
 
-    .line 333
+    .line 337
     new-instance v0, Lkotlin/random/XorWowRandom;
 
     long-to-int v1, p0
@@ -99,7 +99,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 382
+    .line 386
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -142,7 +142,7 @@
     .param p0, "from"    # D
     .param p2, "until"    # D
 
-    .line 380
+    .line 384
     cmpl-double v0, p2, p0
 
     if-lez v0, :cond_0
@@ -159,11 +159,11 @@
 
     return-void
 
-    .line 384
+    .line 388
     :cond_1
     const/4 v0, 0x0
 
-    .line 380
+    .line 384
     .local v0, "$i$a$-require-RandomKt$checkRangeBounds$3":I
     invoke-static {p0, p1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
@@ -194,7 +194,7 @@
     .param p0, "from"    # I
     .param p1, "until"    # I
 
-    .line 378
+    .line 382
     if-le p1, p0, :cond_0
 
     const/4 v0, 0x1
@@ -209,11 +209,11 @@
 
     return-void
 
-    .line 384
+    .line 388
     :cond_1
     const/4 v0, 0x0
 
-    .line 378
+    .line 382
     .local v0, "$i$a$-require-RandomKt$checkRangeBounds$1":I
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -244,7 +244,7 @@
     .param p0, "from"    # J
     .param p2, "until"    # J
 
-    .line 379
+    .line 383
     cmp-long v0, p2, p0
 
     if-lez v0, :cond_0
@@ -261,11 +261,11 @@
 
     return-void
 
-    .line 384
+    .line 388
     :cond_1
     const/4 v0, 0x0
 
-    .line 379
+    .line 383
     .local v0, "$i$a$-require-RandomKt$checkRangeBounds$2":I
     invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
@@ -295,7 +295,7 @@
     .locals 1
     .param p0, "value"    # I
 
-    .line 372
+    .line 376
     invoke-static {p0}, Ljava/lang/Integer;->numberOfLeadingZeros(I)I
 
     move-result v0
@@ -318,17 +318,17 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 345
+    .line 349
     nop
 
-    .line 346
+    .line 350
     invoke-virtual {p1}, Lkotlin/ranges/IntRange;->isEmpty()Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    .line 347
+    .line 351
     invoke-virtual {p1}, Lkotlin/ranges/IntRange;->getLast()I
 
     move-result v0
@@ -353,7 +353,7 @@
 
     goto :goto_0
 
-    .line 348
+    .line 352
     :cond_0
     invoke-virtual {p1}, Lkotlin/ranges/IntRange;->getFirst()I
 
@@ -381,17 +381,17 @@
 
     goto :goto_0
 
-    .line 349
+    .line 353
     :cond_1
     invoke-virtual {p0}, Lkotlin/random/Random;->nextInt()I
 
     move-result v0
 
-    .line 350
+    .line 354
     :goto_0
     return v0
 
-    .line 346
+    .line 350
     :cond_2
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -431,17 +431,17 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 361
+    .line 365
     nop
 
-    .line 362
+    .line 366
     invoke-virtual {p1}, Lkotlin/ranges/LongRange;->isEmpty()Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    .line 363
+    .line 367
     invoke-virtual {p1}, Lkotlin/ranges/LongRange;->getLast()J
 
     move-result-wide v0
@@ -470,7 +470,7 @@
 
     goto :goto_0
 
-    .line 364
+    .line 368
     :cond_0
     invoke-virtual {p1}, Lkotlin/ranges/LongRange;->getFirst()J
 
@@ -500,17 +500,17 @@
 
     goto :goto_0
 
-    .line 365
+    .line 369
     :cond_1
     invoke-virtual {p0}, Lkotlin/random/Random;->nextLong()J
 
     move-result-wide v0
 
-    .line 366
+    .line 370
     :goto_0
     return-wide v0
 
-    .line 362
+    .line 366
     :cond_2
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -542,7 +542,7 @@
     .param p0, "$this$takeUpperBits"    # I
     .param p1, "bitCount"    # I
 
-    .line 376
+    .line 380
     rsub-int/lit8 v0, p1, 0x20
 
     ushr-int v0, p0, v0

@@ -39,7 +39,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -179,6 +179,8 @@
     .line 98
     array-length v4, v3
 
+    const-string v6, "copyOf(...)"
+
     if-lt v5, v4, :cond_5
 
     .line 99
@@ -205,9 +207,9 @@
     if-gt v4, v5, :cond_4
 
     .line 105
-    const v6, 0x7ffffffd
+    const v7, 0x7ffffffd
 
-    if-ge v5, v6, :cond_3
+    if-ge v5, v7, :cond_3
 
     .line 106
     const v4, 0x7ffffffd
@@ -227,7 +229,11 @@
     :goto_1
     invoke-static {v3, v4}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v7
+
+    invoke-static {v7, v6}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    move-object v3, v7
 
     move v4, v5
 
@@ -245,26 +251,24 @@
     move-object v4, v3
 
     .local v4, "result":[Ljava/lang/Object;
-    move v6, v5
+    move v7, v5
 
-    .local v6, "size":I
-    const/4 v7, 0x0
+    .local v7, "size":I
+    const/4 v8, 0x0
 
     .line 26
-    .local v7, "$i$a$-toArrayImpl-CollectionToArray$collectionToArray$3":I
-    invoke-static {v4, v6}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+    .local v8, "$i$a$-toArrayImpl-CollectionToArray$collectionToArray$3":I
+    invoke-static {v4, v7}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v9
 
-    const-string v9, "copyOf(...)"
-
-    invoke-static {v8, v9}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v6}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 110
     .end local v4    # "result":[Ljava/lang/Object;
-    .end local v6    # "size":I
-    .end local v7    # "$i$a$-toArrayImpl-CollectionToArray$collectionToArray$3":I
-    move-object v2, v8
+    .end local v7    # "size":I
+    .end local v8    # "$i$a$-toArrayImpl-CollectionToArray$collectionToArray$3":I
+    move-object v2, v9
 
     .line 27
     .end local v0    # "$i$f$toArrayImpl":I
@@ -462,6 +466,8 @@
     .line 120
     array-length v2, v6
 
+    const-string v7, "copyOf(...)"
+
     if-lt v5, v2, :cond_8
 
     .line 121
@@ -486,9 +492,9 @@
     if-gt v2, v5, :cond_7
 
     .line 127
-    const v7, 0x7ffffffd
+    const v8, 0x7ffffffd
 
-    if-ge v5, v7, :cond_6
+    if-ge v5, v8, :cond_6
 
     .line 128
     const v2, 0x7ffffffd
@@ -508,7 +514,11 @@
     :goto_3
     invoke-static {v6, v2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v8
+
+    invoke-static {v8, v7}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    move-object v6, v8
 
     move v2, v5
 
@@ -526,17 +536,17 @@
     move-object v2, v6
 
     .local v2, "result":[Ljava/lang/Object;
-    move v7, v5
+    move v8, v5
 
-    .local v7, "size":I
-    const/4 v8, 0x0
+    .local v8, "size":I
+    const/4 v9, 0x0
 
     .line 48
-    .local v8, "$i$a$-toArrayImpl-CollectionToArray$collectionToArray$6":I
+    .local v9, "$i$a$-toArrayImpl-CollectionToArray$collectionToArray$6":I
     if-ne v2, p1, :cond_9
 
     .line 49
-    aput-object v3, p1, v7
+    aput-object v3, p1, v8
 
     .line 50
     move-object v3, p1
@@ -545,18 +555,16 @@
 
     .line 52
     :cond_9
-    invoke-static {v2, v7}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+    invoke-static {v2, v8}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
     move-result-object v3
 
-    const-string v9, "copyOf(...)"
-
-    invoke-static {v3, v9}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v7}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 132
     .end local v2    # "result":[Ljava/lang/Object;
-    .end local v7    # "size":I
-    .end local v8    # "$i$a$-toArrayImpl-CollectionToArray$collectionToArray$6":I
+    .end local v8    # "size":I
+    .end local v9    # "$i$a$-toArrayImpl-CollectionToArray$collectionToArray$6":I
     :goto_4
     move-object v6, v3
 
@@ -595,7 +603,7 @@
 .end method
 
 .method private static final toArrayImpl(Ljava/util/Collection;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;)[Ljava/lang/Object;
-    .locals 7
+    .locals 8
     .param p0, "collection"    # Ljava/util/Collection;
     .param p1, "empty"    # Lkotlin/jvm/functions/Function0;
     .param p2, "alloc"    # Lkotlin/jvm/functions/Function1;
@@ -750,7 +758,13 @@
     :goto_1
     invoke-static {v3, v4}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v6
+
+    const-string v7, "copyOf(...)"
+
+    invoke-static {v6, v7}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    move-object v3, v6
 
     move v4, v5
 

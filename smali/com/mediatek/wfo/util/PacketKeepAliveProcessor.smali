@@ -79,87 +79,26 @@
     return-void
 .end method
 
-.method private getStringFromArray([Ljava/lang/String;)Ljava/lang/String;
-    .locals 4
-    .param p1, "result"    # [Ljava/lang/String;
-
-    .line 283
-    if-nez p1, :cond_0
-
-    const-string v0, "null"
-
-    return-object v0
-
-    .line 284
-    :cond_0
-    const-string v0, ""
-
-    .line 285
-    .local v0, "ret":Ljava/lang/String;
-    const/4 v1, 0x0
-
-    .local v1, "i":I
-    :goto_0
-    array-length v2, p1
-
-    if-ge v1, v2, :cond_1
-
-    .line 286
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    aget-object v3, p1, v1
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    const-string v3, " "
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 285
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    .line 288
-    .end local v1    # "i":I
-    :cond_1
-    return-object v0
-.end method
-
 .method private isActiveWifiNetwork(Landroid/net/Network;)Z
     .locals 4
     .param p1, "network"    # Landroid/net/Network;
 
-    .line 384
+    .line 375
     const-string v0, "PacketKeepAliveProcessor"
 
     const/4 v1, 0x0
 
     if-nez p1, :cond_0
 
-    .line 385
+    .line 376
     const-string v2, "isActiveWifiNetwork: network null"
 
     invoke-static {v0, v2}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 386
+    .line 377
     return v1
 
-    .line 388
+    .line 379
     :cond_0
     iget-object v2, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
@@ -167,19 +106,19 @@
 
     move-result-object v2
 
-    .line 389
+    .line 380
     .local v2, "networkInfo":Landroid/net/NetworkInfo;
     if-nez v2, :cond_1
 
-    .line 390
+    .line 381
     const-string v3, "isActiveWifiNetwork: network info null"
 
     invoke-static {v0, v3}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 391
+    .line 382
     return v1
 
-    .line 393
+    .line 384
     :cond_1
     invoke-virtual {v2}, Landroid/net/NetworkInfo;->getType()I
 
@@ -218,12 +157,12 @@
     .locals 4
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 422
+    .line 413
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 423
+    .line 414
     .local v0, "sb":Ljava/lang/StringBuilder;
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -231,10 +170,10 @@
 
     if-eqz v1, :cond_0
 
-    .line 424
+    .line 415
     return-object p1
 
-    .line 426
+    .line 417
     :cond_0
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -242,7 +181,7 @@
 
     div-int/lit8 v1, v1, 0x2
 
-    .line 427
+    .line 418
     .local v1, "maskLength":I
     const-string v2, "*"
 
@@ -250,17 +189,17 @@
 
     if-ge v1, v3, :cond_1
 
-    .line 428
+    .line 419
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 429
+    .line 420
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
     return-object v2
 
-    .line 431
+    .line 422
     :cond_1
     const/4 v3, 0x0
 
@@ -268,15 +207,15 @@
     :goto_0
     if-ge v3, v1, :cond_2
 
-    .line 432
+    .line 423
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 431
+    .line 422
     add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
-    .line 434
+    .line 425
     .end local v3    # "i":I
     :cond_2
     new-instance v2, Ljava/lang/StringBuilder;
@@ -310,28 +249,28 @@
     .locals 13
     .param p1, "result"    # [Ljava/lang/String;
 
-    .line 295
+    .line 286
     const-string v1, "PacketKeepAliveProcessor"
 
     if-nez p1, :cond_0
 
-    .line 296
+    .line 287
     const-string v0, "parseKeepAliveConfig() result is null"
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 297
+    .line 288
     new-instance v0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;
 
     invoke-direct {v0, p0}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;-><init>(Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;)V
 
     return-object v0
 
-    .line 300
+    .line 291
     :cond_0
     const/4 v2, 0x0
 
-    .line 302
+    .line 293
     .local v2, "config":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;
     const/4 v0, 0x0
 
@@ -351,7 +290,7 @@
     :cond_1
     move v7, v0
 
-    .line 303
+    .line 294
     .local v7, "enable":Z
     aget-object v0, p1, v4
 
@@ -359,13 +298,13 @@
 
     move-result v8
 
-    .line 304
+    .line 295
     .local v8, "interval":I
     const/4 v0, 0x2
 
     aget-object v9, p1, v0
 
-    .line 305
+    .line 296
     .local v9, "srcIp":Ljava/lang/String;
     const/4 v0, 0x3
 
@@ -375,13 +314,13 @@
 
     move-result v10
 
-    .line 306
+    .line 297
     .local v10, "srcPort":I
     const/4 v0, 0x4
 
     aget-object v11, p1, v0
 
-    .line 307
+    .line 298
     .local v11, "dstIp":Ljava/lang/String;
     const/4 v0, 0x5
 
@@ -391,7 +330,7 @@
 
     move-result v12
 
-    .line 308
+    .line 299
     .local v12, "dstPort":I
     new-instance v5, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;
 
@@ -403,7 +342,7 @@
 
     move-object v2, v5
 
-    .line 312
+    .line 303
     .end local v7    # "enable":Z
     .end local v8    # "interval":I
     .end local v9    # "srcIp":Ljava/lang/String;
@@ -412,11 +351,11 @@
     .end local v12    # "dstPort":I
     goto :goto_0
 
-    .line 310
+    .line 301
     :catch_0
     move-exception v0
 
-    .line 311
+    .line 302
     .local v0, "e":Ljava/lang/Exception;
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -442,7 +381,7 @@
 
     invoke-static {v1, v3}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 313
+    .line 304
     .end local v0    # "e":Ljava/lang/Exception;
     :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -465,7 +404,7 @@
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 314
+    .line 305
     return-object v2
 .end method
 
@@ -475,7 +414,7 @@
     .locals 3
     .param p1, "config"    # Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;
 
-    .line 407
+    .line 398
     iget-object v0, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mKeepAlives:Ljava/util/ArrayList;
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
@@ -495,7 +434,7 @@
 
     check-cast v1, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
 
-    .line 408
+    .line 399
     .local v1, "kai":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
     invoke-virtual {v1}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;->getConfig()Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;
 
@@ -507,7 +446,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 409
+    .line 400
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -530,15 +469,15 @@
 
     invoke-static {v2, v0}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 410
+    .line 401
     return-object v1
 
-    .line 412
+    .line 403
     .end local v1    # "kai":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
     :cond_0
     goto :goto_0
 
-    .line 413
+    .line 404
     :cond_1
     const/4 v0, 0x0
 
@@ -625,7 +564,7 @@
     .locals 13
     .param p1, "config"    # Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;
 
-    .line 318
+    .line 309
     const-string v1, "startPacketKeepAlive: finally close socket"
 
     const-string v2, "startPacketKeepAlive finally exception: "
@@ -636,15 +575,15 @@
 
     if-nez v0, :cond_0
 
-    .line 319
+    .line 310
     const-string v0, "ConnectivityManager is null"
 
     invoke-static {v3, v0}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 320
+    .line 311
     return-void
 
-    .line 323
+    .line 314
     :cond_0
     iget-object v0, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mKeepAlives:Ljava/util/ArrayList;
 
@@ -656,7 +595,7 @@
 
     if-lt v0, v4, :cond_1
 
-    .line 324
+    .line 315
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -669,7 +608,7 @@
 
     iget-object v1, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mKeepAlives:Ljava/util/ArrayList;
 
-    .line 325
+    .line 316
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     move-result v1
@@ -682,13 +621,13 @@
 
     move-result-object v0
 
-    .line 324
+    .line 315
     invoke-static {v3, v0}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 326
+    .line 317
     return-void
 
-    .line 329
+    .line 320
     :cond_1
     new-instance v0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$WfcKeepAliveCallback;
 
@@ -696,7 +635,7 @@
 
     move-object v10, v0
 
-    .line 330
+    .line 321
     .local v10, "callback":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$WfcKeepAliveCallback;
     iget-object v0, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
@@ -704,7 +643,7 @@
 
     move-result-object v5
 
-    .line 331
+    .line 322
     .local v5, "network":Landroid/net/Network;
     invoke-direct {p0, v5}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->isActiveWifiNetwork(Landroid/net/Network;)Z
 
@@ -712,25 +651,25 @@
 
     if-eqz v0, :cond_5
 
-    .line 332
+    .line 323
     new-instance v0, Ljava/net/Socket;
 
     invoke-direct {v0}, Ljava/net/Socket;-><init>()V
 
     move-object v11, v0
 
-    .line 333
+    .line 324
     .local v11, "socket":Ljava/net/Socket;
     const/4 v4, 0x0
 
-    .line 335
+    .line 326
     .local v4, "isSocketClosed":Z
     const/4 v0, 0x1
 
     :try_start_0
     invoke-virtual {v11, v0}, Ljava/net/Socket;->setReuseAddress(Z)V
 
-    .line 336
+    .line 327
     new-instance v0, Ljava/net/InetSocketAddress;
 
     iget-object v6, p1, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;->srcIp:Ljava/net/InetAddress;
@@ -741,22 +680,22 @@
 
     invoke-virtual {v11, v0}, Ljava/net/Socket;->bind(Ljava/net/SocketAddress;)V
 
-    .line 337
+    .line 328
     invoke-static {v11}, Landroid/os/ParcelFileDescriptor;->fromSocket(Ljava/net/Socket;)Landroid/os/ParcelFileDescriptor;
 
     move-result-object v6
 
-    .line 338
+    .line 329
     .local v6, "fd":Landroid/os/ParcelFileDescriptor;
     invoke-virtual {v11}, Ljava/net/Socket;->close()V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_2
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    .line 339
+    .line 330
     const/4 v12, 0x1
 
-    .line 342
+    .line 333
     .end local v4    # "isSocketClosed":Z
     .local v12, "isSocketClosed":Z
     :try_start_1
@@ -766,28 +705,28 @@
 
     iget-object v8, p1, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;->dstIp:Ljava/net/InetAddress;
 
-    .line 344
+    .line 335
     invoke-static {}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor()Ljava/util/concurrent/ExecutorService;
 
     move-result-object v9
 
-    .line 342
+    .line 333
     invoke-virtual/range {v4 .. v10}, Landroid/net/ConnectivityManager;->createNattKeepalive(Landroid/net/Network;Landroid/os/ParcelFileDescriptor;Ljava/net/InetAddress;Ljava/net/InetAddress;Ljava/util/concurrent/Executor;Landroid/net/SocketKeepalive$Callback;)Landroid/net/SocketKeepalive;
 
     move-result-object v0
 
-    .line 345
+    .line 336
     .local v0, "ka":Landroid/net/SocketKeepalive;
     iget v4, p1, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;->interval:I
 
     invoke-virtual {v0, v4}, Landroid/net/SocketKeepalive;->start(I)V
 
-    .line 346
+    .line 337
     new-instance v4, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
 
     invoke-direct {v4, p0, v0, p1, v10}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;-><init>(Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;Landroid/net/SocketKeepalive;Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$WfcKeepAliveCallback;)V
 
-    .line 347
+    .line 338
     .local v4, "kai":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
     iget-object v7, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mKeepAlives:Ljava/util/ArrayList;
 
@@ -796,28 +735,28 @@
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 352
+    .line 343
     .end local v0    # "ka":Landroid/net/SocketKeepalive;
     .end local v4    # "kai":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
     .end local v6    # "fd":Landroid/os/ParcelFileDescriptor;
     if-nez v12, :cond_2
 
-    .line 353
+    .line 344
     :try_start_2
     invoke-virtual {v11}, Ljava/net/Socket;->close()V
 
-    .line 354
+    .line 345
     invoke-static {v3, v1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
     goto :goto_0
 
-    .line 356
+    .line 347
     :catch_0
     move-exception v0
 
-    .line 357
+    .line 348
     .local v0, "e":Ljava/io/IOException;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -841,16 +780,16 @@
 
     invoke-static {v3, v1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 359
+    .line 350
     .end local v0    # "e":Ljava/io/IOException;
     goto :goto_3
 
-    .line 358
+    .line 349
     :cond_2
     :goto_0
     goto :goto_3
 
-    .line 351
+    .line 342
     :catchall_0
     move-exception v0
 
@@ -858,7 +797,7 @@
 
     goto :goto_4
 
-    .line 348
+    .line 339
     :catch_1
     move-exception v0
 
@@ -866,7 +805,7 @@
 
     goto :goto_1
 
-    .line 351
+    .line 342
     .end local v12    # "isSocketClosed":Z
     .local v4, "isSocketClosed":Z
     :catchall_1
@@ -878,11 +817,11 @@
 
     goto :goto_4
 
-    .line 348
+    .line 339
     :catch_2
     move-exception v0
 
-    .line 349
+    .line 340
     .restart local v0    # "e":Ljava/io/IOException;
     :goto_1
     :try_start_3
@@ -912,26 +851,26 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    .line 352
+    .line 343
     .end local v0    # "e":Ljava/io/IOException;
     if-nez v4, :cond_3
 
-    .line 353
+    .line 344
     :try_start_4
     invoke-virtual {v11}, Ljava/net/Socket;->close()V
 
-    .line 354
+    .line 345
     invoke-static {v3, v1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_3
 
     goto :goto_2
 
-    .line 356
+    .line 347
     :catch_3
     move-exception v0
 
-    .line 357
+    .line 348
     .restart local v0    # "e":Ljava/io/IOException;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -955,46 +894,46 @@
 
     invoke-static {v3, v1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 359
+    .line 350
     .end local v0    # "e":Ljava/io/IOException;
     goto :goto_3
 
-    .line 358
+    .line 349
     :cond_3
     :goto_2
     nop
 
-    .line 360
+    .line 351
     .end local v4    # "isSocketClosed":Z
     .end local v11    # "socket":Ljava/net/Socket;
     :goto_3
     nop
 
-    .line 364
+    .line 355
     return-void
 
-    .line 352
+    .line 343
     .restart local v11    # "socket":Ljava/net/Socket;
     .restart local v12    # "isSocketClosed":Z
     :goto_4
     if-nez v12, :cond_4
 
-    .line 353
+    .line 344
     :try_start_5
     invoke-virtual {v11}, Ljava/net/Socket;->close()V
 
-    .line 354
+    .line 345
     invoke-static {v3, v1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_5
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_4
 
     goto :goto_5
 
-    .line 356
+    .line 347
     :catch_4
     move-exception v0
 
-    .line 357
+    .line 348
     .restart local v0    # "e":Ljava/io/IOException;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -1020,17 +959,17 @@
 
     goto :goto_6
 
-    .line 358
+    .line 349
     .end local v0    # "e":Ljava/io/IOException;
     :cond_4
     :goto_5
     nop
 
-    .line 359
+    .line 350
     :goto_6
     throw v4
 
-    .line 361
+    .line 352
     .end local v11    # "socket":Ljava/net/Socket;
     .end local v12    # "isSocketClosed":Z
     :cond_5
@@ -1054,28 +993,28 @@
 
     invoke-static {v3, v0}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 362
+    .line 353
     return-void
 .end method
 
 .method stopAllPacketKeepAlive()V
     .locals 2
 
-    .line 397
+    .line 388
     const-string v0, "PacketKeepAliveProcessor"
 
     const-string v1, "stopAllPacketKeepAlive"
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 398
+    .line 389
     iget-object v0, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mKeepAlives:Ljava/util/ArrayList;
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    .line 399
+    .line 390
     .local v0, "iter":Ljava/util/Iterator;, "Ljava/util/Iterator<Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;>;"
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
@@ -1084,25 +1023,25 @@
 
     if-eqz v1, :cond_0
 
-    .line 400
+    .line 391
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
 
-    .line 401
+    .line 392
     .local v1, "kai":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
     invoke-virtual {v1}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;->stop()V
 
-    .line 402
+    .line 393
     invoke-interface {v0}, Ljava/util/Iterator;->remove()V
 
-    .line 403
+    .line 394
     .end local v1    # "kai":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
     goto :goto_0
 
-    .line 404
+    .line 395
     :cond_0
     return-void
 .end method
@@ -1111,15 +1050,15 @@
     .locals 1
     .param p1, "kai"    # Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
 
-    .line 417
+    .line 408
     invoke-virtual {p1}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;->stop()V
 
-    .line 418
+    .line 409
     iget-object v0, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mKeepAlives:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
-    .line 419
+    .line 410
     return-void
 .end method
 
@@ -1127,48 +1066,48 @@
     .locals 5
     .param p1, "config"    # Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;
 
-    .line 367
+    .line 358
     const-string v0, "stopPacketKeepAlive"
 
     const-string v1, "PacketKeepAliveProcessor"
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 368
+    .line 359
     iget-object v0, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
     if-nez v0, :cond_0
 
-    .line 369
+    .line 360
     const-string v0, "ConnectivityManager is null"
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 370
+    .line 361
     return-void
 
-    .line 372
+    .line 363
     :cond_0
     invoke-virtual {p0, p1}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->findConfigInList(Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;)Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
 
     move-result-object v0
 
-    .line 373
+    .line 364
     .local v0, "foundKai":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;
     if-eqz v0, :cond_1
 
-    .line 374
+    .line 365
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->stopAndRemoveKeepAlive(Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveInfo;)V
 
     goto :goto_0
 
-    .line 377
+    .line 368
     :cond_1
     const/4 v1, 0x0
 
     iput-boolean v1, p1, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;->enable:Z
 
-    .line 378
+    .line 369
     iget-object v2, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mWifiPdnHandler:Landroid/os/Handler;
 
     iget-object v3, p0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->mWifiPdnHandler:Landroid/os/Handler;
@@ -1181,7 +1120,7 @@
 
     invoke-virtual {v2, v1}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    .line 381
+    .line 372
     :goto_0
     return-void
 .end method

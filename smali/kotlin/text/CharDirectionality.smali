@@ -19,7 +19,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nCharDirectionality.kt\nKotlin\n*S Kotlin\n*F\n+ 1 CharDirectionality.kt\nkotlin/text/CharDirectionality\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,124:1\n1202#2,2:125\n1230#2,4:127\n*S KotlinDebug\n*F\n+ 1 CharDirectionality.kt\nkotlin/text/CharDirectionality\n*L\n118#1:125,2\n118#1:127,4\n*E\n"
+    value = "SMAP\nCharDirectionality.kt\nKotlin\n*S Kotlin\n*F\n+ 1 CharDirectionality.kt\nkotlin/text/CharDirectionality\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,124:1\n1208#2,2:125\n1236#2,4:127\n*S KotlinDebug\n*F\n+ 1 CharDirectionality.kt\nkotlin/text/CharDirectionality\n*L\n118#1:125,2\n118#1:127,4\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -61,7 +61,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -133,16 +133,6 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$RXSP43jK4jKTQheCcgSmKbGpjGI()Ljava/util/Map;
-    .locals 1
-
-    invoke-static {}, Lkotlin/text/CharDirectionality;->directionalityMap_delegate$lambda$1()Ljava/util/Map;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
 .method private static final synthetic $values()[Lkotlin/text/CharDirectionality;
     .locals 21
 
@@ -443,9 +433,9 @@
     sput-object v0, Lkotlin/text/CharDirectionality;->Companion:Lkotlin/text/CharDirectionality$Companion;
 
     .line 118
-    new-instance v0, Lkotlin/text/CharDirectionality$$ExternalSyntheticLambda0;
+    new-instance v0, Lkotlin/text/CharDirectionality$$0;
 
-    invoke-direct {v0}, Lkotlin/text/CharDirectionality$$ExternalSyntheticLambda0;-><init>()V
+    invoke-direct {v0}, Lkotlin/text/CharDirectionality$$0;-><init>()V
 
     invoke-static {v0}, Lkotlin/LazyKt;->lazy(Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
 
@@ -484,7 +474,7 @@
     return-object v0
 .end method
 
-.method private static final directionalityMap_delegate$lambda$1()Ljava/util/Map;
+.method static final directionalityMap_delegate$lambda$1()Ljava/util/Map;
     .locals 10
 
     .line 118
@@ -601,13 +591,11 @@
 
     sget-object v0, Lkotlin/text/CharDirectionality;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 123
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/text/CharDirectionality;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/text/CharDirectionality;
 
@@ -615,7 +603,6 @@
 
     move-result-object v0
 
-    .line 123
     check-cast v0, Lkotlin/text/CharDirectionality;
 
     return-object v0
@@ -630,7 +617,6 @@
 
     move-result-object v0
 
-    .line 123
     check-cast v0, [Lkotlin/text/CharDirectionality;
 
     return-object v0

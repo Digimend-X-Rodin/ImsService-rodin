@@ -35,3 +35,11 @@
         }
     .end annotation
 .end method
+
+.method public abstract requestSmsLocation(ILjava/lang/String;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method

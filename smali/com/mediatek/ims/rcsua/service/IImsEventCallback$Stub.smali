@@ -103,7 +103,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 3
+    .locals 2
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -115,117 +115,101 @@
     .end annotation
 
     .line 62
-    const-string v0, "com.mediatek.ims.rcsua.service.IImsEventCallback"
+    const/4 v0, 0x1
+
+    if-lt p1, v0, :cond_0
+
+    const v1, 0xffffff
+
+    if-gt p1, v1, :cond_0
 
     .line 63
-    .local v0, "descriptor":Ljava/lang/String;
-    const/4 v1, 0x1
+    const-string v1, "com.mediatek.ims.rcsua.service.IImsEventCallback"
 
-    if-lt p1, v1, :cond_0
+    invoke-virtual {p2, v1}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    const v2, 0xffffff
-
-    if-gt p1, v2, :cond_0
-
-    .line 64
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 66
+    .line 65
     :cond_0
-    const v2, 0x5f4e5446
-
-    if-ne p1, v2, :cond_1
-
-    .line 67
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 68
-    return v1
-
-    .line 70
-    :cond_1
     packed-switch p1, :pswitch_data_0
 
-    .line 102
+    .line 97
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
-    move-result v1
+    move-result v0
 
-    return v1
+    return v0
 
-    .line 96
+    .line 91
     :pswitch_0
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v2
+    move-result v1
 
-    .line 97
-    .local v2, "_arg0":I
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub;->onVopsIndication(I)V
+    .line 92
+    .local v1, "_arg0":I
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub;->onVopsIndication(I)V
 
-    .line 98
+    .line 93
     goto :goto_0
-
-    .line 89
-    .end local v2    # "_arg0":I
-    :pswitch_1
-    sget-object v2, Lcom/mediatek/ims/rcsua/RegistrationInfo;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-static {p2, v2}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lcom/mediatek/ims/rcsua/RegistrationInfo;
-
-    .line 90
-    .local v2, "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub;->onDeregStarted(Lcom/mediatek/ims/rcsua/RegistrationInfo;)V
-
-    .line 91
-    goto :goto_0
-
-    .line 82
-    .end local v2    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
-    :pswitch_2
-    sget-object v2, Lcom/mediatek/ims/rcsua/RegistrationInfo;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-static {p2, v2}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lcom/mediatek/ims/rcsua/RegistrationInfo;
-
-    .line 83
-    .restart local v2    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub;->onReregistered(Lcom/mediatek/ims/rcsua/RegistrationInfo;)V
 
     .line 84
+    .end local v1    # "_arg0":I
+    :pswitch_1
+    sget-object v1, Lcom/mediatek/ims/rcsua/RegistrationInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-static {p2, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/mediatek/ims/rcsua/RegistrationInfo;
+
+    .line 85
+    .local v1, "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub;->onDeregStarted(Lcom/mediatek/ims/rcsua/RegistrationInfo;)V
+
+    .line 86
     goto :goto_0
 
-    .line 75
-    .end local v2    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
-    :pswitch_3
-    sget-object v2, Lcom/mediatek/ims/rcsua/RegistrationInfo;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-static {p2, v2}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lcom/mediatek/ims/rcsua/RegistrationInfo;
-
-    .line 76
-    .restart local v2    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub;->onStatusChanged(Lcom/mediatek/ims/rcsua/RegistrationInfo;)V
-
     .line 77
+    .end local v1    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
+    :pswitch_2
+    sget-object v1, Lcom/mediatek/ims/rcsua/RegistrationInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-static {p2, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/mediatek/ims/rcsua/RegistrationInfo;
+
+    .line 78
+    .restart local v1    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub;->onReregistered(Lcom/mediatek/ims/rcsua/RegistrationInfo;)V
+
+    .line 79
+    goto :goto_0
+
+    .line 70
+    .end local v1    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
+    :pswitch_3
+    sget-object v1, Lcom/mediatek/ims/rcsua/RegistrationInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-static {p2, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/mediatek/ims/rcsua/RegistrationInfo;
+
+    .line 71
+    .restart local v1    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcsua/service/IImsEventCallback$Stub;->onStatusChanged(Lcom/mediatek/ims/rcsua/RegistrationInfo;)V
+
+    .line 72
     nop
 
-    .line 105
-    .end local v2    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
+    .line 100
+    .end local v1    # "_arg0":Lcom/mediatek/ims/rcsua/RegistrationInfo;
     :goto_0
-    return v1
-
-    nop
+    return v0
 
     :pswitch_data_0
     .packed-switch 0x1

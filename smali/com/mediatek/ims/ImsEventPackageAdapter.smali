@@ -24,21 +24,11 @@
 
 .field private static final TAG_RETURN:Ljava/lang/String; = "<ascii_13>"
 
-.field private static final TYPE_CONFERENCE_EVT_PKG:I = 0x1
-
-.field private static final TYPE_DIALOG_EVT_PKG:I = 0x2
-
-.field private static final TYPE_MWI:I = 0x3
-
 .field static sImsExternalCallStateConstructfunc:Ljava/lang/reflect/Constructor;
 
 
 # instance fields
-.field private mCEPData:Ljava/lang/String;
-
 .field private mContext:Landroid/content/Context;
-
-.field private mDEPData:Ljava/lang/String;
 
 .field private mHandler:Lcom/mediatek/ims/ImsEventPackageAdapter$MyHandler;
 
@@ -168,13 +158,13 @@
         value = {
             "(",
             "Ljava/util/ArrayList<",
-            "Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;",
+            "Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;",
             ">;)V"
         }
     .end annotation
 
     .line 163
-    .local p1, "dialogList":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;>;"
+    .local p1, "dialogList":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;>;"
     const-string v0, "handleDialogEventPackage()"
 
     const-string v1, "ImsEventPackageAdapter"
@@ -212,11 +202,11 @@
 
     move-result-object v4
 
-    check-cast v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;
+    check-cast v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
 
     .line 169
-    .local v4, "dialog":Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;
-    iget-object v5, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->address:Ljava/lang/String;
+    .local v4, "dialog":Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
+    iget-object v5, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->address:Ljava/lang/String;
 
     invoke-static {v5}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
@@ -224,7 +214,7 @@
 
     .line 170
     .local v9, "localAddr":Landroid/net/Uri;
-    iget-object v5, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->remoteAddress:Ljava/lang/String;
+    iget-object v5, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->remoteAddress:Ljava/lang/String;
 
     invoke-static {v5}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
@@ -234,15 +224,15 @@
     .local v8, "addr":Landroid/net/Uri;
     new-instance v6, Landroid/telephony/ims/ImsExternalCallState;
 
-    iget v7, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->dialogId:I
+    iget v7, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->dialogId:I
 
-    iget-boolean v10, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isPullable:Z
+    iget-boolean v10, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isPullable:Z
 
-    iget v11, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callState:I
+    iget v11, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callState:I
 
-    iget v12, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callType:I
+    iget v12, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callType:I
 
-    iget-boolean v13, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isCallHeld:Z
+    iget-boolean v13, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isCallHeld:Z
 
     invoke-direct/range {v6 .. v13}, Landroid/telephony/ims/ImsExternalCallState;-><init>(ILandroid/net/Uri;Landroid/net/Uri;ZIIZ)V
 
@@ -259,13 +249,13 @@
 
     move-result-object v5
 
-    iget v7, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->dialogId:I
+    iget v7, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->dialogId:I
 
     invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
-    iget-object v7, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->remoteAddress:Ljava/lang/String;
+    iget-object v7, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->remoteAddress:Ljava/lang/String;
 
     .line 176
     invoke-static {v7}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
@@ -276,7 +266,7 @@
 
     move-result-object v5
 
-    iget-object v7, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->address:Ljava/lang/String;
+    iget-object v7, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->address:Ljava/lang/String;
 
     .line 177
     invoke-static {v7}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
@@ -287,25 +277,25 @@
 
     move-result-object v5
 
-    iget-boolean v7, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isPullable:Z
+    iget-boolean v7, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isPullable:Z
 
     invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
-    iget v7, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callState:I
+    iget v7, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callState:I
 
     invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
-    iget v7, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callType:I
+    iget v7, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callType:I
 
     invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
-    iget-boolean v7, v4, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isCallHeld:Z
+    iget-boolean v7, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isCallHeld:Z
 
     invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -319,7 +309,7 @@
     invoke-static {v1, v5}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 179
-    .end local v4    # "dialog":Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;
+    .end local v4    # "dialog":Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
     .end local v6    # "exCallState":Landroid/telephony/ims/ImsExternalCallState;
     .end local v8    # "addr":Landroid/net/Uri;
     .end local v9    # "localAddr":Landroid/net/Uri;
@@ -347,11 +337,11 @@
 
     move-object v5, v0
 
-    check-cast v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;
+    check-cast v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
 
     .line 182
-    .local v5, "dialog":Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;
-    iget-object v0, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->address:Ljava/lang/String;
+    .local v5, "dialog":Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
+    iget-object v0, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->address:Ljava/lang/String;
 
     invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
@@ -359,7 +349,7 @@
 
     .line 183
     .local v8, "localAddr":Landroid/net/Uri;
-    iget-object v0, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->remoteAddress:Ljava/lang/String;
+    iget-object v0, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->remoteAddress:Ljava/lang/String;
 
     invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
@@ -374,39 +364,39 @@
     :try_start_0
     sget-object v0, Lcom/mediatek/ims/ImsEventPackageAdapter;->sImsExternalCallStateConstructfunc:Ljava/lang/reflect/Constructor;
 
-    iget v6, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->dialogId:I
+    iget v6, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->dialogId:I
 
     .line 188
     invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v6
 
-    iget-boolean v9, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isPullable:Z
+    iget-boolean v9, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isPullable:Z
 
     invoke-static {v9}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object v9
 
-    iget v10, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callState:I
+    iget v10, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callState:I
 
     invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v10
 
-    iget v11, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callType:I
+    iget v11, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callType:I
 
     .line 189
     invoke-static {v11}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v11
 
-    iget-boolean v12, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isCallHeld:Z
+    iget-boolean v12, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isCallHeld:Z
 
     invoke-static {v12}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object v12
 
-    iget-boolean v13, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isMt:Z
+    iget-boolean v13, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isMt:Z
 
     invoke-static {v13}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
@@ -452,15 +442,15 @@
     .end local v7    # "addr":Landroid/net/Uri;
     .local v8, "addr":Landroid/net/Uri;
     .restart local v9    # "localAddr":Landroid/net/Uri;
-    iget v7, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->dialogId:I
+    iget v7, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->dialogId:I
 
-    iget-boolean v10, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isPullable:Z
+    iget-boolean v10, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isPullable:Z
 
-    iget v11, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callState:I
+    iget v11, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callState:I
 
-    iget v12, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callType:I
+    iget v12, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callType:I
 
-    iget-boolean v13, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isCallHeld:Z
+    iget-boolean v13, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isCallHeld:Z
 
     invoke-direct/range {v6 .. v13}, Landroid/telephony/ims/ImsExternalCallState;-><init>(ILandroid/net/Uri;Landroid/net/Uri;ZIIZ)V
 
@@ -488,13 +478,13 @@
 
     move-result-object v6
 
-    iget v9, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->dialogId:I
+    iget v9, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->dialogId:I
 
     invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v6
 
-    iget-object v9, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->remoteAddress:Ljava/lang/String;
+    iget-object v9, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->remoteAddress:Ljava/lang/String;
 
     .line 198
     invoke-static {v9}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
@@ -505,7 +495,7 @@
 
     move-result-object v6
 
-    iget-object v9, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->address:Ljava/lang/String;
+    iget-object v9, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->address:Ljava/lang/String;
 
     .line 199
     invoke-static {v9}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
@@ -516,31 +506,31 @@
 
     move-result-object v6
 
-    iget-boolean v9, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isPullable:Z
+    iget-boolean v9, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isPullable:Z
 
     invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     move-result-object v6
 
-    iget v9, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callState:I
+    iget v9, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callState:I
 
     invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v6
 
-    iget v9, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callType:I
+    iget v9, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callType:I
 
     invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v6
 
-    iget-boolean v9, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isCallHeld:Z
+    iget-boolean v9, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isCallHeld:Z
 
     invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     move-result-object v6
 
-    iget-boolean v9, v5, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isMt:Z
+    iget-boolean v9, v5, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isMt:Z
 
     invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -555,7 +545,7 @@
 
     .line 202
     .end local v0    # "exCallState":Landroid/telephony/ims/ImsExternalCallState;
-    .end local v5    # "dialog":Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;
+    .end local v5    # "dialog":Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
     .end local v7    # "addr":Landroid/net/Uri;
     .end local v8    # "localAddr":Landroid/net/Uri;
     goto/16 :goto_1

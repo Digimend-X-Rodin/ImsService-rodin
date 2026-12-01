@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nTimeSources.kt\nKotlin\n*S Kotlin\n*F\n+ 1 TimeSources.kt\nkotlin/time/TestTimeSource\n+ 2 longSaturatedMath.kt\nkotlin/time/LongSaturatedMathKt\n*L\n1#1,202:1\n80#2:203\n80#2:204\n*S KotlinDebug\n*F\n+ 1 TimeSources.kt\nkotlin/time/TestTimeSource\n*L\n176#1:203\n183#1:204\n*E\n"
+    value = "SMAP\nTimeSources.kt\nKotlin\n*S Kotlin\n*F\n+ 1 TimeSources.kt\nkotlin/time/TestTimeSource\n+ 2 longSaturatedMath.kt\nkotlin/time/LongSaturatedMathKt\n*L\n1#1,210:1\n80#2:211\n80#2:212\n*S KotlinDebug\n*F\n+ 1 TimeSources.kt\nkotlin/time/TestTimeSource\n*L\n184#1:211\n191#1:212\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -33,7 +33,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -48,21 +48,21 @@
 .method public constructor <init>()V
     .locals 1
 
-    .line 156
+    .line 164
     sget-object v0, Lkotlin/time/DurationUnit;->NANOSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-direct {p0, v0}, Lkotlin/time/AbstractLongTimeSource;-><init>(Lkotlin/time/DurationUnit;)V
 
-    .line 159
+    .line 167
     nop
 
-    .line 160
+    .line 168
     invoke-virtual {p0}, Lkotlin/time/TestTimeSource;->markNow()Lkotlin/time/ComparableTimeMark;
 
-    .line 161
+    .line 169
     nop
 
-    .line 154
+    .line 162
     return-void
 .end method
 
@@ -70,7 +70,7 @@
     .locals 4
     .param p1, "duration"    # J
 
-    .line 199
+    .line 207
     new-instance v0, Ljava/lang/IllegalStateException;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -136,7 +136,7 @@
     .locals 19
     .param p1, "duration"    # J
 
-    .line 175
+    .line 183
     move-object/from16 v1, p0
 
     move-wide/from16 v2, p1
@@ -149,14 +149,14 @@
 
     move-result-wide v4
 
-    .line 176
+    .line 184
     .local v4, "longDelta":J
     move-wide v6, v4
 
     .local v6, "$this$isSaturated$iv":J
     const/4 v0, 0x0
 
-    .line 203
+    .line 211
     .local v0, "$i$f$isSaturated":I
     const-wide/16 v8, 0x1
 
@@ -181,18 +181,18 @@
     :cond_0
     move v0, v14
 
-    .line 176
+    .line 184
     .end local v0    # "$i$f$isSaturated":I
     .end local v6    # "$this$isSaturated$iv":J
     :goto_0
     if-nez v0, :cond_2
 
-    .line 178
+    .line 186
     iget-wide v6, v1, Lkotlin/time/TestTimeSource;->reading:J
 
     add-long/2addr v6, v4
 
-    .line 179
+    .line 187
     .local v6, "newReading":J
     iget-wide v8, v1, Lkotlin/time/TestTimeSource;->reading:J
 
@@ -214,14 +214,14 @@
 
     invoke-direct/range {p0 .. p2}, Lkotlin/time/TestTimeSource;->overflow-LRDsOJo(J)V
 
-    .line 180
+    .line 188
     :cond_1
     iput-wide v6, v1, Lkotlin/time/TestTimeSource;->reading:J
 
     .end local v6    # "newReading":J
     goto :goto_2
 
-    .line 182
+    .line 190
     :cond_2
     const/4 v0, 0x2
 
@@ -229,7 +229,7 @@
 
     move-result-wide v6
 
-    .line 183
+    .line 191
     .local v6, "half":J
     invoke-virtual {v1}, Lkotlin/time/TestTimeSource;->getUnit()Lkotlin/time/DurationUnit;
 
@@ -242,7 +242,7 @@
     .local v15, "$this$isSaturated$iv":J
     const/4 v0, 0x0
 
-    .line 204
+    .line 212
     .restart local v0    # "$i$f$isSaturated":I
     sub-long v17, v15, v8
 
@@ -257,24 +257,24 @@
     :cond_3
     move v11, v14
 
-    .line 183
+    .line 191
     .end local v0    # "$i$f$isSaturated":I
     .end local v15    # "$this$isSaturated$iv":J
     :goto_1
     if-nez v11, :cond_4
 
-    .line 184
+    .line 192
     iget-wide v8, v1, Lkotlin/time/TestTimeSource;->reading:J
 
-    .line 185
+    .line 193
     .local v8, "readingBefore":J
     nop
 
-    .line 186
+    .line 194
     :try_start_0
     invoke-virtual {v1, v6, v7}, Lkotlin/time/TestTimeSource;->plusAssign-LRDsOJo(J)V
 
-    .line 187
+    .line 195
     invoke-static {v2, v3, v6, v7}, Lkotlin/time/Duration;->minus-LRDsOJo(JJ)J
 
     move-result-wide v10
@@ -285,24 +285,24 @@
 
     goto :goto_2
 
-    .line 188
+    .line 196
     :catch_0
     move-exception v0
 
-    .line 189
+    .line 197
     .local v0, "e":Ljava/lang/IllegalStateException;
     iput-wide v8, v1, Lkotlin/time/TestTimeSource;->reading:J
 
-    .line 190
+    .line 198
     throw v0
 
-    .line 193
+    .line 201
     .end local v0    # "e":Ljava/lang/IllegalStateException;
     .end local v8    # "readingBefore":J
     :cond_4
     invoke-direct/range {p0 .. p2}, Lkotlin/time/TestTimeSource;->overflow-LRDsOJo(J)V
 
-    .line 196
+    .line 204
     .end local v6    # "half":J
     :goto_2
     return-void
@@ -311,7 +311,7 @@
 .method protected read()J
     .locals 2
 
-    .line 163
+    .line 171
     iget-wide v0, p0, Lkotlin/time/TestTimeSource;->reading:J
 
     return-wide v0

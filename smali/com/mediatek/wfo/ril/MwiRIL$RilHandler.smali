@@ -34,47 +34,46 @@
         }
     .end annotation
 
-    .line 347
+    .line 322
     iput-object p1, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
 
-    .line 348
+    .line 323
     invoke-direct {p0, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 349
+    .line 324
     return-void
 .end method
 
 
 # virtual methods
 .method public handleMessage(Landroid/os/Message;)V
-    .locals 7
+    .locals 6
     .param p1, "msg"    # Landroid/os/Message;
 
-    .line 356
+    .line 331
     iget v0, p1, Landroid/os/Message;->what:I
 
     const/4 v1, 0x0
 
     packed-switch v0, :pswitch_data_0
 
-    :pswitch_0
     goto/16 :goto_0
 
-    .line 426
-    :pswitch_1
-    const/4 v0, 0x7
+    .line 394
+    :pswitch_0
+    const/4 v0, 0x5
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->removeMessages(I)V
 
-    .line 427
+    .line 395
     iget-object v0, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
 
     invoke-static {v0, v1}, Lcom/mediatek/wfo/ril/MwiRIL;->-$$Nest$mgetRadioProxy(Lcom/mediatek/wfo/ril/MwiRIL;Landroid/os/Message;)Z
 
     goto/16 :goto_0
 
-    .line 414
-    :pswitch_2
+    .line 382
+    :pswitch_1
     iget-object v0, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -103,7 +102,7 @@
 
     iget-object v3, v3, Lcom/mediatek/wfo/ril/MwiRIL;->mRadioProxyCookie:Ljava/util/concurrent/atomic/AtomicLong;
 
-    .line 415
+    .line 383
     invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
     move-result-wide v3
@@ -116,10 +115,10 @@
 
     move-result-object v2
 
-    .line 414
+    .line 382
     invoke-virtual {v0, v2}, Lcom/mediatek/wfo/ril/MwiRIL;->riljLog(Ljava/lang/String;)V
 
-    .line 416
+    .line 384
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/Long;
@@ -140,23 +139,23 @@
 
     if-nez v0, :cond_3
 
-    .line 417
+    .line 385
     iget-object v0, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
 
     invoke-static {v0}, Lcom/mediatek/wfo/ril/MwiRIL;->-$$Nest$mresetProxyAndRequestList(Lcom/mediatek/wfo/ril/MwiRIL;)V
 
-    .line 421
+    .line 389
     iget-object v0, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
 
     invoke-static {v0, v1}, Lcom/mediatek/wfo/ril/MwiRIL;->-$$Nest$mgetRadioProxy(Lcom/mediatek/wfo/ril/MwiRIL;Landroid/os/Message;)Z
 
-    goto/16 :goto_0
+    goto :goto_0
 
-    .line 394
-    :pswitch_3
+    .line 364
+    :pswitch_2
     iget v0, p1, Landroid/os/Message;->arg1:I
 
-    .line 395
+    .line 365
     .local v0, "serial":I
     iget-object v2, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
 
@@ -164,73 +163,45 @@
 
     move-result-object v2
 
-    .line 397
+    .line 367
     .local v2, "rr":Lcom/mediatek/wfo/ril/RILRequest;
     if-nez v2, :cond_0
 
-    .line 398
-    goto/16 :goto_0
+    .line 368
+    goto :goto_0
 
-    .line 402
+    .line 372
     :cond_0
     iget-object v3, v2, Lcom/mediatek/wfo/ril/RILRequest;->mResult:Landroid/os/Message;
 
     if-eqz v3, :cond_1
 
-    .line 403
-    invoke-static {v2}, Lcom/mediatek/wfo/ril/MwiRIL;->-$$Nest$smgetResponseForTimedOutRILRequest(Lcom/mediatek/wfo/ril/RILRequest;)Ljava/lang/Object;
+    .line 373
+    iget-object v3, v2, Lcom/mediatek/wfo/ril/RILRequest;->mResult:Landroid/os/Message;
 
-    move-result-object v3
+    invoke-static {v3, v1, v1}, Landroid/os/AsyncResult;->forMessage(Landroid/os/Message;Ljava/lang/Object;Ljava/lang/Throwable;)Landroid/os/AsyncResult;
 
-    .line 404
-    .local v3, "timeoutResponse":Ljava/lang/Object;
-    iget-object v4, v2, Lcom/mediatek/wfo/ril/RILRequest;->mResult:Landroid/os/Message;
-
-    invoke-static {v4, v3, v1}, Landroid/os/AsyncResult;->forMessage(Landroid/os/Message;Ljava/lang/Object;Ljava/lang/Throwable;)Landroid/os/AsyncResult;
-
-    .line 405
+    .line 374
     iget-object v1, v2, Lcom/mediatek/wfo/ril/RILRequest;->mResult:Landroid/os/Message;
 
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 406
-    iget-object v1, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
-
-    invoke-static {v1}, Lcom/mediatek/wfo/ril/MwiRIL;->-$$Nest$fgetmMetrics(Lcom/mediatek/wfo/ril/MwiRIL;)Lcom/android/internal/telephony/metrics/TelephonyMetrics;
-
-    move-result-object v1
-
-    iget-object v4, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
-
-    iget-object v4, v4, Lcom/mediatek/wfo/ril/MwiRIL;->mPhoneId:Ljava/lang/Integer;
-
-    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
-
-    move-result v4
-
-    iget v5, v2, Lcom/mediatek/wfo/ril/RILRequest;->mSerial:I
-
-    iget v6, v2, Lcom/mediatek/wfo/ril/RILRequest;->mRequest:I
-
-    invoke-virtual {v1, v4, v5, v6}, Lcom/android/internal/telephony/metrics/TelephonyMetrics;->writeOnRilTimeoutResponse(III)V
-
-    .line 409
-    .end local v3    # "timeoutResponse":Ljava/lang/Object;
+    .line 377
     :cond_1
     iget-object v1, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
 
     invoke-static {v1, v2}, Lcom/mediatek/wfo/ril/MwiRIL;->-$$Nest$mdecrementWakeLock(Lcom/mediatek/wfo/ril/MwiRIL;Lcom/mediatek/wfo/ril/RILRequest;)V
 
-    .line 410
+    .line 378
     invoke-virtual {v2}, Lcom/mediatek/wfo/ril/RILRequest;->release()V
 
-    .line 411
+    .line 379
     goto :goto_0
 
-    .line 386
+    .line 356
     .end local v0    # "serial":I
     .end local v2    # "rr":Lcom/mediatek/wfo/ril/RILRequest;
-    :pswitch_4
+    :pswitch_3
     iget v0, p1, Landroid/os/Message;->arg1:I
 
     iget-object v1, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
@@ -247,15 +218,15 @@
 
     goto :goto_0
 
-    .line 369
-    :pswitch_5
+    .line 344
+    :pswitch_4
     iget-object v0, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
 
     iget-object v0, v0, Lcom/mediatek/wfo/ril/MwiRIL;->mRequestList:Landroid/util/SparseArray;
 
     monitor-enter v0
 
-    .line 370
+    .line 345
     :try_start_0
     iget v1, p1, Landroid/os/Message;->arg1:I
 
@@ -275,7 +246,7 @@
 
     if-eqz v1, :cond_2
 
-    .line 372
+    .line 347
     iget-object v1, p0, Lcom/mediatek/wfo/ril/MwiRIL$RilHandler;->this$0:Lcom/mediatek/wfo/ril/MwiRIL;
 
     iget-object v1, v1, Lcom/mediatek/wfo/ril/MwiRIL;->mRequestList:Landroid/util/SparseArray;
@@ -284,7 +255,7 @@
 
     move-result v1
 
-    .line 373
+    .line 348
     .local v1, "count":I
     const-string v2, "MwiRIL"
 
@@ -308,15 +279,15 @@
 
     invoke-static {v2, v3}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 382
+    .line 352
     .end local v1    # "count":I
     :cond_2
     monitor-exit v0
 
-    .line 383
+    .line 353
     goto :goto_0
 
-    .line 382
+    .line 352
     :catchall_0
     move-exception v1
 
@@ -326,18 +297,19 @@
 
     throw v1
 
-    .line 430
+    .line 398
     :cond_3
     :goto_0
     return-void
 
+    nop
+
     :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_5
-        :pswitch_0
+    .packed-switch 0x1
         :pswitch_4
         :pswitch_3
         :pswitch_2
         :pswitch_1
+        :pswitch_0
     .end packed-switch
 .end method

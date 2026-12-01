@@ -749,18 +749,18 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda3;
+    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$3;
 
-    invoke-direct {v2}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda3;-><init>()V
+    invoke-direct {v2}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$3;-><init>()V
 
     .line 241
     invoke-virtual {v1, v2}, Ljava/util/Optional;->filter(Ljava/util/function/Predicate;)Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda4;
+    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$4;
 
-    invoke-direct {v2, v0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda4;-><init>(Lcom/mediatek/ims/rcsua/Capability;)V
+    invoke-direct {v2, v0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$4;-><init>(Lcom/mediatek/ims/rcsua/Capability;)V
 
     .line 242
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
@@ -850,18 +850,18 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda0;
+    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$0;
 
-    invoke-direct {v2}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda0;-><init>()V
+    invoke-direct {v2}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$0;-><init>()V
 
     .line 214
     invoke-virtual {v1, v2}, Ljava/util/Optional;->filter(Ljava/util/function/Predicate;)Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda1;
+    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$1;
 
-    invoke-direct {v2, v0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda1;-><init>(Lcom/mediatek/ims/rcsua/Capability;)V
+    invoke-direct {v2, v0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$1;-><init>(Lcom/mediatek/ims/rcsua/Capability;)V
 
     .line 215
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
@@ -948,9 +948,9 @@
     .line 210
     iget-object v0, p0, Lcom/mediatek/ims/rcs/MtkSipTransportImpl;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda6;
+    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$6;
 
-    invoke-direct {v1, p0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda6;-><init>(Lcom/mediatek/ims/rcs/MtkSipTransportImpl;)V
+    invoke-direct {v1, p0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$6;-><init>(Lcom/mediatek/ims/rcs/MtkSipTransportImpl;)V
 
     const-wide/16 v2, 0x866
 
@@ -991,18 +991,18 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda7;
+    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$7;
 
-    invoke-direct {v2}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda7;-><init>()V
+    invoke-direct {v2}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$7;-><init>()V
 
     .line 223
     invoke-virtual {v1, v2}, Ljava/util/Optional;->filter(Ljava/util/function/Predicate;)Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda8;
+    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$8;
 
-    invoke-direct {v2, v0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda8;-><init>(Lcom/mediatek/ims/rcsua/Capability;)V
+    invoke-direct {v2, v0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$8;-><init>(Lcom/mediatek/ims/rcsua/Capability;)V
 
     .line 224
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
@@ -1693,11 +1693,15 @@
 
     .line 310
     .local v0, "handled":Z
+    nop
+
+    .line 328
+    iget-object v1, p0, Lcom/mediatek/ims/rcs/MtkSipTransportImpl;->mDelegates:Ljava/util/List;
+
+    .line 310
     if-eqz p2, :cond_2
 
     .line 311
-    iget-object v1, p0, Lcom/mediatek/ims/rcs/MtkSipTransportImpl;->mDelegates:Ljava/util/List;
-
     invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
@@ -1752,8 +1756,6 @@
 
     .line 328
     :cond_2
-    iget-object v1, p0, Lcom/mediatek/ims/rcs/MtkSipTransportImpl;->mDelegates:Ljava/util/List;
-
     invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
@@ -1813,9 +1815,9 @@
     .line 252
     iget-object v0, p0, Lcom/mediatek/ims/rcs/MtkSipTransportImpl;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda5;
+    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$5;
 
-    invoke-direct {v1, p0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda5;-><init>(Lcom/mediatek/ims/rcs/MtkSipTransportImpl;)V
+    invoke-direct {v1, p0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$5;-><init>(Lcom/mediatek/ims/rcs/MtkSipTransportImpl;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1829,9 +1831,9 @@
     .line 236
     iget-object v0, p0, Lcom/mediatek/ims/rcs/MtkSipTransportImpl;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda9;
+    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$9;
 
-    invoke-direct {v1, p0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda9;-><init>(Lcom/mediatek/ims/rcs/MtkSipTransportImpl;)V
+    invoke-direct {v1, p0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$9;-><init>(Lcom/mediatek/ims/rcs/MtkSipTransportImpl;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1845,9 +1847,9 @@
     .line 204
     iget-object v0, p0, Lcom/mediatek/ims/rcs/MtkSipTransportImpl;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda2;
+    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$2;
 
-    invoke-direct {v1, p0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$ExternalSyntheticLambda2;-><init>(Lcom/mediatek/ims/rcs/MtkSipTransportImpl;)V
+    invoke-direct {v1, p0}, Lcom/mediatek/ims/rcs/MtkSipTransportImpl$$2;-><init>(Lcom/mediatek/ims/rcs/MtkSipTransportImpl;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

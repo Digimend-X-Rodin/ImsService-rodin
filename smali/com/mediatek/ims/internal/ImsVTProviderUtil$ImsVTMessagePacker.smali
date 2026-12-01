@@ -27,7 +27,7 @@
         }
     .end annotation
 
-    .line 389
+    .line 387
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -39,23 +39,23 @@
     .locals 5
     .param p1, "videoProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 393
+    .line 391
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 395
+    .line 393
     .local v0, "flattened":Ljava/lang/StringBuilder;
     const-string v1, "mVideoState"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 396
+    .line 394
     const-string v1, "="
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 397
+    .line 395
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -80,20 +80,20 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 398
+    .line 396
     const-string v2, ";"
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 399
+    .line 397
     const-string v4, "mQuality"
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 400
+    .line 398
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 401
+    .line 399
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -116,10 +116,10 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 402
+    .line 400
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 405
+    .line 403
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
 
     move-result v1
@@ -128,7 +128,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->deleteCharAt(I)Ljava/lang/StringBuilder;
 
-    .line 407
+    .line 405
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -155,7 +155,7 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 409
+    .line 407
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
@@ -167,7 +167,7 @@
     .locals 10
     .param p1, "flattened"    # Ljava/lang/String;
 
-    .line 414
+    .line 412
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -190,22 +190,22 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 416
+    .line 414
     new-instance v0, Ljava/util/StringTokenizer;
 
     const-string v2, ";"
 
     invoke-direct {v0, p1, v2}, Ljava/util/StringTokenizer;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 417
+    .line 415
     .local v0, "tokenizer":Ljava/util/StringTokenizer;
     const/4 v2, 0x3
 
-    .line 418
+    .line 416
     .local v2, "state":I
     const/4 v3, 0x4
 
-    .line 420
+    .line 418
     .local v3, "qty":I
     :goto_0
     invoke-virtual {v0}, Ljava/util/StringTokenizer;->hasMoreElements()Z
@@ -214,12 +214,12 @@
 
     if-eqz v4, :cond_3
 
-    .line 421
+    .line 419
     invoke-virtual {v0}, Ljava/util/StringTokenizer;->nextToken()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 422
+    .line 420
     .local v4, "kv":Ljava/lang/String;
     const/16 v5, 0x3d
 
@@ -227,16 +227,16 @@
 
     move-result v5
 
-    .line 423
+    .line 421
     .local v5, "pos":I
     const/4 v6, -0x1
 
     if-ne v5, v6, :cond_0
 
-    .line 424
+    .line 422
     goto :goto_0
 
-    .line 426
+    .line 424
     :cond_0
     const/4 v6, 0x0
 
@@ -244,7 +244,7 @@
 
     move-result-object v6
 
-    .line 427
+    .line 425
     .local v6, "k":Ljava/lang/String;
     add-int/lit8 v7, v5, 0x1
 
@@ -252,7 +252,7 @@
 
     move-result-object v7
 
-    .line 429
+    .line 427
     .local v7, "v":Ljava/lang/String;
     new-instance v8, Ljava/lang/StringBuilder;
 
@@ -284,7 +284,7 @@
 
     invoke-static {v1, v8}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 431
+    .line 429
     const-string v8, "mVideoState"
 
     invoke-virtual {v6, v8}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
@@ -293,7 +293,7 @@
 
     if-eqz v8, :cond_1
 
-    .line 432
+    .line 430
     invoke-static {v7}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
 
     move-result-object v8
@@ -304,7 +304,7 @@
 
     goto :goto_1
 
-    .line 433
+    .line 431
     :cond_1
     const-string v8, "mQuality"
 
@@ -314,7 +314,7 @@
 
     if-eqz v8, :cond_2
 
-    .line 434
+    .line 432
     invoke-static {v7}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
 
     move-result-object v8
@@ -323,7 +323,7 @@
 
     move-result v3
 
-    .line 436
+    .line 434
     .end local v4    # "kv":Ljava/lang/String;
     .end local v5    # "pos":I
     .end local v6    # "k":Ljava/lang/String;
@@ -332,7 +332,7 @@
     :goto_1
     goto :goto_0
 
-    .line 437
+    .line 435
     :cond_3
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -364,7 +364,7 @@
 
     invoke-static {v1, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 438
+    .line 436
     new-instance v1, Landroid/telecom/VideoProfile;
 
     invoke-direct {v1, v2, v3}, Landroid/telecom/VideoProfile;-><init>(II)V

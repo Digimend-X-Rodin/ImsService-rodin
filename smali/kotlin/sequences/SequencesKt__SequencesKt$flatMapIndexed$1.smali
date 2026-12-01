@@ -44,7 +44,7 @@
     k = 0x3
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -55,18 +55,24 @@
     f = "Sequences.kt"
     i = {
         0x0,
+        0x0,
+        0x0,
         0x0
     }
     l = {
-        0x15e
+        0x17f
     }
     m = "invokeSuspend"
     n = {
         "$this$sequence",
+        "element",
+        "result",
         "index"
     }
     s = {
         "L$0",
+        "L$2",
+        "L$3",
         "I$0"
     }
 .end annotation
@@ -108,6 +114,10 @@
 .field private synthetic L$0:Ljava/lang/Object;
 
 .field L$1:Ljava/lang/Object;
+
+.field L$2:Ljava/lang/Object;
+
+.field L$3:Ljava/lang/Object;
 
 .field label:I
 
@@ -226,44 +236,50 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 9
+    .locals 10
+    .param p1, "$result"    # Ljava/lang/Object;
 
+    iget-object v0, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$0:Ljava/lang/Object;
+
+    check-cast v0, Lkotlin/sequences/SequenceScope;
+
+    .local v0, "$this$sequence":Lkotlin/sequences/SequenceScope;
     invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    .line 346
-    iget v1, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->label:I
+    .line 379
+    iget v2, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->label:I
 
-    packed-switch v1, :pswitch_data_0
+    packed-switch v2, :pswitch_data_0
 
-    new-instance p1, Ljava/lang/IllegalStateException;
+    new-instance v1, Ljava/lang/IllegalStateException;
 
-    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+    const-string v2, "call to \'resume\' before \'invoke\' with coroutine"
 
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw p1
+    throw v1
 
-    .local p1, "$result":Ljava/lang/Object;
     :pswitch_0
-    iget v1, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->I$0:I
+    iget v2, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->I$0:I
 
-    .local v1, "index":I
-    iget-object v2, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$1:Ljava/lang/Object;
+    .local v2, "index":I
+    iget-object v3, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$3:Ljava/lang/Object;
 
-    check-cast v2, Ljava/util/Iterator;
+    .local v3, "result":Ljava/lang/Object;
+    iget-object v4, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$2:Ljava/lang/Object;
 
-    iget-object v3, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$0:Ljava/lang/Object;
+    .local v4, "element":Ljava/lang/Object;
+    iget-object v5, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$1:Ljava/lang/Object;
 
-    check-cast v3, Lkotlin/sequences/SequenceScope;
+    check-cast v5, Ljava/util/Iterator;
 
-    .local v3, "$this$sequence":Lkotlin/sequences/SequenceScope;
     invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
 
-    move-object v4, v3
+    move v7, v2
 
-    move v3, v1
+    move-object v2, v1
 
     move-object v1, v0
 
@@ -273,36 +289,28 @@
 
     goto :goto_1
 
-    .end local v1    # "index":I
-    .end local v3    # "$this$sequence":Lkotlin/sequences/SequenceScope;
-    .end local p1    # "$result":Ljava/lang/Object;
+    .end local v2    # "index":I
+    .end local v3    # "result":Ljava/lang/Object;
+    .end local v4    # "element":Ljava/lang/Object;
     :pswitch_1
     invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
 
-    .restart local p1    # "$result":Ljava/lang/Object;
-    iget-object v1, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$0:Ljava/lang/Object;
-
-    check-cast v1, Lkotlin/sequences/SequenceScope;
-
-    .line 347
-    .local v1, "$this$sequence":Lkotlin/sequences/SequenceScope;
+    .line 380
     const/4 v2, 0x0
 
-    .line 348
-    .local v2, "index":I
+    .line 381
+    .restart local v2    # "index":I
     iget-object v3, p0, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->$source:Lkotlin/sequences/Sequence;
 
     invoke-interface {v3}, Lkotlin/sequences/Sequence;->iterator()Ljava/util/Iterator;
 
     move-result-object v3
 
-    move-object v4, v3
+    move-object v5, v3
 
     move v3, v2
 
-    move-object v2, v4
-
-    move-object v4, v1
+    move-object v2, v1
 
     move-object v1, v0
 
@@ -310,26 +318,25 @@
 
     move-object p1, p0
 
-    .end local v1    # "$this$sequence":Lkotlin/sequences/SequenceScope;
     .end local v2    # "index":I
     .end local p0    # "this":Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;
     .local v0, "$result":Ljava/lang/Object;
+    .local v1, "$this$sequence":Lkotlin/sequences/SequenceScope;
     .local v3, "index":I
-    .local v4, "$this$sequence":Lkotlin/sequences/SequenceScope;
     .local p1, "this":Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;
     :goto_0
-    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v5
+    move-result v4
 
-    if-eqz v5, :cond_2
+    if-eqz v4, :cond_2
 
-    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    .line 349
-    .local v5, "element":Ljava/lang/Object;
+    .line 382
+    .restart local v4    # "element":Ljava/lang/Object;
     iget-object v6, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->$transform:Lkotlin/jvm/functions/Function2;
 
     add-int/lit8 v7, v3, 0x1
@@ -345,59 +352,72 @@
 
     move-result-object v3
 
-    invoke-interface {v6, v3, v5}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v6, v3, v4}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 
-    .line 350
-    .end local v5    # "element":Ljava/lang/Object;
+    .line 383
     .local v3, "result":Ljava/lang/Object;
-    iget-object v5, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->$iterator:Lkotlin/jvm/functions/Function1;
+    iget-object v6, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->$iterator:Lkotlin/jvm/functions/Function1;
 
-    invoke-interface {v5, v3}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v6, v3}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v6
 
-    check-cast v5, Ljava/util/Iterator;
+    check-cast v6, Ljava/util/Iterator;
 
-    move-object v6, p1
+    move-object v8, p1
 
-    check-cast v6, Lkotlin/coroutines/Continuation;
+    check-cast v8, Lkotlin/coroutines/Continuation;
 
-    iput-object v4, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$0:Ljava/lang/Object;
+    iput-object v1, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$0:Ljava/lang/Object;
 
-    iput-object v2, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$1:Ljava/lang/Object;
+    iput-object v5, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$1:Ljava/lang/Object;
+
+    invoke-static {v4}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v9
+
+    iput-object v9, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$2:Ljava/lang/Object;
+
+    invoke-static {v3}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v9
+
+    iput-object v9, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->L$3:Ljava/lang/Object;
 
     iput v7, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->I$0:I
 
-    const/4 v8, 0x1
+    const/4 v9, 0x1
 
-    iput v8, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->label:I
+    iput v9, p1, Lkotlin/sequences/SequencesKt__SequencesKt$flatMapIndexed$1;->label:I
 
-    invoke-virtual {v4, v5, v6}, Lkotlin/sequences/SequenceScope;->yieldAll(Ljava/util/Iterator;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    invoke-virtual {v1, v6, v8}, Lkotlin/sequences/SequenceScope;->yieldAll(Ljava/util/Iterator;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v6
 
-    .end local v3    # "result":Ljava/lang/Object;
-    if-ne v3, v1, :cond_1
+    if-ne v6, v2, :cond_1
 
-    .line 346
-    return-object v1
+    .line 379
+    return-object v2
 
-    .line 350
+    .line 383
     :cond_1
+    :goto_1
     move v3, v7
 
-    .end local v7    # "index":I
-    .local v3, "index":I
-    :goto_1
     goto :goto_0
 
-    .line 352
+    .line 385
+    .end local v4    # "element":Ljava/lang/Object;
+    .end local v7    # "index":I
+    .local v3, "index":I
     :cond_2
-    sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+    sget-object v2, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
 
-    return-object v1
+    return-object v2
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x0

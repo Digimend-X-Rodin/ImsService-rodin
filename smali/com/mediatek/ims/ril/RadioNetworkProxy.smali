@@ -56,10 +56,6 @@
     .locals 1
 
     .line 79
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioNetworkProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    if-nez v0, :cond_0
-
     iget-object v0, p0, Lcom/mediatek/ims/ril/RadioNetworkProxy;->mNetworkProxy:Landroid/hardware/radio/network/IRadioNetwork;
 
     if-nez v0, :cond_0
@@ -105,16 +101,8 @@
 
     invoke-interface {v0}, Landroid/hardware/radio/network/IRadioNetwork;->responseAcknowledgement()V
 
-    goto :goto_0
-
     .line 92
     :cond_1
-    iget-object v0, p0, Lcom/mediatek/ims/ril/RadioNetworkProxy;->mRadioProxy:Landroid/hardware/radio/V1_0/IRadio;
-
-    invoke-interface {v0}, Landroid/hardware/radio/V1_0/IRadio;->responseAcknowledgement()V
-
-    .line 94
-    :goto_0
     return-void
 .end method
 

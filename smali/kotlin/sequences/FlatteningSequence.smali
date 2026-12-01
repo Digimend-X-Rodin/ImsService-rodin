@@ -51,7 +51,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -121,19 +121,19 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 287
+    .line 320
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 288
+    .line 321
     iput-object p1, p0, Lkotlin/sequences/FlatteningSequence;->sequence:Lkotlin/sequences/Sequence;
 
-    .line 289
+    .line 322
     iput-object p2, p0, Lkotlin/sequences/FlatteningSequence;->transformer:Lkotlin/jvm/functions/Function1;
 
-    .line 290
+    .line 323
     iput-object p3, p0, Lkotlin/sequences/FlatteningSequence;->iterator:Lkotlin/jvm/functions/Function1;
 
-    .line 287
+    .line 320
     return-void
 .end method
 
@@ -141,7 +141,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/FlatteningSequence;
 
-    .line 286
+    .line 319
     iget-object v0, p0, Lkotlin/sequences/FlatteningSequence;->iterator:Lkotlin/jvm/functions/Function1;
 
     return-object v0
@@ -151,7 +151,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/FlatteningSequence;
 
-    .line 286
+    .line 319
     iget-object v0, p0, Lkotlin/sequences/FlatteningSequence;->sequence:Lkotlin/sequences/Sequence;
 
     return-object v0
@@ -161,7 +161,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/FlatteningSequence;
 
-    .line 286
+    .line 319
     iget-object v0, p0, Lkotlin/sequences/FlatteningSequence;->transformer:Lkotlin/jvm/functions/Function1;
 
     return-object v0
@@ -179,13 +179,13 @@
         }
     .end annotation
 
-    .line 298
+    .line 331
     new-instance v0, Lkotlin/sequences/FlatteningSequence$iterator$1;
 
     invoke-direct {v0, p0}, Lkotlin/sequences/FlatteningSequence$iterator$1;-><init>(Lkotlin/sequences/FlatteningSequence;)V
 
     check-cast v0, Ljava/util/Iterator;
 
-    .line 342
+    .line 375
     return-object v0
 .end method

@@ -72,7 +72,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -614,29 +614,31 @@
 
     .line 190
     .local v5, "end":I
-    const/4 v2, 0x0
+    nop
+
+    .line 194
+    iget-object v2, p0, Lkotlin/collections/RingBuffer;->buffer:[Ljava/lang/Object;
+
+    .line 190
+    const/4 v3, 0x0
 
     if-le v0, v5, :cond_2
 
     .line 191
-    iget-object v3, p0, Lkotlin/collections/RingBuffer;->buffer:[Ljava/lang/Object;
-
     iget v4, p0, Lkotlin/collections/RingBuffer;->capacity:I
 
-    invoke-static {v3, v2, v0, v4}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-static {v2, v3, v0, v4}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 192
-    iget-object v3, p0, Lkotlin/collections/RingBuffer;->buffer:[Ljava/lang/Object;
+    iget-object v2, p0, Lkotlin/collections/RingBuffer;->buffer:[Ljava/lang/Object;
 
-    invoke-static {v3, v2, v1, v5}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-static {v2, v3, v1, v5}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
 
     goto :goto_2
 
     .line 194
     :cond_2
-    iget-object v1, p0, Lkotlin/collections/RingBuffer;->buffer:[Ljava/lang/Object;
-
-    invoke-static {v1, v2, v0, v5}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-static {v2, v3, v0, v5}, Lkotlin/collections/ArraysKt;->fill([Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 197
     :goto_2

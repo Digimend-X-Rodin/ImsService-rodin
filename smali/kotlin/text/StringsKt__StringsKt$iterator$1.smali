@@ -31,7 +31,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -51,7 +51,7 @@
 
     iput-object p1, p0, Lkotlin/text/StringsKt__StringsKt$iterator$1;->$this_iterator:Ljava/lang/CharSequence;
 
-    .line 339
+    .line 337
     invoke-direct {p0}, Lkotlin/collections/CharIterator;-><init>()V
 
     return-void
@@ -62,7 +62,7 @@
 .method public hasNext()Z
     .locals 2
 
-    .line 344
+    .line 342
     iget v0, p0, Lkotlin/text/StringsKt__StringsKt$iterator$1;->index:I
 
     iget-object v1, p0, Lkotlin/text/StringsKt__StringsKt$iterator$1;->$this_iterator:Ljava/lang/CharSequence;
@@ -87,7 +87,7 @@
 .method public nextChar()C
     .locals 3
 
-    .line 342
+    .line 340
     iget-object v0, p0, Lkotlin/text/StringsKt__StringsKt$iterator$1;->$this_iterator:Ljava/lang/CharSequence;
 
     iget v1, p0, Lkotlin/text/StringsKt__StringsKt$iterator$1;->index:I

@@ -58,38 +58,38 @@
         }
     .end annotation
 
-    .line 211
+    .line 196
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-direct {p0}, Landroid/os/Handler;-><init>()V
 
-    .line 197
+    .line 182
     new-instance p1, Ljava/util/ArrayList;
 
     invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mPendingTask:Ljava/util/ArrayList;
 
-    .line 199
+    .line 184
     new-instance p1, Ljava/lang/Object;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mTaskLock:Ljava/lang/Object;
 
-    .line 200
+    .line 185
     new-instance p1, Ljava/lang/Object;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mStateLock:Ljava/lang/Object;
 
-    .line 209
+    .line 194
     const/4 p1, 0x0
 
     iput p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mState:I
 
-    .line 212
+    .line 197
     return-void
 .end method
 
@@ -107,39 +107,39 @@
         }
     .end annotation
 
-    .line 214
+    .line 199
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
-    .line 215
+    .line 200
     invoke-direct {p0, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 197
+    .line 182
     new-instance p1, Ljava/util/ArrayList;
 
     invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mPendingTask:Ljava/util/ArrayList;
 
-    .line 199
+    .line 184
     new-instance p1, Ljava/lang/Object;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mTaskLock:Ljava/lang/Object;
 
-    .line 200
+    .line 185
     new-instance p1, Ljava/lang/Object;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mStateLock:Ljava/lang/Object;
 
-    .line 209
+    .line 194
     const/4 p1, 0x0
 
     iput p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mState:I
 
-    .line 216
+    .line 201
     return-void
 .end method
 
@@ -147,21 +147,21 @@
     .locals 1
     .param p1, "event"    # I
 
-    .line 364
+    .line 349
     packed-switch p1, :pswitch_data_0
 
-    .line 370
+    .line 355
     const-string v0, "UNKNOWN_EVENT"
 
     return-object v0
 
-    .line 368
+    .line 353
     :pswitch_0
     const-string v0, "EVENT_EXEC_NEXT"
 
     return-object v0
 
-    .line 366
+    .line 351
     :pswitch_1
     const-string v0, "EVENT_DONE"
 
@@ -177,12 +177,12 @@
 .method private getCurrentPendingTask()Lcom/mediatek/ims/MtkSuppServExt$Task;
     .locals 3
 
-    .line 243
+    .line 228
     iget-object v0, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mTaskLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 245
+    .line 230
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mPendingTask:Ljava/util/ArrayList;
 
@@ -192,14 +192,14 @@
 
     if-nez v1, :cond_0
 
-    .line 246
+    .line 231
     monitor-exit v0
 
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 249
+    .line 234
     :cond_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mPendingTask:Ljava/util/ArrayList;
 
@@ -215,7 +215,7 @@
 
     return-object v1
 
-    .line 250
+    .line 235
     :catchall_0
     move-exception v1
 
@@ -229,12 +229,12 @@
 .method private getState()I
     .locals 2
 
-    .line 229
+    .line 214
     iget-object v0, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mStateLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 231
+    .line 216
     :try_start_0
     iget v1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mState:I
 
@@ -242,7 +242,7 @@
 
     return v1
 
-    .line 232
+    .line 217
     :catchall_0
     move-exception v1
 
@@ -257,12 +257,12 @@
     .locals 2
     .param p1, "index"    # I
 
-    .line 254
+    .line 239
     iget-object v0, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mTaskLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 255
+    .line 240
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mPendingTask:Ljava/util/ArrayList;
 
@@ -272,19 +272,19 @@
 
     if-lez v1, :cond_0
 
-    .line 256
+    .line 241
     iget-object v1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mPendingTask:Ljava/util/ArrayList;
 
     invoke-virtual {v1, p1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
-    .line 259
+    .line 244
     :cond_0
     monitor-exit v0
 
-    .line 260
+    .line 245
     return-void
 
-    .line 259
+    .line 244
     :catchall_0
     move-exception v1
 
@@ -299,22 +299,22 @@
     .locals 2
     .param p1, "state"    # I
 
-    .line 236
+    .line 221
     iget-object v0, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mStateLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 238
+    .line 223
     :try_start_0
     iput p1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mState:I
 
-    .line 239
+    .line 224
     monitor-exit v0
 
-    .line 240
+    .line 225
     return-void
 
-    .line 239
+    .line 224
     :catchall_0
     move-exception v1
 
@@ -329,27 +329,27 @@
     .locals 1
     .param p1, "state"    # I
 
-    .line 352
+    .line 337
     packed-switch p1, :pswitch_data_0
 
-    .line 360
+    .line 345
     const-string v0, "UNKNOWN_STATE"
 
     return-object v0
 
-    .line 358
+    .line 343
     :pswitch_0
     const-string v0, "STATE_DONE"
 
     return-object v0
 
-    .line 356
+    .line 341
     :pswitch_1
     const-string v0, "STATE_DOING"
 
     return-object v0
 
-    .line 354
+    .line 339
     :pswitch_2
     const-string v0, "STATE_NO_PENDING"
 
@@ -371,37 +371,37 @@
     .locals 2
     .param p1, "task"    # Lcom/mediatek/ims/MtkSuppServExt$Task;
 
-    .line 219
+    .line 204
     iget-object v0, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mTaskLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 221
+    .line 206
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mPendingTask:Ljava/util/ArrayList;
 
     invoke-virtual {v1, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 222
+    .line 207
     monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 224
+    .line 209
     const/4 v0, 0x1
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v0
 
-    .line 225
+    .line 210
     .local v0, "msg":Landroid/os/Message;
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 226
+    .line 211
     return-void
 
-    .line 222
+    .line 207
     .end local v0    # "msg":Landroid/os/Message;
     :catchall_0
     move-exception v1
@@ -417,24 +417,24 @@
 .method public clearPendingTask()V
     .locals 2
 
-    .line 263
+    .line 248
     iget-object v0, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mTaskLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 264
+    .line 249
     :try_start_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->mPendingTask:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
 
-    .line 265
+    .line 250
     monitor-exit v0
 
-    .line 266
+    .line 251
     return-void
 
-    .line 265
+    .line 250
     :catchall_0
     move-exception v1
 
@@ -448,24 +448,24 @@
 .method public exec()V
     .locals 8
 
-    .line 269
+    .line 254
     invoke-direct {p0}, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->getCurrentPendingTask()Lcom/mediatek/ims/MtkSuppServExt$Task;
 
     move-result-object v0
 
-    .line 270
+    .line 255
     .local v0, "task":Lcom/mediatek/ims/MtkSuppServExt$Task;
     const/4 v1, 0x0
 
     if-nez v0, :cond_0
 
-    .line 271
+    .line 256
     invoke-direct {p0, v1}, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->setState(I)V
 
-    .line 273
+    .line 258
     return-void
 
-    .line 276
+    .line 261
     :cond_0
     invoke-direct {p0}, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->getState()I
 
@@ -475,19 +475,19 @@
 
     if-ne v2, v3, :cond_1
 
-    .line 277
+    .line 262
     return-void
 
-    .line 280
+    .line 265
     :cond_1
     invoke-direct {p0, v3}, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->setState(I)V
 
-    .line 281
+    .line 266
     invoke-virtual {v0}, Lcom/mediatek/ims/MtkSuppServExt$Task;->getTaskId()I
 
     move-result v2
 
-    .line 282
+    .line 267
     .local v2, "taskId":I
     invoke-static {}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$sfgetVDBG()Z
 
@@ -495,7 +495,7 @@
 
     if-eqz v4, :cond_2
 
-    .line 283
+    .line 268
     iget-object v4, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/MtkSuppServExt$Task;->toString()Ljava/lang/String;
@@ -504,18 +504,18 @@
 
     invoke-static {v4, v5}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$mlogd(Lcom/mediatek/ims/MtkSuppServExt;Ljava/lang/String;)V
 
-    .line 286
+    .line 271
     :cond_2
     packed-switch v2, :pswitch_data_0
 
-    .line 329
+    .line 314
     iget-object v1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-static {v1}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$mtaskDone(Lcom/mediatek/ims/MtkSuppServExt;)V
 
     goto/16 :goto_0
 
-    .line 314
+    .line 299
     :pswitch_0
     iget-object v1, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
@@ -523,13 +523,13 @@
 
     move-result v1
 
-    .line 315
+    .line 300
     .local v1, "currentUtStatus":I
     invoke-virtual {v0}, Lcom/mediatek/ims/MtkSuppServExt$Task;->getExtraInt()I
 
     move-result v4
 
-    .line 316
+    .line 301
     .local v4, "newUtStatus":I
     iget-object v5, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
@@ -563,29 +563,29 @@
 
     invoke-static {v5, v6}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$mlogd(Lcom/mediatek/ims/MtkSuppServExt;Ljava/lang/String;)V
 
-    .line 319
+    .line 304
     if-eq v1, v4, :cond_3
 
-    .line 320
+    .line 305
     iget-object v5, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-static {v5, v4}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$msetUtCapabilityToSettings(Lcom/mediatek/ims/MtkSuppServExt;I)V
 
-    .line 323
+    .line 308
     :cond_3
     iget-object v5, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-static {v5, v3}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$fputmQueryXcapDone(Lcom/mediatek/ims/MtkSuppServExt;Z)V
 
-    .line 325
+    .line 310
     iget-object v3, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-static {v3}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$mtaskDone(Lcom/mediatek/ims/MtkSuppServExt;)V
 
-    .line 326
+    .line 311
     goto :goto_0
 
-    .line 298
+    .line 283
     .end local v1    # "currentUtStatus":I
     .end local v4    # "newUtStatus":I
     :pswitch_1
@@ -595,13 +595,13 @@
 
     move-result v1
 
-    .line 299
+    .line 284
     .local v1, "currentVolteStatus":I
     invoke-virtual {v0}, Lcom/mediatek/ims/MtkSuppServExt$Task;->getExtraInt()I
 
     move-result v4
 
-    .line 300
+    .line 285
     .local v4, "newVolteStatus":I
     iget-object v5, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
@@ -635,29 +635,29 @@
 
     invoke-static {v5, v6}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$mlogd(Lcom/mediatek/ims/MtkSuppServExt;Ljava/lang/String;)V
 
-    .line 303
+    .line 288
     if-eq v1, v4, :cond_4
 
-    .line 304
+    .line 289
     iget-object v5, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-static {v5, v4}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$msetVolteSubscriptionToSettings(Lcom/mediatek/ims/MtkSuppServExt;I)V
 
-    .line 307
+    .line 292
     :cond_4
     iget-object v5, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-static {v5, v3}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$fputmQueryXcapDone(Lcom/mediatek/ims/MtkSuppServExt;Z)V
 
-    .line 309
+    .line 294
     iget-object v3, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-static {v3}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$mtaskDone(Lcom/mediatek/ims/MtkSuppServExt;)V
 
-    .line 310
+    .line 295
     goto :goto_0
 
-    .line 288
+    .line 273
     .end local v1    # "currentVolteStatus":I
     .end local v4    # "newVolteStatus":I
     :pswitch_2
@@ -665,28 +665,28 @@
 
     invoke-static {v3, v1}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$fputmQueryXcapDone(Lcom/mediatek/ims/MtkSuppServExt;Z)V
 
-    .line 291
+    .line 276
     :pswitch_3
     invoke-virtual {v0}, Lcom/mediatek/ims/MtkSuppServExt$Task;->getExtraBoolean()Z
 
     move-result v1
 
-    .line 292
+    .line 277
     .local v1, "force":Z
     invoke-virtual {v0}, Lcom/mediatek/ims/MtkSuppServExt$Task;->getExtraMsg()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 293
+    .line 278
     .local v3, "extraMsg":Ljava/lang/String;
     iget-object v4, p0, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->this$0:Lcom/mediatek/ims/MtkSuppServExt;
 
     invoke-static {v4, v1, v3}, Lcom/mediatek/ims/MtkSuppServExt;->-$$Nest$mstartHandleXcapQueryProcess(Lcom/mediatek/ims/MtkSuppServExt;ZLjava/lang/String;)V
 
-    .line 294
+    .line 279
     nop
 
-    .line 333
+    .line 318
     .end local v1    # "force":Z
     .end local v3    # "extraMsg":Ljava/lang/String;
     :goto_0
@@ -707,29 +707,29 @@
     .locals 1
     .param p1, "msg"    # Landroid/os/Message;
 
-    .line 339
+    .line 324
     iget v0, p1, Landroid/os/Message;->what:I
 
     packed-switch v0, :pswitch_data_0
 
     goto :goto_0
 
-    .line 341
+    .line 326
     :pswitch_0
     const/4 v0, 0x0
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->removePendingTask(I)V
 
-    .line 342
+    .line 327
     const/4 v0, 0x2
 
     invoke-direct {p0, v0}, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->setState(I)V
 
-    .line 346
+    .line 331
     :pswitch_1
     invoke-virtual {p0}, Lcom/mediatek/ims/MtkSuppServExt$SuppServTaskDriven;->exec()V
 
-    .line 349
+    .line 334
     :goto_0
     return-void
 

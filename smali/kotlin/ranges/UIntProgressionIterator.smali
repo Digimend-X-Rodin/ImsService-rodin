@@ -44,7 +44,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -68,13 +68,13 @@
     .param p2, "last"    # I
     .param p3, "step"    # I
 
-    .line 125
+    .line 123
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 126
+    .line 124
     iput p2, p0, Lkotlin/ranges/UIntProgressionIterator;->finalElement:I
 
-    .line 127
+    .line 125
     const/4 v0, 0x1
 
     const/4 v1, 0x0
@@ -101,14 +101,14 @@
     :goto_1
     iput-boolean v0, p0, Lkotlin/ranges/UIntProgressionIterator;->hasNext:Z
 
-    .line 128
+    .line 126
     invoke-static {p3}, Lkotlin/UInt;->constructor-impl(I)I
 
     move-result v0
 
     iput v0, p0, Lkotlin/ranges/UIntProgressionIterator;->step:I
 
-    .line 129
+    .line 127
     iget-boolean v0, p0, Lkotlin/ranges/UIntProgressionIterator;->hasNext:Z
 
     if-eqz v0, :cond_2
@@ -123,7 +123,7 @@
     :goto_2
     iput v0, p0, Lkotlin/ranges/UIntProgressionIterator;->next:I
 
-    .line 125
+    .line 123
     return-void
 .end method
 
@@ -140,7 +140,7 @@
 .method public hasNext()Z
     .locals 1
 
-    .line 131
+    .line 129
     iget-boolean v0, p0, Lkotlin/ranges/UIntProgressionIterator;->hasNext:Z
 
     return v0
@@ -149,7 +149,7 @@
 .method public bridge synthetic next()Ljava/lang/Object;
     .locals 1
 
-    .line 124
+    .line 122
     invoke-virtual {p0}, Lkotlin/ranges/UIntProgressionIterator;->next-pVg5ArA()I
 
     move-result v0
@@ -164,28 +164,28 @@
 .method public next-pVg5ArA()I
     .locals 3
 
-    .line 134
+    .line 132
     iget v0, p0, Lkotlin/ranges/UIntProgressionIterator;->next:I
 
-    .line 135
+    .line 133
     .local v0, "value":I
     iget v1, p0, Lkotlin/ranges/UIntProgressionIterator;->finalElement:I
 
     if-ne v0, v1, :cond_1
 
-    .line 136
+    .line 134
     iget-boolean v1, p0, Lkotlin/ranges/UIntProgressionIterator;->hasNext:Z
 
     if-eqz v1, :cond_0
 
-    .line 137
+    .line 135
     const/4 v1, 0x0
 
     iput-boolean v1, p0, Lkotlin/ranges/UIntProgressionIterator;->hasNext:Z
 
     goto :goto_0
 
-    .line 136
+    .line 134
     :cond_0
     new-instance v1, Ljava/util/NoSuchElementException;
 
@@ -193,7 +193,7 @@
 
     throw v1
 
-    .line 139
+    .line 137
     :cond_1
     iget v1, p0, Lkotlin/ranges/UIntProgressionIterator;->next:I
 
@@ -207,7 +207,7 @@
 
     iput v1, p0, Lkotlin/ranges/UIntProgressionIterator;->next:I
 
-    .line 141
+    .line 139
     :goto_0
     return v0
 .end method

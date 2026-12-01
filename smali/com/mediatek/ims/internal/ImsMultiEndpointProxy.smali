@@ -24,8 +24,6 @@
 
 .field private mHandler:Landroid/os/Handler;
 
-.field private mListener:Lcom/android/ims/internal/IImsExternalCallStateListener;
-
 .field private mReceiver:Lcom/mediatek/ims/internal/DialogEventPackageReceiver;
 
 
@@ -52,11 +50,6 @@
 
     .line 36
     invoke-direct {p0}, Landroid/telephony/ims/stub/ImsMultiEndpointImplBase;-><init>()V
-
-    .line 26
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lcom/mediatek/ims/internal/ImsMultiEndpointProxy;->mListener:Lcom/android/ims/internal/IImsExternalCallStateListener;
 
     .line 53
     new-instance v0, Lcom/mediatek/ims/internal/ImsMultiEndpointProxy$2;

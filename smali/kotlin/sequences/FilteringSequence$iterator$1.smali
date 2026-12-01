@@ -58,7 +58,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -109,10 +109,10 @@
 
     iput-object p1, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->this$0:Lkotlin/sequences/FilteringSequence;
 
-    .line 163
+    .line 196
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 164
+    .line 197
     invoke-static {p1}, Lkotlin/sequences/FilteringSequence;->access$getSequence$p(Lkotlin/sequences/FilteringSequence;)Lkotlin/sequences/Sequence;
 
     move-result-object v0
@@ -123,19 +123,19 @@
 
     iput-object v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
-    .line 165
+    .line 198
     const/4 v0, -0x1
 
     iput v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
-    .line 163
+    .line 196
     return-void
 .end method
 
 .method private final calcNext()V
     .locals 3
 
-    .line 169
+    .line 202
     nop
 
     :cond_0
@@ -147,14 +147,14 @@
 
     if-eqz v0, :cond_1
 
-    .line 170
+    .line 203
     iget-object v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v0
 
-    .line 171
+    .line 204
     .local v0, "item":Ljava/lang/Object;
     iget-object v1, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->this$0:Lkotlin/sequences/FilteringSequence;
 
@@ -180,25 +180,25 @@
 
     if-ne v1, v2, :cond_0
 
-    .line 172
+    .line 205
     iput-object v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
-    .line 173
+    .line 206
     const/4 v1, 0x1
 
     iput v1, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
-    .line 174
+    .line 207
     return-void
 
-    .line 177
+    .line 210
     .end local v0    # "item":Ljava/lang/Object;
     :cond_1
     const/4 v0, 0x0
 
     iput v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
-    .line 178
+    .line 211
     return-void
 .end method
 
@@ -214,7 +214,7 @@
         }
     .end annotation
 
-    .line 164
+    .line 197
     iget-object v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->iterator:Ljava/util/Iterator;
 
     return-object v0
@@ -228,7 +228,7 @@
         }
     .end annotation
 
-    .line 166
+    .line 199
     iget-object v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
     return-object v0
@@ -237,7 +237,7 @@
 .method public final getNextState()I
     .locals 1
 
-    .line 165
+    .line 198
     iget v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
     return v0
@@ -246,17 +246,17 @@
 .method public hasNext()Z
     .locals 2
 
-    .line 193
+    .line 226
     iget v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
     const/4 v1, -0x1
 
     if-ne v0, v1, :cond_0
 
-    .line 194
+    .line 227
     invoke-direct {p0}, Lkotlin/sequences/FilteringSequence$iterator$1;->calcNext()V
 
-    .line 195
+    .line 228
     :cond_0
     iget v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
@@ -281,38 +281,38 @@
         }
     .end annotation
 
-    .line 181
+    .line 214
     iget v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
     const/4 v1, -0x1
 
     if-ne v0, v1, :cond_0
 
-    .line 182
+    .line 215
     invoke-direct {p0}, Lkotlin/sequences/FilteringSequence$iterator$1;->calcNext()V
 
-    .line 183
+    .line 216
     :cond_0
     iget v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
     if-eqz v0, :cond_1
 
-    .line 185
+    .line 218
     iget-object v0, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
-    .line 186
+    .line 219
     .local v0, "result":Ljava/lang/Object;
     const/4 v2, 0x0
 
     iput-object v2, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
-    .line 187
+    .line 220
     iput v1, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
-    .line 189
+    .line 222
     return-object v0
 
-    .line 184
+    .line 217
     .end local v0    # "result":Ljava/lang/Object;
     :cond_1
     new-instance v0, Ljava/util/NoSuchElementException;
@@ -343,7 +343,7 @@
         }
     .end annotation
 
-    .line 166
+    .line 199
     iput-object p1, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
     return-void
@@ -353,7 +353,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 165
+    .line 198
     iput p1, p0, Lkotlin/sequences/FilteringSequence$iterator$1;->nextState:I
 
     return-void

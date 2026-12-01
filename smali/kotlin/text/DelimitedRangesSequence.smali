@@ -45,7 +45,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -106,22 +106,22 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1183
+    .line 1200
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 1184
+    .line 1201
     iput-object p1, p0, Lkotlin/text/DelimitedRangesSequence;->input:Ljava/lang/CharSequence;
 
-    .line 1185
+    .line 1202
     iput p2, p0, Lkotlin/text/DelimitedRangesSequence;->startIndex:I
 
-    .line 1186
+    .line 1203
     iput p3, p0, Lkotlin/text/DelimitedRangesSequence;->limit:I
 
-    .line 1187
+    .line 1204
     iput-object p4, p0, Lkotlin/text/DelimitedRangesSequence;->getNextMatch:Lkotlin/jvm/functions/Function2;
 
-    .line 1183
+    .line 1200
     return-void
 .end method
 
@@ -129,7 +129,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/text/DelimitedRangesSequence;
 
-    .line 1183
+    .line 1200
     iget-object v0, p0, Lkotlin/text/DelimitedRangesSequence;->getNextMatch:Lkotlin/jvm/functions/Function2;
 
     return-object v0
@@ -139,7 +139,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/text/DelimitedRangesSequence;
 
-    .line 1183
+    .line 1200
     iget-object v0, p0, Lkotlin/text/DelimitedRangesSequence;->input:Ljava/lang/CharSequence;
 
     return-object v0
@@ -149,7 +149,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/text/DelimitedRangesSequence;
 
-    .line 1183
+    .line 1200
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence;->limit:I
 
     return v0
@@ -159,7 +159,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/text/DelimitedRangesSequence;
 
-    .line 1183
+    .line 1200
     iget v0, p0, Lkotlin/text/DelimitedRangesSequence;->startIndex:I
 
     return v0
@@ -178,13 +178,13 @@
         }
     .end annotation
 
-    .line 1190
+    .line 1207
     new-instance v0, Lkotlin/text/DelimitedRangesSequence$iterator$1;
 
     invoke-direct {v0, p0}, Lkotlin/text/DelimitedRangesSequence$iterator$1;-><init>(Lkotlin/text/DelimitedRangesSequence;)V
 
     check-cast v0, Ljava/util/Iterator;
 
-    .line 1238
+    .line 1255
     return-object v0
 .end method

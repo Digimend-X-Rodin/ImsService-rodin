@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nConsole.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Console.kt\nkotlin/io/LineReader\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,299:1\n1#2:300\n*E\n"
+    value = "SMAP\nConsole.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Console.kt\nkotlin/io/LineReader\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,302:1\n1#2:303\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -55,7 +55,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -92,19 +92,19 @@
 
     sput-object v0, Lkotlin/io/LineReader;->INSTANCE:Lkotlin/io/LineReader;
 
-    .line 177
+    .line 180
     const/16 v0, 0x20
 
     new-array v1, v0, [B
 
     sput-object v1, Lkotlin/io/LineReader;->bytes:[B
 
-    .line 178
+    .line 181
     new-array v0, v0, [C
 
     sput-object v0, Lkotlin/io/LineReader;->chars:[C
 
-    .line 179
+    .line 182
     sget-object v0, Lkotlin/io/LineReader;->bytes:[B
 
     invoke-static {v0}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
@@ -117,7 +117,7 @@
 
     sput-object v0, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
-    .line 180
+    .line 183
     sget-object v0, Lkotlin/io/LineReader;->chars:[C
 
     invoke-static {v0}, Ljava/nio/CharBuffer;->wrap([C)Ljava/nio/CharBuffer;
@@ -128,7 +128,7 @@
 
     sput-object v0, Lkotlin/io/LineReader;->charBuf:Ljava/nio/CharBuffer;
 
-    .line 181
+    .line 184
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -141,7 +141,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 173
+    .line 176
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -150,28 +150,28 @@
 .method private final compactBytes()I
     .locals 6
 
-    .line 257
+    .line 260
     sget-object v0, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
     .local v0, "$this$compactBytes_u24lambda_u241":Ljava/nio/ByteBuffer;
     const/4 v1, 0x0
 
-    .line 258
+    .line 261
     .local v1, "$i$a$-with-LineReader$compactBytes$1":I
     invoke-virtual {v0}, Ljava/nio/ByteBuffer;->compact()Ljava/nio/ByteBuffer;
 
-    .line 259
+    .line 262
     invoke-virtual {v0}, Ljava/nio/ByteBuffer;->position()I
 
     move-result v2
 
     move v3, v2
 
-    .line 300
+    .line 303
     .local v3, "it":I
     const/4 v4, 0x0
 
-    .line 259
+    .line 262
     .local v4, "$i$a$-also-LineReader$compactBytes$1$1":I
     const/4 v5, 0x0
 
@@ -186,13 +186,13 @@
     .locals 6
     .param p1, "endOfInput"    # Z
 
-    .line 240
+    .line 243
     nop
 
     :goto_0
     nop
 
-    .line 241
+    .line 244
     sget-object v0, Lkotlin/io/LineReader;->decoder:Ljava/nio/charset/CharsetDecoder;
 
     if-nez v0, :cond_0
@@ -216,7 +216,7 @@
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 242
+    .line 245
     .local v0, "coderResult":Ljava/nio/charset/CoderResult;
     invoke-virtual {v0}, Ljava/nio/charset/CoderResult;->isError()Z
 
@@ -224,13 +224,13 @@
 
     if-eqz v1, :cond_1
 
-    .line 243
+    .line 246
     invoke-direct {p0}, Lkotlin/io/LineReader;->resetAll()V
 
-    .line 244
+    .line 247
     invoke-virtual {v0}, Ljava/nio/charset/CoderResult;->throwException()V
 
-    .line 246
+    .line 249
     :cond_1
     sget-object v1, Lkotlin/io/LineReader;->charBuf:Ljava/nio/CharBuffer;
 
@@ -238,7 +238,7 @@
 
     move-result v1
 
-    .line 247
+    .line 250
     .local v1, "nChars":I
     invoke-virtual {v0}, Ljava/nio/charset/CoderResult;->isOverflow()Z
 
@@ -248,7 +248,7 @@
 
     return v1
 
-    .line 249
+    .line 252
     :cond_2
     sget-object v2, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
 
@@ -260,19 +260,19 @@
 
     invoke-virtual {v2, v3, v5, v4}, Ljava/lang/StringBuilder;->append([CII)Ljava/lang/StringBuilder;
 
-    .line 250
+    .line 253
     sget-object v2, Lkotlin/io/LineReader;->charBuf:Ljava/nio/CharBuffer;
 
     invoke-virtual {v2, v5}, Ljava/nio/CharBuffer;->position(I)Ljava/nio/Buffer;
 
-    .line 251
+    .line 254
     sget-object v2, Lkotlin/io/LineReader;->charBuf:Ljava/nio/CharBuffer;
 
     const/16 v3, 0x20
 
     invoke-virtual {v2, v3}, Ljava/nio/CharBuffer;->limit(I)Ljava/nio/Buffer;
 
-    .line 252
+    .line 255
     sget-object v2, Lkotlin/io/LineReader;->charBuf:Ljava/nio/CharBuffer;
 
     sget-object v3, Lkotlin/io/LineReader;->chars:[C
@@ -291,17 +291,17 @@
     .param p1, "nBytes"    # I
     .param p2, "nChars"    # I
 
-    .line 264
+    .line 267
     sget-object v0, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
     invoke-virtual {v0, p1}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
 
-    .line 265
+    .line 268
     sget-object v0, Lkotlin/io/LineReader;->charBuf:Ljava/nio/CharBuffer;
 
     invoke-virtual {v0, p2}, Ljava/nio/CharBuffer;->position(I)Ljava/nio/Buffer;
 
-    .line 266
+    .line 269
     const/4 v0, 0x1
 
     invoke-direct {p0, v0}, Lkotlin/io/LineReader;->decode(Z)I
@@ -313,7 +313,7 @@
     .local v1, "it":I
     const/4 v2, 0x0
 
-    .line 268
+    .line 271
     .local v2, "$i$a$-also-LineReader$decodeEndOfInput$1":I
     sget-object v3, Lkotlin/io/LineReader;->decoder:Ljava/nio/charset/CharsetDecoder;
 
@@ -328,17 +328,17 @@
     :cond_0
     invoke-virtual {v3}, Ljava/nio/charset/CharsetDecoder;->reset()Ljava/nio/charset/CharsetDecoder;
 
-    .line 269
+    .line 272
     sget-object v3, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
     const/4 v4, 0x0
 
     invoke-virtual {v3, v4}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    .line 270
+    .line 273
     nop
 
-    .line 266
+    .line 269
     .end local v1    # "it":I
     .end local v2    # "$i$a$-also-LineReader$decodeEndOfInput$1":I
     return v0
@@ -347,7 +347,7 @@
 .method private final resetAll()V
     .locals 2
 
-    .line 288
+    .line 291
     sget-object v0, Lkotlin/io/LineReader;->decoder:Ljava/nio/charset/CharsetDecoder;
 
     if-nez v0, :cond_0
@@ -361,38 +361,38 @@
     :cond_0
     invoke-virtual {v0}, Ljava/nio/charset/CharsetDecoder;->reset()Ljava/nio/charset/CharsetDecoder;
 
-    .line 289
+    .line 292
     sget-object v0, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
     const/4 v1, 0x0
 
     invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    .line 290
+    .line 293
     sget-object v0, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->setLength(I)V
 
-    .line 291
+    .line 294
     return-void
 .end method
 
 .method private final trimStringBuilder()V
     .locals 2
 
-    .line 295
+    .line 298
     sget-object v0, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
 
     const/16 v1, 0x20
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->setLength(I)V
 
-    .line 296
+    .line 299
     sget-object v0, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->trimToSize()V
 
-    .line 297
+    .line 300
     return-void
 .end method
 
@@ -400,36 +400,40 @@
     .locals 5
     .param p1, "charset"    # Ljava/nio/charset/Charset;
 
-    .line 275
+    .line 278
     invoke-virtual {p1}, Ljava/nio/charset/Charset;->newDecoder()Ljava/nio/charset/CharsetDecoder;
 
     move-result-object v0
 
+    const-string v1, "newDecoder(...)"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
     sput-object v0, Lkotlin/io/LineReader;->decoder:Ljava/nio/charset/CharsetDecoder;
 
-    .line 277
+    .line 280
     sget-object v0, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
     invoke-virtual {v0}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
-    .line 278
+    .line 281
     sget-object v0, Lkotlin/io/LineReader;->charBuf:Ljava/nio/CharBuffer;
 
     invoke-virtual {v0}, Ljava/nio/CharBuffer;->clear()Ljava/nio/Buffer;
 
-    .line 279
+    .line 282
     sget-object v0, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
     const/16 v1, 0xa
 
     invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;
 
-    .line 280
+    .line 283
     sget-object v0, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
     invoke-virtual {v0}, Ljava/nio/ByteBuffer;->flip()Ljava/nio/Buffer;
 
-    .line 281
+    .line 284
     sget-object v0, Lkotlin/io/LineReader;->decoder:Ljava/nio/charset/CharsetDecoder;
 
     if-nez v0, :cond_0
@@ -449,7 +453,7 @@
 
     invoke-virtual {v0, v2, v3, v4}, Ljava/nio/charset/CharsetDecoder;->decode(Ljava/nio/ByteBuffer;Ljava/nio/CharBuffer;Z)Ljava/nio/charset/CoderResult;
 
-    .line 282
+    .line 285
     sget-object v0, Lkotlin/io/LineReader;->charBuf:Ljava/nio/CharBuffer;
 
     invoke-virtual {v0}, Ljava/nio/CharBuffer;->position()I
@@ -473,10 +477,10 @@
     :cond_1
     sput-boolean v4, Lkotlin/io/LineReader;->directEOL:Z
 
-    .line 283
+    .line 286
     invoke-direct {p0}, Lkotlin/io/LineReader;->resetAll()V
 
-    .line 284
+    .line 287
     return-void
 .end method
 
@@ -498,7 +502,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 191
+    .line 194
     sget-object v0, Lkotlin/io/LineReader;->decoder:Ljava/nio/charset/CharsetDecoder;
 
     const/4 v1, 0x0
@@ -530,25 +534,25 @@
     :cond_1
     invoke-direct {p0, p2}, Lkotlin/io/LineReader;->updateCharset(Ljava/nio/charset/Charset;)V
 
-    .line 192
+    .line 195
     :cond_2
     const/4 v0, 0x0
 
-    .line 193
+    .line 196
     .local v0, "nBytes":I
     const/4 v2, 0x0
 
-    .line 194
+    .line 197
     .local v2, "nChars":I
     :goto_0
     nop
 
-    .line 195
+    .line 198
     invoke-virtual {p1}, Ljava/io/InputStream;->read()I
 
     move-result v3
 
-    .line 196
+    .line 199
     .local v3, "readByte":I
     const/16 v4, 0x20
 
@@ -562,7 +566,7 @@
 
     if-ne v3, v6, :cond_5
 
-    .line 198
+    .line 201
     sget-object v6, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
 
     check-cast v6, Ljava/lang/CharSequence;
@@ -589,12 +593,12 @@
 
     if-nez v2, :cond_4
 
-    .line 199
+    .line 202
     monitor-exit p0
 
     return-object v1
 
-    .line 201
+    .line 204
     .restart local p0    # "this":Lkotlin/io/LineReader;
     :cond_4
     :try_start_1
@@ -602,12 +606,12 @@
 
     move-result v1
 
-    .line 202
+    .line 205
     .end local v2    # "nChars":I
     .local v1, "nChars":I
     goto :goto_3
 
-    .line 205
+    .line 208
     .end local v1    # "nChars":I
     .end local p0    # "this":Lkotlin/io/LineReader;
     .restart local v2    # "nChars":I
@@ -622,7 +626,7 @@
 
     aput-byte v10, v6, v0
 
-    .line 208
+    .line 211
     if-eq v3, v5, :cond_7
 
     if-eq v9, v4, :cond_7
@@ -638,26 +642,26 @@
 
     goto :goto_0
 
-    .line 210
+    .line 213
     :cond_7
     :goto_2
     sget-object v0, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
     invoke-virtual {v0, v9}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
 
-    .line 211
+    .line 214
     sget-object v0, Lkotlin/io/LineReader;->charBuf:Ljava/nio/CharBuffer;
 
     invoke-virtual {v0, v2}, Ljava/nio/CharBuffer;->position(I)Ljava/nio/Buffer;
 
-    .line 212
+    .line 215
     invoke-direct {p0, v8}, Lkotlin/io/LineReader;->decode(Z)I
 
     move-result v0
 
     move v2, v0
 
-    .line 214
+    .line 217
     if-lez v2, :cond_c
 
     sget-object v0, Lkotlin/io/LineReader;->chars:[C
@@ -668,17 +672,17 @@
 
     if-ne v0, v5, :cond_c
 
-    .line 215
+    .line 218
     sget-object v0, Lkotlin/io/LineReader;->byteBuf:Ljava/nio/ByteBuffer;
 
     invoke-virtual {v0, v8}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    .line 216
+    .line 219
     move v1, v2
 
     move v0, v9
 
-    .line 223
+    .line 226
     .end local v2    # "nChars":I
     .end local v3    # "readByte":I
     .end local v9    # "nBytes":I
@@ -695,10 +699,10 @@
 
     if-ne v2, v5, :cond_8
 
-    .line 224
+    .line 227
     add-int/lit8 v1, v1, -0x1
 
-    .line 225
+    .line 228
     if-lez v1, :cond_8
 
     sget-object v2, Lkotlin/io/LineReader;->chars:[C
@@ -713,7 +717,7 @@
 
     add-int/lit8 v1, v1, -0x1
 
-    .line 228
+    .line 231
     :cond_8
     sget-object v2, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
 
@@ -745,7 +749,7 @@
 
     return-object v2
 
-    .line 230
+    .line 233
     :cond_a
     :try_start_2
     sget-object v2, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
@@ -754,7 +758,7 @@
 
     invoke-virtual {v2, v3, v8, v1}, Ljava/lang/StringBuilder;->append([CII)Ljava/lang/StringBuilder;
 
-    .line 232
+    .line 235
     sget-object v2, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
 
     invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
@@ -765,7 +769,7 @@
 
     invoke-static {v2, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 233
+    .line 236
     .local v2, "result":Ljava/lang/String;
     sget-object v3, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
 
@@ -777,7 +781,7 @@
 
     invoke-direct {p0}, Lkotlin/io/LineReader;->trimStringBuilder()V
 
-    .line 234
+    .line 237
     :cond_b
     sget-object v3, Lkotlin/io/LineReader;->sb:Ljava/lang/StringBuilder;
 
@@ -785,12 +789,12 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 235
+    .line 238
     monitor-exit p0
 
     return-object v2
 
-    .line 219
+    .line 222
     .end local v0    # "nBytes":I
     .end local v1    # "nChars":I
     .local v2, "nChars":I
@@ -807,7 +811,7 @@
     .restart local v0    # "nBytes":I
     goto/16 :goto_0
 
-    .line 190
+    .line 193
     .end local v0    # "nBytes":I
     .end local v2    # "nChars":I
     .end local p1    # "inputStream":Ljava/io/InputStream;

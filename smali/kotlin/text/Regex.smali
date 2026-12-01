@@ -15,12 +15,12 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nRegex.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Regex.kt\nkotlin/text/Regex\n+ 2 Regex.kt\nkotlin/text/RegexKt\n+ 3 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,397:1\n22#2,3:398\n1#3:401\n*S KotlinDebug\n*F\n+ 1 Regex.kt\nkotlin/text/Regex\n*L\n103#1:398,3\n*E\n"
+    value = "SMAP\nRegex.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Regex.kt\nkotlin/text/Regex\n+ 2 Regex.kt\nkotlin/text/RegexKt\n+ 3 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,404:1\n24#2,3:405\n1#3:408\n*S KotlinDebug\n*F\n+ 1 Regex.kt\nkotlin/text/Regex\n*L\n105#1:405,3\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
     d1 = {
-        "\u0000h\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\"\n\u0002\u0008\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\r\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0007\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010 \n\u0002\u0008\u0005\n\u0002\u0010\u0000\n\u0002\u0008\u0003\u0018\u0000 22\u00060\u0001j\u0002`\u0002:\u000212B\u0011\u0008\u0001\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\u0005\u0010\u0006B\u0011\u0008\u0016\u0012\u0006\u0010\u0007\u001a\u00020\u0008\u00a2\u0006\u0004\u0008\u0005\u0010\tB\u0019\u0008\u0016\u0012\u0006\u0010\u0007\u001a\u00020\u0008\u0012\u0006\u0010\n\u001a\u00020\u000b\u00a2\u0006\u0004\u0008\u0005\u0010\u000cB\u001f\u0008\u0016\u0012\u0006\u0010\u0007\u001a\u00020\u0008\u0012\u000c\u0010\r\u001a\u0008\u0012\u0004\u0012\u00020\u000b0\u000e\u00a2\u0006\u0004\u0008\u0005\u0010\u000fJ\u0011\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u0018H\u0086\u0004J\u000e\u0010\u0019\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u0018J\u001a\u0010\u001a\u001a\u0004\u0018\u00010\u001b2\u0006\u0010\u0017\u001a\u00020\u00182\u0008\u0008\u0002\u0010\u001c\u001a\u00020\u001dJ\u001e\u0010\u001e\u001a\u0008\u0012\u0004\u0012\u00020\u001b0\u001f2\u0006\u0010\u0017\u001a\u00020\u00182\u0008\u0008\u0002\u0010\u001c\u001a\u00020\u001dJ\u0010\u0010 \u001a\u0004\u0018\u00010\u001b2\u0006\u0010\u0017\u001a\u00020\u0018J\u001a\u0010!\u001a\u0004\u0018\u00010\u001b2\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u001dH\u0007J\u0018\u0010#\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u001dH\u0007J\u0016\u0010$\u001a\u00020\u00082\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010%\u001a\u00020\u0008J\"\u0010$\u001a\u00020\u00082\u0006\u0010\u0017\u001a\u00020\u00182\u0012\u0010&\u001a\u000e\u0012\u0004\u0012\u00020\u001b\u0012\u0004\u0012\u00020\u00180\'J\u0016\u0010(\u001a\u00020\u00082\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010%\u001a\u00020\u0008J\u001e\u0010)\u001a\u0008\u0012\u0004\u0012\u00020\u00080*2\u0006\u0010\u0017\u001a\u00020\u00182\u0008\u0008\u0002\u0010+\u001a\u00020\u001dJ \u0010,\u001a\u0008\u0012\u0004\u0012\u00020\u00080\u001f2\u0006\u0010\u0017\u001a\u00020\u00182\u0008\u0008\u0002\u0010+\u001a\u00020\u001dH\u0007J\u0008\u0010-\u001a\u00020\u0008H\u0016J\u0006\u0010.\u001a\u00020\u0004J\u0008\u0010/\u001a\u000200H\u0002R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004\u00a2\u0006\u0002\n\u0000R\u0011\u0010\u0007\u001a\u00020\u00088F\u00a2\u0006\u0006\u001a\u0004\u0008\u0010\u0010\u0011R\u0016\u0010\u0012\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\u000eX\u0082\u000e\u00a2\u0006\u0002\n\u0000R\u0017\u0010\r\u001a\u0008\u0012\u0004\u0012\u00020\u000b0\u000e8F\u00a2\u0006\u0006\u001a\u0004\u0008\u0013\u0010\u0014\u00a8\u00063"
+        "\u0000r\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\"\n\u0002\u0008\u0007\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\r\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0007\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010 \n\u0002\u0008\u0005\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0018\u0000 52\u00060\u0001j\u0002`\u0002:\u000245B\u0011\u0008\u0001\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\u0005\u0010\u0006B\u0011\u0008\u0016\u0012\u0006\u0010\u0007\u001a\u00020\u0008\u00a2\u0006\u0004\u0008\u0005\u0010\tB\u0019\u0008\u0016\u0012\u0006\u0010\u0007\u001a\u00020\u0008\u0012\u0006\u0010\n\u001a\u00020\u000b\u00a2\u0006\u0004\u0008\u0005\u0010\u000cB\u001f\u0008\u0016\u0012\u0006\u0010\u0007\u001a\u00020\u0008\u0012\u000c\u0010\r\u001a\u0008\u0012\u0004\u0012\u00020\u000b0\u000e\u00a2\u0006\u0004\u0008\u0005\u0010\u000fJ\u0011\u0010\u0015\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u0018H\u0086\u0004J\u000e\u0010\u0019\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u0018J\u001a\u0010\u001a\u001a\u0004\u0018\u00010\u001b2\u0006\u0010\u0017\u001a\u00020\u00182\u0008\u0008\u0002\u0010\u001c\u001a\u00020\u001dJ\u001e\u0010\u001e\u001a\u0008\u0012\u0004\u0012\u00020\u001b0\u001f2\u0006\u0010\u0017\u001a\u00020\u00182\u0008\u0008\u0002\u0010\u001c\u001a\u00020\u001dJ\u0010\u0010 \u001a\u0004\u0018\u00010\u001b2\u0006\u0010\u0017\u001a\u00020\u0018J\u001a\u0010!\u001a\u0004\u0018\u00010\u001b2\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u001dH\u0007J\u0018\u0010#\u001a\u00020\u00162\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010\"\u001a\u00020\u001dH\u0007J\u0016\u0010$\u001a\u00020\u00082\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010%\u001a\u00020\u0008J\"\u0010$\u001a\u00020\u00082\u0006\u0010\u0017\u001a\u00020\u00182\u0012\u0010&\u001a\u000e\u0012\u0004\u0012\u00020\u001b\u0012\u0004\u0012\u00020\u00180\'J\u0016\u0010(\u001a\u00020\u00082\u0006\u0010\u0017\u001a\u00020\u00182\u0006\u0010%\u001a\u00020\u0008J\u001e\u0010)\u001a\u0008\u0012\u0004\u0012\u00020\u00080*2\u0006\u0010\u0017\u001a\u00020\u00182\u0008\u0008\u0002\u0010+\u001a\u00020\u001dJ \u0010,\u001a\u0008\u0012\u0004\u0012\u00020\u00080\u001f2\u0006\u0010\u0017\u001a\u00020\u00182\u0008\u0008\u0002\u0010+\u001a\u00020\u001dH\u0007J\u0008\u0010-\u001a\u00020\u0008H\u0016J\u0006\u0010.\u001a\u00020\u0004J\u0008\u0010/\u001a\u000200H\u0002J\u0010\u00101\u001a\u0002022\u0006\u0010\u0017\u001a\u000203H\u0002R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082\u0004\u00a2\u0006\u0002\n\u0000R\u0011\u0010\u0007\u001a\u00020\u00088F\u00a2\u0006\u0006\u001a\u0004\u0008\u0010\u0010\u0011R\u0016\u0010\u0012\u001a\n\u0012\u0004\u0012\u00020\u000b\u0018\u00010\u000eX\u0082\u000e\u00a2\u0006\u0002\n\u0000R\u0017\u0010\r\u001a\u0008\u0012\u0004\u0012\u00020\u000b0\u000e8F\u00a2\u0006\u0006\u001a\u0004\u0008\u0013\u0010\u0014\u00a8\u00066"
     }
     d2 = {
         "Lkotlin/text/Regex;",
@@ -72,6 +72,9 @@
         "toPattern",
         "writeReplace",
         "",
+        "readObject",
+        "",
+        "Ljava/io/ObjectInputStream;",
         "Serialized",
         "Companion",
         "kotlin-stdlib"
@@ -79,7 +82,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -106,16 +109,6 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$zweQVC-WzxRML0p-0UTzjA1J6is(Lkotlin/text/Regex;Ljava/lang/CharSequence;I)Lkotlin/text/MatchResult;
-    .locals 0
-
-    invoke-static {p0, p1, p2}, Lkotlin/text/Regex;->findAll$lambda$1(Lkotlin/text/Regex;Ljava/lang/CharSequence;I)Lkotlin/text/MatchResult;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method static constructor <clinit>()V
     .locals 2
 
@@ -138,7 +131,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 88
+    .line 90
     invoke-static {p1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
     move-result-object v0
@@ -175,7 +168,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 94
+    .line 96
     sget-object v0, Lkotlin/text/Regex;->Companion:Lkotlin/text/Regex$Companion;
 
     move-object v1, p2
@@ -216,7 +209,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 91
+    .line 93
     sget-object v0, Lkotlin/text/Regex;->Companion:Lkotlin/text/Regex$Companion;
 
     invoke-virtual {p2}, Lkotlin/text/RegexOption;->getValue()I
@@ -248,13 +241,13 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 83
+    .line 85
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 84
+    .line 86
     iput-object p1, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
-    .line 83
+    .line 85
     return-void
 .end method
 
@@ -262,7 +255,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/text/Regex;
 
-    .line 81
+    .line 83
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     return-object v0
@@ -271,15 +264,15 @@
 .method public static synthetic find$default(Lkotlin/text/Regex;Ljava/lang/CharSequence;IILjava/lang/Object;)Lkotlin/text/MatchResult;
     .locals 0
 
-    .line 119
+    .line 121
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_0
 
-    .line 120
+    .line 122
     const/4 p2, 0x0
 
-    .line 119
+    .line 121
     :cond_0
     invoke-virtual {p0, p1, p2}, Lkotlin/text/Regex;->find(Ljava/lang/CharSequence;I)Lkotlin/text/MatchResult;
 
@@ -291,15 +284,15 @@
 .method public static synthetic findAll$default(Lkotlin/text/Regex;Ljava/lang/CharSequence;IILjava/lang/Object;)Lkotlin/sequences/Sequence;
     .locals 0
 
-    .line 130
+    .line 132
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_0
 
-    .line 131
+    .line 133
     const/4 p2, 0x0
 
-    .line 130
+    .line 132
     :cond_0
     invoke-virtual {p0, p1, p2}, Lkotlin/text/Regex;->findAll(Ljava/lang/CharSequence;I)Lkotlin/sequences/Sequence;
 
@@ -308,13 +301,13 @@
     return-object p0
 .end method
 
-.method private static final findAll$lambda$1(Lkotlin/text/Regex;Ljava/lang/CharSequence;I)Lkotlin/text/MatchResult;
+.method static final findAll$lambda$1(Lkotlin/text/Regex;Ljava/lang/CharSequence;I)Lkotlin/text/MatchResult;
     .locals 1
     .param p0, "this$0"    # Lkotlin/text/Regex;
     .param p1, "$input"    # Ljava/lang/CharSequence;
     .param p2, "$startIndex"    # I
 
-    .line 135
+    .line 137
     invoke-virtual {p0, p1, p2}, Lkotlin/text/Regex;->find(Ljava/lang/CharSequence;I)Lkotlin/text/MatchResult;
 
     move-result-object v0
@@ -322,18 +315,32 @@
     return-object v0
 .end method
 
+.method private final readObject(Ljava/io/ObjectInputStream;)V
+    .locals 2
+    .param p1, "input"    # Ljava/io/ObjectInputStream;
+
+    .line 313
+    new-instance v0, Ljava/io/InvalidObjectException;
+
+    const-string v1, "Deserialization is supported via proxy only"
+
+    invoke-direct {v0, v1}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
 .method public static synthetic split$default(Lkotlin/text/Regex;Ljava/lang/CharSequence;IILjava/lang/Object;)Ljava/util/List;
     .locals 0
 
-    .line 237
+    .line 243
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_0
 
-    .line 238
+    .line 244
     const/4 p2, 0x0
 
-    .line 237
+    .line 243
     :cond_0
     invoke-virtual {p0, p1, p2}, Lkotlin/text/Regex;->split(Ljava/lang/CharSequence;I)Ljava/util/List;
 
@@ -345,15 +352,15 @@
 .method public static synthetic splitToSequence$default(Lkotlin/text/Regex;Ljava/lang/CharSequence;IILjava/lang/Object;)Lkotlin/sequences/Sequence;
     .locals 0
 
-    .line 266
+    .line 272
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_0
 
-    .line 269
+    .line 274
     const/4 p2, 0x0
 
-    .line 266
+    .line 272
     :cond_0
     invoke-virtual {p0, p1, p2}, Lkotlin/text/Regex;->splitToSequence(Ljava/lang/CharSequence;I)Lkotlin/sequences/Sequence;
 
@@ -365,7 +372,7 @@
 .method private final writeReplace()Ljava/lang/Object;
     .locals 3
 
-    .line 306
+    .line 311
     new-instance v0, Lkotlin/text/Regex$Serialized;
 
     iget-object v1, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
@@ -399,7 +406,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 109
+    .line 111
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
@@ -422,7 +429,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 121
+    .line 123
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
@@ -459,7 +466,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 132
+    .line 134
     if-ltz p2, :cond_0
 
     invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
@@ -468,10 +475,10 @@
 
     if-gt p2, v0, :cond_0
 
-    .line 135
-    new-instance v0, Lkotlin/text/Regex$$ExternalSyntheticLambda0;
+    .line 137
+    new-instance v0, Lkotlin/text/Regex$$0;
 
-    invoke-direct {v0, p0, p1, p2}, Lkotlin/text/Regex$$ExternalSyntheticLambda0;-><init>(Lkotlin/text/Regex;Ljava/lang/CharSequence;I)V
+    invoke-direct {v0, p0, p1, p2}, Lkotlin/text/Regex$$0;-><init>(Lkotlin/text/Regex;Ljava/lang/CharSequence;I)V
 
     sget-object v1, Lkotlin/text/Regex$findAll$2;->INSTANCE:Lkotlin/text/Regex$findAll$2;
 
@@ -483,7 +490,7 @@
 
     return-object v0
 
-    .line 133
+    .line 135
     :cond_0
     new-instance v0, Ljava/lang/IndexOutOfBoundsException;
 
@@ -535,7 +542,7 @@
         }
     .end annotation
 
-    .line 103
+    .line 105
     iget-object v0, p0, Lkotlin/text/Regex;->_options:Ljava/util/Set;
 
     if-nez v0, :cond_0
@@ -549,7 +556,7 @@
     .local v0, "value$iv":I
     const/4 v1, 0x0
 
-    .line 398
+    .line 405
     .local v1, "$i$f$fromInt":I
     const-class v2, Lkotlin/text/RegexOption;
 
@@ -562,7 +569,7 @@
     .local v3, "$this$fromInt_u24lambda_u241$iv":Ljava/util/EnumSet;
     const/4 v4, 0x0
 
-    .line 399
+    .line 406
     .local v4, "$i$a$-apply-RegexKt$fromInt$1$iv":I
     invoke-static {v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
 
@@ -578,10 +585,10 @@
 
     invoke-static {v5, v6}, Lkotlin/collections/CollectionsKt;->retainAll(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)Z
 
-    .line 400
+    .line 407
     nop
 
-    .line 398
+    .line 405
     .end local v3    # "$this$fromInt_u24lambda_u241$iv":Ljava/util/EnumSet;
     .end local v4    # "$i$a$-apply-RegexKt$fromInt$1$iv":I
     check-cast v2, Ljava/util/Set;
@@ -594,19 +601,19 @@
 
     invoke-static {v2, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 400
+    .line 407
     nop
 
-    .line 103
+    .line 105
     .end local v0    # "value$iv":I
     .end local v1    # "$i$f$fromInt":I
     move-object v0, v2
 
-    .line 401
+    .line 408
     .local v0, "it":Ljava/util/Set;
     const/4 v1, 0x0
 
-    .line 103
+    .line 105
     .local v1, "$i$a$-also-Regex$options$1":I
     iput-object v0, p0, Lkotlin/text/Regex;->_options:Ljava/util/Set;
 
@@ -619,7 +626,7 @@
 .method public final getPattern()Ljava/lang/String;
     .locals 2
 
-    .line 99
+    .line 101
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0}, Ljava/util/regex/Pattern;->pattern()Ljava/lang/String;
@@ -642,7 +649,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 148
+    .line 150
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
@@ -672,7 +679,7 @@
     .local v0, "$this$matchAt_u24lambda_u242":Ljava/util/regex/Matcher;
     const/4 v1, 0x0
 
-    .line 149
+    .line 151
     .local v1, "$i$a$-run-Regex$matchAt$1":I
     invoke-virtual {v0}, Ljava/util/regex/Matcher;->lookingAt()Z
 
@@ -691,13 +698,13 @@
     :cond_0
     const/4 v2, 0x0
 
-    .line 148
+    .line 150
     .end local v0    # "$this$matchAt_u24lambda_u242":Ljava/util/regex/Matcher;
     .end local v1    # "$i$a$-run-Regex$matchAt$1":I
     :goto_0
     check-cast v2, Lkotlin/text/MatchResult;
 
-    .line 150
+    .line 152
     return-object v2
 .end method
 
@@ -709,7 +716,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 143
+    .line 145
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
@@ -735,7 +742,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 106
+    .line 108
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
@@ -758,7 +765,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 155
+    .line 157
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
@@ -805,7 +812,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 178
+    .line 182
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
@@ -849,7 +856,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 186
+    .line 190
     const/4 v0, 0x2
 
     const/4 v1, 0x0
@@ -868,29 +875,29 @@
 
     return-object v0
 
-    .line 188
+    .line 192
     .local v0, "match":Lkotlin/text/MatchResult;
     :cond_0
     const/4 v1, 0x0
 
-    .line 189
+    .line 193
     .local v1, "lastStart":I
     invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
     move-result v2
 
-    .line 190
+    .line 194
     .local v2, "length":I
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(I)V
 
-    .line 192
+    .line 196
     .local v3, "sb":Ljava/lang/StringBuilder;
     :cond_1
     move-object v4, v0
 
-    .line 193
+    .line 197
     .local v4, "foundMatch":Lkotlin/text/MatchResult;
     invoke-interface {v4}, Lkotlin/text/MatchResult;->getRange()Lkotlin/ranges/IntRange;
 
@@ -906,7 +913,7 @@
 
     invoke-virtual {v3, p1, v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;II)Ljava/lang/StringBuilder;
 
-    .line 194
+    .line 198
     invoke-interface {p2, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
@@ -915,7 +922,7 @@
 
     invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;)Ljava/lang/StringBuilder;
 
-    .line 195
+    .line 199
     invoke-interface {v4}, Lkotlin/text/MatchResult;->getRange()Lkotlin/ranges/IntRange;
 
     move-result-object v5
@@ -930,25 +937,25 @@
 
     add-int/lit8 v1, v5, 0x1
 
-    .line 196
+    .line 200
     invoke-interface {v4}, Lkotlin/text/MatchResult;->next()Lkotlin/text/MatchResult;
 
     move-result-object v0
 
-    .line 197
+    .line 201
     .end local v4    # "foundMatch":Lkotlin/text/MatchResult;
     if-ge v1, v2, :cond_2
 
     if-nez v0, :cond_1
 
-    .line 199
+    .line 203
     :cond_2
     if-ge v1, v2, :cond_3
 
-    .line 200
+    .line 204
     invoke-virtual {v3, p1, v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/CharSequence;II)Ljava/lang/StringBuilder;
 
-    .line 203
+    .line 207
     :cond_3
     invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -974,7 +981,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 228
+    .line 234
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
@@ -1011,17 +1018,17 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 239
+    .line 245
     invoke-static {p2}, Lkotlin/text/StringsKt;->requireNonNegativeLimit(I)V
 
-    .line 241
+    .line 247
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
 
     move-result-object v0
 
-    .line 242
+    .line 248
     .local v0, "matcher":Ljava/util/regex/Matcher;
     const/4 v1, 0x1
 
@@ -1035,7 +1042,7 @@
 
     goto :goto_0
 
-    .line 244
+    .line 250
     :cond_0
     new-instance v1, Ljava/util/ArrayList;
 
@@ -1050,15 +1057,15 @@
     :cond_1
     invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
 
-    .line 245
+    .line 251
     .local v1, "result":Ljava/util/ArrayList;
     const/4 v2, 0x0
 
-    .line 246
+    .line 252
     .local v2, "lastStart":I
     add-int/lit8 v3, p2, -0x1
 
-    .line 249
+    .line 255
     .local v3, "lastSplit":I
     :cond_2
     invoke-virtual {v0}, Ljava/util/regex/Matcher;->start()I
@@ -1075,12 +1082,12 @@
 
     invoke-virtual {v1, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 250
+    .line 256
     invoke-virtual {v0}, Ljava/util/regex/Matcher;->end()I
 
     move-result v2
 
-    .line 251
+    .line 257
     if-ltz v3, :cond_3
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
@@ -1089,7 +1096,7 @@
 
     if-eq v4, v3, :cond_4
 
-    .line 252
+    .line 258
     :cond_3
     invoke-virtual {v0}, Ljava/util/regex/Matcher;->find()Z
 
@@ -1097,7 +1104,7 @@
 
     if-nez v4, :cond_2
 
-    .line 254
+    .line 260
     :cond_4
     invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
@@ -1113,14 +1120,14 @@
 
     invoke-virtual {v1, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 256
+    .line 262
     move-object v4, v1
 
     check-cast v4, Ljava/util/List;
 
     return-object v4
 
-    .line 242
+    .line 248
     .end local v1    # "result":Ljava/util/ArrayList;
     .end local v2    # "lastStart":I
     .end local v3    # "lastSplit":I
@@ -1156,10 +1163,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 270
+    .line 275
     invoke-static {p2}, Lkotlin/text/StringsKt;->requireNonNegativeLimit(I)V
 
-    .line 272
+    .line 277
     new-instance v0, Lkotlin/text/Regex$splitToSequence$1;
 
     const/4 v1, 0x0
@@ -1178,7 +1185,7 @@
 .method public final toPattern()Ljava/util/regex/Pattern;
     .locals 1
 
-    .line 304
+    .line 309
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     return-object v0
@@ -1187,7 +1194,7 @@
 .method public toString()Ljava/lang/String;
     .locals 2
 
-    .line 297
+    .line 302
     iget-object v0, p0, Lkotlin/text/Regex;->nativePattern:Ljava/util/regex/Pattern;
 
     invoke-virtual {v0}, Ljava/util/regex/Pattern;->toString()Ljava/lang/String;

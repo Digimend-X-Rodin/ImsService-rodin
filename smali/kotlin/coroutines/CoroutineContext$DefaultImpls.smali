@@ -17,7 +17,7 @@
     k = 0x3
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -25,16 +25,6 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$IMQRUXJxEerD0hyYDf50b5mQ5Cc(Lkotlin/coroutines/CoroutineContext;Lkotlin/coroutines/CoroutineContext$Element;)Lkotlin/coroutines/CoroutineContext;
-    .locals 0
-
-    invoke-static {p0, p1}, Lkotlin/coroutines/CoroutineContext$DefaultImpls;->plus$lambda$0(Lkotlin/coroutines/CoroutineContext;Lkotlin/coroutines/CoroutineContext$Element;)Lkotlin/coroutines/CoroutineContext;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method public static plus(Lkotlin/coroutines/CoroutineContext;Lkotlin/coroutines/CoroutineContext;)Lkotlin/coroutines/CoroutineContext;
     .locals 1
     .param p0, "$this"    # Lkotlin/coroutines/CoroutineContext;
@@ -55,9 +45,9 @@
 
     .line 32
     :cond_0
-    new-instance v0, Lkotlin/coroutines/CoroutineContext$DefaultImpls$$ExternalSyntheticLambda0;
+    new-instance v0, Lkotlin/coroutines/CoroutineContext$DefaultImpls$$0;
 
-    invoke-direct {v0}, Lkotlin/coroutines/CoroutineContext$DefaultImpls$$ExternalSyntheticLambda0;-><init>()V
+    invoke-direct {v0}, Lkotlin/coroutines/CoroutineContext$DefaultImpls$$0;-><init>()V
 
     invoke-interface {p1, p0, v0}, Lkotlin/coroutines/CoroutineContext;->fold(Ljava/lang/Object;Lkotlin/jvm/functions/Function2;)Ljava/lang/Object;
 
@@ -70,7 +60,7 @@
     return-object v0
 .end method
 
-.method private static plus$lambda$0(Lkotlin/coroutines/CoroutineContext;Lkotlin/coroutines/CoroutineContext$Element;)Lkotlin/coroutines/CoroutineContext;
+.method static plus$lambda$0(Lkotlin/coroutines/CoroutineContext;Lkotlin/coroutines/CoroutineContext$Element;)Lkotlin/coroutines/CoroutineContext;
     .locals 6
     .param p0, "acc"    # Lkotlin/coroutines/CoroutineContext;
     .param p1, "element"    # Lkotlin/coroutines/CoroutineContext$Element;

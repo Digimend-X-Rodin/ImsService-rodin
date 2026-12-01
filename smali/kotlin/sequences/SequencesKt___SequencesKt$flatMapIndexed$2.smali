@@ -12,7 +12,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x1000
+    accessFlags = 0x1018
     name = null
 .end annotation
 
@@ -31,7 +31,7 @@
     k = 0x3
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -81,7 +81,7 @@
     .locals 1
     .param p1, "p1"    # Ljava/lang/Object;
 
-    .line 908
+    .line 912
     move-object v0, p1
 
     check-cast v0, Lkotlin/sequences/Sequence;
@@ -110,7 +110,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 908
+    .line 912
     invoke-interface {p1}, Lkotlin/sequences/Sequence;->iterator()Ljava/util/Iterator;
 
     move-result-object v0

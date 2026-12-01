@@ -116,12 +116,12 @@
     invoke-direct/range {v2 .. v7}, Lkotlin/jvm/internal/CallableReference;-><init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)V
 
     .line 51
-    iput p1, v2, Lkotlin/jvm/internal/FunctionReference;->arity:I
+    iput p1, p0, Lkotlin/jvm/internal/FunctionReference;->arity:I
 
     .line 52
     shr-int/lit8 p2, p6, 0x1
 
-    iput p2, v2, Lkotlin/jvm/internal/FunctionReference;->flags:I
+    iput p2, p0, Lkotlin/jvm/internal/FunctionReference;->flags:I
 
     .line 53
     return-void

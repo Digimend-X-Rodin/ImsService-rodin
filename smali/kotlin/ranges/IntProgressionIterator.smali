@@ -29,7 +29,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -53,15 +53,15 @@
     .param p2, "last"    # I
     .param p3, "step"    # I
 
-    .line 39
+    .line 40
     invoke-direct {p0}, Lkotlin/collections/IntIterator;-><init>()V
 
     iput p3, p0, Lkotlin/ranges/IntProgressionIterator;->step:I
 
-    .line 40
+    .line 41
     iput p2, p0, Lkotlin/ranges/IntProgressionIterator;->finalElement:I
 
-    .line 41
+    .line 42
     iget v0, p0, Lkotlin/ranges/IntProgressionIterator;->step:I
 
     const/4 v1, 0x1
@@ -86,7 +86,7 @@
     :goto_1
     iput-boolean v1, p0, Lkotlin/ranges/IntProgressionIterator;->hasNext:Z
 
-    .line 42
+    .line 43
     iget-boolean v0, p0, Lkotlin/ranges/IntProgressionIterator;->hasNext:Z
 
     if-eqz v0, :cond_2
@@ -101,7 +101,7 @@
     :goto_2
     iput v0, p0, Lkotlin/ranges/IntProgressionIterator;->next:I
 
-    .line 39
+    .line 40
     return-void
 .end method
 
@@ -110,7 +110,7 @@
 .method public final getStep()I
     .locals 1
 
-    .line 39
+    .line 40
     iget v0, p0, Lkotlin/ranges/IntProgressionIterator;->step:I
 
     return v0
@@ -119,7 +119,7 @@
 .method public hasNext()Z
     .locals 1
 
-    .line 44
+    .line 45
     iget-boolean v0, p0, Lkotlin/ranges/IntProgressionIterator;->hasNext:Z
 
     return v0
@@ -128,28 +128,28 @@
 .method public nextInt()I
     .locals 3
 
-    .line 47
+    .line 48
     iget v0, p0, Lkotlin/ranges/IntProgressionIterator;->next:I
 
-    .line 48
+    .line 49
     .local v0, "value":I
     iget v1, p0, Lkotlin/ranges/IntProgressionIterator;->finalElement:I
 
     if-ne v0, v1, :cond_1
 
-    .line 49
+    .line 50
     iget-boolean v1, p0, Lkotlin/ranges/IntProgressionIterator;->hasNext:Z
 
     if-eqz v1, :cond_0
 
-    .line 50
+    .line 51
     const/4 v1, 0x0
 
     iput-boolean v1, p0, Lkotlin/ranges/IntProgressionIterator;->hasNext:Z
 
     goto :goto_0
 
-    .line 49
+    .line 50
     :cond_0
     new-instance v1, Ljava/util/NoSuchElementException;
 
@@ -157,7 +157,7 @@
 
     throw v1
 
-    .line 53
+    .line 54
     :cond_1
     iget v1, p0, Lkotlin/ranges/IntProgressionIterator;->next:I
 
@@ -167,7 +167,7 @@
 
     iput v1, p0, Lkotlin/ranges/IntProgressionIterator;->next:I
 
-    .line 55
+    .line 56
     :goto_0
     return v0
 .end method

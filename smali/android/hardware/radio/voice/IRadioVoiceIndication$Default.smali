@@ -32,7 +32,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 82
+    .line 85
     const/4 v0, 0x0
 
     return-object v0
@@ -76,7 +76,10 @@
         }
     .end annotation
 
-    .line 33
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 34
     return-void
 .end method
 
@@ -90,7 +93,10 @@
         }
     .end annotation
 
-    .line 37
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 39
     return-void
 .end method
 
@@ -104,7 +110,10 @@
         }
     .end annotation
 
-    .line 41
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 44
     return-void
 .end method
 
@@ -118,7 +127,7 @@
         }
     .end annotation
 
-    .line 44
+    .line 47
     return-void
 .end method
 
@@ -131,7 +140,7 @@
         }
     .end annotation
 
-    .line 47
+    .line 50
     return-void
 .end method
 
@@ -144,14 +153,14 @@
         }
     .end annotation
 
-    .line 50
+    .line 53
     return-void
 .end method
 
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 78
+    .line 81
     const-string v0, ""
 
     return-object v0
@@ -160,7 +169,7 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 74
+    .line 77
     const/4 v0, 0x0
 
     return v0
@@ -176,7 +185,7 @@
         }
     .end annotation
 
-    .line 53
+    .line 56
     return-void
 .end method
 
@@ -190,7 +199,7 @@
         }
     .end annotation
 
-    .line 56
+    .line 59
     return-void
 .end method
 
@@ -205,7 +214,7 @@
         }
     .end annotation
 
-    .line 59
+    .line 62
     return-void
 .end method
 
@@ -218,7 +227,7 @@
         }
     .end annotation
 
-    .line 62
+    .line 65
     return-void
 .end method
 
@@ -232,7 +241,7 @@
         }
     .end annotation
 
-    .line 65
+    .line 68
     return-void
 .end method
 
@@ -246,7 +255,7 @@
         }
     .end annotation
 
-    .line 68
+    .line 71
     return-void
 .end method
 
@@ -260,6 +269,6 @@
         }
     .end annotation
 
-    .line 71
+    .line 74
     return-void
 .end method

@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nDurationConversions.kt\nKotlin\n*S Kotlin\n*F\n+ 1 DurationConversions.kt\nkotlin/time/jdk8/DurationConversionsJDK8Kt\n+ 2 Duration.kt\nkotlin/time/Duration\n*L\n1#1,35:1\n549#2:36\n*S KotlinDebug\n*F\n+ 1 DurationConversions.kt\nkotlin/time/jdk8/DurationConversionsJDK8Kt\n*L\n35#1:36\n*E\n"
+    value = "SMAP\nDurationConversions.kt\nKotlin\n*S Kotlin\n*F\n+ 1 DurationConversions.kt\nkotlin/time/jdk8/DurationConversionsJDK8Kt\n+ 2 Duration.kt\nkotlin/time/Duration\n*L\n1#1,33:1\n548#2:34\n*S KotlinDebug\n*F\n+ 1 DurationConversions.kt\nkotlin/time/jdk8/DurationConversionsJDK8Kt\n*L\n33#1:34\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -25,7 +25,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     pn = "kotlin.time"
@@ -38,10 +38,10 @@
     .locals 7
     .param p0, "$this$toJavaDuration_u2dLRDsOJo"    # J
 
-    .line 35
+    .line 33
     const/4 v0, 0x0
 
-    .line 36
+    .line 34
     .local v0, "$i$f$toComponents-impl":I
     invoke-static {p0, p1}, Lkotlin/time/Duration;->getInWholeSeconds-impl(J)J
 
@@ -55,7 +55,7 @@
     .local v3, "nanoseconds":I
     const/4 v4, 0x0
 
-    .line 35
+    .line 33
     .local v4, "$i$a$-toComponents-impl-DurationConversionsJDK8Kt$toJavaDuration$1":I
     int-to-long v5, v3
 
@@ -63,13 +63,13 @@
 
     move-result-object v1
 
-    .line 36
+    .line 34
     .end local v1    # "seconds":J
     .end local v3    # "nanoseconds":I
     .end local v4    # "$i$a$-toComponents-impl-DurationConversionsJDK8Kt$toJavaDuration$1":I
     nop
 
-    .line 35
+    .line 33
     .end local v0    # "$i$f$toComponents-impl":I
     const-string v0, "toComponents-impl(...)"
 
@@ -86,7 +86,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 23
+    .line 22
     invoke-virtual {p0}, Ljava/time/Duration;->getSeconds()J
 
     move-result-wide v0

@@ -109,18 +109,18 @@
 .method public constructor <init>()V
     .locals 1
 
-    .line 158
+    .line 159
     invoke-direct {p0}, Landroid/os/Binder;-><init>()V
 
-    .line 159
+    .line 160
     invoke-virtual {p0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->markVintfStability()V
 
-    .line 160
+    .line 161
     sget-object v0, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->DESCRIPTOR:Ljava/lang/String;
 
     invoke-virtual {p0, p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
 
-    .line 161
+    .line 162
     return-void
 .end method
 
@@ -128,15 +128,15 @@
     .locals 2
     .param p0, "obj"    # Landroid/os/IBinder;
 
-    .line 168
+    .line 169
     if-nez p0, :cond_0
 
-    .line 169
+    .line 170
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 171
+    .line 172
     :cond_0
     sget-object v0, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->DESCRIPTOR:Ljava/lang/String;
 
@@ -144,7 +144,7 @@
 
     move-result-object v0
 
-    .line 172
+    .line 173
     .local v0, "iin":Landroid/os/IInterface;
     if-eqz v0, :cond_1
 
@@ -152,14 +152,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 173
+    .line 174
     move-object v1, v0
 
     check-cast v1, Landroid/hardware/radio/voice/IRadioVoiceResponse;
 
     return-object v1
 
-    .line 175
+    .line 176
     :cond_1
     new-instance v1, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub$Proxy;
 
@@ -173,12 +173,12 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 0
 
-    .line 179
+    .line 180
     return-object p0
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 5
+    .locals 4
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -189,974 +189,962 @@
         }
     .end annotation
 
-    .line 183
-    sget-object v0, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->DESCRIPTOR:Ljava/lang/String;
-
     .line 184
-    .local v0, "descriptor":Ljava/lang/String;
-    const v1, 0xffffff
+    const v0, 0xffffff
 
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
-    if-lt p1, v2, :cond_0
+    if-lt p1, v1, :cond_0
 
-    if-gt p1, v1, :cond_0
+    if-gt p1, v0, :cond_0
 
     .line 185
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    sget-object v2, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->DESCRIPTOR:Ljava/lang/String;
+
+    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     .line 187
     :cond_0
-    const v3, 0x5f4e5446
-
-    if-ne p1, v3, :cond_1
+    if-ne p1, v0, :cond_1
 
     .line 188
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     .line 189
-    return v2
-
-    .line 191
-    :cond_1
-    if-ne p1, v1, :cond_2
-
-    .line 192
-    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
-
-    .line 193
     invoke-virtual {p0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getInterfaceVersion()I
 
-    move-result v1
+    move-result v0
 
-    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 194
-    return v2
-
-    .line 196
-    :cond_2
-    const v1, 0xfffffe
-
-    if-ne p1, v1, :cond_3
-
-    .line 197
-    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
-
-    .line 198
-    invoke-virtual {p0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getInterfaceHash()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 199
-    return v2
-
-    .line 201
-    :cond_3
-    packed-switch p1, :pswitch_data_0
-
-    .line 533
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
-    move-result v1
-
+    .line 190
     return v1
 
-    .line 526
-    :pswitch_0
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    .line 192
+    :cond_1
+    const v0, 0xfffffe
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    if-ne p1, v0, :cond_2
 
-    move-result-object v1
+    .line 193
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    .line 194
+    invoke-virtual {p0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getInterfaceHash()Ljava/lang/String;
 
-    .line 527
-    .local v1, "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
+    move-result-object v0
 
-    .line 528
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->switchWaitingOrHoldingAndActiveResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    .line 195
+    return v1
+
+    .line 197
+    :cond_2
+    packed-switch p1, :pswitch_data_0
 
     .line 529
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    move-result v0
+
+    return v0
+
+    .line 522
+    :pswitch_0
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 523
+    .local v0, "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
+
+    .line 524
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->switchWaitingOrHoldingAndActiveResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+
+    .line 525
     goto/16 :goto_0
 
-    .line 518
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 514
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_1
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 519
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 515
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 520
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->stopDtmfResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 516
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->stopDtmfResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 521
+    .line 517
     goto/16 :goto_0
 
-    .line 510
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 506
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_2
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 511
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 507
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 512
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->startDtmfResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 508
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->startDtmfResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 513
+    .line 509
     goto/16 :goto_0
 
-    .line 502
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 498
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_3
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 503
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 499
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 504
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setVoNrEnabledResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 500
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setVoNrEnabledResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 505
+    .line 501
     goto/16 :goto_0
 
-    .line 494
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 490
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_4
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 495
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 491
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 496
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setTtyModeResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 492
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setTtyModeResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 497
+    .line 493
     goto/16 :goto_0
 
-    .line 486
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 482
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_5
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 487
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 483
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 488
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setPreferredVoicePrivacyResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 484
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setPreferredVoicePrivacyResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 489
+    .line 485
     goto/16 :goto_0
 
-    .line 478
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 474
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_6
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 479
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 475
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 480
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setMuteResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 476
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setMuteResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 481
+    .line 477
     goto/16 :goto_0
 
-    .line 470
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 466
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_7
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 471
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 467
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 472
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setClirResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 468
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setClirResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 473
+    .line 469
     goto/16 :goto_0
 
-    .line 462
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 458
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_8
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 463
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 459
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 464
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setCallWaitingResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 460
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setCallWaitingResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 465
+    .line 461
     goto/16 :goto_0
 
-    .line 454
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 450
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_9
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 455
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 451
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 456
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setCallForwardResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 452
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->setCallForwardResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 457
+    .line 453
     goto/16 :goto_0
 
-    .line 446
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 442
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_a
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 447
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 443
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 448
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->separateConnectionResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 444
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->separateConnectionResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 449
+    .line 445
     goto/16 :goto_0
 
-    .line 438
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 434
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_b
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 439
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 435
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 440
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->sendUssdResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 436
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->sendUssdResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 441
+    .line 437
     goto/16 :goto_0
 
-    .line 430
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 426
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_c
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 431
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 427
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 432
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->sendDtmfResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 428
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->sendDtmfResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 433
+    .line 429
     goto/16 :goto_0
 
-    .line 422
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 418
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_d
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 423
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 419
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 424
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->sendCdmaFeatureCodeResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 420
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->sendCdmaFeatureCodeResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 425
+    .line 421
     goto/16 :goto_0
 
-    .line 414
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 410
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_e
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 415
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 411
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 416
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->sendBurstDtmfResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 412
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->sendBurstDtmfResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 417
+    .line 413
     goto/16 :goto_0
 
-    .line 406
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 402
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_f
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 407
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 403
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 408
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->rejectCallResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 404
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->rejectCallResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 409
+    .line 405
     goto/16 :goto_0
+
+    .line 392
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    :pswitch_10
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 394
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
+
+    move-result v2
+
+    .line 395
+    .local v2, "_arg1":Z
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
     .line 396
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    :pswitch_10
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->isVoNrEnabledResponse(Landroid/hardware/radio/RadioResponseInfo;Z)V
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
-
-    .line 398
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
-
-    move-result v3
-
-    .line 399
-    .local v3, "_arg1":Z
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 400
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->isVoNrEnabledResponse(Landroid/hardware/radio/RadioResponseInfo;Z)V
-
-    .line 401
+    .line 397
     goto/16 :goto_0
 
-    .line 388
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":Z
+    .line 384
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":Z
     :pswitch_11
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 389
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 385
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 390
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->hangupWaitingOrBackgroundResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 386
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->hangupWaitingOrBackgroundResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 391
+    .line 387
     goto/16 :goto_0
 
-    .line 380
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 376
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_12
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 381
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 377
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 382
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->hangupForegroundResumeBackgroundResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 378
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->hangupForegroundResumeBackgroundResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 383
+    .line 379
     goto/16 :goto_0
 
-    .line 372
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 368
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_13
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 373
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 369
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 374
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->hangupConnectionResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 370
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->hangupConnectionResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 375
+    .line 371
     goto/16 :goto_0
 
-    .line 364
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 360
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_14
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 365
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 361
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 366
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->handleStkCallSetupRequestFromSimResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 362
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->handleStkCallSetupRequestFromSimResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 367
+    .line 363
     goto/16 :goto_0
+
+    .line 350
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    :pswitch_15
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 352
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result v2
+
+    .line 353
+    .local v2, "_arg1":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
     .line 354
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    :pswitch_15
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getTtyModeResponse(Landroid/hardware/radio/RadioResponseInfo;I)V
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
-
-    .line 356
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result v3
-
-    .line 357
-    .local v3, "_arg1":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 358
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getTtyModeResponse(Landroid/hardware/radio/RadioResponseInfo;I)V
-
-    .line 359
+    .line 355
     goto/16 :goto_0
+
+    .line 340
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":I
+    :pswitch_16
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 342
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
+
+    move-result v2
+
+    .line 343
+    .local v2, "_arg1":Z
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
     .line 344
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":I
-    :pswitch_16
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getPreferredVoicePrivacyResponse(Landroid/hardware/radio/RadioResponseInfo;Z)V
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    .line 345
+    goto/16 :goto_0
 
-    move-result-object v1
+    .line 330
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":Z
+    :pswitch_17
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    .line 346
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 332
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
 
-    move-result v3
+    move-result v2
 
-    .line 347
-    .local v3, "_arg1":Z
+    .line 333
+    .restart local v2    # "_arg1":Z
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 348
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getPreferredVoicePrivacyResponse(Landroid/hardware/radio/RadioResponseInfo;Z)V
-
-    .line 349
-    goto/16 :goto_0
 
     .line 334
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":Z
-    :pswitch_17
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getMuteResponse(Landroid/hardware/radio/RadioResponseInfo;Z)V
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
-
-    .line 336
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
-
-    move-result v3
-
-    .line 337
-    .restart local v3    # "_arg1":Z
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 338
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getMuteResponse(Landroid/hardware/radio/RadioResponseInfo;Z)V
-
-    .line 339
+    .line 335
     goto/16 :goto_0
+
+    .line 320
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":Z
+    :pswitch_18
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 322
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    sget-object v2, Landroid/hardware/radio/voice/LastCallFailCauseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v2}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/hardware/radio/voice/LastCallFailCauseInfo;
+
+    .line 323
+    .local v2, "_arg1":Landroid/hardware/radio/voice/LastCallFailCauseInfo;
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
     .line 324
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":Z
-    :pswitch_18
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getLastCallFailCauseResponse(Landroid/hardware/radio/RadioResponseInfo;Landroid/hardware/radio/voice/LastCallFailCauseInfo;)V
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
-
-    .line 326
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    sget-object v3, Landroid/hardware/radio/voice/LastCallFailCauseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-virtual {p2, v3}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Landroid/hardware/radio/voice/LastCallFailCauseInfo;
-
-    .line 327
-    .local v3, "_arg1":Landroid/hardware/radio/voice/LastCallFailCauseInfo;
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 328
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getLastCallFailCauseResponse(Landroid/hardware/radio/RadioResponseInfo;Landroid/hardware/radio/voice/LastCallFailCauseInfo;)V
-
-    .line 329
+    .line 325
     goto/16 :goto_0
+
+    .line 310
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":Landroid/hardware/radio/voice/LastCallFailCauseInfo;
+    :pswitch_19
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 312
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    sget-object v2, Landroid/hardware/radio/voice/Call;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v2}, Landroid/os/Parcel;->createTypedArray(Landroid/os/Parcelable$Creator;)[Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, [Landroid/hardware/radio/voice/Call;
+
+    .line 313
+    .local v2, "_arg1":[Landroid/hardware/radio/voice/Call;
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
     .line 314
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":Landroid/hardware/radio/voice/LastCallFailCauseInfo;
-    :pswitch_19
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getCurrentCallsResponse(Landroid/hardware/radio/RadioResponseInfo;[Landroid/hardware/radio/voice/Call;)V
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
-
-    .line 316
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    sget-object v3, Landroid/hardware/radio/voice/Call;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-virtual {p2, v3}, Landroid/os/Parcel;->createTypedArray(Landroid/os/Parcelable$Creator;)[Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, [Landroid/hardware/radio/voice/Call;
-
-    .line 317
-    .local v3, "_arg1":[Landroid/hardware/radio/voice/Call;
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 318
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getCurrentCallsResponse(Landroid/hardware/radio/RadioResponseInfo;[Landroid/hardware/radio/voice/Call;)V
-
-    .line 319
+    .line 315
     goto/16 :goto_0
+
+    .line 298
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":[Landroid/hardware/radio/voice/Call;
+    :pswitch_1a
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 300
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result v2
 
     .line 302
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":[Landroid/hardware/radio/voice/Call;
-    :pswitch_1a
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    .local v2, "_arg1":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    move-result v3
 
-    move-result-object v1
-
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    .line 303
+    .local v3, "_arg2":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
     .line 304
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+    invoke-virtual {p0, v0, v2, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getClirResponse(Landroid/hardware/radio/RadioResponseInfo;II)V
 
-    move-result v3
-
-    .line 306
-    .local v3, "_arg1":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result v4
-
-    .line 307
-    .local v4, "_arg2":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 308
-    invoke-virtual {p0, v1, v3, v4}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getClirResponse(Landroid/hardware/radio/RadioResponseInfo;II)V
-
-    .line 309
+    .line 305
     goto/16 :goto_0
+
+    .line 288
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":I
+    .end local v3    # "_arg2":I
+    :pswitch_1b
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 290
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result v2
+
+    .line 291
+    .restart local v2    # "_arg1":I
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
     .line 292
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":I
-    .end local v4    # "_arg2":I
-    :pswitch_1b
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getClipResponse(Landroid/hardware/radio/RadioResponseInfo;I)V
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
-
-    .line 294
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result v3
-
-    .line 295
-    .restart local v3    # "_arg1":I
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 296
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getClipResponse(Landroid/hardware/radio/RadioResponseInfo;I)V
-
-    .line 297
+    .line 293
     goto/16 :goto_0
 
-    .line 280
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":I
+    .line 276
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":I
     :pswitch_1c
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 282
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 278
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
 
-    move-result v3
+    move-result v2
 
-    .line 284
-    .local v3, "_arg1":Z
+    .line 280
+    .local v2, "_arg1":Z
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v4
+    move-result v3
 
-    .line 285
-    .restart local v4    # "_arg2":I
+    .line 281
+    .restart local v3    # "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 286
-    invoke-virtual {p0, v1, v3, v4}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getCallWaitingResponse(Landroid/hardware/radio/RadioResponseInfo;ZI)V
+    .line 282
+    invoke-virtual {p0, v0, v2, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getCallWaitingResponse(Landroid/hardware/radio/RadioResponseInfo;ZI)V
 
-    .line 287
+    .line 283
     goto/16 :goto_0
+
+    .line 266
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":Z
+    .end local v3    # "_arg2":I
+    :pswitch_1d
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 268
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    sget-object v2, Landroid/hardware/radio/voice/CallForwardInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-virtual {p2, v2}, Landroid/os/Parcel;->createTypedArray(Landroid/os/Parcelable$Creator;)[Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, [Landroid/hardware/radio/voice/CallForwardInfo;
+
+    .line 269
+    .local v2, "_arg1":[Landroid/hardware/radio/voice/CallForwardInfo;
+    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
     .line 270
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":Z
-    .end local v4    # "_arg2":I
-    :pswitch_1d
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    invoke-virtual {p0, v0, v2}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getCallForwardStatusResponse(Landroid/hardware/radio/RadioResponseInfo;[Landroid/hardware/radio/voice/CallForwardInfo;)V
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
-
-    .line 272
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    sget-object v3, Landroid/hardware/radio/voice/CallForwardInfo;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    invoke-virtual {p2, v3}, Landroid/os/Parcel;->createTypedArray(Landroid/os/Parcelable$Creator;)[Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, [Landroid/hardware/radio/voice/CallForwardInfo;
-
-    .line 273
-    .local v3, "_arg1":[Landroid/hardware/radio/voice/CallForwardInfo;
-    invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
-
-    .line 274
-    invoke-virtual {p0, v1, v3}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->getCallForwardStatusResponse(Landroid/hardware/radio/RadioResponseInfo;[Landroid/hardware/radio/voice/CallForwardInfo;)V
-
-    .line 275
+    .line 271
     goto/16 :goto_0
 
-    .line 262
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
-    .end local v3    # "_arg1":[Landroid/hardware/radio/voice/CallForwardInfo;
+    .line 258
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .end local v2    # "_arg1":[Landroid/hardware/radio/voice/CallForwardInfo;
     :pswitch_1e
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 263
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 259
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 264
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->explicitCallTransferResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 260
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->explicitCallTransferResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 265
+    .line 261
     goto :goto_0
 
-    .line 254
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 250
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_1f
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 255
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 251
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 256
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->exitEmergencyCallbackModeResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 252
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->exitEmergencyCallbackModeResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 257
+    .line 253
     goto :goto_0
 
-    .line 246
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 242
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_20
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 247
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 243
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 248
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->emergencyDialResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 244
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->emergencyDialResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 249
+    .line 245
     goto :goto_0
 
-    .line 238
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 234
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_21
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 239
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 235
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 240
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->dialResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 236
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->dialResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 241
+    .line 237
     goto :goto_0
 
-    .line 230
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 226
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_22
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 231
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 227
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 232
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->conferenceResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 228
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->conferenceResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 233
+    .line 229
     goto :goto_0
 
-    .line 222
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 218
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_23
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 223
-    .restart local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 219
+    .restart local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 224
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->cancelPendingUssdResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 220
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->cancelPendingUssdResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 225
+    .line 221
     goto :goto_0
 
-    .line 214
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 210
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :pswitch_24
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    .line 215
-    .local v1, "_arg0":I
+    .line 211
+    .local v0, "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 216
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->acknowledgeRequest(I)V
+    .line 212
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->acknowledgeRequest(I)V
 
-    .line 217
+    .line 213
     goto :goto_0
 
-    .line 206
-    .end local v1    # "_arg0":I
+    .line 202
+    .end local v0    # "_arg0":I
     :pswitch_25
-    sget-object v1, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object v0, Landroid/hardware/radio/RadioResponseInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-virtual {p2, v1}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/hardware/radio/RadioResponseInfo;
+    check-cast v0, Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 207
-    .local v1, "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 203
+    .local v0, "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 208
-    invoke-virtual {p0, v1}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->acceptCallResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .line 204
+    invoke-virtual {p0, v0}, Landroid/hardware/radio/voice/IRadioVoiceResponse$Stub;->acceptCallResponse(Landroid/hardware/radio/RadioResponseInfo;)V
 
-    .line 209
+    .line 205
     nop
 
-    .line 536
-    .end local v1    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
+    .line 532
+    .end local v0    # "_arg0":Landroid/hardware/radio/RadioResponseInfo;
     :goto_0
-    return v2
+    return v1
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

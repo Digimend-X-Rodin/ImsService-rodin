@@ -23,7 +23,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nCoroutineContextImpl.kt\nKotlin\n*S Kotlin\n*F\n+ 1 CoroutineContextImpl.kt\nkotlin/coroutines/CombinedContext$Serialized\n+ 2 _Arrays.kt\nkotlin/collections/ArraysKt___ArraysKt\n*L\n1#1,196:1\n12813#2,3:197\n*S KotlinDebug\n*F\n+ 1 CoroutineContextImpl.kt\nkotlin/coroutines/CombinedContext$Serialized\n*L\n193#1:197,3\n*E\n"
+    value = "SMAP\nCoroutineContextImpl.kt\nKotlin\n*S Kotlin\n*F\n+ 1 CoroutineContextImpl.kt\nkotlin/coroutines/CombinedContext$Serialized\n+ 2 _Arrays.kt\nkotlin/collections/ArraysKt___ArraysKt\n*L\n1#1,200:1\n12883#2,3:201\n*S KotlinDebug\n*F\n+ 1 CoroutineContextImpl.kt\nkotlin/coroutines/CombinedContext$Serialized\n*L\n197#1:201,3\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -50,7 +50,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -90,7 +90,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 188
+    .line 192
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lkotlin/coroutines/CombinedContext$Serialized;->elements:[Lkotlin/coroutines/CoroutineContext;
@@ -101,7 +101,7 @@
 .method private final readResolve()Ljava/lang/Object;
     .locals 10
 
-    .line 193
+    .line 197
     iget-object v0, p0, Lkotlin/coroutines/CombinedContext$Serialized;->elements:[Lkotlin/coroutines/CoroutineContext;
 
     .local v0, "$this$fold$iv":[Ljava/lang/Object;
@@ -110,11 +110,11 @@
     .local v1, "initial$iv":Ljava/lang/Object;
     const/4 v2, 0x0
 
-    .line 197
+    .line 201
     .local v2, "$i$f$fold":I
     move-object v3, v1
 
-    .line 198
+    .line 202
     .local v3, "accumulator$iv":Ljava/lang/Object;
     array-length v4, v0
 
@@ -136,13 +136,13 @@
     .local v8, "p1":Lkotlin/coroutines/CoroutineContext;
     const/4 v9, 0x0
 
-    .line 193
+    .line 197
     .local v9, "$i$a$-fold-CombinedContext$Serialized$readResolve$1":I
     invoke-interface {v7, v8}, Lkotlin/coroutines/CoroutineContext;->plus(Lkotlin/coroutines/CoroutineContext;)Lkotlin/coroutines/CoroutineContext;
 
     move-result-object v7
 
-    .line 198
+    .line 202
     .end local v7    # "p0":Lkotlin/coroutines/CoroutineContext;
     .end local v8    # "p1":Lkotlin/coroutines/CoroutineContext;
     .end local v9    # "$i$a$-fold-CombinedContext$Serialized$readResolve$1":I
@@ -153,11 +153,11 @@
 
     goto :goto_0
 
-    .line 199
+    .line 203
     :cond_0
     nop
 
-    .line 193
+    .line 197
     .end local v0    # "$this$fold$iv":[Ljava/lang/Object;
     .end local v1    # "initial$iv":Ljava/lang/Object;
     .end local v2    # "$i$f$fold":I
@@ -170,7 +170,7 @@
 .method public final getElements()[Lkotlin/coroutines/CoroutineContext;
     .locals 1
 
-    .line 188
+    .line 192
     iget-object v0, p0, Lkotlin/coroutines/CombinedContext$Serialized;->elements:[Lkotlin/coroutines/CoroutineContext;
 
     return-object v0

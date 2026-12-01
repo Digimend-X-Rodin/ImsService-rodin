@@ -49,7 +49,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -296,7 +296,7 @@
 .end method
 
 .method public static final startCoroutine(Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
-    .locals 2
+    .locals 3
     .param p0, "$this$startCoroutine"    # Lkotlin/jvm/functions/Function1;
     .param p1, "completion"    # Lkotlin/coroutines/Continuation;
     .annotation system Ldalvik/annotation/Signature;
@@ -332,9 +332,9 @@
 
     move-result-object v0
 
-    sget-object v1, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
-
     sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    sget-object v2, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
 
     invoke-static {v1}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -347,7 +347,7 @@
 .end method
 
 .method public static final startCoroutine(Lkotlin/jvm/functions/Function2;Ljava/lang/Object;Lkotlin/coroutines/Continuation;)V
-    .locals 2
+    .locals 3
     .param p0, "$this$startCoroutine"    # Lkotlin/jvm/functions/Function2;
     .param p1, "receiver"    # Ljava/lang/Object;
     .param p2, "completion"    # Lkotlin/coroutines/Continuation;
@@ -386,9 +386,9 @@
 
     move-result-object v0
 
-    sget-object v1, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
-
     sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    sget-object v2, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
 
     invoke-static {v1}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
 

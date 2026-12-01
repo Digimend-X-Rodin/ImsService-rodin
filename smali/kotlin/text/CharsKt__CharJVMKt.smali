@@ -55,7 +55,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -76,7 +76,7 @@
     .locals 5
     .param p0, "radix"    # I
 
-    .line 318
+    .line 310
     const/4 v0, 0x0
 
     const/4 v1, 0x2
@@ -92,10 +92,10 @@
     :cond_0
     if-eqz v0, :cond_1
 
-    .line 321
+    .line 313
     return p0
 
-    .line 319
+    .line 311
     :cond_1
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
@@ -143,7 +143,7 @@
     .param p0, "char"    # C
     .param p1, "radix"    # I
 
-    .line 311
+    .line 303
     invoke-static {p0, p1}, Ljava/lang/Character;->digit(II)I
 
     move-result v0
@@ -173,7 +173,7 @@
     .locals 2
     .param p0, "$this$directionality"    # C
 
-    .line 289
+    .line 281
     sget-object v0, Lkotlin/text/CharDirectionality;->Companion:Lkotlin/text/CharDirectionality$Companion;
 
     invoke-static {p0}, Ljava/lang/Character;->getDirectionality(C)B
@@ -215,7 +215,7 @@
     .locals 1
     .param p0, "$this$isHighSurrogate"    # C
 
-    .line 295
+    .line 287
     invoke-static {p0}, Ljava/lang/Character;->isHighSurrogate(C)Z
 
     move-result v0
@@ -299,7 +299,7 @@
     .locals 1
     .param p0, "$this$isLowSurrogate"    # C
 
-    .line 301
+    .line 293
     invoke-static {p0}, Ljava/lang/Character;->isLowSurrogate(C)Z
 
     move-result v0
@@ -323,7 +323,7 @@
     .locals 1
     .param p0, "$this$isTitleCase"    # C
 
-    .line 237
+    .line 231
     invoke-static {p0}, Ljava/lang/Character;->isTitleCase(C)Z
 
     move-result v0
@@ -379,7 +379,7 @@
     .locals 2
     .param p0, "$this$lowercase"    # C
 
-    .line 213
+    .line 208
     invoke-static {p0}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 
     move-result-object v0
@@ -410,7 +410,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 227
+    .line 221
     invoke-static {p0}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 
     move-result-object v0
@@ -434,7 +434,7 @@
     .locals 1
     .param p0, "$this$lowercaseChar"    # C
 
-    .line 198
+    .line 194
     invoke-static {p0}, Ljava/lang/Character;->toLowerCase(C)C
 
     move-result v0
@@ -451,12 +451,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 276
+    .line 268
     invoke-static {p0, p1}, Lkotlin/text/CharsKt;->uppercase(CLjava/util/Locale;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 277
+    .line 269
     .local v0, "localizedUppercase":Ljava/lang/String;
     invoke-virtual {v0}, Ljava/lang/String;->length()I
 
@@ -468,7 +468,7 @@
 
     if-le v1, v3, :cond_1
 
-    .line 278
+    .line 270
     const/16 v1, 0x149
 
     if-ne p0, v1, :cond_0
@@ -525,7 +525,7 @@
     :goto_0
     return-object v1
 
-    .line 280
+    .line 272
     :cond_1
     invoke-static {p0}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 
@@ -549,10 +549,10 @@
 
     if-nez v1, :cond_2
 
-    .line 281
+    .line 273
     return-object v0
 
-    .line 283
+    .line 275
     :cond_2
     invoke-static {p0}, Ljava/lang/Character;->toTitleCase(C)C
 
@@ -569,7 +569,7 @@
     .locals 1
     .param p0, "$this$titlecaseChar"    # C
 
-    .line 261
+    .line 254
     invoke-static {p0}, Ljava/lang/Character;->toTitleCase(C)C
 
     move-result v0
@@ -593,7 +593,7 @@
         warningSince = "1.5"
     .end annotation
 
-    .line 184
+    .line 181
     invoke-static {p0}, Ljava/lang/Character;->toLowerCase(C)C
 
     move-result v0
@@ -617,7 +617,7 @@
         warningSince = "1.5"
     .end annotation
 
-    .line 247
+    .line 241
     invoke-static {p0}, Ljava/lang/Character;->toTitleCase(C)C
 
     move-result v0
@@ -653,7 +653,7 @@
     .locals 2
     .param p0, "$this$uppercase"    # C
 
-    .line 162
+    .line 160
     invoke-static {p0}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 
     move-result-object v0
@@ -684,7 +684,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 176
+    .line 173
     invoke-static {p0}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 
     move-result-object v0
@@ -708,7 +708,7 @@
     .locals 1
     .param p0, "$this$uppercaseChar"    # C
 
-    .line 147
+    .line 146
     invoke-static {p0}, Ljava/lang/Character;->toUpperCase(C)C
 
     move-result v0

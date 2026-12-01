@@ -22,7 +22,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nSequences.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Sequences.kt\nkotlin/sequences/SubSequence\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,698:1\n1#2:699\n*E\n"
+    value = "SMAP\nSequences.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Sequences.kt\nkotlin/sequences/SubSequence\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,731:1\n1#2:732\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -53,7 +53,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -93,22 +93,22 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 366
+    .line 399
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 367
+    .line 400
     iput-object p1, p0, Lkotlin/sequences/SubSequence;->sequence:Lkotlin/sequences/Sequence;
 
-    .line 368
+    .line 401
     iput p2, p0, Lkotlin/sequences/SubSequence;->startIndex:I
 
-    .line 369
+    .line 402
     iput p3, p0, Lkotlin/sequences/SubSequence;->endIndex:I
 
-    .line 372
+    .line 405
     nop
 
-    .line 373
+    .line 406
     iget v0, p0, Lkotlin/sequences/SubSequence;->startIndex:I
 
     const/4 v1, 0x1
@@ -127,7 +127,7 @@
     :goto_0
     if-eqz v0, :cond_5
 
-    .line 374
+    .line 407
     iget v0, p0, Lkotlin/sequences/SubSequence;->endIndex:I
 
     if-ltz v0, :cond_1
@@ -142,7 +142,7 @@
     :goto_1
     if-eqz v0, :cond_4
 
-    .line 375
+    .line 408
     iget v0, p0, Lkotlin/sequences/SubSequence;->endIndex:I
 
     iget v3, p0, Lkotlin/sequences/SubSequence;->startIndex:I
@@ -157,17 +157,17 @@
     :goto_2
     if-eqz v1, :cond_3
 
-    .line 376
+    .line 409
     nop
 
-    .line 366
+    .line 399
     return-void
 
-    .line 699
+    .line 732
     :cond_3
     const/4 v0, 0x0
 
-    .line 375
+    .line 408
     .local v0, "$i$a$-require-SubSequence$3":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -212,11 +212,11 @@
 
     throw v1
 
-    .line 699
+    .line 732
     :cond_4
     const/4 v0, 0x0
 
-    .line 374
+    .line 407
     .local v0, "$i$a$-require-SubSequence$2":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -249,11 +249,11 @@
 
     throw v1
 
-    .line 699
+    .line 732
     :cond_5
     const/4 v0, 0x0
 
-    .line 373
+    .line 406
     .local v0, "$i$a$-require-SubSequence$1":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -291,7 +291,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/SubSequence;
 
-    .line 366
+    .line 399
     iget v0, p0, Lkotlin/sequences/SubSequence;->endIndex:I
 
     return v0
@@ -301,7 +301,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/SubSequence;
 
-    .line 366
+    .line 399
     iget-object v0, p0, Lkotlin/sequences/SubSequence;->sequence:Lkotlin/sequences/Sequence;
 
     return-object v0
@@ -311,7 +311,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/SubSequence;
 
-    .line 366
+    .line 399
     iget v0, p0, Lkotlin/sequences/SubSequence;->startIndex:I
 
     return v0
@@ -320,7 +320,7 @@
 .method private final getCount()I
     .locals 2
 
-    .line 378
+    .line 411
     iget v0, p0, Lkotlin/sequences/SubSequence;->endIndex:I
 
     iget v1, p0, Lkotlin/sequences/SubSequence;->startIndex:I
@@ -343,7 +343,7 @@
         }
     .end annotation
 
-    .line 380
+    .line 413
     invoke-direct {p0}, Lkotlin/sequences/SubSequence;->getCount()I
 
     move-result v0
@@ -385,14 +385,14 @@
         }
     .end annotation
 
-    .line 383
+    .line 416
     new-instance v0, Lkotlin/sequences/SubSequence$iterator$1;
 
     invoke-direct {v0, p0}, Lkotlin/sequences/SubSequence$iterator$1;-><init>(Lkotlin/sequences/SubSequence;)V
 
     check-cast v0, Ljava/util/Iterator;
 
-    .line 408
+    .line 441
     return-object v0
 .end method
 
@@ -407,7 +407,7 @@
         }
     .end annotation
 
-    .line 381
+    .line 414
     invoke-direct {p0}, Lkotlin/sequences/SubSequence;->getCount()I
 
     move-result v0

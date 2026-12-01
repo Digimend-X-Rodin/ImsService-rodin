@@ -36,7 +36,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -47,7 +47,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    .line 210
+    .line 211
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -58,7 +58,7 @@
 .method public final next()Ljava/lang/Long;
     .locals 2
 
-    .line 211
+    .line 212
     invoke-virtual {p0}, Lkotlin/collections/LongIterator;->nextLong()J
 
     move-result-wide v0
@@ -73,7 +73,7 @@
 .method public bridge synthetic next()Ljava/lang/Object;
     .locals 2
 
-    .line 210
+    .line 211
     invoke-virtual {p0}, Lkotlin/collections/LongIterator;->nextLong()J
 
     move-result-wide v0

@@ -40,7 +40,7 @@
 
 # direct methods
 .method public constructor <init>(Lcom/mediatek/ims/internal/ImsVTProviderUtil;)V
-    .locals 10
+    .locals 9
     .param p1, "this$0"    # Lcom/mediatek/ims/internal/ImsVTProviderUtil;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -69,179 +69,163 @@
     iput-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViWifiValue:Ljava/util/ArrayList;
 
     .line 258
-    invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->-$$Nest$sfgetSIM_NUM()I
+    const/4 v0, 0x0
 
-    move-result v0
+    .local v0, "i":I
+    :goto_0
+    const/4 v1, 0x3
 
-    const/4 v1, 0x1
-
-    if-le v0, v1, :cond_0
-
-    invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->-$$Nest$sfgetSIM_NUM()I
-
-    move-result v0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x2
+    if-ge v0, v1, :cond_3
 
     .line 260
-    .local v0, "slotCount":I
-    :goto_0
-    const/4 v2, 0x0
-
-    .local v2, "i":I
-    :goto_1
-    if-ge v2, v0, :cond_4
+    const/4 v1, 0x0
 
     .line 262
-    const/4 v3, 0x0
-
-    .line 264
-    .local v3, "propValueBit":I
+    .local v1, "propValueBit":I
     invoke-static {}, Lcom/mediatek/ims/ImsCommonUtil;->supportMims()Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_1
+    if-eqz v2, :cond_0
 
-    .line 265
-    move v3, v2
+    .line 263
+    move v1, v0
 
-    .line 268
-    :cond_1
-    const-string v4, "persist.vendor.mtk.vilte.enable"
+    .line 266
+    :cond_0
+    const-string v2, "persist.vendor.mtk.vilte.enable"
 
-    const/4 v5, 0x0
+    const/4 v3, 0x0
 
-    invoke-static {v4, v5}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
+    invoke-static {v2, v3}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
 
-    move-result v4
+    move-result v2
 
-    shl-int v6, v1, v3
+    const/4 v4, 0x1
 
-    and-int/2addr v4, v6
+    shl-int v5, v4, v1
 
-    if-lez v4, :cond_2
+    and-int/2addr v2, v5
 
-    move v4, v1
+    if-lez v2, :cond_1
 
-    goto :goto_2
-
-    :cond_2
-    move v4, v5
-
-    .line 269
-    .local v4, "enable":Z
-    :goto_2
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v7, "Getprop [persist.vendor.mtk.vilte.enable]["
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v6
-
-    const-string v7, "]="
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    move-result-object v6
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    const-string v8, "ImsVT Util"
-
-    invoke-static {v8, v6}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 270
-    iget-object v6, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViLTEValue:Ljava/util/ArrayList;
-
-    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v9
-
-    invoke-virtual {v6, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 272
-    const-string v6, "persist.vendor.mtk.viwifi.enable"
-
-    invoke-static {v6, v5}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
-
-    move-result v6
-
-    shl-int v9, v1, v3
-
-    and-int/2addr v6, v9
-
-    if-lez v6, :cond_3
-
-    move v5, v1
-
-    .line 273
-    .end local v4    # "enable":Z
-    .local v5, "enable":Z
-    :cond_3
-    new-instance v4, Ljava/lang/StringBuilder;
-
-    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "Getprop [persist.vendor.mtk.viwifi.enable]["
-
-    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-static {v8, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 274
-    iget-object v4, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViWifiValue:Ljava/util/ArrayList;
-
-    invoke-static {v5}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v6
-
-    invoke-virtual {v4, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 260
-    .end local v3    # "propValueBit":I
-    .end local v5    # "enable":Z
-    add-int/lit8 v2, v2, 0x1
+    move v2, v4
 
     goto :goto_1
 
-    .line 276
-    .end local v2    # "i":I
-    :cond_4
+    :cond_1
+    move v2, v3
+
+    .line 267
+    .local v2, "enable":Z
+    :goto_1
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v6, "Getprop [persist.vendor.mtk.vilte.enable]["
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    const-string v6, "]="
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v7, "ImsVT Util"
+
+    invoke-static {v7, v5}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 268
+    iget-object v5, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViLTEValue:Ljava/util/ArrayList;
+
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v8
+
+    invoke-virtual {v5, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 270
+    const-string v5, "persist.vendor.mtk.viwifi.enable"
+
+    invoke-static {v5, v3}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
+
+    move-result v5
+
+    shl-int v8, v4, v1
+
+    and-int/2addr v5, v8
+
+    if-lez v5, :cond_2
+
+    move v3, v4
+
+    .line 271
+    .end local v2    # "enable":Z
+    .local v3, "enable":Z
+    :cond_2
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "Getprop [persist.vendor.mtk.viwifi.enable]["
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v7, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 272
+    iget-object v2, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViWifiValue:Ljava/util/ArrayList;
+
+    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v4
+
+    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 258
+    .end local v1    # "propValueBit":I
+    .end local v3    # "enable":Z
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    .line 274
+    .end local v0    # "i":I
+    :cond_3
     return-void
 .end method
 
@@ -251,7 +235,7 @@
     .locals 1
     .param p1, "phondId"    # I
 
-    .line 284
+    .line 282
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViLTEValue:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -271,7 +255,7 @@
     .locals 1
     .param p1, "phondId"    # I
 
-    .line 289
+    .line 287
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViWifiValue:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
@@ -292,7 +276,7 @@
     .param p1, "context"    # Landroid/content/Context;
     .param p2, "intent"    # Landroid/content/Intent;
 
-    .line 295
+    .line 293
     if-eqz p2, :cond_8
 
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
@@ -303,7 +287,7 @@
 
     goto/16 :goto_3
 
-    .line 299
+    .line 297
     :cond_0
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
@@ -317,7 +301,7 @@
 
     if-eqz v0, :cond_7
 
-    .line 301
+    .line 299
     const-string v0, "item"
 
     const/4 v1, -0x1
@@ -326,7 +310,7 @@
 
     move-result v0
 
-    .line 302
+    .line 300
     .local v0, "feature":I
     const-string v2, "phone_id"
 
@@ -334,7 +318,7 @@
 
     move-result v2
 
-    .line 303
+    .line 301
     .local v2, "phoneId":I
     const-string v3, "value"
 
@@ -342,21 +326,21 @@
 
     move-result v1
 
-    .line 305
+    .line 303
     .local v1, "status":I
     const-string v3, "ImsVT Util"
 
     if-gez v2, :cond_1
 
-    .line 306
+    .line 304
     const-string v4, "ignore it for invalid SIM id"
 
     invoke-static {v3, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 307
+    .line 305
     return-void
 
-    .line 310
+    .line 308
     :cond_1
     const-string v4, ", status: "
 
@@ -368,7 +352,7 @@
 
     if-ne v0, v7, :cond_4
 
-    .line 311
+    .line 309
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
@@ -403,10 +387,10 @@
 
     invoke-static {v3, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 314
+    .line 312
     if-nez v1, :cond_2
 
-    .line 315
+    .line 313
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViLTEValue:Ljava/util/ArrayList;
 
     sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
@@ -415,18 +399,18 @@
 
     goto :goto_0
 
-    .line 316
+    .line 314
     :cond_2
     if-ne v1, v7, :cond_3
 
-    .line 317
+    .line 315
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViLTEValue:Ljava/util/ArrayList;
 
     sget-object v4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     invoke-virtual {v3, v2, v4}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
-    .line 319
+    .line 317
     :cond_3
     :goto_0
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mOwner:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -449,13 +433,13 @@
 
     goto :goto_2
 
-    .line 321
+    .line 319
     :cond_4
     const/4 v8, 0x3
 
     if-ne v0, v8, :cond_7
 
-    .line 322
+    .line 320
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
@@ -490,10 +474,10 @@
 
     invoke-static {v3, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 325
+    .line 323
     if-nez v1, :cond_5
 
-    .line 326
+    .line 324
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViWifiValue:Ljava/util/ArrayList;
 
     sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
@@ -502,18 +486,18 @@
 
     goto :goto_1
 
-    .line 327
+    .line 325
     :cond_5
     if-ne v1, v7, :cond_6
 
-    .line 328
+    .line 326
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mViWifiValue:Ljava/util/ArrayList;
 
     sget-object v4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     invoke-virtual {v3, v2, v4}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
-    .line 330
+    .line 328
     :cond_6
     :goto_1
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mOwner:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -534,7 +518,7 @@
 
     invoke-virtual {v3, v2, v5, v4}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->switchFeature(IIZ)V
 
-    .line 333
+    .line 331
     .end local v0    # "feature":I
     .end local v1    # "status":I
     .end local v2    # "phoneId":I
@@ -542,7 +526,7 @@
     :goto_2
     return-void
 
-    .line 296
+    .line 294
     :cond_8
     :goto_3
     return-void
@@ -552,9 +536,9 @@
     .locals 0
     .param p1, "owner"    # Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
-    .line 279
+    .line 277
     iput-object p1, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$FeatureValueReceiver;->mOwner:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
-    .line 280
+    .line 278
     return-void
 .end method

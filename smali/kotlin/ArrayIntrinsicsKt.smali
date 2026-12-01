@@ -18,7 +18,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -38,7 +38,7 @@
 
     const/4 v0, 0x0
 
-    .line 13
+    .line 15
     .local v0, "$i$f$emptyArray":I
     const-string v1, "T?"
 

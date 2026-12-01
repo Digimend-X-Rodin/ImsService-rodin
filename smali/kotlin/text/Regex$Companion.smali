@@ -36,7 +36,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -47,7 +47,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 316
+    .line 323
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -66,7 +66,7 @@
     .param p0, "$this"    # Lkotlin/text/Regex$Companion;
     .param p1, "flags"    # I
 
-    .line 316
+    .line 323
     invoke-direct {p0, p1}, Lkotlin/text/Regex$Companion;->ensureUnicodeCase(I)I
 
     move-result v0
@@ -78,7 +78,7 @@
     .locals 1
     .param p1, "flags"    # I
 
-    .line 335
+    .line 342
     and-int/lit8 v0, p1, 0x2
 
     if-eqz v0, :cond_0
@@ -104,7 +104,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 327
+    .line 334
     invoke-static {p1}, Ljava/util/regex/Pattern;->quote(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
@@ -124,7 +124,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 333
+    .line 340
     invoke-static {p1}, Ljava/util/regex/Matcher;->quoteReplacement(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
@@ -146,7 +146,7 @@
 
     new-instance v0, Lkotlin/text/Regex;
 
-    .line 321
+    .line 328
     sget-object v1, Lkotlin/text/RegexOption;->LITERAL:Lkotlin/text/RegexOption;
 
     invoke-direct {v0, p1, v1}, Lkotlin/text/Regex;-><init>(Ljava/lang/String;Lkotlin/text/RegexOption;)V

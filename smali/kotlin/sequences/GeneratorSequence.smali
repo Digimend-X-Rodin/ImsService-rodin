@@ -40,7 +40,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -90,7 +90,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 603
+    .line 636
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lkotlin/sequences/GeneratorSequence;->getInitialValue:Lkotlin/jvm/functions/Function0;
@@ -104,7 +104,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/GeneratorSequence;
 
-    .line 603
+    .line 636
     iget-object v0, p0, Lkotlin/sequences/GeneratorSequence;->getInitialValue:Lkotlin/jvm/functions/Function0;
 
     return-object v0
@@ -114,7 +114,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/GeneratorSequence;
 
-    .line 603
+    .line 636
     iget-object v0, p0, Lkotlin/sequences/GeneratorSequence;->getNextValue:Lkotlin/jvm/functions/Function1;
 
     return-object v0
@@ -132,13 +132,13 @@
         }
     .end annotation
 
-    .line 604
+    .line 637
     new-instance v0, Lkotlin/sequences/GeneratorSequence$iterator$1;
 
     invoke-direct {v0, p0}, Lkotlin/sequences/GeneratorSequence$iterator$1;-><init>(Lkotlin/sequences/GeneratorSequence;)V
 
     check-cast v0, Ljava/util/Iterator;
 
-    .line 630
+    .line 663
     return-object v0
 .end method

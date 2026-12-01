@@ -26,11 +26,15 @@
     }
 .end annotation
 
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nRegex.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Regex.kt\nkotlin/text/RegexKt$fromInt$1$1\n*L\n1#1,404:1\n*E\n"
+.end annotation
+
 .annotation runtime Lkotlin/Metadata;
     k = 0x3
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -64,7 +68,7 @@
         }
     .end annotation
 
-    .line 23
+    .line 25
     iget v0, p0, Lkotlin/text/RegexKt$fromInt$1$1;->$value:I
 
     move-object v1, p1
@@ -106,7 +110,7 @@
     .locals 1
     .param p1, "p1"    # Ljava/lang/Object;
 
-    .line 23
+    .line 25
     move-object v0, p1
 
     check-cast v0, Ljava/lang/Enum;

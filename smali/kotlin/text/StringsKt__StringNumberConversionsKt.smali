@@ -35,7 +35,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -60,7 +60,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 203
+    .line 223
     new-instance v0, Ljava/lang/NumberFormatException;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -100,7 +100,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 17
+    .line 22
     const/16 v0, 0xa
 
     invoke-static {p0, v0}, Lkotlin/text/StringsKt;->toByteOrNull(Ljava/lang/String;I)Ljava/lang/Byte;
@@ -119,7 +119,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 27
+    .line 32
     invoke-static {p0, p1}, Lkotlin/text/StringsKt;->toIntOrNull(Ljava/lang/String;I)Ljava/lang/Integer;
 
     move-result-object v0
@@ -132,7 +132,7 @@
 
     move-result v0
 
-    .line 28
+    .line 33
     .local v0, "int":I
     const/16 v2, -0x80
 
@@ -144,7 +144,7 @@
 
     goto :goto_0
 
-    .line 29
+    .line 34
     :cond_0
     int-to-byte v1, v0
 
@@ -154,12 +154,12 @@
 
     return-object v1
 
-    .line 28
+    .line 33
     :cond_1
     :goto_0
     return-object v1
 
-    .line 27
+    .line 32
     .end local v0    # "int":I
     :cond_2
     return-object v1
@@ -173,7 +173,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 57
+    .line 72
     const/16 v0, 0xa
 
     invoke-static {p0, v0}, Lkotlin/text/StringsKt;->toIntOrNull(Ljava/lang/String;I)Ljava/lang/Integer;
@@ -192,15 +192,15 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 67
+    .line 82
     invoke-static {p1}, Lkotlin/text/CharsKt;->checkRadix(I)I
 
-    .line 69
+    .line 84
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
     move-result v0
 
-    .line 70
+    .line 85
     .local v0, "length":I
     const/4 v1, 0x0
 
@@ -208,19 +208,19 @@
 
     return-object v1
 
-    .line 72
+    .line 87
     :cond_0
     const/4 v2, 0x0
 
-    .line 73
+    .line 88
     .local v2, "start":I
     const/4 v3, 0x0
 
-    .line 74
+    .line 89
     .local v3, "isNegative":Z
     const/4 v4, 0x0
 
-    .line 76
+    .line 91
     .local v4, "limit":I
     const/4 v5, 0x0
 
@@ -228,7 +228,7 @@
 
     move-result v5
 
-    .line 77
+    .line 92
     .local v5, "firstChar":C
     const/16 v6, 0x30
 
@@ -238,65 +238,65 @@
 
     if-gez v6, :cond_2
 
-    .line 78
+    .line 93
     const/4 v6, 0x1
 
     if-ne v0, v6, :cond_1
 
     return-object v1
 
-    .line 80
+    .line 95
     :cond_1
     const/4 v2, 0x1
 
-    .line 82
+    .line 97
     packed-switch v5, :pswitch_data_0
 
-    .line 89
+    .line 104
     :pswitch_0
     return-object v1
 
-    .line 83
+    .line 98
     :pswitch_1
     const/4 v3, 0x1
 
-    .line 84
+    .line 99
     const/high16 v4, -0x80000000
 
     goto :goto_0
 
-    .line 86
+    .line 101
     :pswitch_2
     const/4 v3, 0x0
 
-    .line 87
+    .line 102
     const v4, -0x7fffffff
 
     goto :goto_0
 
-    .line 91
+    .line 106
     :cond_2
     const/4 v2, 0x0
 
-    .line 92
+    .line 107
     const/4 v3, 0x0
 
-    .line 93
+    .line 108
     const v4, -0x7fffffff
 
-    .line 97
+    .line 112
     :goto_0
     const v6, -0x38e38e3
 
-    .line 99
+    .line 114
     .local v6, "limitForMaxRadix":I
     move v7, v6
 
-    .line 100
+    .line 115
     .local v7, "limitBeforeMul":I
     const/4 v8, 0x0
 
-    .line 101
+    .line 116
     .local v8, "result":I
     move v9, v2
 
@@ -304,7 +304,7 @@
     :goto_1
     if-ge v9, v0, :cond_7
 
-    .line 102
+    .line 117
     invoke-virtual {p0, v9}, Ljava/lang/String;->charAt(I)C
 
     move-result v10
@@ -313,54 +313,54 @@
 
     move-result v10
 
-    .line 104
+    .line 119
     .local v10, "digit":I
     if-gez v10, :cond_3
 
     return-object v1
 
-    .line 105
+    .line 120
     :cond_3
     if-ge v8, v7, :cond_5
 
-    .line 106
+    .line 121
     if-ne v7, v6, :cond_4
 
-    .line 107
+    .line 122
     div-int v7, v4, p1
 
-    .line 109
+    .line 124
     if-ge v8, v7, :cond_5
 
-    .line 110
+    .line 125
     return-object v1
 
-    .line 113
+    .line 128
     :cond_4
     return-object v1
 
-    .line 117
+    .line 132
     :cond_5
     mul-int/2addr v8, p1
 
-    .line 119
+    .line 134
     add-int v11, v4, v10
 
     if-ge v8, v11, :cond_6
 
     return-object v1
 
-    .line 121
+    .line 136
     :cond_6
     sub-int/2addr v8, v10
 
-    .line 101
+    .line 116
     .end local v10    # "digit":I
     add-int/lit8 v9, v9, 0x1
 
     goto :goto_1
 
-    .line 124
+    .line 139
     .end local v9    # "i":I
     :cond_7
     if-eqz v3, :cond_8
@@ -399,7 +399,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 132
+    .line 152
     const/16 v0, 0xa
 
     invoke-static {p0, v0}, Lkotlin/text/StringsKt;->toLongOrNull(Ljava/lang/String;I)Ljava/lang/Long;
@@ -422,15 +422,15 @@
 
     invoke-static {v0, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 142
+    .line 162
     invoke-static {v1}, Lkotlin/text/CharsKt;->checkRadix(I)I
 
-    .line 144
+    .line 164
     invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v2
 
-    .line 145
+    .line 165
     .local v2, "length":I
     const/4 v3, 0x0
 
@@ -438,19 +438,19 @@
 
     return-object v3
 
-    .line 147
+    .line 167
     :cond_0
     const/4 v4, 0x0
 
-    .line 148
+    .line 168
     .local v4, "start":I
     const/4 v5, 0x0
 
-    .line 149
+    .line 169
     .local v5, "isNegative":Z
     const-wide/16 v6, 0x0
 
-    .line 151
+    .line 171
     .local v6, "limit":J
     const/4 v8, 0x0
 
@@ -458,7 +458,7 @@
 
     move-result v8
 
-    .line 152
+    .line 172
     .local v8, "firstChar":C
     const/16 v9, 0x30
 
@@ -468,65 +468,65 @@
 
     if-gez v9, :cond_2
 
-    .line 153
+    .line 173
     const/4 v9, 0x1
 
     if-ne v2, v9, :cond_1
 
     return-object v3
 
-    .line 155
+    .line 175
     :cond_1
     const/4 v4, 0x1
 
-    .line 157
+    .line 177
     packed-switch v8, :pswitch_data_0
 
-    .line 164
+    .line 184
     :pswitch_0
     return-object v3
 
-    .line 158
+    .line 178
     :pswitch_1
     const/4 v5, 0x1
 
-    .line 159
+    .line 179
     const-wide/high16 v6, -0x8000000000000000L
 
     goto :goto_0
 
-    .line 161
+    .line 181
     :pswitch_2
     const/4 v5, 0x0
 
-    .line 162
+    .line 182
     const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
 
     goto :goto_0
 
-    .line 166
+    .line 186
     :cond_2
     const/4 v4, 0x0
 
-    .line 167
+    .line 187
     const/4 v5, 0x0
 
-    .line 168
+    .line 188
     const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
 
-    .line 172
+    .line 192
     :goto_0
     const-wide v9, -0x38e38e38e38e38eL    # -2.772000429909333E291
 
-    .line 174
+    .line 194
     .local v9, "limitForMaxRadix":J
     move-wide v11, v9
 
-    .line 175
+    .line 195
     .local v11, "limitBeforeMul":J
     const-wide/16 v13, 0x0
 
-    .line 176
+    .line 196
     .local v13, "result":J
     move v15, v4
 
@@ -534,7 +534,7 @@
     :goto_1
     if-ge v15, v2, :cond_8
 
-    .line 177
+    .line 197
     move-object/from16 v16, v3
 
     invoke-virtual {v0, v15}, Ljava/lang/String;->charAt(I)C
@@ -545,24 +545,24 @@
 
     move-result v3
 
-    .line 179
+    .line 199
     .local v3, "digit":I
     if-gez v3, :cond_3
 
     return-object v16
 
-    .line 180
+    .line 200
     :cond_3
     cmp-long v17, v13, v11
 
     if-gez v17, :cond_6
 
-    .line 181
+    .line 201
     cmp-long v17, v11, v9
 
     if-nez v17, :cond_5
 
-    .line 182
+    .line 202
     move/from16 v17, v4
 
     move/from16 v18, v5
@@ -575,23 +575,23 @@
 
     div-long v4, v6, v4
 
-    .line 184
+    .line 204
     .end local v11    # "limitBeforeMul":J
     .local v4, "limitBeforeMul":J
     cmp-long v11, v13, v4
 
     if-gez v11, :cond_4
 
-    .line 185
+    .line 205
     return-object v16
 
-    .line 184
+    .line 204
     :cond_4
     move-wide v11, v4
 
     goto :goto_2
 
-    .line 188
+    .line 208
     .end local v17    # "start":I
     .end local v18    # "isNegative":Z
     .local v4, "start":I
@@ -600,13 +600,13 @@
     :cond_5
     return-object v16
 
-    .line 180
+    .line 200
     :cond_6
     move/from16 v17, v4
 
     move/from16 v18, v5
 
-    .line 192
+    .line 212
     .end local v4    # "start":I
     .end local v5    # "isNegative":Z
     .restart local v17    # "start":I
@@ -616,7 +616,7 @@
 
     mul-long/2addr v13, v4
 
-    .line 194
+    .line 214
     int-to-long v4, v3
 
     add-long/2addr v4, v6
@@ -627,13 +627,13 @@
 
     return-object v16
 
-    .line 196
+    .line 216
     :cond_7
     int-to-long v4, v3
 
     sub-long/2addr v13, v4
 
-    .line 176
+    .line 196
     .end local v3    # "digit":I
     add-int/lit8 v15, v15, 0x1
 
@@ -654,7 +654,7 @@
 
     move/from16 v18, v5
 
-    .line 199
+    .line 219
     .end local v4    # "start":I
     .end local v5    # "isNegative":Z
     .end local v15    # "i":I
@@ -694,7 +694,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 37
+    .line 47
     const/16 v0, 0xa
 
     invoke-static {p0, v0}, Lkotlin/text/StringsKt;->toShortOrNull(Ljava/lang/String;I)Ljava/lang/Short;
@@ -713,7 +713,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 47
+    .line 57
     invoke-static {p0, p1}, Lkotlin/text/StringsKt;->toIntOrNull(Ljava/lang/String;I)Ljava/lang/Integer;
 
     move-result-object v0
@@ -726,7 +726,7 @@
 
     move-result v0
 
-    .line 48
+    .line 58
     .local v0, "int":I
     const/16 v2, -0x8000
 
@@ -738,7 +738,7 @@
 
     goto :goto_0
 
-    .line 49
+    .line 59
     :cond_0
     int-to-short v1, v0
 
@@ -748,12 +748,12 @@
 
     return-object v1
 
-    .line 48
+    .line 58
     :cond_1
     :goto_0
     return-object v1
 
-    .line 47
+    .line 57
     .end local v0    # "int":I
     :cond_2
     return-object v1

@@ -26,7 +26,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    .line 186
+    .line 181
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -46,7 +46,7 @@
         }
     .end annotation
 
-    .line 190
+    .line 185
     .local p1, "c":Landroid/os/Parcelable$Creator;, "Landroid/os/Parcelable$Creator<TT;>;"
     invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
 
@@ -54,14 +54,14 @@
 
     if-eqz v0, :cond_0
 
-    .line 191
+    .line 186
     invoke-interface {p1, p0}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
 
     move-result-object v0
 
     return-object v0
 
-    .line 193
+    .line 188
     :cond_0
     const/4 v0, 0x0
 
@@ -83,36 +83,36 @@
         }
     .end annotation
 
-    .line 207
+    .line 202
     .local p1, "value":Ljava/util/List;, "Ljava/util/List<TT;>;"
     if-nez p1, :cond_0
 
-    .line 208
+    .line 203
     const/4 v0, -0x1
 
     invoke-virtual {p0, v0}, Landroid/os/Parcel;->writeInt(I)V
 
     goto :goto_1
 
-    .line 210
+    .line 205
     :cond_0
     invoke-interface {p1}, Ljava/util/List;->size()I
 
     move-result v0
 
-    .line 211
+    .line 206
     .local v0, "N":I
     const/4 v1, 0x0
 
-    .line 212
+    .line 207
     .local v1, "i":I
     invoke-virtual {p0, v0}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 213
+    .line 208
     :goto_0
     if-ge v1, v0, :cond_1
 
-    .line 214
+    .line 209
     invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v2
@@ -121,12 +121,12 @@
 
     invoke-static {p0, v2, p2}, Lcom/mediatek/ims/rcs/aidl/IMtkPresenceService$_Parcel;->writeTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
 
-    .line 215
+    .line 210
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 218
+    .line 213
     .end local v0    # "N":I
     .end local v1    # "i":I
     :cond_1
@@ -148,27 +148,27 @@
         }
     .end annotation
 
-    .line 198
+    .line 193
     .local p1, "value":Landroid/os/Parcelable;, "TT;"
     if-eqz p1, :cond_0
 
-    .line 199
+    .line 194
     const/4 v0, 0x1
 
     invoke-virtual {p0, v0}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 200
+    .line 195
     invoke-interface {p1, p0, p2}, Landroid/os/Parcelable;->writeToParcel(Landroid/os/Parcel;I)V
 
     goto :goto_0
 
-    .line 202
+    .line 197
     :cond_0
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 204
+    .line 199
     :goto_0
     return-void
 .end method

@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nHexFormat.kt\nKotlin\n*S Kotlin\n*F\n+ 1 HexFormat.kt\nkotlin/text/HexFormatKt\n+ 2 _Strings.kt\nkotlin/text/StringsKt___StringsKt\n*L\n1#1,844:1\n1088#2,2:845\n*S KotlinDebug\n*F\n+ 1 HexFormat.kt\nkotlin/text/HexFormatKt\n*L\n843#1:845,2\n*E\n"
+    value = "SMAP\nHexFormat.kt\nKotlin\n*S Kotlin\n*F\n+ 1 HexFormat.kt\nkotlin/text/HexFormatKt\n+ 2 _Strings.kt\nkotlin/text/StringsKt___StringsKt\n*L\n1#1,845:1\n1088#2,2:846\n*S KotlinDebug\n*F\n+ 1 HexFormat.kt\nkotlin/text/HexFormatKt\n*L\n843#1:846,2\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -28,7 +28,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -93,7 +93,7 @@
     .local v0, "$this$any$iv":Ljava/lang/CharSequence;
     const/4 v1, 0x0
 
-    .line 845
+    .line 846
     .local v1, "$i$f$any":I
     const/4 v2, 0x0
 
@@ -145,7 +145,7 @@
     :goto_1
     move v5, v8
 
-    .line 845
+    .line 846
     .end local v5    # "it":C
     .end local v6    # "$i$a$-any-HexFormatKt$isCaseSensitive$1":I
     :goto_2
@@ -161,7 +161,7 @@
 
     goto :goto_0
 
-    .line 846
+    .line 847
     :cond_3
     nop
 

@@ -1,4 +1,4 @@
-.class Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;
+.class final Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;
 .super Ljava/lang/Object;
 .source "IWifiOffloadService.java"
 
@@ -12,7 +12,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0xa
+    accessFlags = 0x1a
     name = "Proxy"
 .end annotation
 
@@ -26,13 +26,13 @@
     .locals 0
     .param p1, "remote"    # Landroid/os/IBinder;
 
-    .line 230
+    .line 184
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 231
+    .line 185
     iput-object p1, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    .line 232
+    .line 186
     return-void
 .end method
 
@@ -41,7 +41,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 235
+    .line 189
     iget-object v0, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     return-object v0
@@ -55,7 +55,7 @@
         }
     .end annotation
 
-    .line 413
+    .line 332
     invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -64,23 +64,23 @@
 
     move-result-object v0
 
-    .line 414
+    .line 333
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 416
+    .line 335
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.wfo.IWifiOffloadService"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 417
+    .line 336
     iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/16 v3, 0xb
+    const/16 v3, 0x9
 
     const/4 v4, 0x0
 
@@ -88,35 +88,35 @@
 
     move-result v2
 
-    .line 418
+    .line 337
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 421
+    .line 340
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 422
+    .line 341
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 423
+    .line 342
     nop
 
-    .line 424
+    .line 343
     return-void
 
-    .line 421
+    .line 340
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 422
+    .line 341
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 423
+    .line 342
     throw v2
 .end method
 
@@ -129,7 +129,7 @@
         }
     .end annotation
 
-    .line 291
+    .line 227
     invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -138,26 +138,26 @@
 
     move-result-object v0
 
-    .line 292
+    .line 228
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 295
+    .line 231
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.wfo.IWifiOffloadService"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 296
+    .line 232
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 297
+    .line 233
     iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/4 v3, 0x4
+    const/4 v3, 0x3
 
     const/4 v4, 0x0
 
@@ -165,11 +165,11 @@
 
     move-result v2
 
-    .line 298
+    .line 234
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 299
+    .line 235
     sget-object v3, Lcom/mediatek/wfo/DisconnectCause;->CREATOR:Landroid/os/Parcelable$Creator;
 
     invoke-virtual {v1, v3}, Landroid/os/Parcel;->readTypedObject(Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
@@ -180,38 +180,38 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 302
+    .line 238
     .end local v2    # "_status":Z
     .local v3, "_result":Lcom/mediatek/wfo/DisconnectCause;
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 303
+    .line 239
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 304
+    .line 240
     nop
 
-    .line 305
+    .line 241
     return-object v3
 
-    .line 302
+    .line 238
     .end local v3    # "_result":Lcom/mediatek/wfo/DisconnectCause;
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 303
+    .line 239
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 304
+    .line 240
     throw v2
 .end method
 
-.method public getInterfaceDescriptor()Ljava/lang/String;
+.method public final getInterfaceDescriptor()Ljava/lang/String;
     .locals 1
 
-    .line 239
+    .line 193
     const-string v0, "com.mediatek.wfo.IWifiOffloadService"
 
     return-object v0
@@ -226,7 +226,7 @@
         }
     .end annotation
 
-    .line 395
+    .line 314
     invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -235,26 +235,26 @@
 
     move-result-object v0
 
-    .line 396
+    .line 315
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 399
+    .line 318
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.wfo.IWifiOffloadService"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 400
+    .line 319
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 401
+    .line 320
     iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/16 v3, 0xa
+    const/16 v3, 0x8
 
     const/4 v4, 0x0
 
@@ -262,126 +262,42 @@
 
     move-result v2
 
-    .line 402
+    .line 321
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 403
+    .line 322
     invoke-virtual {v1}, Landroid/os/Parcel;->createStringArray()[Ljava/lang/String;
 
     move-result-object v3
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 406
+    .line 325
     .end local v2    # "_status":Z
     .local v3, "_result":[Ljava/lang/String;
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 407
+    .line 326
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 408
+    .line 327
     nop
 
-    .line 409
+    .line 328
     return-object v3
 
-    .line 406
+    .line 325
     .end local v3    # "_result":[Ljava/lang/String;
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 407
+    .line 326
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 408
-    throw v2
-.end method
-
-.method public getRatType(I)I
-    .locals 5
-    .param p1, "simIdx"    # I
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-
-    .line 273
-    invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
-
-    move-result-object v0
-
-    invoke-static {v0}, Landroid/os/Parcel;->obtain(Landroid/os/IBinder;)Landroid/os/Parcel;
-
-    move-result-object v0
-
-    .line 274
-    .local v0, "_data":Landroid/os/Parcel;
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
-    move-result-object v1
-
-    .line 277
-    .local v1, "_reply":Landroid/os/Parcel;
-    :try_start_0
-    const-string v2, "com.mediatek.wfo.IWifiOffloadService"
-
-    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
-
-    .line 278
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 279
-    iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
-
-    const/4 v3, 0x3
-
-    const/4 v4, 0x0
-
-    invoke-interface {v2, v3, v0, v1, v4}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
-    move-result v2
-
-    .line 280
-    .local v2, "_status":Z
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
-
-    .line 281
-    invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
-
-    move-result v3
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 284
-    .end local v2    # "_status":Z
-    .local v3, "_result":I
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    .line 285
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 286
-    nop
-
-    .line 287
-    return v3
-
-    .line 284
-    .end local v3    # "_result":I
-    :catchall_0
-    move-exception v2
-
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    .line 285
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 286
+    .line 327
     throw v2
 .end method
 
@@ -393,7 +309,7 @@
         }
     .end annotation
 
-    .line 344
+    .line 263
     invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -402,23 +318,23 @@
 
     move-result-object v0
 
-    .line 345
+    .line 264
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 348
+    .line 267
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.wfo.IWifiOffloadService"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 349
+    .line 268
     iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/4 v3, 0x7
+    const/4 v3, 0x5
 
     const/4 v4, 0x0
 
@@ -426,42 +342,42 @@
 
     move-result v2
 
-    .line 350
+    .line 269
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 351
+    .line 270
     invoke-virtual {v1}, Landroid/os/Parcel;->readBoolean()Z
 
     move-result v3
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 354
+    .line 273
     .end local v2    # "_status":Z
     .local v3, "_result":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 355
+    .line 274
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 356
+    .line 275
     nop
 
-    .line 357
+    .line 276
     return v3
 
-    .line 354
+    .line 273
     .end local v3    # "_result":Z
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 355
+    .line 274
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 356
+    .line 275
     throw v2
 .end method
 
@@ -474,7 +390,7 @@
         }
     .end annotation
 
-    .line 243
+    .line 197
     invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -483,23 +399,23 @@
 
     move-result-object v0
 
-    .line 244
+    .line 198
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 246
+    .line 200
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.wfo.IWifiOffloadService"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 247
+    .line 201
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStrongInterface(Landroid/os/IInterface;)V
 
-    .line 248
+    .line 202
     iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x1
@@ -510,120 +426,35 @@
 
     move-result v2
 
-    .line 249
+    .line 203
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 252
+    .line 206
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 253
+    .line 207
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 254
+    .line 208
     nop
 
-    .line 255
+    .line 209
     return-void
 
-    .line 252
+    .line 206
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 253
+    .line 207
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 254
-    throw v2
-.end method
-
-.method public setEpdgFqdn(ILjava/lang/String;Z)V
-    .locals 5
-    .param p1, "simIdx"    # I
-    .param p2, "fqdn"    # Ljava/lang/String;
-    .param p3, "wfcEnabled"    # Z
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-
-    .line 309
-    invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
-
-    move-result-object v0
-
-    invoke-static {v0}, Landroid/os/Parcel;->obtain(Landroid/os/IBinder;)Landroid/os/Parcel;
-
-    move-result-object v0
-
-    .line 310
-    .local v0, "_data":Landroid/os/Parcel;
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
-    move-result-object v1
-
-    .line 312
-    .local v1, "_reply":Landroid/os/Parcel;
-    :try_start_0
-    const-string v2, "com.mediatek.wfo.IWifiOffloadService"
-
-    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
-
-    .line 313
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 314
-    invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 315
-    invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeBoolean(Z)V
-
-    .line 316
-    iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
-
-    const/4 v3, 0x5
-
-    const/4 v4, 0x0
-
-    invoke-interface {v2, v3, v0, v1, v4}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
-    move-result v2
-
-    .line 317
-    .local v2, "_status":Z
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 320
-    .end local v2    # "_status":Z
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    .line 321
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 322
-    nop
-
-    .line 323
-    return-void
-
-    .line 320
-    :catchall_0
-    move-exception v2
-
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    .line 321
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 322
+    .line 208
     throw v2
 .end method
 
@@ -636,7 +467,7 @@
         }
     .end annotation
 
-    .line 377
+    .line 296
     invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -645,26 +476,26 @@
 
     move-result-object v0
 
-    .line 378
+    .line 297
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 381
+    .line 300
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.wfo.IWifiOffloadService"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 382
+    .line 301
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStringArray([Ljava/lang/String;)V
 
-    .line 383
+    .line 302
     iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/16 v3, 0x9
+    const/4 v3, 0x7
 
     const/4 v4, 0x0
 
@@ -672,122 +503,42 @@
 
     move-result v2
 
-    .line 384
+    .line 303
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 385
+    .line 304
     invoke-virtual {v1}, Landroid/os/Parcel;->readBoolean()Z
 
     move-result v3
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 388
+    .line 307
     .end local v2    # "_status":Z
     .local v3, "_result":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 389
+    .line 308
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 390
+    .line 309
     nop
 
-    .line 391
+    .line 310
     return v3
 
-    .line 388
+    .line 307
     .end local v3    # "_result":Z
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 389
+    .line 308
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 390
-    throw v2
-.end method
-
-.method public setWifiOff()Z
-    .locals 5
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Landroid/os/RemoteException;
-        }
-    .end annotation
-
-    .line 427
-    invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
-
-    move-result-object v0
-
-    invoke-static {v0}, Landroid/os/Parcel;->obtain(Landroid/os/IBinder;)Landroid/os/Parcel;
-
-    move-result-object v0
-
-    .line 428
-    .local v0, "_data":Landroid/os/Parcel;
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
-    move-result-object v1
-
-    .line 431
-    .local v1, "_reply":Landroid/os/Parcel;
-    :try_start_0
-    const-string v2, "com.mediatek.wfo.IWifiOffloadService"
-
-    invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
-
-    .line 432
-    iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
-
-    const/16 v3, 0xc
-
-    const/4 v4, 0x0
-
-    invoke-interface {v2, v3, v0, v1, v4}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
-    move-result v2
-
-    .line 433
-    .local v2, "_status":Z
-    invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
-
-    .line 434
-    invoke-virtual {v1}, Landroid/os/Parcel;->readBoolean()Z
-
-    move-result v3
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 437
-    .end local v2    # "_status":Z
-    .local v3, "_result":Z
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    .line 438
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 439
-    nop
-
-    .line 440
-    return v3
-
-    .line 437
-    .end local v3    # "_result":Z
-    :catchall_0
-    move-exception v2
-
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
-
-    .line 438
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 439
+    .line 309
     throw v2
 .end method
 
@@ -800,7 +551,7 @@
         }
     .end annotation
 
-    .line 258
+    .line 212
     invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -809,23 +560,23 @@
 
     move-result-object v0
 
-    .line 259
+    .line 213
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 261
+    .line 215
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.wfo.IWifiOffloadService"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 262
+    .line 216
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeStrongInterface(Landroid/os/IInterface;)V
 
-    .line 263
+    .line 217
     iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x2
@@ -836,35 +587,35 @@
 
     move-result v2
 
-    .line 264
+    .line 218
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 267
+    .line 221
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 268
+    .line 222
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 269
+    .line 223
     nop
 
-    .line 270
+    .line 224
     return-void
 
-    .line 267
+    .line 221
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 268
+    .line 222
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 269
+    .line 223
     throw v2
 .end method
 
@@ -880,7 +631,7 @@
         }
     .end annotation
 
-    .line 326
+    .line 245
     invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -889,35 +640,35 @@
 
     move-result-object v0
 
-    .line 327
+    .line 246
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 329
+    .line 248
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.wfo.IWifiOffloadService"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 330
+    .line 249
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 331
+    .line 250
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 332
+    .line 251
     invoke-virtual {v0, p3}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 333
+    .line 252
     invoke-virtual {v0, p4}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 334
+    .line 253
     iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/4 v3, 0x6
+    const/4 v3, 0x4
 
     const/4 v4, 0x0
 
@@ -925,35 +676,35 @@
 
     move-result v2
 
-    .line 335
+    .line 254
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 338
+    .line 257
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 339
+    .line 258
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 340
+    .line 259
     nop
 
-    .line 341
+    .line 260
     return-void
 
-    .line 338
+    .line 257
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 339
+    .line 258
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 340
+    .line 259
     throw v2
 .end method
 
@@ -967,7 +718,7 @@
         }
     .end annotation
 
-    .line 361
+    .line 280
     invoke-virtual {p0}, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
@@ -976,29 +727,29 @@
 
     move-result-object v0
 
-    .line 362
+    .line 281
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 364
+    .line 283
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.wfo.IWifiOffloadService"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 365
+    .line 284
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 366
+    .line 285
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 367
+    .line 286
     iget-object v2, p0, Lcom/mediatek/wfo/IWifiOffloadService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    const/16 v3, 0x8
+    const/4 v3, 0x6
 
     const/4 v4, 0x0
 
@@ -1006,34 +757,34 @@
 
     move-result v2
 
-    .line 368
+    .line 287
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 371
+    .line 290
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 372
+    .line 291
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 373
+    .line 292
     nop
 
-    .line 374
+    .line 293
     return-void
 
-    .line 371
+    .line 290
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 372
+    .line 291
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 373
+    .line 292
     throw v2
 .end method

@@ -156,7 +156,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -201,7 +201,7 @@
     .locals 0
     .param p1, "data"    # J
 
-    .line 17
+    .line 16
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-wide p1, p0, Lkotlin/ULong;->data:J
@@ -214,7 +214,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 271
+    .line 270
     and-long v0, p0, p2
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -239,7 +239,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # B
 
-    .line 47
+    .line 46
     int-to-long v0, p2
 
     const-wide/16 v2, 0xff
@@ -261,16 +261,16 @@
     .locals 2
     .param p1, "other"    # J
 
+    .line 69
     invoke-virtual {p0}, Lkotlin/ULong;->unbox-impl()J
 
     move-result-wide v0
 
-    .line 70
     invoke-static {v0, v1, p1, p2}, Lkotlin/UnsignedKt;->ulongCompare(JJ)I
 
     move-result v0
 
-    .line 72
+    .line 71
     return v0
 .end method
 
@@ -279,7 +279,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 72
+    .line 71
     invoke-static {p0, p1, p2, p3}, Lkotlin/UnsignedKt;->ulongCompare(JJ)I
 
     move-result v0
@@ -292,7 +292,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # I
 
-    .line 63
+    .line 62
     int-to-long v0, p2
 
     const-wide v2, 0xffffffffL
@@ -315,7 +315,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # S
 
-    .line 55
+    .line 54
     int-to-long v0, p2
 
     const-wide/32 v2, 0xffff
@@ -343,7 +343,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 235
+    .line 234
     const-wide/16 v0, -0x1
 
     add-long/2addr v0, p0
@@ -360,7 +360,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # B
 
-    .line 115
+    .line 114
     int-to-long v0, p2
 
     const-wide/16 v2, 0xff
@@ -383,7 +383,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 124
+    .line 123
     invoke-static {p0, p1, p2, p3}, Lkotlin/UnsignedKt;->ulongDivide-eb3DHEI(JJ)J
 
     move-result-wide v0
@@ -396,7 +396,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # I
 
-    .line 121
+    .line 120
     int-to-long v0, p2
 
     const-wide v2, 0xffffffffL
@@ -419,7 +419,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # S
 
-    .line 118
+    .line 117
     int-to-long v0, p2
 
     const-wide/32 v2, 0xffff
@@ -492,7 +492,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # B
 
-    .line 161
+    .line 160
     int-to-long v0, p2
 
     const-wide/16 v2, 0xff
@@ -515,7 +515,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 182
+    .line 181
     invoke-static {p0, p1, p2, p3}, Ljava/lang/Long;->divideUnsigned(JJ)J
 
     move-result-wide v0
@@ -528,7 +528,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # I
 
-    .line 175
+    .line 174
     int-to-long v0, p2
 
     const-wide v2, 0xffffffffL
@@ -551,7 +551,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # S
 
-    .line 168
+    .line 167
     int-to-long v0, p2
 
     const-wide/32 v2, 0xffff
@@ -589,7 +589,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 227
+    .line 226
     const-wide/16 v0, 0x1
 
     add-long/2addr v0, p0
@@ -605,7 +605,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 280
+    .line 279
     not-long v0, p0
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -620,7 +620,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # B
 
-    .line 89
+    .line 88
     int-to-long v0, p2
 
     const-wide/16 v2, 0xff
@@ -645,7 +645,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 98
+    .line 97
     sub-long v0, p0, p2
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -660,7 +660,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # I
 
-    .line 95
+    .line 94
     int-to-long v0, p2
 
     const-wide v2, 0xffffffffL
@@ -685,7 +685,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # S
 
-    .line 92
+    .line 91
     int-to-long v0, p2
 
     const-wide/32 v2, 0xffff
@@ -710,7 +710,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # B
 
-    .line 192
+    .line 191
     int-to-long v0, p2
 
     const-wide/16 v2, 0xff
@@ -741,7 +741,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 219
+    .line 218
     invoke-static {p0, p1, p2, p3}, Ljava/lang/Long;->remainderUnsigned(JJ)J
 
     move-result-wide v0
@@ -754,7 +754,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # I
 
-    .line 210
+    .line 209
     int-to-long v0, p2
 
     const-wide v2, 0xffffffffL
@@ -783,7 +783,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # S
 
-    .line 201
+    .line 200
     int-to-long v0, p2
 
     const-wide/32 v2, 0xffff
@@ -814,7 +814,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 274
+    .line 273
     or-long v0, p0, p2
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -829,7 +829,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # B
 
-    .line 76
+    .line 75
     int-to-long v0, p2
 
     const-wide/16 v2, 0xff
@@ -854,7 +854,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 85
+    .line 84
     add-long v0, p0, p2
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -869,7 +869,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # I
 
-    .line 82
+    .line 81
     int-to-long v0, p2
 
     const-wide v2, 0xffffffffL
@@ -894,7 +894,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # S
 
-    .line 79
+    .line 78
     int-to-long v0, p2
 
     const-wide/32 v2, 0xffff
@@ -919,7 +919,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 239
+    .line 238
     new-instance v0, Lkotlin/ranges/ULongRange;
 
     const/4 v5, 0x0
@@ -942,7 +942,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 249
+    .line 248
     invoke-static {p0, p1, p2, p3}, Lkotlin/ranges/URangesKt;->until-eb3DHEI(JJ)Lkotlin/ranges/ULongRange;
 
     move-result-object v0
@@ -955,7 +955,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # B
 
-    .line 132
+    .line 131
     int-to-long v0, p2
 
     const-wide/16 v2, 0xff
@@ -978,7 +978,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 153
+    .line 152
     invoke-static {p0, p1, p2, p3}, Lkotlin/UnsignedKt;->ulongRemainder-eb3DHEI(JJ)J
 
     move-result-wide v0
@@ -991,7 +991,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # I
 
-    .line 146
+    .line 145
     int-to-long v0, p2
 
     const-wide v2, 0xffffffffL
@@ -1014,7 +1014,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # S
 
-    .line 139
+    .line 138
     int-to-long v0, p2
 
     const-wide/32 v2, 0xffff
@@ -1037,7 +1037,7 @@
     .param p0, "arg0"    # J
     .param p2, "bitCount"    # I
 
-    .line 258
+    .line 257
     shl-long v0, p0, p2
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -1052,7 +1052,7 @@
     .param p0, "arg0"    # J
     .param p2, "bitCount"    # I
 
-    .line 267
+    .line 266
     ushr-long v0, p0, p2
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -1067,7 +1067,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # B
 
-    .line 102
+    .line 101
     int-to-long v0, p2
 
     const-wide/16 v2, 0xff
@@ -1092,7 +1092,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 111
+    .line 110
     mul-long v0, p0, p2
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -1107,7 +1107,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # I
 
-    .line 108
+    .line 107
     int-to-long v0, p2
 
     const-wide v2, 0xffffffffL
@@ -1132,7 +1132,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # S
 
-    .line 105
+    .line 104
     int-to-long v0, p2
 
     const-wide/32 v2, 0xffff
@@ -1156,7 +1156,7 @@
     .locals 1
     .param p0, "arg0"    # J
 
-    .line 292
+    .line 291
     long-to-int v0, p0
 
     int-to-byte v0, v0
@@ -1168,7 +1168,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 377
+    .line 376
     invoke-static {p0, p1}, Lkotlin/UnsignedKt;->ulongToDouble(J)D
 
     move-result-wide v0
@@ -1180,7 +1180,7 @@
     .locals 2
     .param p0, "arg0"    # J
 
-    .line 368
+    .line 367
     invoke-static {p0, p1}, Lkotlin/UnsignedKt;->ulongToDouble(J)D
 
     move-result-wide v0
@@ -1194,7 +1194,7 @@
     .locals 1
     .param p0, "arg0"    # J
 
-    .line 314
+    .line 313
     long-to-int v0, p0
 
     return v0
@@ -1204,7 +1204,7 @@
     .locals 0
     .param p0, "arg0"    # J
 
-    .line 324
+    .line 323
     return-wide p0
 .end method
 
@@ -1212,7 +1212,7 @@
     .locals 1
     .param p0, "arg0"    # J
 
-    .line 303
+    .line 302
     long-to-int v0, p0
 
     int-to-short v0, v0
@@ -1224,7 +1224,7 @@
     .locals 1
     .param p0, "arg0"    # J
 
-    .line 379
+    .line 378
     const/16 v0, 0xa
 
     invoke-static {p0, p1, v0}, Lkotlin/UnsignedKt;->ulongToString(JI)Ljava/lang/String;
@@ -1238,7 +1238,7 @@
     .locals 1
     .param p0, "arg0"    # J
 
-    .line 335
+    .line 334
     long-to-int v0, p0
 
     int-to-byte v0, v0
@@ -1254,7 +1254,7 @@
     .locals 1
     .param p0, "arg0"    # J
 
-    .line 355
+    .line 354
     long-to-int v0, p0
 
     invoke-static {v0}, Lkotlin/UInt;->constructor-impl(I)I
@@ -1268,7 +1268,7 @@
     .locals 0
     .param p0, "arg0"    # J
 
-    .line 358
+    .line 357
     return-wide p0
 .end method
 
@@ -1276,7 +1276,7 @@
     .locals 1
     .param p0, "arg0"    # J
 
-    .line 345
+    .line 344
     long-to-int v0, p0
 
     int-to-short v0, v0
@@ -1293,7 +1293,7 @@
     .param p0, "arg0"    # J
     .param p2, "other"    # J
 
-    .line 277
+    .line 276
     xor-long v0, p0, p2
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -1356,7 +1356,7 @@
 .method public toString()Ljava/lang/String;
     .locals 2
 
-    .line 379
+    .line 378
     iget-wide v0, p0, Lkotlin/ULong;->data:J
 
     invoke-static {v0, v1}, Lkotlin/ULong;->toString-impl(J)Ljava/lang/String;

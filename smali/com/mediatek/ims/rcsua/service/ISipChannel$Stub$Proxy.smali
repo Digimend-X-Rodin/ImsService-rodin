@@ -1,4 +1,4 @@
-.class Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub$Proxy;
+.class final Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub$Proxy;
 .super Ljava/lang/Object;
 .source "ISipChannel.java"
 
@@ -12,7 +12,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0xa
+    accessFlags = 0x1a
     name = "Proxy"
 .end annotation
 
@@ -26,13 +26,13 @@
     .locals 0
     .param p1, "remote"    # Landroid/os/IBinder;
 
-    .line 134
+    .line 129
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 135
+    .line 130
     iput-object p1, p0, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
-    .line 136
+    .line 131
     return-void
 .end method
 
@@ -41,7 +41,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 139
+    .line 134
     iget-object v0, p0, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     return-object v0
@@ -56,25 +56,25 @@
         }
     .end annotation
 
-    .line 184
+    .line 179
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 185
+    .line 180
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 187
+    .line 182
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.ims.rcsua.service.ISipChannel"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 188
+    .line 183
     iget-object v2, p0, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x3
@@ -85,53 +85,53 @@
 
     move-result v2
 
-    .line 189
+    .line 184
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 190
+    .line 185
     invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
     if-eqz v3, :cond_0
 
-    .line 191
+    .line 186
     invoke-virtual {p1, v1}, Lcom/mediatek/ims/rcsua/service/RcsUaException;->readFromParcel(Landroid/os/Parcel;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 195
+    .line 190
     .end local v2    # "_status":Z
     :cond_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 196
+    .line 191
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 197
+    .line 192
     nop
 
-    .line 198
+    .line 193
     return-void
 
-    .line 195
+    .line 190
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 196
+    .line 191
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 197
+    .line 192
     throw v2
 .end method
 
-.method public getInterfaceDescriptor()Ljava/lang/String;
+.method public final getInterfaceDescriptor()Ljava/lang/String;
     .locals 1
 
-    .line 143
+    .line 138
     const-string v0, "com.mediatek.ims.rcsua.service.ISipChannel"
 
     return-object v0
@@ -145,25 +145,25 @@
         }
     .end annotation
 
-    .line 201
+    .line 196
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 202
+    .line 197
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 205
+    .line 200
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.ims.rcsua.service.ISipChannel"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 206
+    .line 201
     iget-object v2, p0, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x4
@@ -174,11 +174,11 @@
 
     move-result v2
 
-    .line 207
+    .line 202
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 208
+    .line 203
     invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
@@ -189,32 +189,32 @@
 
     const/4 v4, 0x1
 
-    .line 211
+    .line 206
     .end local v2    # "_status":Z
     .local v4, "_result":Z
     :cond_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 212
+    .line 207
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 213
+    .line 208
     nop
 
-    .line 214
+    .line 209
     return v4
 
-    .line 211
+    .line 206
     .end local v4    # "_result":Z
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 212
+    .line 207
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 213
+    .line 208
     throw v2
 .end method
 
@@ -226,25 +226,25 @@
         }
     .end annotation
 
-    .line 218
+    .line 213
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 219
+    .line 214
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 222
+    .line 217
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.ims.rcsua.service.ISipChannel"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 223
+    .line 218
     iget-object v2, p0, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x5
@@ -255,11 +255,11 @@
 
     move-result v2
 
-    .line 224
+    .line 219
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 225
+    .line 220
     sget-object v3, Lcom/mediatek/ims/rcsua/Configuration;->CREATOR:Landroid/os/Parcelable$Creator;
 
     invoke-static {v1, v3}, Lcom/mediatek/ims/rcsua/service/ISipChannel$_Parcel;->-$$Nest$smreadTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Ljava/lang/Object;
@@ -270,31 +270,31 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 228
+    .line 223
     .end local v2    # "_status":Z
     .local v3, "_result":Lcom/mediatek/ims/rcsua/Configuration;
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 229
+    .line 224
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 230
+    .line 225
     nop
 
-    .line 231
+    .line 226
     return-object v3
 
-    .line 228
+    .line 223
     .end local v3    # "_result":Lcom/mediatek/ims/rcsua/Configuration;
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 229
+    .line 224
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 230
+    .line 225
     throw v2
 .end method
 
@@ -308,28 +308,28 @@
         }
     .end annotation
 
-    .line 147
+    .line 142
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 148
+    .line 143
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 151
+    .line 146
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.ims.rcsua.service.ISipChannel"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 152
+    .line 147
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    .line 153
+    .line 148
     iget-object v2, p0, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x1
@@ -340,16 +340,16 @@
 
     move-result v2
 
-    .line 154
+    .line 149
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
 
-    .line 155
+    .line 150
     invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 156
+    .line 151
     .local v3, "_result":I
     invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
 
@@ -357,36 +357,36 @@
 
     if-eqz v4, :cond_0
 
-    .line 157
+    .line 152
     invoke-virtual {p2, v1}, Lcom/mediatek/ims/rcsua/service/RcsUaException;->readFromParcel(Landroid/os/Parcel;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 161
+    .line 156
     .end local v2    # "_status":Z
     :cond_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 162
+    .line 157
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 163
+    .line 158
     nop
 
-    .line 164
+    .line 159
     return v3
 
-    .line 161
+    .line 156
     .end local v3    # "_result":I
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 162
+    .line 157
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 163
+    .line 158
     throw v2
 .end method
 
@@ -400,31 +400,31 @@
         }
     .end annotation
 
-    .line 168
+    .line 163
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v0
 
-    .line 169
+    .line 164
     .local v0, "_data":Landroid/os/Parcel;
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
     move-result-object v1
 
-    .line 171
+    .line 166
     .local v1, "_reply":Landroid/os/Parcel;
     :try_start_0
     const-string v2, "com.mediatek.ims.rcsua.service.ISipChannel"
 
     invoke-virtual {v0, v2}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 
-    .line 172
+    .line 167
     invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    .line 173
+    .line 168
     invoke-virtual {v0, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 174
+    .line 169
     iget-object v2, p0, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub$Proxy;->mRemote:Landroid/os/IBinder;
 
     const/4 v3, 0x2
@@ -435,34 +435,34 @@
 
     move-result v2
 
-    .line 175
+    .line 170
     .local v2, "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->readException()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 178
+    .line 173
     .end local v2    # "_status":Z
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 179
+    .line 174
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 180
+    .line 175
     nop
 
-    .line 181
+    .line 176
     return-void
 
-    .line 178
+    .line 173
     :catchall_0
     move-exception v2
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    .line 179
+    .line 174
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
-    .line 180
+    .line 175
     throw v2
 .end method

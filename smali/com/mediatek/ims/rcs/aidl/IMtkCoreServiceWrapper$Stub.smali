@@ -99,7 +99,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 4
+    .locals 3
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -111,97 +111,81 @@
     .end annotation
 
     .line 59
-    const-string v0, "com.mediatek.ims.rcs.aidl.IMtkCoreServiceWrapper"
+    const/4 v0, 0x1
+
+    if-lt p1, v0, :cond_0
+
+    const v1, 0xffffff
+
+    if-gt p1, v1, :cond_0
 
     .line 60
-    .local v0, "descriptor":Ljava/lang/String;
-    const/4 v1, 0x1
+    const-string v1, "com.mediatek.ims.rcs.aidl.IMtkCoreServiceWrapper"
 
-    if-lt p1, v1, :cond_0
+    invoke-virtual {p2, v1}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    const v2, 0xffffff
-
-    if-gt p1, v2, :cond_0
-
-    .line 61
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 63
+    .line 62
     :cond_0
-    const v2, 0x5f4e5446
-
-    if-ne p1, v2, :cond_1
-
-    .line 64
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 65
-    return v1
-
-    .line 67
-    :cond_1
     packed-switch p1, :pswitch_data_0
 
-    .line 89
+    .line 84
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
-    move-result v1
+    move-result v0
 
-    return v1
+    return v0
 
-    .line 81
+    .line 76
     :pswitch_0
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v2
+    move-result v1
 
-    .line 82
-    .local v2, "_arg0":I
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcs/aidl/IMtkCoreServiceWrapper$Stub;->getOptionsServiceBinder(I)Landroid/os/IBinder;
+    .line 77
+    .local v1, "_arg0":I
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcs/aidl/IMtkCoreServiceWrapper$Stub;->getOptionsServiceBinder(I)Landroid/os/IBinder;
 
-    move-result-object v3
+    move-result-object v2
 
-    .line 83
-    .local v3, "_result":Landroid/os/IBinder;
+    .line 78
+    .local v2, "_result":Landroid/os/IBinder;
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 84
-    invoke-virtual {p3, v3}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+    .line 79
+    invoke-virtual {p3, v2}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
 
-    .line 85
+    .line 80
     goto :goto_0
 
-    .line 72
-    .end local v2    # "_arg0":I
-    .end local v3    # "_result":Landroid/os/IBinder;
+    .line 67
+    .end local v1    # "_arg0":I
+    .end local v2    # "_result":Landroid/os/IBinder;
     :pswitch_1
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result v2
+    move-result v1
 
-    .line 73
-    .restart local v2    # "_arg0":I
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcs/aidl/IMtkCoreServiceWrapper$Stub;->getPresenceServiceBinder(I)Landroid/os/IBinder;
+    .line 68
+    .restart local v1    # "_arg0":I
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcs/aidl/IMtkCoreServiceWrapper$Stub;->getPresenceServiceBinder(I)Landroid/os/IBinder;
 
-    move-result-object v3
+    move-result-object v2
 
-    .line 74
-    .restart local v3    # "_result":Landroid/os/IBinder;
+    .line 69
+    .restart local v2    # "_result":Landroid/os/IBinder;
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 75
-    invoke-virtual {p3, v3}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+    .line 70
+    invoke-virtual {p3, v2}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
 
-    .line 76
+    .line 71
     nop
 
-    .line 92
-    .end local v2    # "_arg0":I
-    .end local v3    # "_result":Landroid/os/IBinder;
+    .line 87
+    .end local v1    # "_arg0":I
+    .end local v2    # "_result":Landroid/os/IBinder;
     :goto_0
-    return v1
-
-    nop
+    return v0
 
     :pswitch_data_0
     .packed-switch 0x1

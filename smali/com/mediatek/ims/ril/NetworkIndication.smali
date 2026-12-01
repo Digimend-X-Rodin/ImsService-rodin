@@ -12,13 +12,13 @@
     .locals 0
     .param p1, "ril"    # Lcom/mediatek/ims/ril/ImsRILAdapter;
 
-    .line 35
+    .line 37
     invoke-direct {p0}, Landroid/hardware/radio/network/IRadioNetworkIndication$Stub;-><init>()V
 
-    .line 36
+    .line 38
     iput-object p1, p0, Lcom/mediatek/ims/ril/NetworkIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
-    .line 37
+    .line 39
     return-void
 .end method
 
@@ -30,7 +30,7 @@
     .param p2, "cellIdentity"    # Landroid/hardware/radio/network/CellIdentity;
     .param p3, "barringInfos"    # [Landroid/hardware/radio/network/BarringInfo;
 
-    .line 49
+    .line 51
     return-void
 .end method
 
@@ -39,7 +39,7 @@
     .param p1, "indicationType"    # I
     .param p2, "version"    # I
 
-    .line 57
+    .line 59
     return-void
 .end method
 
@@ -48,7 +48,7 @@
     .param p1, "indicationType"    # I
     .param p2, "records"    # [Landroid/hardware/radio/network/CellInfo;
 
-    .line 66
+    .line 68
     return-void
 .end method
 
@@ -57,7 +57,7 @@
     .param p1, "indicationType"    # I
     .param p2, "identifierDisclsoure"    # Landroid/hardware/radio/network/CellularIdentifierDisclosure;
 
-    .line 195
+    .line 197
     return-void
 .end method
 
@@ -66,7 +66,7 @@
     .param p1, "indicationType"    # I
     .param p2, "lce"    # Landroid/hardware/radio/network/LinkCapacityEstimate;
 
-    .line 75
+    .line 77
     return-void
 .end method
 
@@ -75,7 +75,7 @@
     .param p1, "indicationType"    # I
     .param p2, "configs"    # [Landroid/hardware/radio/network/PhysicalChannelConfig;
 
-    .line 84
+    .line 86
     return-void
 .end method
 
@@ -84,7 +84,16 @@
     .param p1, "indicationType"    # I
     .param p2, "signalStrength"    # Landroid/hardware/radio/network/SignalStrength;
 
-    .line 93
+    .line 95
+    return-void
+.end method
+
+.method public displayNetworkTypeChanged(II)V
+    .locals 0
+    .param p1, "indicationType"    # I
+    .param p2, "networkType"    # I
+
+    .line 210
     return-void
 .end method
 
@@ -93,15 +102,15 @@
     .param p1, "indicationType"    # I
     .param p2, "result"    # Landroid/hardware/radio/network/EmergencyRegResult;
 
-    .line 191
+    .line 193
     return-void
 .end method
 
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 203
-    const-string v0, "5867b4f5be491ec815fafea8a3f268b0295427df"
+    .line 221
+    const-string v0, "d30e321bff565b6a44f81ce4113979c4844a61a3"
 
     return-object v0
 .end method
@@ -109,8 +118,8 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 208
-    const/4 v0, 0x4
+    .line 226
+    const/4 v0, 0x5
 
     return v0
 .end method
@@ -119,7 +128,7 @@
     .locals 0
     .param p1, "indicationType"    # I
 
-    .line 100
+    .line 102
     return-void
 .end method
 
@@ -128,7 +137,7 @@
     .param p1, "indicationType"    # I
     .param p2, "result"    # Landroid/hardware/radio/network/NetworkScanResult;
 
-    .line 109
+    .line 111
     return-void
 .end method
 
@@ -136,7 +145,7 @@
     .locals 0
     .param p1, "indicationType"    # I
 
-    .line 116
+    .line 118
     return-void
 .end method
 
@@ -147,7 +156,25 @@
     .param p3, "receivedTimeMs"    # J
     .param p5, "ageMs"    # J
 
-    .line 131
+    .line 133
+    return-void
+.end method
+
+.method public onNetworkSecurityEvents(I[Landroid/hardware/radio/network/NetworkSecurityEvent;)V
+    .locals 0
+    .param p1, "indicationType"    # I
+    .param p2, "events"    # [Landroid/hardware/radio/network/NetworkSecurityEvent;
+
+    .line 217
+    return-void
+.end method
+
+.method public prioritizedScanModeChanged(IZ)V
+    .locals 0
+    .param p1, "type"    # I
+    .param p2, "prioritized"    # Z
+
+    .line 213
     return-void
 .end method
 
@@ -160,7 +187,7 @@
     .param p5, "causeCode"    # I
     .param p6, "additionalCauseCode"    # I
 
-    .line 145
+    .line 147
     return-void
 .end method
 
@@ -169,7 +196,7 @@
     .param p1, "indicationType"    # I
     .param p2, "state"    # I
 
-    .line 153
+    .line 155
     return-void
 .end method
 
@@ -178,7 +205,7 @@
     .param p1, "indicationType"    # I
     .param p2, "securityAlgorithmUpdate"    # Landroid/hardware/radio/network/SecurityAlgorithmUpdate;
 
-    .line 199
+    .line 201
     return-void
 .end method
 
@@ -187,59 +214,59 @@
     .param p1, "indicationType"    # I
     .param p2, "suppSvcNotification"    # Landroid/hardware/radio/network/SuppSvcNotification;
 
-    .line 162
+    .line 164
     iget-object v0, p0, Lcom/mediatek/ims/ril/NetworkIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x4
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processIndication(II)V
 
-    .line 164
+    .line 166
     new-instance v0, Lcom/android/internal/telephony/gsm/SuppServiceNotification;
 
     invoke-direct {v0}, Lcom/android/internal/telephony/gsm/SuppServiceNotification;-><init>()V
 
-    .line 165
+    .line 167
     .local v0, "notification":Lcom/android/internal/telephony/gsm/SuppServiceNotification;
     iget-boolean v1, p2, Landroid/hardware/radio/network/SuppSvcNotification;->isMT:Z
 
     iput v1, v0, Lcom/android/internal/telephony/gsm/SuppServiceNotification;->notificationType:I
 
-    .line 166
+    .line 168
     iget v1, p2, Landroid/hardware/radio/network/SuppSvcNotification;->code:I
 
     iput v1, v0, Lcom/android/internal/telephony/gsm/SuppServiceNotification;->code:I
 
-    .line 167
+    .line 169
     iget v1, p2, Landroid/hardware/radio/network/SuppSvcNotification;->index:I
 
     iput v1, v0, Lcom/android/internal/telephony/gsm/SuppServiceNotification;->index:I
 
-    .line 168
+    .line 170
     iget v1, p2, Landroid/hardware/radio/network/SuppSvcNotification;->type:I
 
     iput v1, v0, Lcom/android/internal/telephony/gsm/SuppServiceNotification;->type:I
 
-    .line 169
+    .line 171
     iget-object v1, p2, Landroid/hardware/radio/network/SuppSvcNotification;->number:Ljava/lang/String;
 
     iput-object v1, v0, Lcom/android/internal/telephony/gsm/SuppServiceNotification;->number:Ljava/lang/String;
 
-    .line 172
+    .line 174
     iget-object v1, p0, Lcom/mediatek/ims/ril/NetworkIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/16 v2, 0x3f3
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 175
+    .line 177
     iget-object v1, p0, Lcom/mediatek/ims/ril/NetworkIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mSuppServiceNotificationRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 176
+    .line 178
     iget-object v1, p0, Lcom/mediatek/ims/ril/NetworkIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mSuppServiceNotificationRegistrants:Landroid/os/RegistrantList;
@@ -252,7 +279,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 179
+    .line 181
     :cond_0
     return-void
 .end method
@@ -262,6 +289,6 @@
     .param p1, "indicationType"    # I
     .param p2, "rat"    # I
 
-    .line 187
+    .line 189
     return-void
 .end method

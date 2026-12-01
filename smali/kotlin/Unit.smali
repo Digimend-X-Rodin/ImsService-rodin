@@ -19,7 +19,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -46,7 +46,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 11
+    .line 13
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -57,7 +57,7 @@
 .method public toString()Ljava/lang/String;
     .locals 1
 
-    .line 12
+    .line 14
     const-string v0, "kotlin.Unit"
 
     return-object v0

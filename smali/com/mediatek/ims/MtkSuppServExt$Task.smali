@@ -45,37 +45,37 @@
         }
     .end annotation
 
-    .line 171
+    .line 156
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 157
+    .line 142
     const/4 p1, -0x1
 
     iput p1, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mTaskId:I
 
-    .line 158
+    .line 143
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraBool:Z
 
-    .line 159
+    .line 144
     iput p1, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraInt:I
 
-    .line 160
+    .line 145
     const-string p1, ""
 
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraMsg:Ljava/lang/String;
 
-    .line 172
+    .line 157
     iput p2, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mTaskId:I
 
-    .line 173
+    .line 158
     iput p3, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraInt:I
 
-    .line 174
+    .line 159
     iput-object p4, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraMsg:Ljava/lang/String;
 
-    .line 175
+    .line 160
     return-void
 .end method
 
@@ -96,34 +96,34 @@
         }
     .end annotation
 
-    .line 167
+    .line 152
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 157
+    .line 142
     const/4 p1, -0x1
 
     iput p1, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mTaskId:I
 
-    .line 158
+    .line 143
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraBool:Z
 
-    .line 159
+    .line 144
     iput p1, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraInt:I
 
-    .line 160
+    .line 145
     const-string p1, ""
 
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraMsg:Ljava/lang/String;
 
-    .line 168
+    .line 153
     iput p2, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mTaskId:I
 
-    .line 169
+    .line 154
     iput-object p3, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraMsg:Ljava/lang/String;
 
-    .line 170
+    .line 155
     return-void
 .end method
 
@@ -147,37 +147,37 @@
         }
     .end annotation
 
-    .line 162
+    .line 147
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 157
+    .line 142
     const/4 p1, -0x1
 
     iput p1, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mTaskId:I
 
-    .line 158
+    .line 143
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraBool:Z
 
-    .line 159
+    .line 144
     iput p1, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraInt:I
 
-    .line 160
+    .line 145
     const-string p1, ""
 
     iput-object p1, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraMsg:Ljava/lang/String;
 
-    .line 163
+    .line 148
     iput p2, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mTaskId:I
 
-    .line 164
+    .line 149
     iput-boolean p3, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraBool:Z
 
-    .line 165
+    .line 150
     iput-object p4, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraMsg:Ljava/lang/String;
 
-    .line 166
+    .line 151
     return-void
 .end method
 
@@ -186,7 +186,7 @@
 .method public getExtraBoolean()Z
     .locals 1
 
-    .line 183
+    .line 168
     iget-boolean v0, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraBool:Z
 
     return v0
@@ -195,7 +195,7 @@
 .method public getExtraInt()I
     .locals 1
 
-    .line 180
+    .line 165
     iget v0, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraInt:I
 
     return v0
@@ -204,7 +204,7 @@
 .method public getExtraMsg()Ljava/lang/String;
     .locals 1
 
-    .line 186
+    .line 171
     iget-object v0, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mExtraMsg:Ljava/lang/String;
 
     return-object v0
@@ -213,7 +213,7 @@
 .method public getTaskId()I
     .locals 1
 
-    .line 177
+    .line 162
     iget v0, p0, Lcom/mediatek/ims/MtkSuppServExt$Task;->mTaskId:I
 
     return v0
@@ -222,7 +222,7 @@
 .method public toString()Ljava/lang/String;
     .locals 2
 
-    .line 189
+    .line 174
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V

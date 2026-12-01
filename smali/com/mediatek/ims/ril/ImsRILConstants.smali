@@ -252,8 +252,6 @@
 
 .field public static final RIL_UNSOL_RESPONSE_CDMA_NEW_SMS_EX:I = 0xc2c
 
-.field public static final RIL_UNSOL_RESPONSE_NEW_SMS_EX:I = 0xc29
-
 .field public static final RIL_UNSOL_RESPONSE_NEW_SMS_STATUS_REPORT_EX:I = 0xc28
 
 .field public static final RIL_UNSOL_RTT_CAPABILITY_INDICATION:I = 0xc30

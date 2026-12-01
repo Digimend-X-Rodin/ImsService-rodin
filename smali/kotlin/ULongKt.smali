@@ -28,7 +28,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -40,7 +40,7 @@
     .locals 2
     .param p0, "$this$toULong"    # B
 
-    .line 394
+    .line 392
     int-to-long v0, p0
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -54,7 +54,7 @@
     .locals 2
     .param p0, "$this$toULong"    # D
 
-    .line 450
+    .line 443
     invoke-static {p0, p1}, Lkotlin/UnsignedKt;->doubleToULong(D)J
 
     move-result-wide v0
@@ -66,7 +66,7 @@
     .locals 2
     .param p0, "$this$toULong"    # F
 
-    .line 440
+    .line 434
     float-to-double v0, p0
 
     invoke-static {v0, v1}, Lkotlin/UnsignedKt;->doubleToULong(D)J
@@ -80,7 +80,7 @@
     .locals 2
     .param p0, "$this$toULong"    # I
 
-    .line 418
+    .line 414
     int-to-long v0, p0
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J
@@ -94,7 +94,7 @@
     .locals 2
     .param p0, "$this$toULong"    # J
 
-    .line 429
+    .line 424
     invoke-static {p0, p1}, Lkotlin/ULong;->constructor-impl(J)J
 
     move-result-wide v0
@@ -106,7 +106,7 @@
     .locals 2
     .param p0, "$this$toULong"    # S
 
-    .line 406
+    .line 403
     int-to-long v0, p0
 
     invoke-static {v0, v1}, Lkotlin/ULong;->constructor-impl(J)J

@@ -22,7 +22,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nSequences.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Sequences.kt\nkotlin/sequences/DropSequence\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,698:1\n1#2:699\n*E\n"
+    value = "SMAP\nSequences.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Sequences.kt\nkotlin/sequences/DropSequence\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,731:1\n1#2:732\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -49,7 +49,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -86,19 +86,19 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 496
+    .line 529
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 497
+    .line 530
     iput-object p1, p0, Lkotlin/sequences/DropSequence;->sequence:Lkotlin/sequences/Sequence;
 
-    .line 498
+    .line 531
     iput p2, p0, Lkotlin/sequences/DropSequence;->count:I
 
-    .line 500
+    .line 533
     nop
 
-    .line 501
+    .line 534
     iget v0, p0, Lkotlin/sequences/DropSequence;->count:I
 
     if-ltz v0, :cond_0
@@ -113,17 +113,17 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    .line 502
+    .line 535
     nop
 
-    .line 496
+    .line 529
     return-void
 
-    .line 699
+    .line 732
     :cond_1
     const/4 v0, 0x0
 
-    .line 501
+    .line 534
     .local v0, "$i$a$-require-DropSequence$1":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -167,7 +167,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/DropSequence;
 
-    .line 496
+    .line 529
     iget v0, p0, Lkotlin/sequences/DropSequence;->count:I
 
     return v0
@@ -177,7 +177,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/sequences/DropSequence;
 
-    .line 496
+    .line 529
     iget-object v0, p0, Lkotlin/sequences/DropSequence;->sequence:Lkotlin/sequences/Sequence;
 
     return-object v0
@@ -196,16 +196,16 @@
         }
     .end annotation
 
-    .line 504
+    .line 537
     iget v0, p0, Lkotlin/sequences/DropSequence;->count:I
 
     add-int/2addr v0, p1
 
-    .line 699
+    .line 732
     .local v0, "n1":I
     const/4 v1, 0x0
 
-    .line 504
+    .line 537
     .local v1, "$i$a$-let-DropSequence$drop$1":I
     new-instance v2, Lkotlin/sequences/DropSequence;
 
@@ -242,14 +242,14 @@
         }
     .end annotation
 
-    .line 507
+    .line 540
     new-instance v0, Lkotlin/sequences/DropSequence$iterator$1;
 
     invoke-direct {v0, p0}, Lkotlin/sequences/DropSequence$iterator$1;-><init>(Lkotlin/sequences/DropSequence;)V
 
     check-cast v0, Ljava/util/Iterator;
 
-    .line 528
+    .line 561
     return-object v0
 .end method
 
@@ -264,16 +264,16 @@
         }
     .end annotation
 
-    .line 505
+    .line 538
     iget v0, p0, Lkotlin/sequences/DropSequence;->count:I
 
     add-int/2addr v0, p1
 
-    .line 699
+    .line 732
     .local v0, "n1":I
     const/4 v1, 0x0
 
-    .line 505
+    .line 538
     .local v1, "$i$a$-let-DropSequence$take$1":I
     if-gez v0, :cond_0
 

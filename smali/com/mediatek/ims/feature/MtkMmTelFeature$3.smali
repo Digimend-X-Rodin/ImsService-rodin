@@ -36,7 +36,7 @@
         }
     .end annotation
 
-    .line 592
+    .line 590
     invoke-direct {p0, p2, p3, p4}, Lcom/mediatek/ims/feature/MtkMmTelFeature$ConfigListener;-><init>(IILjava/util/concurrent/CountDownLatch;)V
 
     return-void

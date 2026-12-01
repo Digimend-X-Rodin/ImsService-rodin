@@ -5,41 +5,46 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nUuid.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Uuid.kt\nkotlin/uuid/UuidKt__UuidKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,452:1\n1#2:453\n*E\n"
+    value = "SMAP\nUuid.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Uuid.kt\nkotlin/uuid/UuidKt__UuidKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,648:1\n1#2:649\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
     d1 = {
-        "\u0000,\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\u0002\n\u0002\u0010\u0002\n\u0002\u0008\u0005\n\u0002\u0010\u000e\n\u0002\u0008\u0005\u001a\u0010\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0003H\u0001\u001a\u0019\u0010\u0004\u001a\u00020\u0005*\u00020\u00032\u0006\u0010\u0006\u001a\u00020\u0007H\u0002\u00a2\u0006\u0002\u0008\u0008\u001a)\u0010\t\u001a\u00020\n*\u00020\u00052\u0006\u0010\u000b\u001a\u00020\u00032\u0006\u0010\u000c\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\u0007H\u0002\u00a2\u0006\u0002\u0008\u000e\u001a\u0019\u0010\u000f\u001a\u00020\n*\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u0007H\u0002\u00a2\u0006\u0002\u0008\u0012\u001a!\u0010\u0013\u001a\u00020\n*\u00020\u00052\u0006\u0010\u000b\u001a\u00020\u00032\u0006\u0010\u000c\u001a\u00020\u0007H\u0002\u00a2\u0006\u0002\u0008\u0014\u00a8\u0006\u0015"
+        "\u0000*\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0005\n\u0002\u0010\u000e\n\u0002\u0008\u000b\u001a\u0010\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0003H\u0001\u001a\u0014\u0010\u0004\u001a\u00020\u0005*\u00020\u00032\u0006\u0010\u0006\u001a\u00020\u0007H\u0000\u001a,\u0010\u0008\u001a\u00020\t*\u00020\u00052\u0006\u0010\n\u001a\u00020\u00032\u0006\u0010\u000b\u001a\u00020\u00072\u0006\u0010\u000c\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\u0007H\u0001\u001a\u0014\u0010\u000e\u001a\u00020\t*\u00020\u000f2\u0006\u0010\u0006\u001a\u00020\u0007H\u0000\u001a\u001c\u0010\u0010\u001a\u00020\t*\u00020\u00032\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\u0011\u001a\u00020\u0005H\u0000\u001a\u0010\u0010\u0012\u001a\u00020\u00012\u0006\u0010\u0013\u001a\u00020\u000fH\u0001\u001a\u0010\u0010\u0014\u001a\u00020\u00012\u0006\u0010\u0015\u001a\u00020\u000fH\u0001\u001a\u0019\u0010\u0016\u001a\u00020\u000f*\u00020\u000f2\u0006\u0010\u0017\u001a\u00020\u0007H\u0002\u00a2\u0006\u0002\u0008\u0018\u001a\u0019\u0010\u0016\u001a\u00020\u000f*\u00020\u00032\u0006\u0010\u0019\u001a\u00020\u0007H\u0002\u00a2\u0006\u0002\u0008\u0018\u00a8\u0006\u001a"
     }
     d2 = {
         "uuidFromRandomBytes",
         "Lkotlin/uuid/Uuid;",
         "randomBytes",
         "",
-        "toLong",
+        "getLongAtCommonImpl",
         "",
-        "startIndex",
+        "index",
         "",
-        "toLong$UuidKt__UuidKt",
-        "formatBytesInto",
+        "formatBytesIntoCommonImpl",
         "",
         "dst",
         "dstOffset",
-        "count",
-        "formatBytesInto$UuidKt__UuidKt",
+        "startIndex",
+        "endIndex",
         "checkHyphenAt",
         "",
-        "index",
-        "checkHyphenAt$UuidKt__UuidKt",
-        "toByteArray",
-        "toByteArray$UuidKt__UuidKt",
+        "setLongAtCommonImpl",
+        "value",
+        "uuidParseHexDashCommonImpl",
+        "hexDashString",
+        "uuidParseHexCommonImpl",
+        "hexString",
+        "truncateForErrorMessage",
+        "maxLength",
+        "truncateForErrorMessage$UuidKt__UuidKt",
+        "maxSize",
         "kotlin-stdlib"
     }
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -56,61 +61,42 @@
     return-void
 .end method
 
-.method public static final synthetic access$checkHyphenAt(Ljava/lang/String;I)V
-    .locals 0
+.method public static final synthetic access$truncateForErrorMessage(Ljava/lang/String;I)Ljava/lang/String;
+    .locals 1
     .param p0, "$receiver"    # Ljava/lang/String;
-    .param p1, "index"    # I
+    .param p1, "maxLength"    # I
 
     .line 1
-    invoke-static {p0, p1}, Lkotlin/uuid/UuidKt__UuidKt;->checkHyphenAt$UuidKt__UuidKt(Ljava/lang/String;I)V
+    invoke-static {p0, p1}, Lkotlin/uuid/UuidKt__UuidKt;->truncateForErrorMessage$UuidKt__UuidKt(Ljava/lang/String;I)Ljava/lang/String;
 
-    return-void
+    move-result-object v0
+
+    return-object v0
 .end method
 
-.method public static final synthetic access$formatBytesInto(J[BII)V
-    .locals 0
-    .param p0, "$receiver"    # J
-    .param p2, "dst"    # [B
-    .param p3, "dstOffset"    # I
-    .param p4, "count"    # I
-
-    .line 1
-    invoke-static {p0, p1, p2, p3, p4}, Lkotlin/uuid/UuidKt__UuidKt;->formatBytesInto$UuidKt__UuidKt(J[BII)V
-
-    return-void
-.end method
-
-.method public static final synthetic access$toByteArray(J[BI)V
-    .locals 0
-    .param p0, "$receiver"    # J
-    .param p2, "dst"    # [B
-    .param p3, "dstOffset"    # I
-
-    .line 1
-    invoke-static {p0, p1, p2, p3}, Lkotlin/uuid/UuidKt__UuidKt;->toByteArray$UuidKt__UuidKt(J[BI)V
-
-    return-void
-.end method
-
-.method public static final synthetic access$toLong([BI)J
-    .locals 2
+.method public static final synthetic access$truncateForErrorMessage([BI)Ljava/lang/String;
+    .locals 1
     .param p0, "$receiver"    # [B
-    .param p1, "startIndex"    # I
+    .param p1, "maxSize"    # I
 
     .line 1
-    invoke-static {p0, p1}, Lkotlin/uuid/UuidKt__UuidKt;->toLong$UuidKt__UuidKt([BI)J
+    invoke-static {p0, p1}, Lkotlin/uuid/UuidKt__UuidKt;->truncateForErrorMessage$UuidKt__UuidKt([BI)Ljava/lang/String;
 
-    move-result-wide v0
+    move-result-object v0
 
-    return-wide v0
+    return-object v0
 .end method
 
-.method private static final checkHyphenAt$UuidKt__UuidKt(Ljava/lang/String;I)V
+.method public static final checkHyphenAt(Ljava/lang/String;I)V
     .locals 3
     .param p0, "$this$checkHyphenAt"    # Ljava/lang/String;
     .param p1, "index"    # I
 
-    .line 443
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 583
     invoke-virtual {p0, p1}, Ljava/lang/String;->charAt(I)C
 
     move-result v0
@@ -129,14 +115,14 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    .line 444
+    .line 584
     return-void
 
-    .line 453
+    .line 649
     :cond_1
     const/4 v0, 0x0
 
-    .line 443
+    .line 583
     .local v0, "$i$a$-require-UuidKt__UuidKt$checkHyphenAt$1":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -188,145 +174,99 @@
     throw v1
 .end method
 
-.method private static final formatBytesInto$UuidKt__UuidKt(J[BII)V
-    .locals 9
-    .param p0, "$this$formatBytesInto"    # J
+.method public static final formatBytesIntoCommonImpl(J[BIII)V
+    .locals 8
+    .param p0, "$this$formatBytesIntoCommonImpl"    # J
     .param p2, "dst"    # [B
     .param p3, "dstOffset"    # I
-    .param p4, "count"    # I
+    .param p4, "startIndex"    # I
+    .param p5, "endIndex"    # I
 
-    .line 431
-    const-wide/16 v0, 0x0
+    const-string v0, "dst"
 
-    .local v0, "long":J
-    move-wide v0, p0
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 432
-    const/4 v2, 0x0
+    .line 572
+    move v0, p3
 
-    .local v2, "dstIndex":I
-    mul-int/lit8 v3, p4, 0x2
+    .line 573
+    .local v0, "dstIndex":I
+    rsub-int/lit8 v1, p4, 0x7
 
-    add-int/2addr v3, p3
+    .local v1, "reversedIndex":I
+    rsub-int/lit8 v2, p5, 0x8
 
-    .line 433
-    .end local v2    # "dstIndex":I
-    .local v3, "dstIndex":I
-    const/4 v2, 0x0
+    if-gt v2, v1, :cond_0
 
+    .line 574
     :goto_0
-    if-ge v2, p4, :cond_0
+    shl-int/lit8 v3, v1, 0x3
 
-    move v4, v2
+    .line 575
+    .local v3, "shift":I
+    shr-long v4, p0, v3
 
-    .local v4, "it":I
-    const/4 v5, 0x0
-
-    .line 434
-    .local v5, "$i$a$-repeat-UuidKt__UuidKt$formatBytesInto$1":I
     const-wide/16 v6, 0xff
 
-    and-long/2addr v6, v0
+    and-long/2addr v4, v6
 
-    long-to-int v6, v6
+    long-to-int v4, v4
 
-    .line 435
-    .local v6, "byte":I
+    .line 576
+    .local v4, "byte":I
     invoke-static {}, Lkotlin/text/HexExtensionsKt;->getBYTE_TO_LOWER_CASE_HEX_DIGITS()[I
 
-    move-result-object v7
+    move-result-object v5
 
-    aget v7, v7, v6
+    aget v5, v5, v4
 
-    .line 436
-    .local v7, "byteDigits":I
-    add-int/lit8 v3, v3, -0x1
+    .line 577
+    .local v5, "byteDigits":I
+    add-int/lit8 v6, v0, 0x1
 
-    int-to-byte v8, v7
+    .end local v0    # "dstIndex":I
+    .local v6, "dstIndex":I
+    shr-int/lit8 v7, v5, 0x8
 
-    aput-byte v8, p2, v3
+    int-to-byte v7, v7
 
-    .line 437
-    add-int/lit8 v3, v3, -0x1
+    aput-byte v7, p2, v0
 
-    shr-int/lit8 v8, v7, 0x8
+    .line 578
+    add-int/lit8 v0, v6, 0x1
 
-    int-to-byte v8, v8
+    .end local v6    # "dstIndex":I
+    .restart local v0    # "dstIndex":I
+    int-to-byte v7, v5
 
-    aput-byte v8, p2, v3
+    aput-byte v7, p2, v6
 
-    .line 438
-    const/16 v8, 0x8
+    .line 573
+    .end local v3    # "shift":I
+    .end local v4    # "byte":I
+    .end local v5    # "byteDigits":I
+    if-eq v1, v2, :cond_0
 
-    shr-long/2addr v0, v8
-
-    .line 439
-    nop
-
-    .line 433
-    .end local v4    # "it":I
-    .end local v5    # "$i$a$-repeat-UuidKt__UuidKt$formatBytesInto$1":I
-    .end local v6    # "byte":I
-    .end local v7    # "byteDigits":I
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v1, v1, -0x1
 
     goto :goto_0
 
-    .line 440
+    .line 580
+    .end local v1    # "reversedIndex":I
     :cond_0
     return-void
 .end method
 
-.method private static final toByteArray$UuidKt__UuidKt(J[BI)V
-    .locals 5
-    .param p0, "$this$toByteArray"    # J
-    .param p2, "dst"    # [B
-    .param p3, "dstOffset"    # I
-
-    .line 447
-    const/4 v0, 0x0
-
-    .local v0, "index":I
-    :goto_0
-    const/16 v1, 0x8
-
-    if-ge v0, v1, :cond_0
-
-    .line 448
-    rsub-int/lit8 v2, v0, 0x7
-
-    mul-int/2addr v2, v1
-
-    .line 449
-    .local v2, "shift":I
-    add-int v1, p3, v0
-
-    ushr-long v3, p0, v2
-
-    long-to-int v3, v3
-
-    int-to-byte v3, v3
-
-    aput-byte v3, p2, v1
-
-    .line 447
-    .end local v2    # "shift":I
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_0
-
-    .line 451
-    .end local v0    # "index":I
-    :cond_0
-    return-void
-.end method
-
-.method private static final toLong$UuidKt__UuidKt([BI)J
+.method public static final getLongAtCommonImpl([BI)J
     .locals 7
-    .param p0, "$this$toLong"    # [B
-    .param p1, "startIndex"    # I
+    .param p0, "$this$getLongAtCommonImpl"    # [B
+    .param p1, "index"    # I
 
-    .line 419
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 549
     add-int/lit8 v0, p1, 0x0
 
     aget-byte v0, p0, v0
@@ -341,7 +281,7 @@
 
     shl-long/2addr v0, v4
 
-    .line 420
+    .line 550
     add-int/lit8 v4, p1, 0x1
 
     aget-byte v4, p0, v4
@@ -354,10 +294,10 @@
 
     shl-long/2addr v4, v6
 
-    .line 419
+    .line 549
     or-long/2addr v0, v4
 
-    .line 421
+    .line 551
     add-int/lit8 v4, p1, 0x2
 
     aget-byte v4, p0, v4
@@ -370,10 +310,10 @@
 
     shl-long/2addr v4, v6
 
-    .line 419
+    .line 549
     or-long/2addr v0, v4
 
-    .line 422
+    .line 552
     add-int/lit8 v4, p1, 0x3
 
     aget-byte v4, p0, v4
@@ -386,10 +326,10 @@
 
     shl-long/2addr v4, v6
 
-    .line 419
+    .line 549
     or-long/2addr v0, v4
 
-    .line 423
+    .line 553
     add-int/lit8 v4, p1, 0x4
 
     aget-byte v4, p0, v4
@@ -402,10 +342,10 @@
 
     shl-long/2addr v4, v6
 
-    .line 419
+    .line 549
     or-long/2addr v0, v4
 
-    .line 424
+    .line 554
     add-int/lit8 v4, p1, 0x5
 
     aget-byte v4, p0, v4
@@ -418,10 +358,10 @@
 
     shl-long/2addr v4, v6
 
-    .line 419
+    .line 549
     or-long/2addr v0, v4
 
-    .line 425
+    .line 555
     add-int/lit8 v4, p1, 0x6
 
     aget-byte v4, p0, v4
@@ -434,10 +374,10 @@
 
     shl-long/2addr v4, v6
 
-    .line 419
+    .line 549
     or-long/2addr v0, v4
 
-    .line 426
+    .line 556
     add-int/lit8 v4, p1, 0x7
 
     aget-byte v4, p0, v4
@@ -446,10 +386,162 @@
 
     and-long/2addr v2, v4
 
-    .line 419
+    .line 549
     or-long/2addr v0, v2
 
     return-wide v0
+.end method
+
+.method public static final setLongAtCommonImpl([BIJ)V
+    .locals 6
+    .param p0, "$this$setLongAtCommonImpl"    # [B
+    .param p1, "index"    # I
+    .param p2, "value"    # J
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 597
+    move v0, p1
+
+    .line 598
+    .local v0, "i":I
+    const/4 v1, 0x7
+
+    .local v1, "reversedIndex":I
+    :goto_0
+    const/4 v2, -0x1
+
+    if-ge v2, v1, :cond_0
+
+    .line 599
+    shl-int/lit8 v2, v1, 0x3
+
+    .line 600
+    .local v2, "shift":I
+    add-int/lit8 v3, v0, 0x1
+
+    .end local v0    # "i":I
+    .local v3, "i":I
+    shr-long v4, p2, v2
+
+    long-to-int v4, v4
+
+    int-to-byte v4, v4
+
+    aput-byte v4, p0, v0
+
+    .line 598
+    .end local v2    # "shift":I
+    add-int/lit8 v1, v1, -0x1
+
+    move v0, v3
+
+    goto :goto_0
+
+    .line 602
+    .end local v1    # "reversedIndex":I
+    .end local v3    # "i":I
+    .restart local v0    # "i":I
+    :cond_0
+    return-void
+.end method
+
+.method private static final truncateForErrorMessage$UuidKt__UuidKt(Ljava/lang/String;I)Ljava/lang/String;
+    .locals 3
+    .param p0, "$this$truncateForErrorMessage"    # Ljava/lang/String;
+    .param p1, "maxLength"    # I
+
+    .line 642
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-gt v0, p1, :cond_0
+
+    move-object v0, p0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "null cannot be cast to non-null type java.lang.String"
+
+    invoke-static {p0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v1, p1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "substring(...)"
+
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    const-string v1, "..."
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_0
+    return-object v0
+.end method
+
+.method private static final truncateForErrorMessage$UuidKt__UuidKt([BI)Ljava/lang/String;
+    .locals 10
+    .param p0, "$this$truncateForErrorMessage"    # [B
+    .param p1, "maxSize"    # I
+
+    .line 646
+    const-string v0, "["
+
+    move-object v3, v0
+
+    check-cast v3, Ljava/lang/CharSequence;
+
+    const-string v0, "]"
+
+    move-object v4, v0
+
+    check-cast v4, Ljava/lang/CharSequence;
+
+    const/16 v8, 0x31
+
+    const/4 v9, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    move-object v1, p0
+
+    move v5, p1
+
+    .end local p0    # "$this$truncateForErrorMessage":[B
+    .end local p1    # "maxSize":I
+    .local v1, "$this$truncateForErrorMessage":[B
+    .local v5, "maxSize":I
+    invoke-static/range {v1 .. v9}, Lkotlin/collections/ArraysKt;->joinToString$default([BLjava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;ILjava/lang/CharSequence;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method public static final uuidFromRandomBytes([B)Lkotlin/uuid/Uuid;
@@ -460,7 +552,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 411
+    .line 531
     const/4 v0, 0x6
 
     aget-byte v1, p0, v0
@@ -471,7 +563,7 @@
 
     aput-byte v1, p0, v0
 
-    .line 412
+    .line 532
     aget-byte v1, p0, v0
 
     or-int/lit8 v1, v1, 0x40
@@ -480,7 +572,7 @@
 
     aput-byte v1, p0, v0
 
-    .line 413
+    .line 533
     const/16 v0, 0x8
 
     aget-byte v1, p0, v0
@@ -491,7 +583,7 @@
 
     aput-byte v1, p0, v0
 
-    .line 414
+    .line 534
     aget-byte v1, p0, v0
 
     or-int/lit16 v1, v1, 0x80
@@ -500,10 +592,186 @@
 
     aput-byte v1, p0, v0
 
-    .line 415
+    .line 535
     sget-object v0, Lkotlin/uuid/Uuid;->Companion:Lkotlin/uuid/Uuid$Companion;
 
     invoke-virtual {v0, p0}, Lkotlin/uuid/Uuid$Companion;->fromByteArray([B)Lkotlin/uuid/Uuid;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static final uuidParseHexCommonImpl(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+    .locals 10
+    .param p0, "hexString"    # Ljava/lang/String;
+
+    const-string v0, "hexString"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 636
+    const/4 v5, 0x4
+
+    const/4 v6, 0x0
+
+    const/4 v2, 0x0
+
+    const/16 v3, 0x10
+
+    const/4 v4, 0x0
+
+    move-object v1, p0
+
+    .end local p0    # "hexString":Ljava/lang/String;
+    .local v1, "hexString":Ljava/lang/String;
+    invoke-static/range {v1 .. v6}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
+
+    move-result-wide v2
+
+    .line 637
+    .local v2, "msb":J
+    const/4 v8, 0x4
+
+    const/4 v9, 0x0
+
+    const/16 v5, 0x10
+
+    const/16 v6, 0x20
+
+    const/4 v7, 0x0
+
+    move-object v4, v1
+
+    .end local v1    # "hexString":Ljava/lang/String;
+    .local v4, "hexString":Ljava/lang/String;
+    invoke-static/range {v4 .. v9}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
+
+    move-result-wide v0
+
+    .line 638
+    .local v0, "lsb":J
+    sget-object p0, Lkotlin/uuid/Uuid;->Companion:Lkotlin/uuid/Uuid$Companion;
+
+    invoke-virtual {p0, v2, v3, v0, v1}, Lkotlin/uuid/Uuid$Companion;->fromLongs(JJ)Lkotlin/uuid/Uuid;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final uuidParseHexDashCommonImpl(Ljava/lang/String;)Lkotlin/uuid/Uuid;
+    .locals 16
+    .param p0, "hexDashString"    # Ljava/lang/String;
+
+    move-object/from16 v0, p0
+
+    const-string v1, "hexDashString"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 613
+    const/4 v4, 0x4
+
+    const/4 v5, 0x0
+
+    const/4 v1, 0x0
+
+    const/16 v2, 0x8
+
+    const/4 v3, 0x0
+
+    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
+
+    move-result-wide v6
+
+    .line 614
+    .local v6, "part1":J
+    const/16 v1, 0x8
+
+    invoke-static {v0, v1}, Lkotlin/uuid/UuidKt;->checkHyphenAt(Ljava/lang/String;I)V
+
+    .line 615
+    const/16 v1, 0x9
+
+    const/16 v2, 0xd
+
+    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
+
+    move-result-wide v8
+
+    .line 616
+    .local v8, "part2":J
+    const/16 v1, 0xd
+
+    invoke-static {v0, v1}, Lkotlin/uuid/UuidKt;->checkHyphenAt(Ljava/lang/String;I)V
+
+    .line 617
+    const/16 v1, 0xe
+
+    const/16 v2, 0x12
+
+    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
+
+    move-result-wide v10
+
+    .line 618
+    .local v10, "part3":J
+    const/16 v1, 0x12
+
+    invoke-static {v0, v1}, Lkotlin/uuid/UuidKt;->checkHyphenAt(Ljava/lang/String;I)V
+
+    .line 619
+    const/16 v1, 0x13
+
+    const/16 v2, 0x17
+
+    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
+
+    move-result-wide v12
+
+    .line 620
+    .local v12, "part4":J
+    const/16 v1, 0x17
+
+    invoke-static {v0, v1}, Lkotlin/uuid/UuidKt;->checkHyphenAt(Ljava/lang/String;I)V
+
+    .line 621
+    const/16 v1, 0x18
+
+    const/16 v2, 0x24
+
+    invoke-static/range {v0 .. v5}, Lkotlin/text/HexExtensionsKt;->hexToLong$default(Ljava/lang/String;IILkotlin/text/HexFormat;ILjava/lang/Object;)J
+
+    move-result-wide v1
+
+    .line 623
+    .local v1, "part5":J
+    const/16 v0, 0x20
+
+    shl-long v3, v6, v0
+
+    const/16 v0, 0x10
+
+    shl-long v14, v8, v0
+
+    or-long/2addr v3, v14
+
+    or-long/2addr v3, v10
+
+    .line 624
+    .local v3, "msb":J
+    const/16 v0, 0x30
+
+    shl-long v14, v12, v0
+
+    or-long/2addr v14, v1
+
+    .line 625
+    .local v14, "lsb":J
+    sget-object v0, Lkotlin/uuid/Uuid;->Companion:Lkotlin/uuid/Uuid$Companion;
+
+    invoke-virtual {v0, v3, v4, v14, v15}, Lkotlin/uuid/Uuid$Companion;->fromLongs(JJ)Lkotlin/uuid/Uuid;
 
     move-result-object v0
 

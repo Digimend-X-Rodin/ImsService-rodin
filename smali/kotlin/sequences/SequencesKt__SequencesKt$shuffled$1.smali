@@ -44,7 +44,7 @@
     k = 0x3
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -55,19 +55,28 @@
     f = "Sequences.kt"
     i = {
         0x0,
+        0x0,
+        0x0,
+        0x0,
         0x0
     }
     l = {
-        0x91
+        0xb2
     }
     m = "invokeSuspend"
     n = {
         "$this$sequence",
-        "buffer"
+        "buffer",
+        "last",
+        "value",
+        "j"
     }
     s = {
         "L$0",
-        "L$1"
+        "L$1",
+        "L$2",
+        "L$3",
+        "I$0"
     }
 .end annotation
 
@@ -84,9 +93,15 @@
     .end annotation
 .end field
 
+.field I$0:I
+
 .field private synthetic L$0:Ljava/lang/Object;
 
 .field L$1:Ljava/lang/Object;
+
+.field L$2:Ljava/lang/Object;
+
+.field L$3:Ljava/lang/Object;
 
 .field label:I
 
@@ -194,69 +209,49 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
+    .locals 10
+    .param p1, "$result"    # Ljava/lang/Object;
 
+    iget-object v0, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$0:Ljava/lang/Object;
+
+    check-cast v0, Lkotlin/sequences/SequenceScope;
+
+    .local v0, "$this$sequence":Lkotlin/sequences/SequenceScope;
     invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    .line 139
-    iget v1, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->label:I
+    .line 172
+    iget v2, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->label:I
 
-    packed-switch v1, :pswitch_data_0
+    packed-switch v2, :pswitch_data_0
 
-    new-instance p1, Ljava/lang/IllegalStateException;
+    new-instance v1, Ljava/lang/IllegalStateException;
 
-    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+    const-string v2, "call to \'resume\' before \'invoke\' with coroutine"
 
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw p1
+    throw v1
 
-    .local p1, "$result":Ljava/lang/Object;
     :pswitch_0
-    iget-object v1, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$1:Ljava/lang/Object;
+    iget v2, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->I$0:I
 
-    check-cast v1, Ljava/util/List;
+    .local v2, "j":I
+    iget-object v3, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$3:Ljava/lang/Object;
 
-    .local v1, "buffer":Ljava/util/List;
-    iget-object v2, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$0:Ljava/lang/Object;
+    .local v3, "value":Ljava/lang/Object;
+    iget-object v4, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$2:Ljava/lang/Object;
 
-    check-cast v2, Lkotlin/sequences/SequenceScope;
+    .local v4, "last":Ljava/lang/Object;
+    iget-object v5, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$1:Ljava/lang/Object;
 
-    .local v2, "$this$sequence":Lkotlin/sequences/SequenceScope;
+    check-cast v5, Ljava/util/List;
+
+    .local v5, "buffer":Ljava/util/List;
     invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
 
-    move-object v3, v2
-
-    move-object v2, v1
-
-    move-object v1, v0
-
-    move-object v0, p1
-
-    move-object p1, p0
-
-    goto :goto_1
-
-    .end local v1    # "buffer":Ljava/util/List;
-    .end local v2    # "$this$sequence":Lkotlin/sequences/SequenceScope;
-    .end local p1    # "$result":Ljava/lang/Object;
-    :pswitch_1
-    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
-
-    .restart local p1    # "$result":Ljava/lang/Object;
-    iget-object v1, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$0:Ljava/lang/Object;
-
-    check-cast v1, Lkotlin/sequences/SequenceScope;
-
-    .line 140
-    .local v1, "$this$sequence":Lkotlin/sequences/SequenceScope;
-    iget-object v2, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->$this_shuffled:Lkotlin/sequences/Sequence;
-
-    invoke-static {v2}, Lkotlin/sequences/SequencesKt;->toMutableList(Lkotlin/sequences/Sequence;)Ljava/util/List;
-
-    move-result-object v2
+    move-object v6, v3
 
     move-object v3, v1
 
@@ -266,95 +261,144 @@
 
     move-object p1, p0
 
-    .line 141
-    .end local v1    # "$this$sequence":Lkotlin/sequences/SequenceScope;
+    goto :goto_2
+
+    .end local v2    # "j":I
+    .end local v3    # "value":Ljava/lang/Object;
+    .end local v4    # "last":Ljava/lang/Object;
+    .end local v5    # "buffer":Ljava/util/List;
+    :pswitch_1
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 173
+    iget-object v2, p0, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->$this_shuffled:Lkotlin/sequences/Sequence;
+
+    invoke-static {v2}, Lkotlin/sequences/SequencesKt;->toMutableList(Lkotlin/sequences/Sequence;)Ljava/util/List;
+
+    move-result-object v2
+
+    move-object v5, v2
+
+    move-object v2, v1
+
+    move-object v1, v0
+
+    move-object v0, p1
+
+    move-object p1, p0
+
+    .line 174
     .end local p0    # "this":Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;
     .local v0, "$result":Ljava/lang/Object;
-    .local v2, "buffer":Ljava/util/List;
-    .local v3, "$this$sequence":Lkotlin/sequences/SequenceScope;
+    .local v1, "$this$sequence":Lkotlin/sequences/SequenceScope;
+    .restart local v5    # "buffer":Ljava/util/List;
     .local p1, "this":Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;
     :goto_0
-    move-object v4, v2
+    move-object v3, v5
 
-    check-cast v4, Ljava/util/Collection;
+    check-cast v3, Ljava/util/Collection;
 
-    invoke-interface {v4}, Ljava/util/Collection;->isEmpty()Z
+    invoke-interface {v3}, Ljava/util/Collection;->isEmpty()Z
 
-    move-result v4
+    move-result v3
 
-    if-nez v4, :cond_2
+    if-nez v3, :cond_2
 
-    .line 142
-    iget-object v4, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->$random:Lkotlin/random/Random;
+    .line 175
+    iget-object v3, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->$random:Lkotlin/random/Random;
 
-    invoke-interface {v2}, Ljava/util/List;->size()I
-
-    move-result v5
-
-    invoke-virtual {v4, v5}, Lkotlin/random/Random;->nextInt(I)I
+    invoke-interface {v5}, Ljava/util/List;->size()I
 
     move-result v4
 
-    .line 143
-    .local v4, "j":I
-    invoke-static {v2}, Lkotlin/collections/CollectionsKt;->removeLast(Ljava/util/List;)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Lkotlin/random/Random;->nextInt(I)I
 
-    move-result-object v5
+    move-result v3
 
-    .line 144
-    .local v5, "last":Ljava/lang/Object;
-    invoke-interface {v2}, Ljava/util/List;->size()I
-
-    move-result v6
-
-    if-ge v4, v6, :cond_0
-
-    invoke-interface {v2, v4, v5}, Ljava/util/List;->set(ILjava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v6
-
-    move-object v5, v6
-
-    nop
-
-    .line 145
-    .end local v4    # "j":I
-    .local v5, "value":Ljava/lang/Object;
-    :cond_0
-    move-object v4, p1
-
-    check-cast v4, Lkotlin/coroutines/Continuation;
-
-    iput-object v3, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$0:Ljava/lang/Object;
-
-    iput-object v2, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$1:Ljava/lang/Object;
-
-    const/4 v6, 0x1
-
-    iput v6, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->label:I
-
-    invoke-virtual {v3, v5, v4}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .line 176
+    .local v3, "j":I
+    invoke-static {v5}, Lkotlin/collections/CollectionsKt;->removeLast(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v4
 
-    .end local v5    # "value":Ljava/lang/Object;
-    if-ne v4, v1, :cond_1
+    .line 177
+    .restart local v4    # "last":Ljava/lang/Object;
+    invoke-interface {v5}, Ljava/util/List;->size()I
 
-    .line 139
-    return-object v1
+    move-result v6
 
-    .line 145
-    :cond_1
+    if-ge v3, v6, :cond_0
+
+    invoke-interface {v5, v3, v4}, Ljava/util/List;->set(ILjava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    goto :goto_1
+
+    :cond_0
+    move-object v6, v4
+
+    .line 178
+    .local v6, "value":Ljava/lang/Object;
     :goto_1
+    move-object v7, p1
+
+    check-cast v7, Lkotlin/coroutines/Continuation;
+
+    iput-object v1, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$0:Ljava/lang/Object;
+
+    iput-object v5, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$1:Ljava/lang/Object;
+
+    invoke-static {v4}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    iput-object v8, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$2:Ljava/lang/Object;
+
+    invoke-static {v6}, Lkotlin/coroutines/jvm/internal/SpillingKt;->nullOutSpilledVariable(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    iput-object v8, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->L$3:Ljava/lang/Object;
+
+    iput v3, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->I$0:I
+
+    const/4 v8, 0x1
+
+    iput v8, p1, Lkotlin/sequences/SequencesKt__SequencesKt$shuffled$1;->label:I
+
+    invoke-virtual {v1, v6, v7}, Lkotlin/sequences/SequenceScope;->yield(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object v7
+
+    if-ne v7, v2, :cond_1
+
+    .line 172
+    return-object v2
+
+    .line 178
+    :cond_1
+    move v9, v3
+
+    move-object v3, v2
+
+    move v2, v9
+
+    .end local v3    # "j":I
+    .restart local v2    # "j":I
+    :goto_2
+    move-object v2, v3
+
     goto :goto_0
 
-    .line 147
+    .line 180
+    .end local v2    # "j":I
+    .end local v4    # "last":Ljava/lang/Object;
+    .end local v6    # "value":Ljava/lang/Object;
     :cond_2
-    sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+    sget-object v2, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
 
-    return-object v1
-
-    nop
+    return-object v2
 
     :pswitch_data_0
     .packed-switch 0x0

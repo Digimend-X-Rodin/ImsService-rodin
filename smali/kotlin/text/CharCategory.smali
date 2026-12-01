@@ -75,7 +75,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -700,13 +700,11 @@
 
     sget-object v0, Lkotlin/text/CharCategory;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 177
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/text/CharCategory;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/text/CharCategory;
 
@@ -714,7 +712,6 @@
 
     move-result-object v0
 
-    .line 177
     check-cast v0, Lkotlin/text/CharCategory;
 
     return-object v0
@@ -729,7 +726,6 @@
 
     move-result-object v0
 
-    .line 177
     check-cast v0, [Lkotlin/text/CharCategory;
 
     return-object v0

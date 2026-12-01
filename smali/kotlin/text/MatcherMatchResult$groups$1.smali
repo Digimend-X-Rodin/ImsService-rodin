@@ -51,7 +51,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -63,34 +63,24 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$6qTiT2TOre74mkZ4SBVT0fE9ajA(Lkotlin/text/MatcherMatchResult$groups$1;I)Lkotlin/text/MatchGroup;
-    .locals 0
-
-    invoke-static {p0, p1}, Lkotlin/text/MatcherMatchResult$groups$1;->iterator$lambda$0(Lkotlin/text/MatcherMatchResult$groups$1;I)Lkotlin/text/MatchGroup;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method constructor <init>(Lkotlin/text/MatcherMatchResult;)V
     .locals 0
     .param p1, "$receiver"    # Lkotlin/text/MatcherMatchResult;
 
     iput-object p1, p0, Lkotlin/text/MatcherMatchResult$groups$1;->this$0:Lkotlin/text/MatcherMatchResult;
 
-    .line 357
+    .line 364
     invoke-direct {p0}, Lkotlin/collections/AbstractCollection;-><init>()V
 
     return-void
 .end method
 
-.method private static final iterator$lambda$0(Lkotlin/text/MatcherMatchResult$groups$1;I)Lkotlin/text/MatchGroup;
+.method static final iterator$lambda$0(Lkotlin/text/MatcherMatchResult$groups$1;I)Lkotlin/text/MatchGroup;
     .locals 1
     .param p0, "this$0"    # Lkotlin/text/MatcherMatchResult$groups$1;
     .param p1, "it"    # I
 
-    .line 361
+    .line 368
     invoke-virtual {p0, p1}, Lkotlin/text/MatcherMatchResult$groups$1;->get(I)Lkotlin/text/MatchGroup;
 
     move-result-object v0
@@ -104,7 +94,7 @@
     .locals 1
     .param p1, "element"    # Ljava/lang/Object;
 
-    .line 357
+    .line 364
     if-nez p1, :cond_0
 
     const/4 v0, 0x1
@@ -137,7 +127,7 @@
     .locals 1
     .param p1, "element"    # Lkotlin/text/MatchGroup;
 
-    .line 357
+    .line 364
     invoke-super {p0, p1}, Lkotlin/collections/AbstractCollection;->contains(Ljava/lang/Object;)Z
 
     move-result v0
@@ -149,7 +139,7 @@
     .locals 4
     .param p1, "index"    # I
 
-    .line 363
+    .line 370
     iget-object v0, p0, Lkotlin/text/MatcherMatchResult$groups$1;->this$0:Lkotlin/text/MatcherMatchResult;
 
     invoke-static {v0}, Lkotlin/text/MatcherMatchResult;->access$getMatchResult(Lkotlin/text/MatcherMatchResult;)Ljava/util/regex/MatchResult;
@@ -160,7 +150,7 @@
 
     move-result-object v0
 
-    .line 364
+    .line 371
     .local v0, "range":Lkotlin/ranges/IntRange;
     invoke-virtual {v0}, Lkotlin/ranges/IntRange;->getStart()Ljava/lang/Integer;
 
@@ -172,7 +162,7 @@
 
     if-ltz v1, :cond_0
 
-    .line 365
+    .line 372
     new-instance v1, Lkotlin/text/MatchGroup;
 
     iget-object v2, p0, Lkotlin/text/MatcherMatchResult$groups$1;->this$0:Lkotlin/text/MatcherMatchResult;
@@ -193,11 +183,11 @@
 
     goto :goto_0
 
-    .line 367
+    .line 374
     :cond_0
     const/4 v1, 0x0
 
-    .line 364
+    .line 371
     :goto_0
     return-object v1
 .end method
@@ -210,7 +200,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 371
+    .line 378
     sget-object v0, Lkotlin/internal/PlatformImplementationsKt;->IMPLEMENTATIONS:Lkotlin/internal/PlatformImplementations;
 
     iget-object v1, p0, Lkotlin/text/MatcherMatchResult$groups$1;->this$0:Lkotlin/text/MatcherMatchResult;
@@ -229,7 +219,7 @@
 .method public getSize()I
     .locals 1
 
-    .line 358
+    .line 365
     iget-object v0, p0, Lkotlin/text/MatcherMatchResult$groups$1;->this$0:Lkotlin/text/MatcherMatchResult;
 
     invoke-static {v0}, Lkotlin/text/MatcherMatchResult;->access$getMatchResult(Lkotlin/text/MatcherMatchResult;)Ljava/util/regex/MatchResult;
@@ -248,7 +238,7 @@
 .method public isEmpty()Z
     .locals 1
 
-    .line 359
+    .line 366
     const/4 v0, 0x0
 
     return v0
@@ -265,7 +255,7 @@
         }
     .end annotation
 
-    .line 361
+    .line 368
     move-object v0, p0
 
     check-cast v0, Ljava/util/Collection;
@@ -280,9 +270,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lkotlin/text/MatcherMatchResult$groups$1$$ExternalSyntheticLambda0;
+    new-instance v1, Lkotlin/text/MatcherMatchResult$groups$1$$0;
 
-    invoke-direct {v1, p0}, Lkotlin/text/MatcherMatchResult$groups$1$$ExternalSyntheticLambda0;-><init>(Lkotlin/text/MatcherMatchResult$groups$1;)V
+    invoke-direct {v1, p0}, Lkotlin/text/MatcherMatchResult$groups$1$$0;-><init>(Lkotlin/text/MatcherMatchResult$groups$1;)V
 
     invoke-static {v0, v1}, Lkotlin/sequences/SequencesKt;->map(Lkotlin/sequences/Sequence;Lkotlin/jvm/functions/Function1;)Lkotlin/sequences/Sequence;
 

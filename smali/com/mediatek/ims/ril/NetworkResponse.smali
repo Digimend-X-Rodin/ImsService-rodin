@@ -12,13 +12,13 @@
     .locals 0
     .param p1, "ril"    # Lcom/mediatek/ims/ril/ImsRILAdapter;
 
-    .line 29
+    .line 30
     invoke-direct {p0}, Landroid/hardware/radio/network/IRadioNetworkResponse$Stub;-><init>()V
 
-    .line 30
+    .line 31
     iput-object p1, p0, Lcom/mediatek/ims/ril/NetworkResponse;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
-    .line 31
+    .line 32
     return-void
 .end method
 
@@ -28,12 +28,12 @@
     .locals 1
     .param p1, "serial"    # I
 
-    .line 40
+    .line 41
     iget-object v0, p0, Lcom/mediatek/ims/ril/NetworkResponse;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processRequestAck(I)V
 
-    .line 41
+    .line 42
     return-void
 .end method
 
@@ -41,7 +41,23 @@
     .locals 0
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 302
+    .line 303
+    return-void
+.end method
+
+.method public disablePrioritizedNetworkScanResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .locals 0
+    .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 348
+    return-void
+.end method
+
+.method public enablePrioritizedNetworkScanResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .locals 0
+    .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 345
     return-void
 .end method
 
@@ -49,7 +65,7 @@
     .locals 0
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 299
+    .line 300
     return-void
 .end method
 
@@ -58,7 +74,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "halRadioAccessFamilyBitmap"    # I
 
-    .line 49
+    .line 50
     return-void
 .end method
 
@@ -67,7 +83,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "bandModes"    # [I
 
-    .line 56
+    .line 57
     return-void
 .end method
 
@@ -76,7 +92,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "networkInfos"    # [Landroid/hardware/radio/network/OperatorInfo;
 
-    .line 64
+    .line 65
     return-void
 .end method
 
@@ -86,7 +102,7 @@
     .param p2, "cellIdentity"    # Landroid/hardware/radio/network/CellIdentity;
     .param p3, "barringInfos"    # [Landroid/hardware/radio/network/BarringInfo;
 
-    .line 74
+    .line 75
     return-void
 .end method
 
@@ -95,7 +111,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "type"    # I
 
-    .line 81
+    .line 82
     return-void
 .end method
 
@@ -104,7 +120,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "cellInfo"    # [Landroid/hardware/radio/network/CellInfo;
 
-    .line 89
+    .line 90
     return-void
 .end method
 
@@ -113,7 +129,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "dataRegResponse"    # Landroid/hardware/radio/network/RegStateResult;
 
-    .line 97
+    .line 98
     return-void
 .end method
 
@@ -123,15 +139,15 @@
     .param p2, "isRegistered"    # Z
     .param p3, "ratFamily"    # I
 
-    .line 106
+    .line 107
     return-void
 .end method
 
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 342
-    const-string v0, "5867b4f5be491ec815fafea8a3f268b0295427df"
+    .line 356
+    const-string v0, "d30e321bff565b6a44f81ce4113979c4844a61a3"
 
     return-object v0
 .end method
@@ -139,8 +155,8 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 347
-    const/4 v0, 0x4
+    .line 361
+    const/4 v0, 0x5
 
     return v0
 .end method
@@ -150,7 +166,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "selection"    # Z
 
-    .line 113
+    .line 114
     return-void
 .end method
 
@@ -161,7 +177,7 @@
     .param p3, "shortName"    # Ljava/lang/String;
     .param p4, "numeric"    # Ljava/lang/String;
 
-    .line 123
+    .line 124
     return-void
 .end method
 
@@ -170,7 +186,16 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "signalStrength"    # Landroid/hardware/radio/network/SignalStrength;
 
-    .line 131
+    .line 132
+    return-void
+.end method
+
+.method public getSupportedNetworkAlertCategoriesResponse(Landroid/hardware/radio/RadioResponseInfo;[I)V
+    .locals 0
+    .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
+    .param p2, "alertCategories"    # [I
+
+    .line 352
     return-void
 .end method
 
@@ -179,7 +204,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "halSpecifiers"    # [Landroid/hardware/radio/network/RadioAccessSpecifier;
 
-    .line 139
+    .line 140
     return-void
 .end method
 
@@ -188,7 +213,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "usageSetting"    # I
 
-    .line 289
+    .line 290
     return-void
 .end method
 
@@ -197,7 +222,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "rat"    # I
 
-    .line 146
+    .line 147
     return-void
 .end method
 
@@ -206,7 +231,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "voiceRegResponse"    # Landroid/hardware/radio/network/RegStateResult;
 
-    .line 154
+    .line 155
     return-void
 .end method
 
@@ -215,7 +240,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "isEnabled"    # Z
 
-    .line 322
+    .line 323
     return-void
 .end method
 
@@ -224,7 +249,7 @@
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "isEnabled"    # Z
 
-    .line 312
+    .line 313
     return-void
 .end method
 
@@ -233,7 +258,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "isEnabled"    # Z
 
-    .line 163
+    .line 164
     return-void
 .end method
 
@@ -242,7 +267,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "isEnabled"    # Z
 
-    .line 309
+    .line 310
     return-void
 .end method
 
@@ -251,7 +276,7 @@
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "isEnabled"    # Z
 
-    .line 338
+    .line 339
     return-void
 .end method
 
@@ -260,7 +285,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "isEnabled"    # Z
 
-    .line 329
+    .line 330
     return-void
 .end method
 
@@ -269,7 +294,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "lceInfo"    # Landroid/hardware/radio/network/LceDataInfo;
 
-    .line 171
+    .line 172
     return-void
 .end method
 
@@ -277,7 +302,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 177
+    .line 178
     return-void
 .end method
 
@@ -285,7 +310,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 183
+    .line 184
     return-void
 .end method
 
@@ -293,7 +318,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 189
+    .line 190
     return-void
 .end method
 
@@ -301,7 +326,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 195
+    .line 196
     return-void
 .end method
 
@@ -309,7 +334,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 201
+    .line 202
     return-void
 .end method
 
@@ -317,7 +342,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 318
+    .line 319
     return-void
 .end method
 
@@ -326,7 +351,7 @@
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "regState"    # Landroid/hardware/radio/network/EmergencyRegResult;
 
-    .line 293
+    .line 294
     return-void
 .end method
 
@@ -334,7 +359,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 207
+    .line 208
     return-void
 .end method
 
@@ -342,7 +367,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 213
+    .line 214
     return-void
 .end method
 
@@ -350,7 +375,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 219
+    .line 220
     return-void
 .end method
 
@@ -358,7 +383,7 @@
     .locals 0
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 315
+    .line 316
     return-void
 .end method
 
@@ -366,7 +391,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 225
+    .line 226
     return-void
 .end method
 
@@ -374,7 +399,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 231
+    .line 232
     return-void
 .end method
 
@@ -382,7 +407,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 237
+    .line 238
     return-void
 .end method
 
@@ -390,7 +415,7 @@
     .locals 0
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 305
+    .line 306
     return-void
 .end method
 
@@ -398,7 +423,15 @@
     .locals 0
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 335
+    .line 336
+    return-void
+.end method
+
+.method public setSatelliteNetworkInfoResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .locals 0
+    .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
+
+    .line 342
     return-void
 .end method
 
@@ -406,7 +439,7 @@
     .locals 0
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 332
+    .line 333
     return-void
 .end method
 
@@ -414,7 +447,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 325
+    .line 326
     return-void
 .end method
 
@@ -422,7 +455,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 243
+    .line 244
     return-void
 .end method
 
@@ -430,7 +463,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 249
+    .line 250
     return-void
 .end method
 
@@ -438,7 +471,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 255
+    .line 256
     return-void
 .end method
 
@@ -446,7 +479,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 281
+    .line 282
     return-void
 .end method
 
@@ -454,7 +487,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 261
+    .line 262
     return-void
 .end method
 
@@ -462,7 +495,7 @@
     .locals 0
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 267
+    .line 268
     return-void
 .end method
 
@@ -471,7 +504,7 @@
     .param p1, "responseInfo"    # Landroid/hardware/radio/RadioResponseInfo;
     .param p2, "retriesRemaining"    # I
 
-    .line 275
+    .line 276
     return-void
 .end method
 
@@ -479,6 +512,6 @@
     .locals 0
     .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
 
-    .line 296
+    .line 297
     return-void
 .end method

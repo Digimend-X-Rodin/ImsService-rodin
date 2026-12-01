@@ -36,19 +36,19 @@
     .param p2, "callId"    # I
     .param p3, "audio"    # I
 
-    .line 345
+    .line 333
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 347
+    .line 335
     filled-new-array {p2, p3}, [I
 
     move-result-object v0
 
-    .line 350
+    .line 338
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -56,14 +56,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 353
+    .line 341
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttAudioIndicatorRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 354
+    .line 342
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttAudioIndicatorRegistrants:Landroid/os/RegistrantList;
@@ -76,7 +76,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 357
+    .line 345
     :cond_0
     return-void
 .end method
@@ -86,14 +86,14 @@
     .param p1, "type"    # I
     .param p2, "result"    # [Ljava/lang/String;
 
-    .line 816
+    .line 804
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 819
+    .line 807
     if-eqz p2, :cond_2
 
     array-length v0, p2
@@ -102,7 +102,7 @@
 
     goto :goto_0
 
-    .line 827
+    .line 815
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -124,24 +124,24 @@
 
     move-result-object v1
 
-    .line 828
+    .line 816
     invoke-static {v1}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 827
+    .line 815
     const/16 v2, 0xbd7
 
     invoke-virtual {v0, v2, v1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 831
+    .line 819
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mCallInfoRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v0, :cond_1
 
-    .line 832
+    .line 820
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mCallInfoRegistrants:Landroid/os/RegistrantList;
@@ -152,14 +152,14 @@
 
     invoke-direct {v1, v2, p2, v2}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 833
+    .line 821
     invoke-virtual {v0, v1}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 835
+    .line 823
     :cond_1
     return-void
 
-    .line 820
+    .line 808
     :cond_2
     :goto_0
     return-void
@@ -171,19 +171,19 @@
     .param p2, "domain"    # I
     .param p3, "rat"    # I
 
-    .line 1142
+    .line 1119
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 1144
+    .line 1121
     filled-new-array {p2, p3}, [I
 
     move-result-object v0
 
-    .line 1147
+    .line 1124
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -191,14 +191,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 1150
+    .line 1127
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mCallRatIndicationRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 1151
+    .line 1128
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mCallRatIndicationRegistrants:Landroid/os/RegistrantList;
@@ -209,10 +209,10 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 1152
+    .line 1129
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 1154
+    .line 1131
     :cond_0
     return-void
 .end method
@@ -226,19 +226,19 @@
     .param p5, "audioDirection"    # Ljava/lang/String;
     .param p6, "pau"    # Ljava/lang/String;
 
-    .line 849
+    .line 837
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 851
+    .line 839
     filled-new-array {p2, p3, p4, p5, p6}, [Ljava/lang/String;
 
     move-result-object v0
 
-    .line 855
+    .line 843
     .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -260,24 +260,24 @@
 
     move-result-object v2
 
-    .line 856
+    .line 844
     invoke-static {v2}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 855
+    .line 843
     const/16 v3, 0xbda
 
     invoke-virtual {v1, v3, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 859
+    .line 847
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mCallModeChangeIndicatorRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 860
+    .line 848
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mCallModeChangeIndicatorRegistrants:Landroid/os/RegistrantList;
@@ -288,10 +288,10 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 861
+    .line 849
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 863
+    .line 851
     :cond_0
     return-void
 .end method
@@ -360,19 +360,19 @@
     .param p6, "cause"    # Ljava/lang/String;
     .param p7, "joinedCallId"    # Ljava/lang/String;
 
-    .line 878
+    .line 866
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 880
+    .line 868
     filled-new-array/range {p2 .. p7}, [Ljava/lang/String;
 
     move-result-object v0
 
-    .line 883
+    .line 871
     .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -394,24 +394,24 @@
 
     move-result-object v2
 
-    .line 884
+    .line 872
     invoke-static {v2}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 883
+    .line 871
     const/16 v3, 0xbd8
 
     invoke-virtual {v1, v3, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 887
+    .line 875
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mEconfResultRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 888
+    .line 876
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -438,7 +438,7 @@
 
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 889
+    .line 877
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mEconfResultRegistrants:Landroid/os/RegistrantList;
@@ -451,7 +451,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 891
+    .line 879
     :cond_0
     return-void
 .end method
@@ -463,19 +463,19 @@
     .param p3, "ectResult"    # I
     .param p4, "cause"    # I
 
-    .line 797
+    .line 785
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 799
+    .line 787
     filled-new-array {p2, p3, p4}, [I
 
     move-result-object v0
 
-    .line 802
+    .line 790
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -483,14 +483,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 804
+    .line 792
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mEctResultRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 805
+    .line 793
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mEctResultRegistrants:Landroid/os/RegistrantList;
@@ -503,7 +503,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 808
+    .line 796
     :cond_0
     return-void
 .end method
@@ -513,25 +513,25 @@
     .param p1, "type"    # I
     .param p2, "info"    # [I
 
-    .line 553
+    .line 541
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 556
+    .line 544
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 558
+    .line 546
     .local v0, "b":Ljava/lang/StringBuilder;
     const-string v2, "eregrtInfoInd: "
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 560
+    .line 548
     array-length v2, p2
 
     const/4 v3, 0x0
@@ -545,7 +545,7 @@
 
     move-result-object v4
 
-    .line 561
+    .line 549
     .local v4, "i":Ljava/lang/Integer;
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -555,13 +555,13 @@
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 560
+    .line 548
     .end local v4    # "i":Ljava/lang/Integer;
     add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
-    .line 564
+    .line 552
     :cond_0
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
 
@@ -571,7 +571,7 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->deleteCharAt(I)Ljava/lang/StringBuilder;
 
-    .line 566
+    .line 554
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
@@ -580,7 +580,7 @@
 
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 569
+    .line 557
     .end local v0    # "b":Ljava/lang/StringBuilder;
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -588,12 +588,12 @@
 
     if-eqz v0, :cond_2
 
-    .line 570
+    .line 558
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 571
+    .line 559
     .local v0, "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
     const/4 v1, 0x0
 
@@ -603,7 +603,7 @@
 
     if-ge v1, v2, :cond_1
 
-    .line 572
+    .line 560
     aget v2, p2, v1
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -612,12 +612,12 @@
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 571
+    .line 559
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_1
 
-    .line 574
+    .line 562
     .end local v1    # "i":I
     :cond_1
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
@@ -632,7 +632,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 577
+    .line 565
     .end local v0    # "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
     :cond_2
     return-void
@@ -641,7 +641,7 @@
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 1299
+    .line 1276
     const-string v0, "b6191c55369c4d5d70b8158a8e4c34dc461825de"
 
     return-object v0
@@ -650,7 +650,7 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 1304
+    .line 1281
     const/4 v0, 0x3
 
     return v0
@@ -786,116 +786,6 @@
     .param p3, "configId"    # Ljava/lang/String;
     .param p4, "value"    # Ljava/lang/String;
 
-    .line 1204
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    const/4 v1, 0x1
-
-    invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
-
-    .line 1206
-    iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
-
-    invoke-static {v0}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    filled-new-array {v0, p3, p4}, [Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 1209
-    .local v0, "ret":[Ljava/lang/String;
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    const/16 v2, 0xc15
-
-    invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
-
-    .line 1212
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgConfigChangedRegistrants:Landroid/os/RegistrantList;
-
-    if-eqz v1, :cond_0
-
-    .line 1213
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgConfigChangedRegistrants:Landroid/os/RegistrantList;
-
-    new-instance v2, Landroid/os/AsyncResult;
-
-    const/4 v3, 0x0
-
-    invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
-
-    invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
-
-    .line 1216
-    :cond_0
-    return-void
-.end method
-
-.method public imsCfgConfigLoaded(I)V
-    .locals 4
-    .param p1, "type"    # I
-
-    .line 1246
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    const/4 v1, 0x1
-
-    invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
-
-    .line 1248
-    iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
-
-    invoke-static {v0}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    filled-new-array {v0}, [Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 1251
-    .local v0, "ret":[Ljava/lang/String;
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    const/16 v2, 0xc16
-
-    invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
-
-    .line 1254
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgConfigLoadedRegistrants:Landroid/os/RegistrantList;
-
-    if-eqz v1, :cond_0
-
-    .line 1255
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgConfigLoadedRegistrants:Landroid/os/RegistrantList;
-
-    new-instance v2, Landroid/os/AsyncResult;
-
-    const/4 v3, 0x0
-
-    invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
-
-    invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
-
-    .line 1259
-    :cond_0
-    return-void
-.end method
-
-.method public imsCfgDynamicImsSwitchComplete(I)V
-    .locals 4
-    .param p1, "type"    # I
-
     .line 1181
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -906,29 +796,33 @@
     .line 1183
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
-    filled-new-array {v0}, [I
+    invoke-static {v0}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    filled-new-array {v0, p3, p4}, [Ljava/lang/String;
 
     move-result-object v0
 
     .line 1186
-    .local v0, "ret":[I
+    .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
-    const/16 v2, 0xc13
+    const/16 v2, 0xc15
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
     .line 1189
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgDynamicImsSwitchCompleteRegistrants:Landroid/os/RegistrantList;
+    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgConfigChangedRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
     .line 1190
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgDynamicImsSwitchCompleteRegistrants:Landroid/os/RegistrantList;
+    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgConfigChangedRegistrants:Landroid/os/RegistrantList;
 
     new-instance v2, Landroid/os/AsyncResult;
 
@@ -943,6 +837,112 @@
     return-void
 .end method
 
+.method public imsCfgConfigLoaded(I)V
+    .locals 4
+    .param p1, "type"    # I
+
+    .line 1223
+    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
+
+    .line 1225
+    iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    filled-new-array {v0}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 1228
+    .local v0, "ret":[Ljava/lang/String;
+    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+
+    const/16 v2, 0xc16
+
+    invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
+
+    .line 1231
+    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+
+    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgConfigLoadedRegistrants:Landroid/os/RegistrantList;
+
+    if-eqz v1, :cond_0
+
+    .line 1232
+    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+
+    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgConfigLoadedRegistrants:Landroid/os/RegistrantList;
+
+    new-instance v2, Landroid/os/AsyncResult;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
+
+    invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
+
+    .line 1236
+    :cond_0
+    return-void
+.end method
+
+.method public imsCfgDynamicImsSwitchComplete(I)V
+    .locals 4
+    .param p1, "type"    # I
+
+    .line 1158
+    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
+
+    .line 1160
+    iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
+
+    filled-new-array {v0}, [I
+
+    move-result-object v0
+
+    .line 1163
+    .local v0, "ret":[I
+    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+
+    const/16 v2, 0xc13
+
+    invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
+
+    .line 1166
+    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+
+    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgDynamicImsSwitchCompleteRegistrants:Landroid/os/RegistrantList;
+
+    if-eqz v1, :cond_0
+
+    .line 1167
+    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+
+    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgDynamicImsSwitchCompleteRegistrants:Landroid/os/RegistrantList;
+
+    new-instance v2, Landroid/os/AsyncResult;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
+
+    invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
+
+    .line 1170
+    :cond_0
+    return-void
+.end method
+
 .method public imsCfgFeatureChanged(IIII)V
     .locals 4
     .param p1, "type"    # I
@@ -950,21 +950,21 @@
     .param p3, "featureId"    # I
     .param p4, "value"    # I
 
-    .line 1227
+    .line 1204
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 1229
+    .line 1206
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
     filled-new-array {v0, p3, p4}, [I
 
     move-result-object v0
 
-    .line 1232
+    .line 1209
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -972,14 +972,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 1235
+    .line 1212
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgFeatureChangedRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 1236
+    .line 1213
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsCfgFeatureChangedRegistrants:Landroid/os/RegistrantList;
@@ -992,7 +992,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 1239
+    .line 1216
     :cond_0
     return-void
 .end method
@@ -1002,14 +1002,14 @@
     .param p1, "type"    # I
     .param p2, "participants"    # [Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;
 
-    .line 928
+    .line 916
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 930
+    .line 918
     if-eqz p2, :cond_3
 
     array-length v0, p2
@@ -1018,13 +1018,13 @@
 
     goto :goto_1
 
-    .line 934
+    .line 922
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 935
+    .line 923
     .local v0, "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lcom/mediatek/ims/ImsCallSessionProxy$User;>;"
     const/4 v1, 0x0
 
@@ -1034,12 +1034,12 @@
 
     if-ge v1, v2, :cond_1
 
-    .line 936
+    .line 924
     new-instance v2, Lcom/mediatek/ims/ImsCallSessionProxy$User;
 
     invoke-direct {v2}, Lcom/mediatek/ims/ImsCallSessionProxy$User;-><init>()V
 
-    .line 937
+    .line 925
     .local v2, "user":Lcom/mediatek/ims/ImsCallSessionProxy$User;
     aget-object v3, p2, v1
 
@@ -1047,44 +1047,44 @@
 
     iput-object v3, v2, Lcom/mediatek/ims/ImsCallSessionProxy$User;->mUserAddr:Ljava/lang/String;
 
-    .line 938
+    .line 926
     aget-object v3, p2, v1
 
     iget-object v3, v3, Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;->end_point:Ljava/lang/String;
 
     iput-object v3, v2, Lcom/mediatek/ims/ImsCallSessionProxy$User;->mEndPoint:Ljava/lang/String;
 
-    .line 939
+    .line 927
     aget-object v3, p2, v1
 
     iget-object v3, v3, Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;->entity:Ljava/lang/String;
 
     iput-object v3, v2, Lcom/mediatek/ims/ImsCallSessionProxy$User;->mEntity:Ljava/lang/String;
 
-    .line 940
+    .line 928
     aget-object v3, p2, v1
 
     iget-object v3, v3, Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;->display_text:Ljava/lang/String;
 
     iput-object v3, v2, Lcom/mediatek/ims/ImsCallSessionProxy$User;->mDisplayText:Ljava/lang/String;
 
-    .line 941
+    .line 929
     aget-object v3, p2, v1
 
     iget-object v3, v3, Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;->status:Ljava/lang/String;
 
     iput-object v3, v2, Lcom/mediatek/ims/ImsCallSessionProxy$User;->mStatus:Ljava/lang/String;
 
-    .line 942
+    .line 930
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 935
+    .line 923
     .end local v2    # "user":Lcom/mediatek/ims/ImsCallSessionProxy$User;
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 946
+    .line 934
     .end local v1    # "i":I
     :cond_1
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
@@ -1107,24 +1107,24 @@
 
     move-result-object v2
 
-    .line 947
+    .line 935
     invoke-static {v2}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 946
+    .line 934
     const/16 v3, 0xc11
 
     invoke-virtual {v1, v3, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 950
+    .line 938
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsConfInfoRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_2
 
-    .line 951
+    .line 939
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsConfInfoRegistrants:Landroid/os/RegistrantList;
@@ -1135,14 +1135,14 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 952
+    .line 940
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 954
+    .line 942
     :cond_2
     return-void
 
-    .line 931
+    .line 919
     .end local v0    # "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lcom/mediatek/ims/ImsCallSessionProxy$User;>;"
     :cond_3
     :goto_1
@@ -1215,166 +1215,105 @@
     .param p1, "type"    # I
     .param p2, "dialogList"    # [Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
 
-    .line 992
+    .line 980
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 995
+    .line 983
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/16 v1, 0xc39
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLog(I)V
 
-    .line 997
+    .line 985
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsDialogRegistrant:Landroid/os/RegistrantList;
 
     if-eqz v0, :cond_1
 
-    .line 998
+    .line 986
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 1000
-    .local v0, "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;>;"
+    .line 987
+    .local v0, "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;>;"
     const/4 v1, 0x0
 
     .local v1, "i":I
     :goto_0
     array-length v2, p2
 
+    .line 995
+    iget-object v3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+
+    .line 987
     if-ge v1, v2, :cond_0
 
-    .line 1002
-    iget-object v2, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
+    .line 989
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
     const-string v4, "RIL_UNSOL_IMS_DIALOG_INDICATION dialogId = "
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
     aget-object v4, p2, v1
 
     iget v4, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->dialogId:I
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
     const-string v4, ", address:"
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
     aget-object v4, p2, v1
 
     iget-object v4, v4, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->address:Ljava/lang/String;
 
-    .line 1004
+    .line 991
     invoke-static {v4}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    .line 1002
-    invoke-virtual {v2, v3}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
+    .line 989
+    invoke-virtual {v3, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 1006
-    new-instance v2, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;
+    .line 993
+    aget-object v2, p2, v1
 
-    invoke-direct {v2}, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;-><init>()V
-
-    .line 1008
-    .local v2, "imsDialog":Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;
-    aget-object v3, p2, v1
-
-    iget v3, v3, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->dialogId:I
-
-    iput v3, v2, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->dialogId:I
-
-    .line 1009
-    aget-object v3, p2, v1
-
-    iget v3, v3, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callState:I
-
-    iput v3, v2, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callState:I
-
-    .line 1010
-    aget-object v3, p2, v1
-
-    iget v3, v3, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->callType:I
-
-    iput v3, v2, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->callType:I
-
-    .line 1011
-    aget-object v3, p2, v1
-
-    iget-boolean v3, v3, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isCallHeld:Z
-
-    iput-boolean v3, v2, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isCallHeld:Z
-
-    .line 1012
-    aget-object v3, p2, v1
-
-    iget-boolean v3, v3, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isPullable:Z
-
-    iput-boolean v3, v2, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isPullable:Z
-
-    .line 1013
-    aget-object v3, p2, v1
-
-    iget-boolean v3, v3, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->isMt:Z
-
-    iput-boolean v3, v2, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->isMt:Z
-
-    .line 1014
-    aget-object v3, p2, v1
-
-    iget-object v3, v3, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->address:Ljava/lang/String;
-
-    iput-object v3, v2, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->address:Ljava/lang/String;
-
-    .line 1015
-    aget-object v3, p2, v1
-
-    iget-object v3, v3, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->remoteAddress:Ljava/lang/String;
-
-    iput-object v3, v2, Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;->remoteAddress:Ljava/lang/String;
-
-    .line 1016
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1000
-    .end local v2    # "imsDialog":Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;
+    .line 987
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 1018
+    .line 995
     .end local v1    # "i":I
     :cond_0
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsDialogRegistrant:Landroid/os/RegistrantList;
+    iget-object v1, v3, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsDialogRegistrant:Landroid/os/RegistrantList;
 
     new-instance v2, Landroid/os/AsyncResult;
 
@@ -1384,8 +1323,8 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 1020
-    .end local v0    # "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lvendor/mediatek/hardware/mtkradioex/V3_0/Dialog;>;"
+    .line 997
+    .end local v0    # "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;>;"
     :cond_1
     return-void
 .end method
@@ -1399,17 +1338,17 @@
     .param p5, "totalUrcCount"    # Ljava/lang/String;
     .param p6, "rawData"    # Ljava/lang/String;
 
-    .line 1094
+    .line 1071
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 1095
+    .line 1072
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
-    .line 1096
+    .line 1073
     invoke-static {v0}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
 
     move-result-object v6
@@ -1438,7 +1377,7 @@
 
     move-result-object p2
 
-    .line 1099
+    .line 1076
     .local p2, "ret":[Ljava/lang/String;
     iget-object p3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -1460,24 +1399,24 @@
 
     move-result-object p4
 
-    .line 1100
+    .line 1077
     invoke-static {p4}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p4
 
-    .line 1099
+    .line 1076
     const/16 p5, 0xbe0
 
     invoke-virtual {p3, p5, p4}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 1103
+    .line 1080
     iget-object p3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object p3, p3, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsEvtPkgRegistrants:Landroid/os/RegistrantList;
 
     if-eqz p3, :cond_0
 
-    .line 1104
+    .line 1081
     iget-object p3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object p3, p3, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsEvtPkgRegistrants:Landroid/os/RegistrantList;
@@ -1488,10 +1427,10 @@
 
     invoke-direct {p4, p5, p2, p5}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 1105
+    .line 1082
     invoke-virtual {p3, p4}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 1107
+    .line 1084
     :cond_0
     return-void
 .end method
@@ -1501,14 +1440,14 @@
     .param p1, "type"    # I
     .param p2, "callId"    # Ljava/lang/String;
 
-    .line 1047
+    .line 1024
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 1049
+    .line 1026
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
     invoke-static {v0}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
@@ -1519,7 +1458,7 @@
 
     move-result-object v0
 
-    .line 1052
+    .line 1029
     .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -1555,14 +1494,14 @@
 
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 1056
+    .line 1033
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsRedialEccIndRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 1057
+    .line 1034
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsRedialEccIndRegistrants:Landroid/os/RegistrantList;
@@ -1575,7 +1514,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 1060
+    .line 1037
     :cond_0
     return-void
 .end method
@@ -1585,21 +1524,21 @@
     .param p1, "type"    # I
     .param p2, "flag"    # I
 
-    .line 585
+    .line 573
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 587
+    .line 575
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
     filled-new-array {p2, v0}, [I
 
     move-result-object v0
 
-    .line 590
+    .line 578
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -1607,14 +1546,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 592
+    .line 580
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsRegFlagIndRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 593
+    .line 581
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsRegFlagIndRegistrants:Landroid/os/RegistrantList;
@@ -1625,10 +1564,10 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 594
+    .line 582
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 596
+    .line 584
     :cond_0
     return-void
 .end method
@@ -1638,25 +1577,25 @@
     .param p1, "type"    # I
     .param p2, "info"    # [I
 
-    .line 518
+    .line 506
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 521
+    .line 509
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 523
+    .line 511
     .local v0, "b":Ljava/lang/StringBuilder;
     const-string v2, "imsRegInfoInd: "
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 525
+    .line 513
     array-length v2, p2
 
     const/4 v3, 0x0
@@ -1670,7 +1609,7 @@
 
     move-result-object v4
 
-    .line 526
+    .line 514
     .local v4, "i":Ljava/lang/Integer;
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -1680,13 +1619,13 @@
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 525
+    .line 513
     .end local v4    # "i":Ljava/lang/Integer;
     add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
-    .line 529
+    .line 517
     :cond_0
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
 
@@ -1696,7 +1635,7 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->deleteCharAt(I)Ljava/lang/StringBuilder;
 
-    .line 531
+    .line 519
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
@@ -1705,7 +1644,7 @@
 
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 534
+    .line 522
     .end local v0    # "b":Ljava/lang/StringBuilder;
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -1713,12 +1652,12 @@
 
     if-eqz v0, :cond_2
 
-    .line 535
+    .line 523
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    .line 536
+    .line 524
     .local v0, "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
     const/4 v1, 0x0
 
@@ -1728,7 +1667,7 @@
 
     if-ge v1, v2, :cond_1
 
-    .line 537
+    .line 525
     aget v2, p2, v1
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -1737,12 +1676,12 @@
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 536
+    .line 524
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_1
 
-    .line 539
+    .line 527
     .end local v1    # "i":I
     :cond_1
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
@@ -1757,7 +1696,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 542
+    .line 530
     .end local v0    # "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
     :cond_2
     return-void
@@ -1768,14 +1707,14 @@
     .param p1, "type"    # I
     .param p2, "report"    # Lvendor/mediatek/hardware/mtkradioex/ims/ImsRegStatusInfo;
 
-    .line 491
+    .line 479
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 493
+    .line 481
     new-instance v2, Lcom/mediatek/ims/ImsRegInfo;
 
     iget v3, p2, Lvendor/mediatek/hardware/mtkradioex/ims/ImsRegStatusInfo;->report_type:I
@@ -1792,7 +1731,7 @@
 
     invoke-direct/range {v2 .. v8}, Lcom/mediatek/ims/ImsRegInfo;-><init>(IIIILjava/lang/String;Ljava/lang/String;)V
 
-    .line 497
+    .line 485
     .local v2, "info":Lcom/mediatek/ims/ImsRegInfo;
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -1802,14 +1741,14 @@
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLogv(Ljava/lang/String;)V
 
-    .line 500
+    .line 488
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsRegStatusIndRistrants:Landroid/os/RegistrantList;
 
     if-eqz v0, :cond_0
 
-    .line 501
+    .line 489
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsRegStatusIndRistrants:Landroid/os/RegistrantList;
@@ -1822,7 +1761,7 @@
 
     invoke-virtual {v0, v1}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 504
+    .line 492
     :cond_0
     return-void
 .end method
@@ -1833,21 +1772,21 @@
     .param p2, "registerState"    # I
     .param p3, "capability"    # I
 
-    .line 413
+    .line 401
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 415
+    .line 403
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
     filled-new-array {p2, p3, v0}, [I
 
     move-result-object v0
 
-    .line 417
+    .line 405
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -1855,14 +1794,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 420
+    .line 408
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsRegistrationInfoRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 421
+    .line 409
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsRegistrationInfoRegistrants:Landroid/os/RegistrantList;
@@ -1873,10 +1812,10 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 422
+    .line 410
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 424
+    .line 412
     :cond_0
     return-void
 .end method
@@ -1892,19 +1831,19 @@
     .param p7, "jitter"    # Ljava/lang/String;
     .param p8, "delay"    # Ljava/lang/String;
 
-    .line 612
+    .line 600
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 614
+    .line 602
     filled-new-array/range {p2 .. p8}, [Ljava/lang/String;
 
     move-result-object v0
 
-    .line 617
+    .line 605
     .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -1912,14 +1851,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 620
+    .line 608
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRTPInfoRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 621
+    .line 609
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRTPInfoRegistrants:Landroid/os/RegistrantList;
@@ -1930,10 +1869,10 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 622
+    .line 610
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 624
+    .line 612
     :cond_0
     return-void
 .end method
@@ -1943,21 +1882,21 @@
     .param p1, "type"    # I
     .param p2, "supportLteEcc"    # I
 
-    .line 433
+    .line 421
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 435
+    .line 423
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
     filled-new-array {p2, v0}, [I
 
     move-result-object v0
 
-    .line 438
+    .line 426
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -1993,14 +1932,14 @@
 
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 442
+    .line 430
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsEccSupportRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 443
+    .line 431
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsEccSupportRegistrants:Landroid/os/RegistrantList;
@@ -2013,7 +1952,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 446
+    .line 434
     :cond_0
     return-void
 .end method
@@ -2024,19 +1963,19 @@
     .param p2, "number"    # Ljava/lang/String;
     .param p3, "content"    # Ljava/lang/String;
 
-    .line 1158
+    .line 1135
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 1159
+    .line 1136
     filled-new-array {p2, p3}, [Ljava/lang/String;
 
     move-result-object v0
 
-    .line 1162
+    .line 1139
     .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -2058,24 +1997,24 @@
 
     move-result-object v2
 
-    .line 1163
+    .line 1140
     invoke-static {v2}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 1162
+    .line 1139
     const/16 v3, 0xc3c
 
     invoke-virtual {v1, v3, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 1166
+    .line 1143
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mMtSipInviteIndRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 1167
+    .line 1144
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mMtSipInviteIndRegistrants:Landroid/os/RegistrantList;
@@ -2086,10 +2025,10 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 1168
+    .line 1145
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 1170
+    .line 1147
     :cond_0
     return-void
 .end method
@@ -2103,17 +2042,17 @@
     .param p5, "totalUrcCount"    # Ljava/lang/String;
     .param p6, "rawData"    # Ljava/lang/String;
 
-    .line 969
+    .line 957
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 970
+    .line 958
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
-    .line 971
+    .line 959
     invoke-static {v0}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
 
     move-result-object v6
@@ -2142,7 +2081,7 @@
 
     move-result-object p2
 
-    .line 974
+    .line 962
     .local p2, "ret":[Ljava/lang/String;
     iget-object p3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -2164,24 +2103,24 @@
 
     move-result-object p4
 
-    .line 975
+    .line 963
     invoke-static {p4}, Lcom/mediatek/ims/ImsServiceCallTracker;->sensitiveEncode(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p4
 
-    .line 974
+    .line 962
     const/16 p5, 0xc12
 
     invoke-virtual {p3, p5, p4}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 978
+    .line 966
     iget-object p3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object p3, p3, Lcom/mediatek/ims/ril/ImsRILAdapter;->mLteMsgWaitingRegistrants:Landroid/os/RegistrantList;
 
     if-eqz p3, :cond_0
 
-    .line 979
+    .line 967
     iget-object p3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object p3, p3, Lcom/mediatek/ims/ril/ImsRILAdapter;->mLteMsgWaitingRegistrants:Landroid/os/RegistrantList;
@@ -2192,67 +2131,20 @@
 
     invoke-direct {p4, p5, p2, p5}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 980
+    .line 968
     invoke-virtual {p3, p4}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 982
+    .line 970
     :cond_0
     return-void
 .end method
 
 .method public newSmsEx(I[B)V
-    .locals 4
+    .locals 0
     .param p1, "type"    # I
     .param p2, "pdu"    # [B
 
     .line 209
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    const/4 v1, 0x1
-
-    invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
-
-    .line 211
-    iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
-
-    invoke-static {v0}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    filled-new-array {v0}, [Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 215
-    .local v0, "ret":[Ljava/lang/String;
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    const/16 v2, 0xc29
-
-    invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
-
-    .line 218
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mNewSmsRegistrant:Landroid/os/Registrant;
-
-    if-eqz v1, :cond_0
-
-    .line 219
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mNewSmsRegistrant:Landroid/os/Registrant;
-
-    new-instance v2, Landroid/os/AsyncResult;
-
-    const/4 v3, 0x0
-
-    invoke-direct {v2, v3, p2, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
-
-    invoke-virtual {v1, v2}, Landroid/os/Registrant;->notifyRegistrant(Landroid/os/AsyncResult;)V
-
-    .line 221
-    :cond_0
     return-void
 .end method
 
@@ -2316,35 +2208,35 @@
     .locals 2
     .param p1, "type"    # I
 
-    .line 1029
+    .line 1006
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 1032
+    .line 1009
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/16 v1, 0xc2d
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLog(I)V
 
-    .line 1034
+    .line 1011
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mNoECBMRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v0, :cond_0
 
-    .line 1035
+    .line 1012
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mNoECBMRegistrants:Landroid/os/RegistrantList;
 
     invoke-virtual {v0}, Landroid/os/RegistrantList;->notifyRegistrants()V
 
-    .line 1037
+    .line 1014
     :cond_0
     return-void
 .end method
@@ -2354,25 +2246,25 @@
     .param p1, "type"    # I
     .param p2, "info"    # [I
 
-    .line 762
+    .line 750
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 764
+    .line 752
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 766
+    .line 754
     .local v0, "b":Ljava/lang/StringBuilder;
     const-string v2, "onMDInternetUsage: "
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 768
+    .line 756
     array-length v2, p2
 
     const/4 v3, 0x0
@@ -2386,7 +2278,7 @@
 
     move-result-object v4
 
-    .line 769
+    .line 757
     .local v4, "i":Ljava/lang/Integer;
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -2396,13 +2288,13 @@
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 768
+    .line 756
     .end local v4    # "i":Ljava/lang/Integer;
     add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
-    .line 772
+    .line 760
     :cond_0
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
 
@@ -2412,7 +2304,7 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->deleteCharAt(I)Ljava/lang/StringBuilder;
 
-    .line 774
+    .line 762
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
@@ -2421,19 +2313,19 @@
 
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 776
+    .line 764
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mMDInternetUsageRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_2
 
-    .line 777
+    .line 765
     new-instance v1, Ljava/util/ArrayList;
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    .line 778
+    .line 766
     .local v1, "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
     const/4 v2, 0x0
 
@@ -2443,7 +2335,7 @@
 
     if-ge v2, v3, :cond_1
 
-    .line 779
+    .line 767
     aget v3, p2, v2
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -2452,12 +2344,12 @@
 
     invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 778
+    .line 766
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_1
 
-    .line 781
+    .line 769
     .end local v2    # "i":I
     :cond_1
     iget-object v2, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
@@ -2472,139 +2364,25 @@
 
     invoke-virtual {v2, v3}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 784
+    .line 772
     .end local v1    # "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
     :cond_2
     return-void
 .end method
 
 .method public onSsacStatus(I[I)V
-    .locals 7
+    .locals 2
     .param p1, "type"    # I
     .param p2, "status"    # [I
 
-    .line 1270
+    .line 1247
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 1273
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 1275
-    .local v0, "b":Ljava/lang/StringBuilder;
-    const-string v2, "onSsacStatus: "
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 1277
-    array-length v2, p2
-
-    const/4 v3, 0x0
-
-    :goto_0
-    if-ge v3, v2, :cond_0
-
-    aget v4, p2, v3
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    .line 1278
-    .local v4, "i":Ljava/lang/Integer;
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    move-result-object v5
-
-    const-string v6, ", "
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 1277
-    .end local v4    # "i":Ljava/lang/Integer;
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_0
-
-    .line 1281
-    :cond_0
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
-
-    move-result v2
-
-    sub-int/2addr v2, v1
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->deleteCharAt(I)Ljava/lang/StringBuilder;
-
-    .line 1283
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
-
-    .line 1286
-    .end local v0    # "b":Ljava/lang/StringBuilder;
-    iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mSsacIndRegistrants:Landroid/os/RegistrantList;
-
-    if-eqz v0, :cond_2
-
-    .line 1287
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 1288
-    .local v0, "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
-    const/4 v1, 0x0
-
-    .local v1, "i":I
-    :goto_1
-    array-length v2, p2
-
-    if-ge v1, v2, :cond_1
-
-    .line 1289
-    aget v2, p2, v1
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 1288
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_1
-
-    .line 1291
-    .end local v1    # "i":I
-    :cond_1
-    iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
-
-    iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mSsacIndRegistrants:Landroid/os/RegistrantList;
-
-    new-instance v2, Landroid/os/AsyncResult;
-
-    const/4 v3, 0x0
-
-    invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
-
-    invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
-
-    .line 1294
-    .end local v0    # "ret":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Integer;>;"
-    :cond_2
+    .line 1271
     return-void
 .end method
 
@@ -2614,21 +2392,21 @@
     .param p2, "modeType"    # I
     .param p3, "message"    # Ljava/lang/String;
 
-    .line 663
+    .line 651
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 665
+    .line 653
     invoke-static {p2}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
 
     move-result-object v0
 
     iget v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
-    .line 667
+    .line 655
     invoke-static {v1}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
 
     move-result-object v1
@@ -2637,7 +2415,7 @@
 
     move-result-object v0
 
-    .line 670
+    .line 658
     .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -2645,14 +2423,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 672
+    .line 660
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mUSSIRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 673
+    .line 661
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mUSSIRegistrants:Landroid/os/RegistrantList;
@@ -2665,7 +2443,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 676
+    .line 664
     :cond_0
     return-void
 .end method
@@ -2675,21 +2453,21 @@
     .param p1, "type"    # I
     .param p2, "status"    # I
 
-    .line 684
+    .line 672
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 686
+    .line 674
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
     filled-new-array {p2, v0}, [I
 
     move-result-object v0
 
-    .line 689
+    .line 677
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -2697,14 +2475,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 692
+    .line 680
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVolteSubscriptionRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 693
+    .line 681
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVolteSubscriptionRegistrants:Landroid/os/RegistrantList;
@@ -2717,7 +2495,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 696
+    .line 684
     :cond_0
     return-void
 .end method
@@ -2729,17 +2507,17 @@
     .param p3, "broadcastFlag"    # Ljava/lang/String;
     .param p4, "xuiInfo"    # Ljava/lang/String;
 
-    .line 635
+    .line 623
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 637
+    .line 625
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
-    .line 638
+    .line 626
     invoke-static {v0}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
 
     move-result-object v0
@@ -2748,30 +2526,30 @@
 
     move-result-object v0
 
-    .line 641
+    .line 629
     .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
-    .line 642
+    .line 630
     const-string v2, "IMS_RILA"
 
     invoke-static {v2, v0}, Landroid/telephony/Rlog;->pii(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 641
+    .line 629
     const/16 v3, 0xbdf
 
     invoke-virtual {v1, v3, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 645
+    .line 633
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mXuiRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 646
+    .line 634
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mXuiRegistrants:Landroid/os/RegistrantList;
@@ -2784,7 +2562,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 648
+    .line 636
     :cond_0
     return-void
 .end method
@@ -2798,19 +2576,19 @@
     .param p5, "localStatus"    # I
     .param p6, "remoteStatus"    # I
 
-    .line 294
+    .line 282
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 296
+    .line 284
     filled-new-array {p2, p3, p4, p5, p6}, [I
 
     move-result-object v0
 
-    .line 299
+    .line 287
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -2818,14 +2596,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 302
+    .line 290
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttCapabilityIndicatorRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 303
+    .line 291
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttCapabilityIndicatorRegistrants:Landroid/os/RegistrantList;
@@ -2838,7 +2616,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 306
+    .line 294
     :cond_0
     return-void
 .end method
@@ -2849,19 +2627,19 @@
     .param p2, "callId"    # I
     .param p3, "rttType"    # I
 
-    .line 321
+    .line 309
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 323
+    .line 311
     filled-new-array {p2, p3}, [I
 
     move-result-object v0
 
-    .line 326
+    .line 314
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -2869,14 +2647,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 329
+    .line 317
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttModifyRequestReceiveRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 330
+    .line 318
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttModifyRequestReceiveRegistrants:Landroid/os/RegistrantList;
@@ -2889,7 +2667,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 333
+    .line 321
     :cond_0
     return-void
 .end method
@@ -2900,19 +2678,19 @@
     .param p2, "callId"    # I
     .param p3, "result"    # I
 
-    .line 236
+    .line 224
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 238
+    .line 226
     filled-new-array {p2, p3}, [I
 
     move-result-object v0
 
-    .line 241
+    .line 229
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -2920,14 +2698,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 244
+    .line 232
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttModifyResponseRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 245
+    .line 233
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttModifyResponseRegistrants:Landroid/os/RegistrantList;
@@ -2940,7 +2718,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 248
+    .line 236
     :cond_0
     return-void
 .end method
@@ -2952,31 +2730,31 @@
     .param p3, "lenOfString"    # I
     .param p4, "text"    # Ljava/lang/String;
 
-    .line 262
+    .line 250
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 264
+    .line 252
     invoke-static {p2}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 265
+    .line 253
     .local v0, "strCallId":Ljava/lang/String;
     invoke-static {p3}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 267
+    .line 255
     .local v1, "strLength":Ljava/lang/String;
     filled-new-array {v0, v1, p4}, [Ljava/lang/String;
 
     move-result-object v2
 
-    .line 270
+    .line 258
     .local v2, "ret":[Ljava/lang/String;
     iget-object v3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -2984,14 +2762,14 @@
 
     invoke-virtual {v3, v4, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 273
+    .line 261
     iget-object v3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v3, v3, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttTextReceiveRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v3, :cond_0
 
-    .line 274
+    .line 262
     iget-object v3, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v3, v3, Lcom/mediatek/ims/ril/ImsRILAdapter;->mRttTextReceiveRegistrants:Landroid/os/RegistrantList;
@@ -3004,7 +2782,7 @@
 
     invoke-virtual {v3, v4}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 277
+    .line 265
     :cond_0
     return-void
 .end method
@@ -3014,19 +2792,19 @@
     .param p1, "type"    # I
     .param p2, "vops"    # I
 
-    .line 370
+    .line 358
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 372
+    .line 360
     filled-new-array {p2}, [I
 
     move-result-object v0
 
-    .line 375
+    .line 363
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -3072,14 +2850,14 @@
 
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 379
+    .line 367
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVopsStatusIndRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 380
+    .line 368
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVopsStatusIndRegistrants:Landroid/os/RegistrantList;
@@ -3092,7 +2870,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 382
+    .line 370
     :cond_0
     return-void
 .end method
@@ -3107,19 +2885,19 @@
     .param p6, "responseCode"    # Ljava/lang/String;
     .param p7, "reasonText"    # Ljava/lang/String;
 
-    .line 907
+    .line 895
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 909
+    .line 897
     filled-new-array/range {p2 .. p7}, [Ljava/lang/String;
 
     move-result-object v0
 
-    .line 912
+    .line 900
     .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -3127,14 +2905,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 915
+    .line 903
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mCallProgressIndicatorRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 916
+    .line 904
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mCallProgressIndicatorRegistrants:Landroid/os/RegistrantList;
@@ -3145,10 +2923,10 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 917
+    .line 905
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 919
+    .line 907
     :cond_0
     return-void
 .end method
@@ -3158,14 +2936,14 @@
     .param p1, "type"    # I
     .param p2, "data"    # [Ljava/lang/String;
 
-    .line 1115
+    .line 1092
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 1118
+    .line 1095
     if-eqz p2, :cond_2
 
     array-length v0, p2
@@ -3174,7 +2952,7 @@
 
     goto :goto_0
 
-    .line 1125
+    .line 1102
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -3182,14 +2960,14 @@
 
     invoke-virtual {v0, v1, p2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 1128
+    .line 1105
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsSipHeaderRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v0, :cond_1
 
-    .line 1129
+    .line 1106
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mImsSipHeaderRegistrants:Landroid/os/RegistrantList;
@@ -3202,11 +2980,11 @@
 
     invoke-virtual {v0, v1}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 1132
+    .line 1109
     :cond_1
     return-void
 
-    .line 1119
+    .line 1096
     :cond_2
     :goto_0
     return-void
@@ -3219,14 +2997,14 @@
     .param p3, "response_code"    # I
     .param p4, "info"    # [Ljava/lang/String;
 
-    .line 461
+    .line 449
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 463
+    .line 451
     if-eqz p4, :cond_3
 
     array-length v0, p4
@@ -3241,7 +3019,7 @@
 
     goto :goto_0
 
-    .line 467
+    .line 455
     :cond_0
     new-instance v3, Lcom/mediatek/ims/SipRegInfo;
 
@@ -3273,7 +3051,7 @@
     .local v5, "response_code":I
     invoke-direct/range {v3 .. v10}, Lcom/mediatek/ims/SipRegInfo;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 469
+    .line 457
     .local v3, "sipInfo":Lcom/mediatek/ims/SipRegInfo;
     array-length p2, p4
 
@@ -3281,14 +3059,14 @@
 
     if-lt p2, p3, :cond_1
 
-    .line 470
+    .line 458
     aget-object p2, p4, v2
 
     invoke-static {p2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result p2
 
-    .line 471
+    .line 459
     .local p2, "cseq":I
     const/4 p3, 0x6
 
@@ -3298,7 +3076,7 @@
 
     move-result p3
 
-    .line 472
+    .line 460
     .local p3, "reasonCause":I
     const/4 v0, 0x7
 
@@ -3310,7 +3088,7 @@
 
     invoke-virtual {v3, p2, p3, v0, v1}, Lcom/mediatek/ims/SipRegInfo;->setSipRegExInfo(IILjava/lang/String;Ljava/lang/String;)V
 
-    .line 476
+    .line 464
     .end local p2    # "cseq":I
     .end local p3    # "reasonCause":I
     :cond_1
@@ -3322,14 +3100,14 @@
 
     invoke-virtual {p2, p3}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLogv(Ljava/lang/String;)V
 
-    .line 479
+    .line 467
     iget-object p2, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object p2, p2, Lcom/mediatek/ims/ril/ImsRILAdapter;->mSipRegInfoIndRistrants:Landroid/os/RegistrantList;
 
     if-eqz p2, :cond_2
 
-    .line 480
+    .line 468
     iget-object p2, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object p2, p2, Lcom/mediatek/ims/ril/ImsRILAdapter;->mSipRegInfoIndRistrants:Landroid/os/RegistrantList;
@@ -3342,11 +3120,11 @@
 
     invoke-virtual {p2, p3}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 483
+    .line 471
     :cond_2
     return-void
 
-    .line 463
+    .line 451
     .end local v3    # "sipInfo":Lcom/mediatek/ims/SipRegInfo;
     .end local v4    # "account_id":I
     .end local v5    # "response_code":I
@@ -3357,7 +3135,7 @@
 
     move v5, p3
 
-    .line 464
+    .line 452
     .end local p2    # "account_id":I
     .end local p3    # "response_code":I
     .restart local v4    # "account_id":I
@@ -3371,19 +3149,19 @@
     .param p1, "type"    # I
     .param p2, "info"    # I
 
-    .line 1069
+    .line 1046
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 1070
+    .line 1047
     filled-new-array {p2}, [I
 
     move-result-object v0
 
-    .line 1073
+    .line 1050
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -3419,14 +3197,14 @@
 
     invoke-virtual {v1, v2}, Lcom/mediatek/ims/ril/ImsRILAdapter;->riljLog(Ljava/lang/String;)V
 
-    .line 1077
+    .line 1054
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mSpeechCodecInfoRegistrant:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 1078
+    .line 1055
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mSpeechCodecInfoRegistrant:Landroid/os/RegistrantList;
@@ -3439,7 +3217,7 @@
 
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 1080
+    .line 1057
     :cond_0
     return-void
 .end method
@@ -3451,19 +3229,19 @@
     .param p3, "localVideoCap"    # Ljava/lang/String;
     .param p4, "remoteVideoCap"    # Ljava/lang/String;
 
-    .line 710
+    .line 698
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 712
+    .line 700
     filled-new-array {p2, p3, p4}, [Ljava/lang/String;
 
     move-result-object v0
 
-    .line 715
+    .line 703
     .local v0, "ret":[Ljava/lang/String;
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -3471,14 +3249,14 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 717
+    .line 705
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVideoCapabilityIndicatorRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 718
+    .line 706
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVideoCapabilityIndicatorRegistrants:Landroid/os/RegistrantList;
@@ -3489,10 +3267,10 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 719
+    .line 707
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 721
+    .line 709
     :cond_0
     return-void
 .end method
@@ -3502,21 +3280,21 @@
     .param p1, "type"    # I
     .param p2, "event"    # [Ljava/lang/String;
 
-    .line 730
+    .line 718
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 732
+    .line 720
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/16 v1, 0xc3a
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLog(I)V
 
-    .line 736
+    .line 724
     if-eqz p2, :cond_2
 
     array-length v0, p2
@@ -3525,7 +3303,7 @@
 
     goto :goto_0
 
-    .line 743
+    .line 731
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -3533,7 +3311,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 744
+    .line 732
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v0, v0, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVideoRingtoneRegistrants:Landroid/os/RegistrantList;
@@ -3544,14 +3322,14 @@
 
     invoke-direct {v1, v2, p2, v2}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 745
+    .line 733
     invoke-virtual {v0, v1}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 747
+    .line 735
     :cond_1
     return-void
 
-    .line 737
+    .line 725
     :cond_2
     :goto_0
     return-void
@@ -3562,21 +3340,21 @@
     .param p1, "type"    # I
     .param p2, "isEnable"    # Z
 
-    .line 390
+    .line 378
     iget-object v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1, p1}, Lcom/mediatek/ims/ril/ImsRILAdapter;->processMtkIndication(II)V
 
-    .line 392
+    .line 380
     iget v0, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mPhoneId:I
 
     filled-new-array {p2, v0}, [I
 
     move-result-object v0
 
-    .line 395
+    .line 383
     .local v0, "ret":[I
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
@@ -3584,19 +3362,19 @@
 
     invoke-virtual {v1, v2, v0}, Lcom/mediatek/ims/ril/ImsRILAdapter;->unsljLogRet(ILjava/lang/Object;)V
 
-    .line 398
+    .line 386
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iput-object v0, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVolteSettingValue:Ljava/lang/Object;
 
-    .line 399
+    .line 387
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVolteSettingRegistrants:Landroid/os/RegistrantList;
 
     if-eqz v1, :cond_0
 
-    .line 400
+    .line 388
     iget-object v1, p0, Lcom/mediatek/ims/ril/MtkRadioExImsIndication;->mRil:Lcom/mediatek/ims/ril/ImsRILAdapter;
 
     iget-object v1, v1, Lcom/mediatek/ims/ril/ImsRILAdapter;->mVolteSettingRegistrants:Landroid/os/RegistrantList;
@@ -3607,10 +3385,10 @@
 
     invoke-direct {v2, v3, v0, v3}, Landroid/os/AsyncResult;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Throwable;)V
 
-    .line 401
+    .line 389
     invoke-virtual {v1, v2}, Landroid/os/RegistrantList;->notifyRegistrants(Landroid/os/AsyncResult;)V
 
-    .line 403
+    .line 391
     :cond_0
     return-void
 .end method

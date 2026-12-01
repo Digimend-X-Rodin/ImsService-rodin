@@ -81,7 +81,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -92,7 +92,7 @@
 .method private constructor <init>()V
     .locals 0
 
-    .line 54
+    .line 53
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -110,7 +110,7 @@
     .locals 2
     .param p1, "$this$days"    # D
 
-    .line 199
+    .line 198
     sget-object v0, Lkotlin/time/DurationUnit;->DAYS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(DLkotlin/time/DurationUnit;)J
@@ -124,7 +124,7 @@
     .locals 2
     .param p1, "$this$days"    # I
 
-    .line 185
+    .line 184
     sget-object v0, Lkotlin/time/DurationUnit;->DAYS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, v0}, Lkotlin/time/DurationKt;->toDuration(ILkotlin/time/DurationUnit;)J
@@ -138,7 +138,7 @@
     .locals 2
     .param p1, "$this$days"    # J
 
-    .line 189
+    .line 188
     sget-object v0, Lkotlin/time/DurationUnit;->DAYS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
@@ -170,7 +170,7 @@
     .locals 2
     .param p1, "$this$hours"    # D
 
-    .line 180
+    .line 179
     sget-object v0, Lkotlin/time/DurationUnit;->HOURS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(DLkotlin/time/DurationUnit;)J
@@ -184,7 +184,7 @@
     .locals 2
     .param p1, "$this$hours"    # I
 
-    .line 166
+    .line 165
     sget-object v0, Lkotlin/time/DurationUnit;->HOURS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, v0}, Lkotlin/time/DurationKt;->toDuration(ILkotlin/time/DurationUnit;)J
@@ -198,7 +198,7 @@
     .locals 2
     .param p1, "$this$hours"    # J
 
-    .line 170
+    .line 169
     sget-object v0, Lkotlin/time/DurationUnit;->HOURS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
@@ -230,7 +230,7 @@
     .locals 2
     .param p1, "$this$microseconds"    # D
 
-    .line 104
+    .line 103
     sget-object v0, Lkotlin/time/DurationUnit;->MICROSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(DLkotlin/time/DurationUnit;)J
@@ -244,7 +244,7 @@
     .locals 2
     .param p1, "$this$microseconds"    # I
 
-    .line 90
+    .line 89
     sget-object v0, Lkotlin/time/DurationUnit;->MICROSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, v0}, Lkotlin/time/DurationKt;->toDuration(ILkotlin/time/DurationUnit;)J
@@ -258,7 +258,7 @@
     .locals 2
     .param p1, "$this$microseconds"    # J
 
-    .line 94
+    .line 93
     sget-object v0, Lkotlin/time/DurationUnit;->MICROSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
@@ -290,7 +290,7 @@
     .locals 2
     .param p1, "$this$milliseconds"    # D
 
-    .line 123
+    .line 122
     sget-object v0, Lkotlin/time/DurationUnit;->MILLISECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(DLkotlin/time/DurationUnit;)J
@@ -304,7 +304,7 @@
     .locals 2
     .param p1, "$this$milliseconds"    # I
 
-    .line 109
+    .line 108
     sget-object v0, Lkotlin/time/DurationUnit;->MILLISECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, v0}, Lkotlin/time/DurationKt;->toDuration(ILkotlin/time/DurationUnit;)J
@@ -318,7 +318,7 @@
     .locals 2
     .param p1, "$this$milliseconds"    # J
 
-    .line 113
+    .line 112
     sget-object v0, Lkotlin/time/DurationUnit;->MILLISECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
@@ -350,7 +350,7 @@
     .locals 2
     .param p1, "$this$minutes"    # D
 
-    .line 161
+    .line 160
     sget-object v0, Lkotlin/time/DurationUnit;->MINUTES:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(DLkotlin/time/DurationUnit;)J
@@ -364,7 +364,7 @@
     .locals 2
     .param p1, "$this$minutes"    # I
 
-    .line 147
+    .line 146
     sget-object v0, Lkotlin/time/DurationUnit;->MINUTES:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, v0}, Lkotlin/time/DurationKt;->toDuration(ILkotlin/time/DurationUnit;)J
@@ -378,7 +378,7 @@
     .locals 2
     .param p1, "$this$minutes"    # J
 
-    .line 151
+    .line 150
     sget-object v0, Lkotlin/time/DurationUnit;->MINUTES:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
@@ -410,7 +410,7 @@
     .locals 2
     .param p1, "$this$nanoseconds"    # D
 
-    .line 85
+    .line 84
     sget-object v0, Lkotlin/time/DurationUnit;->NANOSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(DLkotlin/time/DurationUnit;)J
@@ -424,7 +424,7 @@
     .locals 2
     .param p1, "$this$nanoseconds"    # I
 
-    .line 71
+    .line 70
     sget-object v0, Lkotlin/time/DurationUnit;->NANOSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, v0}, Lkotlin/time/DurationKt;->toDuration(ILkotlin/time/DurationUnit;)J
@@ -438,7 +438,7 @@
     .locals 2
     .param p1, "$this$nanoseconds"    # J
 
-    .line 75
+    .line 74
     sget-object v0, Lkotlin/time/DurationUnit;->NANOSECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
@@ -470,7 +470,7 @@
     .locals 2
     .param p1, "$this$seconds"    # D
 
-    .line 142
+    .line 141
     sget-object v0, Lkotlin/time/DurationUnit;->SECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(DLkotlin/time/DurationUnit;)J
@@ -484,7 +484,7 @@
     .locals 2
     .param p1, "$this$seconds"    # I
 
-    .line 128
+    .line 127
     sget-object v0, Lkotlin/time/DurationUnit;->SECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, v0}, Lkotlin/time/DurationKt;->toDuration(ILkotlin/time/DurationUnit;)J
@@ -498,7 +498,7 @@
     .locals 2
     .param p1, "$this$seconds"    # J
 
-    .line 132
+    .line 131
     sget-object v0, Lkotlin/time/DurationUnit;->SECONDS:Lkotlin/time/DurationUnit;
 
     invoke-static {p1, p2, v0}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
@@ -542,7 +542,7 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 65
+    .line 64
     invoke-static {p1, p2, p3, p4}, Lkotlin/time/DurationUnitKt;->convertDurationUnit(DLkotlin/time/DurationUnit;Lkotlin/time/DurationUnit;)D
 
     move-result-wide v0
@@ -553,7 +553,7 @@
 .method public final getINFINITE-UwyO8pc()J
     .locals 2
 
-    .line 59
+    .line 58
     invoke-static {}, Lkotlin/time/Duration;->access$getINFINITE$cp()J
 
     move-result-wide v0
@@ -564,7 +564,7 @@
 .method public final getNEG_INFINITE-UwyO8pc$kotlin_stdlib()J
     .locals 2
 
-    .line 60
+    .line 59
     invoke-static {}, Lkotlin/time/Duration;->access$getNEG_INFINITE$cp()J
 
     move-result-wide v0
@@ -575,7 +575,7 @@
 .method public final getZERO-UwyO8pc()J
     .locals 2
 
-    .line 56
+    .line 55
     invoke-static {}, Lkotlin/time/Duration;->access$getZERO$cp()J
 
     move-result-wide v0
@@ -591,10 +591,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 214
+    .line 213
     nop
 
-    .line 215
+    .line 214
     const/4 v0, 0x0
 
     :try_start_0
@@ -604,14 +604,14 @@
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 218
+    .line 217
     return-wide v0
 
-    .line 216
+    .line 215
     :catch_0
     move-exception v0
 
-    .line 217
+    .line 216
     .local v0, "e":Ljava/lang/IllegalArgumentException;
     new-instance v1, Ljava/lang/IllegalArgumentException;
 
@@ -656,10 +656,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 235
+    .line 234
     nop
 
-    .line 236
+    .line 235
     const/4 v0, 0x1
 
     :try_start_0
@@ -669,14 +669,14 @@
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 239
+    .line 238
     return-wide v0
 
-    .line 237
+    .line 236
     :catch_0
     move-exception v0
 
-    .line 238
+    .line 237
     .local v0, "e":Ljava/lang/IllegalArgumentException;
     new-instance v1, Ljava/lang/IllegalArgumentException;
 
@@ -721,10 +721,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 265
+    .line 264
     nop
 
-    .line 266
+    .line 265
     const/4 v0, 0x1
 
     :try_start_0
@@ -740,17 +740,17 @@
 
     goto :goto_0
 
-    .line 267
+    .line 266
     :catch_0
     move-exception v0
 
-    .line 268
+    .line 267
     .local v0, "e":Ljava/lang/IllegalArgumentException;
     const/4 v1, 0x0
 
     move-object v0, v1
 
-    .line 269
+    .line 268
     .end local v0    # "e":Ljava/lang/IllegalArgumentException;
     :goto_0
     return-object v0
@@ -764,10 +764,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 252
+    .line 251
     nop
 
-    .line 253
+    .line 252
     const/4 v0, 0x0
 
     :try_start_0
@@ -783,17 +783,17 @@
 
     goto :goto_0
 
-    .line 254
+    .line 253
     :catch_0
     move-exception v0
 
-    .line 255
+    .line 254
     .local v0, "e":Ljava/lang/IllegalArgumentException;
     const/4 v1, 0x0
 
     move-object v0, v1
 
-    .line 256
+    .line 255
     .end local v0    # "e":Ljava/lang/IllegalArgumentException;
     :goto_0
     return-object v0

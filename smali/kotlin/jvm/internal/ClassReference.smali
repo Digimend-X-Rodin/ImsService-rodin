@@ -25,7 +25,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nClassReference.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ClassReference.kt\nkotlin/jvm/internal/ClassReference\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n+ 3 Maps.kt\nkotlin/collections/MapsKt__MapsKt\n*L\n1#1,205:1\n1567#2:206\n1598#2,4:207\n1261#2,4:211\n1246#2,4:217\n462#3:215\n412#3:216\n*S KotlinDebug\n*F\n+ 1 ClassReference.kt\nkotlin/jvm/internal/ClassReference\n*L\n107#1:206\n107#1:207,4\n155#1:211,4\n163#1:217,4\n163#1:215\n163#1:216\n*E\n"
+    value = "SMAP\nClassReference.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ClassReference.kt\nkotlin/jvm/internal/ClassReference\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,290:1\n1573#2:291\n1604#2,4:292\n*S KotlinDebug\n*F\n+ 1 ClassReference.kt\nkotlin/jvm/internal/ClassReference\n*L\n107#1:291\n107#1:292,4\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -119,7 +119,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -143,50 +143,6 @@
     .end annotation
 .end field
 
-.field private static final classFqNames:Ljava/util/HashMap;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/HashMap<",
-            "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field private static final primitiveFqNames:Ljava/util/HashMap;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/HashMap<",
-            "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field private static final primitiveWrapperFqNames:Ljava/util/HashMap;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/HashMap<",
-            "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field private static final simpleNames:Ljava/util/Map;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Map<",
-            "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
-
 
 # instance fields
 .field private final jClass:Ljava/lang/Class;
@@ -201,7 +157,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 15
+    .locals 12
 
     new-instance v0, Lkotlin/jvm/internal/ClassReference$Companion;
 
@@ -219,212 +175,212 @@
 
     new-array v0, v0, [Ljava/lang/Class;
 
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
-    const-class v3, Lkotlin/jvm/functions/Function0;
+    const-class v2, Lkotlin/jvm/functions/Function0;
 
-    aput-object v3, v0, v2
+    aput-object v2, v0, v1
 
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
-    const-class v3, Lkotlin/jvm/functions/Function1;
+    const-class v2, Lkotlin/jvm/functions/Function1;
 
-    aput-object v3, v0, v2
+    aput-object v2, v0, v1
+
+    const/4 v1, 0x2
 
     const-class v2, Lkotlin/jvm/functions/Function2;
 
-    const/4 v3, 0x2
+    aput-object v2, v0, v1
 
-    aput-object v2, v0, v3
+    const/4 v1, 0x3
 
-    const/4 v2, 0x3
+    const-class v2, Lkotlin/jvm/functions/Function3;
 
-    const-class v4, Lkotlin/jvm/functions/Function3;
+    aput-object v2, v0, v1
 
-    aput-object v4, v0, v2
+    const/4 v1, 0x4
 
-    const/4 v2, 0x4
+    const-class v2, Lkotlin/jvm/functions/Function4;
 
-    const-class v4, Lkotlin/jvm/functions/Function4;
-
-    aput-object v4, v0, v2
+    aput-object v2, v0, v1
 
     .line 103
-    const-class v2, Lkotlin/jvm/functions/Function5;
+    const-class v1, Lkotlin/jvm/functions/Function5;
 
-    const/4 v4, 0x5
+    const/4 v2, 0x5
 
-    aput-object v2, v0, v4
+    aput-object v1, v0, v2
 
     .line 102
     nop
 
     .line 103
-    const-class v2, Lkotlin/jvm/functions/Function6;
+    const-class v1, Lkotlin/jvm/functions/Function6;
 
-    const/4 v4, 0x6
+    const/4 v2, 0x6
 
-    aput-object v2, v0, v4
-
-    .line 102
-    nop
-
-    .line 103
-    const-class v2, Lkotlin/jvm/functions/Function7;
-
-    const/4 v4, 0x7
-
-    aput-object v2, v0, v4
+    aput-object v1, v0, v2
 
     .line 102
     nop
 
     .line 103
-    const-class v2, Lkotlin/jvm/functions/Function8;
+    const-class v1, Lkotlin/jvm/functions/Function7;
 
-    const/16 v4, 0x8
+    const/4 v2, 0x7
 
-    aput-object v2, v0, v4
+    aput-object v1, v0, v2
 
     .line 102
     nop
 
     .line 103
-    const-class v2, Lkotlin/jvm/functions/Function9;
+    const-class v1, Lkotlin/jvm/functions/Function8;
 
-    const/16 v4, 0x9
+    const/16 v2, 0x8
 
-    aput-object v2, v0, v4
+    aput-object v1, v0, v2
+
+    .line 102
+    nop
+
+    .line 103
+    const-class v1, Lkotlin/jvm/functions/Function9;
+
+    const/16 v2, 0x9
+
+    aput-object v1, v0, v2
 
     .line 102
     nop
 
     .line 104
-    const-class v2, Lkotlin/jvm/functions/Function10;
+    const-class v1, Lkotlin/jvm/functions/Function10;
 
-    const/16 v4, 0xa
+    const/16 v2, 0xa
 
-    aput-object v2, v0, v4
-
-    .line 102
-    nop
-
-    .line 104
-    const-class v2, Lkotlin/jvm/functions/Function11;
-
-    const/16 v5, 0xb
-
-    aput-object v2, v0, v5
+    aput-object v1, v0, v2
 
     .line 102
     nop
 
     .line 104
-    const-class v2, Lkotlin/jvm/functions/Function12;
+    const-class v1, Lkotlin/jvm/functions/Function11;
 
-    const/16 v5, 0xc
+    const/16 v3, 0xb
 
-    aput-object v2, v0, v5
-
-    .line 102
-    nop
-
-    .line 104
-    const-class v2, Lkotlin/jvm/functions/Function13;
-
-    const/16 v5, 0xd
-
-    aput-object v2, v0, v5
+    aput-object v1, v0, v3
 
     .line 102
     nop
 
     .line 104
-    const-class v2, Lkotlin/jvm/functions/Function14;
+    const-class v1, Lkotlin/jvm/functions/Function12;
 
-    const/16 v5, 0xe
+    const/16 v3, 0xc
 
-    aput-object v2, v0, v5
+    aput-object v1, v0, v3
+
+    .line 102
+    nop
+
+    .line 104
+    const-class v1, Lkotlin/jvm/functions/Function13;
+
+    const/16 v3, 0xd
+
+    aput-object v1, v0, v3
+
+    .line 102
+    nop
+
+    .line 104
+    const-class v1, Lkotlin/jvm/functions/Function14;
+
+    const/16 v3, 0xe
+
+    aput-object v1, v0, v3
 
     .line 102
     nop
 
     .line 105
-    const-class v2, Lkotlin/jvm/functions/Function15;
+    const-class v1, Lkotlin/jvm/functions/Function15;
 
-    const/16 v5, 0xf
+    const/16 v3, 0xf
 
-    aput-object v2, v0, v5
-
-    .line 102
-    nop
-
-    .line 105
-    const-class v2, Lkotlin/jvm/functions/Function16;
-
-    const/16 v5, 0x10
-
-    aput-object v2, v0, v5
+    aput-object v1, v0, v3
 
     .line 102
     nop
 
     .line 105
-    const-class v2, Lkotlin/jvm/functions/Function17;
+    const-class v1, Lkotlin/jvm/functions/Function16;
 
-    const/16 v5, 0x11
+    const/16 v3, 0x10
 
-    aput-object v2, v0, v5
-
-    .line 102
-    nop
-
-    .line 105
-    const-class v2, Lkotlin/jvm/functions/Function18;
-
-    const/16 v5, 0x12
-
-    aput-object v2, v0, v5
+    aput-object v1, v0, v3
 
     .line 102
     nop
 
     .line 105
-    const-class v2, Lkotlin/jvm/functions/Function19;
+    const-class v1, Lkotlin/jvm/functions/Function17;
 
-    const/16 v5, 0x13
+    const/16 v3, 0x11
 
-    aput-object v2, v0, v5
+    aput-object v1, v0, v3
+
+    .line 102
+    nop
+
+    .line 105
+    const-class v1, Lkotlin/jvm/functions/Function18;
+
+    const/16 v3, 0x12
+
+    aput-object v1, v0, v3
+
+    .line 102
+    nop
+
+    .line 105
+    const-class v1, Lkotlin/jvm/functions/Function19;
+
+    const/16 v3, 0x13
+
+    aput-object v1, v0, v3
 
     .line 102
     nop
 
     .line 106
-    const-class v2, Lkotlin/jvm/functions/Function20;
+    const-class v1, Lkotlin/jvm/functions/Function20;
 
-    const/16 v5, 0x14
+    const/16 v3, 0x14
 
-    aput-object v2, v0, v5
-
-    .line 102
-    nop
-
-    .line 106
-    const-class v2, Lkotlin/jvm/functions/Function21;
-
-    const/16 v5, 0x15
-
-    aput-object v2, v0, v5
+    aput-object v1, v0, v3
 
     .line 102
     nop
 
     .line 106
-    const-class v2, Lkotlin/jvm/functions/Function22;
+    const-class v1, Lkotlin/jvm/functions/Function21;
 
-    const/16 v5, 0x16
+    const/16 v3, 0x15
 
-    aput-object v2, v0, v5
+    aput-object v1, v0, v3
+
+    .line 102
+    nop
+
+    .line 106
+    const-class v1, Lkotlin/jvm/functions/Function22;
+
+    const/16 v3, 0x16
+
+    aput-object v1, v0, v3
 
     .line 102
     nop
@@ -440,737 +396,114 @@
     nop
 
     .local v0, "$this$mapIndexed$iv":Ljava/lang/Iterable;
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
-    .line 206
-    .local v2, "$i$f$mapIndexed":I
-    new-instance v5, Ljava/util/ArrayList;
+    .line 291
+    .local v1, "$i$f$mapIndexed":I
+    new-instance v3, Ljava/util/ArrayList;
 
-    invoke-static {v0, v4}, Lkotlin/collections/CollectionsKt;->collectionSizeOrDefault(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v2}, Lkotlin/collections/CollectionsKt;->collectionSizeOrDefault(Ljava/lang/Iterable;I)I
 
-    move-result v4
+    move-result v2
 
-    invoke-direct {v5, v4}, Ljava/util/ArrayList;-><init>(I)V
+    invoke-direct {v3, v2}, Ljava/util/ArrayList;-><init>(I)V
 
-    move-object v4, v5
+    move-object v2, v3
 
-    check-cast v4, Ljava/util/Collection;
+    check-cast v2, Ljava/util/Collection;
 
-    .local v4, "destination$iv$iv":Ljava/util/Collection;
-    move-object v5, v0
+    .local v2, "destination$iv$iv":Ljava/util/Collection;
+    move-object v3, v0
 
-    .local v5, "$this$mapIndexedTo$iv$iv":Ljava/lang/Iterable;
-    const/4 v6, 0x0
+    .local v3, "$this$mapIndexedTo$iv$iv":Ljava/lang/Iterable;
+    const/4 v4, 0x0
 
-    .line 207
-    .local v6, "$i$f$mapIndexedTo":I
-    const/4 v7, 0x0
+    .line 292
+    .local v4, "$i$f$mapIndexedTo":I
+    const/4 v5, 0x0
 
-    .line 208
-    .local v7, "index$iv$iv":I
-    invoke-interface {v5}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    .line 293
+    .local v5, "index$iv$iv":I
+    invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v8
+    move-result-object v6
 
     :goto_0
-    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v9
+    move-result v7
 
-    if-eqz v9, :cond_1
+    if-eqz v7, :cond_1
 
-    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v9
+    move-result-object v7
 
-    .line 209
-    .local v9, "item$iv$iv":Ljava/lang/Object;
-    add-int/lit8 v10, v7, 0x1
+    .line 294
+    .local v7, "item$iv$iv":Ljava/lang/Object;
+    add-int/lit8 v8, v5, 0x1
 
-    .end local v7    # "index$iv$iv":I
-    .local v10, "index$iv$iv":I
-    if-gez v7, :cond_0
+    .end local v5    # "index$iv$iv":I
+    .local v8, "index$iv$iv":I
+    if-gez v5, :cond_0
 
     invoke-static {}, Lkotlin/collections/CollectionsKt;->throwIndexOverflow()V
 
     :cond_0
-    move-object v11, v9
+    move-object v9, v7
 
-    check-cast v11, Ljava/lang/Class;
+    check-cast v9, Ljava/lang/Class;
 
-    .local v7, "i":I
-    .local v11, "clazz":Ljava/lang/Class;
-    const/4 v12, 0x0
+    .local v5, "i":I
+    .local v9, "clazz":Ljava/lang/Class;
+    const/4 v10, 0x0
 
     .line 107
-    .local v12, "$i$a$-mapIndexed-ClassReference$Companion$FUNCTION_CLASSES$1":I
-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    .local v10, "$i$a$-mapIndexed-ClassReference$Companion$FUNCTION_CLASSES$1":I
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v13
+    move-result-object v11
 
-    invoke-static {v11, v13}, Lkotlin/TuplesKt;->to(Ljava/lang/Object;Ljava/lang/Object;)Lkotlin/Pair;
+    invoke-static {v9, v11}, Lkotlin/TuplesKt;->to(Ljava/lang/Object;Ljava/lang/Object;)Lkotlin/Pair;
 
-    move-result-object v7
+    move-result-object v5
 
-    .line 209
-    .end local v7    # "i":I
-    .end local v11    # "clazz":Ljava/lang/Class;
-    .end local v12    # "$i$a$-mapIndexed-ClassReference$Companion$FUNCTION_CLASSES$1":I
-    invoke-interface {v4, v7}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+    .line 294
+    .end local v5    # "i":I
+    .end local v9    # "clazz":Ljava/lang/Class;
+    .end local v10    # "$i$a$-mapIndexed-ClassReference$Companion$FUNCTION_CLASSES$1":I
+    invoke-interface {v2, v5}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    move v7, v10
+    move v5, v8
 
     goto :goto_0
 
-    .line 210
-    .end local v9    # "item$iv$iv":Ljava/lang/Object;
-    .end local v10    # "index$iv$iv":I
-    .local v7, "index$iv$iv":I
+    .line 295
+    .end local v7    # "item$iv$iv":Ljava/lang/Object;
+    .end local v8    # "index$iv$iv":I
+    .local v5, "index$iv$iv":I
     :cond_1
     nop
 
-    .end local v4    # "destination$iv$iv":Ljava/util/Collection;
-    .end local v5    # "$this$mapIndexedTo$iv$iv":Ljava/lang/Iterable;
-    .end local v6    # "$i$f$mapIndexedTo":I
-    .end local v7    # "index$iv$iv":I
-    check-cast v4, Ljava/util/List;
+    .end local v2    # "destination$iv$iv":Ljava/util/Collection;
+    .end local v3    # "$this$mapIndexedTo$iv$iv":Ljava/lang/Iterable;
+    .end local v4    # "$i$f$mapIndexedTo":I
+    .end local v5    # "index$iv$iv":I
+    check-cast v2, Ljava/util/List;
 
-    .line 206
+    .line 291
     nop
 
     .end local v0    # "$this$mapIndexed$iv":Ljava/lang/Iterable;
-    .end local v2    # "$i$f$mapIndexed":I
-    check-cast v4, Ljava/lang/Iterable;
+    .end local v1    # "$i$f$mapIndexed":I
+    check-cast v2, Ljava/lang/Iterable;
 
     .line 107
-    invoke-static {v4}, Lkotlin/collections/MapsKt;->toMap(Ljava/lang/Iterable;)Ljava/util/Map;
+    invoke-static {v2}, Lkotlin/collections/MapsKt;->toMap(Ljava/lang/Iterable;)Ljava/util/Map;
 
     move-result-object v0
 
     sput-object v0, Lkotlin/jvm/internal/ClassReference;->FUNCTION_CLASSES:Ljava/util/Map;
-
-    .line 109
-    new-instance v0, Ljava/util/HashMap;
-
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    move-object v2, v0
-
-    .local v2, "$this$primitiveFqNames_u24lambda_u241":Ljava/util/HashMap;
-    const/4 v4, 0x0
-
-    .line 110
-    .local v4, "$i$a$-apply-ClassReference$Companion$primitiveFqNames$1":I
-    const-string v5, "boolean"
-
-    const-string v6, "kotlin.Boolean"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 111
-    const-string v5, "char"
-
-    const-string v7, "kotlin.Char"
-
-    invoke-virtual {v2, v5, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 112
-    const-string v5, "byte"
-
-    const-string v8, "kotlin.Byte"
-
-    invoke-virtual {v2, v5, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 113
-    const-string v5, "short"
-
-    const-string v9, "kotlin.Short"
-
-    invoke-virtual {v2, v5, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 114
-    const-string v5, "int"
-
-    const-string v10, "kotlin.Int"
-
-    invoke-virtual {v2, v5, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 115
-    const-string v5, "float"
-
-    const-string v11, "kotlin.Float"
-
-    invoke-virtual {v2, v5, v11}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 116
-    const-string v5, "long"
-
-    const-string v12, "kotlin.Long"
-
-    invoke-virtual {v2, v5, v12}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 117
-    const-string v5, "double"
-
-    const-string v13, "kotlin.Double"
-
-    invoke-virtual {v2, v5, v13}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 118
-    nop
-
-    .line 109
-    .end local v2    # "$this$primitiveFqNames_u24lambda_u241":Ljava/util/HashMap;
-    .end local v4    # "$i$a$-apply-ClassReference$Companion$primitiveFqNames$1":I
-    sput-object v0, Lkotlin/jvm/internal/ClassReference;->primitiveFqNames:Ljava/util/HashMap;
-
-    .line 120
-    new-instance v0, Ljava/util/HashMap;
-
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    move-object v2, v0
-
-    .local v2, "$this$primitiveWrapperFqNames_u24lambda_u242":Ljava/util/HashMap;
-    const/4 v4, 0x0
-
-    .line 121
-    .local v4, "$i$a$-apply-ClassReference$Companion$primitiveWrapperFqNames$1":I
-    const-string v5, "java.lang.Boolean"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 122
-    const-string v5, "java.lang.Character"
-
-    invoke-virtual {v2, v5, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 123
-    const-string v5, "java.lang.Byte"
-
-    invoke-virtual {v2, v5, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 124
-    const-string v5, "java.lang.Short"
-
-    invoke-virtual {v2, v5, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 125
-    const-string v5, "java.lang.Integer"
-
-    invoke-virtual {v2, v5, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 126
-    const-string v5, "java.lang.Float"
-
-    invoke-virtual {v2, v5, v11}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 127
-    const-string v5, "java.lang.Long"
-
-    invoke-virtual {v2, v5, v12}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 128
-    const-string v5, "java.lang.Double"
-
-    invoke-virtual {v2, v5, v13}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 129
-    nop
-
-    .line 120
-    .end local v2    # "$this$primitiveWrapperFqNames_u24lambda_u242":Ljava/util/HashMap;
-    .end local v4    # "$i$a$-apply-ClassReference$Companion$primitiveWrapperFqNames$1":I
-    sput-object v0, Lkotlin/jvm/internal/ClassReference;->primitiveWrapperFqNames:Ljava/util/HashMap;
-
-    .line 132
-    new-instance v0, Ljava/util/HashMap;
-
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    move-object v2, v0
-
-    .local v2, "$this$classFqNames_u24lambda_u244":Ljava/util/HashMap;
-    const/4 v4, 0x0
-
-    .line 133
-    .local v4, "$i$a$-apply-ClassReference$Companion$classFqNames$1":I
-    const-string v5, "java.lang.Object"
-
-    const-string v6, "kotlin.Any"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 134
-    const-string v5, "java.lang.String"
-
-    const-string v6, "kotlin.String"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 135
-    const-string v5, "java.lang.CharSequence"
-
-    const-string v6, "kotlin.CharSequence"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 136
-    const-string v5, "java.lang.Throwable"
-
-    const-string v6, "kotlin.Throwable"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 137
-    const-string v5, "java.lang.Cloneable"
-
-    const-string v6, "kotlin.Cloneable"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 138
-    const-string v5, "java.lang.Number"
-
-    const-string v6, "kotlin.Number"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 139
-    const-string v5, "java.lang.Comparable"
-
-    const-string v6, "kotlin.Comparable"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 140
-    const-string v5, "java.lang.Enum"
-
-    const-string v6, "kotlin.Enum"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 141
-    const-string v5, "java.lang.annotation.Annotation"
-
-    const-string v6, "kotlin.Annotation"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 142
-    const-string v5, "java.lang.Iterable"
-
-    const-string v6, "kotlin.collections.Iterable"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 143
-    const-string v5, "java.util.Iterator"
-
-    const-string v6, "kotlin.collections.Iterator"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 144
-    const-string v5, "java.util.Collection"
-
-    const-string v6, "kotlin.collections.Collection"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 145
-    const-string v5, "java.util.List"
-
-    const-string v6, "kotlin.collections.List"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 146
-    const-string v5, "java.util.Set"
-
-    const-string v6, "kotlin.collections.Set"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 147
-    const-string v5, "java.util.ListIterator"
-
-    const-string v6, "kotlin.collections.ListIterator"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 148
-    const-string v5, "java.util.Map"
-
-    const-string v6, "kotlin.collections.Map"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 149
-    const-string v5, "java.util.Map$Entry"
-
-    const-string v6, "kotlin.collections.Map.Entry"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 150
-    const-string v5, "kotlin.jvm.internal.StringCompanionObject"
-
-    const-string v6, "kotlin.String.Companion"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 151
-    const-string v5, "kotlin.jvm.internal.EnumCompanionObject"
-
-    const-string v6, "kotlin.Enum.Companion"
-
-    invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 153
-    sget-object v5, Lkotlin/jvm/internal/ClassReference;->primitiveFqNames:Ljava/util/HashMap;
-
-    check-cast v5, Ljava/util/Map;
-
-    invoke-virtual {v2, v5}, Ljava/util/HashMap;->putAll(Ljava/util/Map;)V
-
-    .line 154
-    sget-object v5, Lkotlin/jvm/internal/ClassReference;->primitiveWrapperFqNames:Ljava/util/HashMap;
-
-    check-cast v5, Ljava/util/Map;
-
-    invoke-virtual {v2, v5}, Ljava/util/HashMap;->putAll(Ljava/util/Map;)V
-
-    .line 155
-    sget-object v5, Lkotlin/jvm/internal/ClassReference;->primitiveFqNames:Ljava/util/HashMap;
-
-    invoke-virtual {v5}, Ljava/util/HashMap;->values()Ljava/util/Collection;
-
-    move-result-object v5
-
-    const-string v6, "<get-values>(...)"
-
-    invoke-static {v5, v6}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
-
-    check-cast v5, Ljava/lang/Iterable;
-
-    .local v5, "$this$associateTo$iv":Ljava/lang/Iterable;
-    const/4 v6, 0x0
-
-    .line 211
-    .local v6, "$i$f$associateTo":I
-    invoke-interface {v5}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v7
-
-    :goto_1
-    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v8
-
-    const/16 v9, 0x2e
-
-    if-eqz v8, :cond_2
-
-    invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v8
-
-    .line 212
-    .local v8, "element$iv":Ljava/lang/Object;
-    move-object v10, v2
-
-    check-cast v10, Ljava/util/Map;
-
-    move-object v11, v8
-
-    check-cast v11, Ljava/lang/String;
-
-    .local v11, "kotlinName":Ljava/lang/String;
-    const/4 v12, 0x0
-
-    .line 156
-    .local v12, "$i$a$-associateTo-ClassReference$Companion$classFqNames$1$1":I
-    new-instance v13, Ljava/lang/StringBuilder;
-
-    invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v14, "kotlin.jvm.internal."
-
-    invoke-virtual {v13, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v13
-
-    invoke-static {v11}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
-
-    invoke-static {v11, v9, v1, v3, v1}, Lkotlin/text/StringsKt;->substringAfterLast$default(Ljava/lang/String;CLjava/lang/String;ILjava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v9
-
-    invoke-virtual {v13, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v9
-
-    const-string v13, "CompanionObject"
-
-    invoke-virtual {v9, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v9
-
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v9
-
-    new-instance v13, Ljava/lang/StringBuilder;
-
-    invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v13, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v13
-
-    const-string v14, ".Companion"
-
-    invoke-virtual {v13, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v13
-
-    invoke-virtual {v13}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v13
-
-    invoke-static {v9, v13}, Lkotlin/TuplesKt;->to(Ljava/lang/Object;Ljava/lang/Object;)Lkotlin/Pair;
-
-    move-result-object v9
-
-    .line 212
-    .end local v11    # "kotlinName":Ljava/lang/String;
-    .end local v12    # "$i$a$-associateTo-ClassReference$Companion$classFqNames$1$1":I
-    invoke-virtual {v9}, Lkotlin/Pair;->getFirst()Ljava/lang/Object;
-
-    move-result-object v11
-
-    invoke-virtual {v9}, Lkotlin/Pair;->getSecond()Ljava/lang/Object;
-
-    move-result-object v9
-
-    invoke-interface {v10, v11, v9}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_1
-
-    .line 214
-    .end local v8    # "element$iv":Ljava/lang/Object;
-    :cond_2
-    move-object v5, v2
-
-    check-cast v5, Ljava/util/Map;
-
-    .line 158
-    .end local v5    # "$this$associateTo$iv":Ljava/lang/Iterable;
-    .end local v6    # "$i$f$associateTo":I
-    sget-object v5, Lkotlin/jvm/internal/ClassReference;->FUNCTION_CLASSES:Ljava/util/Map;
-
-    invoke-interface {v5}, Ljava/util/Map;->entrySet()Ljava/util/Set;
-
-    move-result-object v5
-
-    invoke-interface {v5}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    move-result-object v5
-
-    :goto_2
-    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v6
-
-    if-eqz v6, :cond_3
-
-    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v6
-
-    check-cast v6, Ljava/util/Map$Entry;
-
-    invoke-interface {v6}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, Ljava/lang/Class;
-
-    .local v7, "klass":Ljava/lang/Class;
-    invoke-interface {v6}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v6
-
-    check-cast v6, Ljava/lang/Number;
-
-    invoke-virtual {v6}, Ljava/lang/Number;->intValue()I
-
-    move-result v6
-
-    .line 159
-    .local v6, "arity":I
-    invoke-virtual {v7}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    move-result-object v8
-
-    new-instance v10, Ljava/lang/StringBuilder;
-
-    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v11, "kotlin.Function"
-
-    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v10
-
-    invoke-virtual {v10, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v10
-
-    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v10
-
-    invoke-virtual {v2, v8, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_2
-
-    .line 161
-    .end local v6    # "arity":I
-    .end local v7    # "klass":Ljava/lang/Class;
-    :cond_3
-    nop
-
-    .line 132
-    .end local v2    # "$this$classFqNames_u24lambda_u244":Ljava/util/HashMap;
-    .end local v4    # "$i$a$-apply-ClassReference$Companion$classFqNames$1":I
-    sput-object v0, Lkotlin/jvm/internal/ClassReference;->classFqNames:Ljava/util/HashMap;
-
-    .line 163
-    sget-object v0, Lkotlin/jvm/internal/ClassReference;->classFqNames:Ljava/util/HashMap;
-
-    check-cast v0, Ljava/util/Map;
-
-    .local v0, "$this$mapValues$iv":Ljava/util/Map;
-    const/4 v2, 0x0
-
-    .line 215
-    .local v2, "$i$f$mapValues":I
-    new-instance v4, Ljava/util/LinkedHashMap;
-
-    invoke-interface {v0}, Ljava/util/Map;->size()I
-
-    move-result v5
-
-    invoke-static {v5}, Lkotlin/collections/MapsKt;->mapCapacity(I)I
-
-    move-result v5
-
-    invoke-direct {v4, v5}, Ljava/util/LinkedHashMap;-><init>(I)V
-
-    check-cast v4, Ljava/util/Map;
-
-    .local v4, "destination$iv$iv":Ljava/util/Map;
-    move-object v5, v0
-
-    .local v5, "$this$mapValuesTo$iv$iv":Ljava/util/Map;
-    const/4 v6, 0x0
-
-    .line 216
-    .local v6, "$i$f$mapValuesTo":I
-    invoke-interface {v5}, Ljava/util/Map;->entrySet()Ljava/util/Set;
-
-    move-result-object v7
-
-    check-cast v7, Ljava/lang/Iterable;
-
-    .local v7, "$this$associateByTo$iv$iv$iv":Ljava/lang/Iterable;
-    const/4 v8, 0x0
-
-    .line 217
-    .local v8, "$i$f$associateByTo":I
-    invoke-interface {v7}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v10
-
-    :goto_3
-    invoke-interface {v10}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v11
-
-    if-eqz v11, :cond_4
-
-    invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v11
-
-    .line 218
-    .local v11, "element$iv$iv$iv":Ljava/lang/Object;
-    move-object v12, v11
-
-    check-cast v12, Ljava/util/Map$Entry;
-
-    .local v12, "it$iv$iv":Ljava/util/Map$Entry;
-    const/4 v13, 0x0
-
-    .line 216
-    .local v13, "$i$a$-associateByTo-MapsKt__MapsKt$mapValuesTo$1$iv$iv":I
-    invoke-interface {v12}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v12
-
-    .line 218
-    .end local v12    # "it$iv$iv":Ljava/util/Map$Entry;
-    .end local v13    # "$i$a$-associateByTo-MapsKt__MapsKt$mapValuesTo$1$iv$iv":I
-    move-object v13, v11
-
-    check-cast v13, Ljava/util/Map$Entry;
-
-    const/4 v14, 0x0
-
-    .line 163
-    .local v14, "$i$a$-mapValues-ClassReference$Companion$simpleNames$1":I
-    invoke-interface {v13}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v13
-
-    check-cast v13, Ljava/lang/String;
-
-    .local v13, "fqName":Ljava/lang/String;
-    invoke-static {v13}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
-
-    invoke-static {v13, v9, v1, v3, v1}, Lkotlin/text/StringsKt;->substringAfterLast$default(Ljava/lang/String;CLjava/lang/String;ILjava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v13
-
-    .line 218
-    .end local v13    # "fqName":Ljava/lang/String;
-    .end local v14    # "$i$a$-mapValues-ClassReference$Companion$simpleNames$1":I
-    invoke-interface {v4, v12, v13}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_3
-
-    .line 220
-    .end local v11    # "element$iv$iv$iv":Ljava/lang/Object;
-    :cond_4
-    nop
-
-    .line 216
-    .end local v7    # "$this$associateByTo$iv$iv$iv":Ljava/lang/Iterable;
-    .end local v8    # "$i$f$associateByTo":I
-    nop
-
-    .line 215
-    .end local v4    # "destination$iv$iv":Ljava/util/Map;
-    .end local v5    # "$this$mapValuesTo$iv$iv":Ljava/util/Map;
-    .end local v6    # "$i$f$mapValuesTo":I
-    nop
-
-    .line 163
-    .end local v0    # "$this$mapValues$iv":Ljava/util/Map;
-    .end local v2    # "$i$f$mapValues":I
-    sput-object v4, Lkotlin/jvm/internal/ClassReference;->simpleNames:Ljava/util/Map;
 
     return-void
 .end method
@@ -1198,29 +531,11 @@
     return-void
 .end method
 
-.method public static final synthetic access$getClassFqNames$cp()Ljava/util/HashMap;
-    .locals 1
-
-    .line 10
-    sget-object v0, Lkotlin/jvm/internal/ClassReference;->classFqNames:Ljava/util/HashMap;
-
-    return-object v0
-.end method
-
 .method public static final synthetic access$getFUNCTION_CLASSES$cp()Ljava/util/Map;
     .locals 1
 
     .line 10
     sget-object v0, Lkotlin/jvm/internal/ClassReference;->FUNCTION_CLASSES:Ljava/util/Map;
-
-    return-object v0
-.end method
-
-.method public static final synthetic access$getSimpleNames$cp()Ljava/util/Map;
-    .locals 1
-
-    .line 10
-    sget-object v0, Lkotlin/jvm/internal/ClassReference;->simpleNames:Ljava/util/Map;
 
     return-object v0
 .end method

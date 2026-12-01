@@ -46,12 +46,6 @@
 .method public abstract conferenceDial([Ljava/lang/String;IZLandroid/os/Message;)V
 .end method
 
-.method public abstract deregisterIms(Landroid/os/Message;)V
-.end method
-
-.method public abstract deregisterImsWithCause(ILandroid/os/Message;)V
-.end method
-
 .method public abstract dial(Ljava/lang/String;ILandroid/os/Message;)V
 .end method
 
@@ -105,7 +99,7 @@
     .locals 1
     .param p1, "service"    # I
 
-    .line 1565
+    .line 1472
     sget-object v0, Lcom/android/internal/telephony/HalVersion;->UNKNOWN:Lcom/android/internal/telephony/HalVersion;
 
     return-object v0
@@ -135,9 +129,6 @@
 .method public abstract merge(Landroid/os/Message;)V
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
-.end method
-
-.method public abstract notifyImsServiceReady()V
 .end method
 
 .method public abstract pullCall(Ljava/lang/String;ZLandroid/os/Message;)V
@@ -218,22 +209,7 @@
 .method public abstract registerForImsDataInfoNotify(Landroid/os/Handler;ILjava/lang/Object;)V
 .end method
 
-.method public abstract registerForImsDeregisterComplete(Landroid/os/Handler;ILjava/lang/Object;)V
-.end method
-
 .method public abstract registerForImsDialog(Landroid/os/Handler;ILjava/lang/Object;)V
-.end method
-
-.method public abstract registerForImsDisableComplete(Landroid/os/Handler;ILjava/lang/Object;)V
-.end method
-
-.method public abstract registerForImsDisableStart(Landroid/os/Handler;ILjava/lang/Object;)V
-.end method
-
-.method public abstract registerForImsEnableComplete(Landroid/os/Handler;ILjava/lang/Object;)V
-.end method
-
-.method public abstract registerForImsEnableStart(Landroid/os/Handler;ILjava/lang/Object;)V
 .end method
 
 .method public abstract registerForImsEventPackage(Landroid/os/Handler;ILjava/lang/Object;)V
@@ -297,9 +273,6 @@
 .end method
 
 .method public abstract registerForSrvccStateInd(Landroid/os/Handler;ILjava/lang/Object;)V
-.end method
-
-.method public abstract registerForSsacStateInd(Landroid/os/Handler;ILjava/lang/Object;)V
 .end method
 
 .method public abstract registerForVideoCapabilityIndicator(Landroid/os/Handler;ILjava/lang/Object;)V
@@ -613,22 +586,7 @@
 .method public abstract unregisterForImsDataInfoNotify(Landroid/os/Handler;)V
 .end method
 
-.method public abstract unregisterForImsDeregisterComplete(Landroid/os/Handler;)V
-.end method
-
 .method public abstract unregisterForImsDialog(Landroid/os/Handler;)V
-.end method
-
-.method public abstract unregisterForImsDisableComplete(Landroid/os/Handler;)V
-.end method
-
-.method public abstract unregisterForImsDisableStart(Landroid/os/Handler;)V
-.end method
-
-.method public abstract unregisterForImsEnableComplete(Landroid/os/Handler;)V
-.end method
-
-.method public abstract unregisterForImsEnableStart(Landroid/os/Handler;)V
 .end method
 
 .method public abstract unregisterForImsEventPackage(Landroid/os/Handler;)V
@@ -692,9 +650,6 @@
 .end method
 
 .method public abstract unregisterForSrvccStateInd(Landroid/os/Handler;)V
-.end method
-
-.method public abstract unregisterForSsacStateInd(Landroid/os/Handler;)V
 .end method
 
 .method public abstract unregisterForVideoCapabilityIndicator(Landroid/os/Handler;)V

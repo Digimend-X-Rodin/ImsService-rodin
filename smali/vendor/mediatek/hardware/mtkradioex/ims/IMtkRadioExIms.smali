@@ -27,7 +27,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 2234
+    .line 2229
     const/16 v0, 0x24
 
     const/16 v1, 0x2e

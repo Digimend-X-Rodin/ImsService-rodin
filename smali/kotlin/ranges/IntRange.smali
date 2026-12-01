@@ -63,7 +63,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -88,7 +88,7 @@
 
     sput-object v0, Lkotlin/ranges/IntRange;->Companion:Lkotlin/ranges/IntRange$Companion;
 
-    .line 85
+    .line 86
     new-instance v0, Lkotlin/ranges/IntRange;
 
     const/4 v1, 0x1
@@ -107,7 +107,7 @@
     .param p1, "start"    # I
     .param p2, "endInclusive"    # I
 
-    .line 53
+    .line 54
     const/4 v0, 0x1
 
     invoke-direct {p0, p1, p2, v0}, Lkotlin/ranges/IntProgression;-><init>(III)V
@@ -118,7 +118,7 @@
 .method public static final synthetic access$getEMPTY$cp()Lkotlin/ranges/IntRange;
     .locals 1
 
-    .line 53
+    .line 54
     sget-object v0, Lkotlin/ranges/IntRange;->EMPTY:Lkotlin/ranges/IntRange;
 
     return-object v0
@@ -139,7 +139,7 @@
     .locals 1
     .param p1, "value"    # I
 
-    .line 65
+    .line 66
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getFirst()I
 
     move-result v0
@@ -167,7 +167,7 @@
     .locals 1
     .param p1, "value"    # Ljava/lang/Comparable;
 
-    .line 53
+    .line 54
     move-object v0, p1
 
     check-cast v0, Ljava/lang/Number;
@@ -187,7 +187,7 @@
     .locals 2
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 75
+    .line 76
     instance-of v0, p1, Lkotlin/ranges/IntRange;
 
     if-eqz v0, :cond_2
@@ -208,7 +208,7 @@
 
     if-nez v0, :cond_1
 
-    .line 76
+    .line 77
     :cond_0
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getFirst()I
 
@@ -253,7 +253,7 @@
 .method public bridge synthetic getEndExclusive()Ljava/lang/Comparable;
     .locals 1
 
-    .line 53
+    .line 54
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getEndExclusive()Ljava/lang/Integer;
 
     move-result-object v0
@@ -266,7 +266,7 @@
 .method public getEndExclusive()Ljava/lang/Integer;
     .locals 2
 
-    .line 61
+    .line 62
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getLast()I
 
     move-result v0
@@ -275,7 +275,7 @@
 
     if-eq v0, v1, :cond_0
 
-    .line 62
+    .line 63
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getLast()I
 
     move-result v0
@@ -288,7 +288,7 @@
 
     return-object v0
 
-    .line 61
+    .line 62
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
 
@@ -306,7 +306,7 @@
 .method public bridge synthetic getEndInclusive()Ljava/lang/Comparable;
     .locals 1
 
-    .line 53
+    .line 54
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getEndInclusive()Ljava/lang/Integer;
 
     move-result-object v0
@@ -319,7 +319,7 @@
 .method public getEndInclusive()Ljava/lang/Integer;
     .locals 1
 
-    .line 55
+    .line 56
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getLast()I
 
     move-result v0
@@ -334,7 +334,7 @@
 .method public bridge synthetic getStart()Ljava/lang/Comparable;
     .locals 1
 
-    .line 53
+    .line 54
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getStart()Ljava/lang/Integer;
 
     move-result-object v0
@@ -347,7 +347,7 @@
 .method public getStart()Ljava/lang/Integer;
     .locals 1
 
-    .line 54
+    .line 55
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getFirst()I
 
     move-result v0
@@ -362,7 +362,7 @@
 .method public hashCode()I
     .locals 2
 
-    .line 79
+    .line 80
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->isEmpty()Z
 
     move-result v0
@@ -393,7 +393,7 @@
 .method public isEmpty()Z
     .locals 2
 
-    .line 72
+    .line 73
     invoke-virtual {p0}, Lkotlin/ranges/IntRange;->getFirst()I
 
     move-result v0
@@ -418,7 +418,7 @@
 .method public toString()Ljava/lang/String;
     .locals 2
 
-    .line 81
+    .line 82
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V

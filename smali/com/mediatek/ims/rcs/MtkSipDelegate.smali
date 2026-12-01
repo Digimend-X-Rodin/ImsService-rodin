@@ -1250,9 +1250,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipDelegate$$ExternalSyntheticLambda2;
+    new-instance v1, Lcom/mediatek/ims/rcs/MtkSipDelegate$$2;
 
-    invoke-direct {v1}, Lcom/mediatek/ims/rcs/MtkSipDelegate$$ExternalSyntheticLambda2;-><init>()V
+    invoke-direct {v1}, Lcom/mediatek/ims/rcs/MtkSipDelegate$$2;-><init>()V
 
     invoke-interface {v0, v1}, Ljava/util/stream/Stream;->map(Ljava/util/function/Function;)Ljava/util/stream/Stream;
 
@@ -1713,9 +1713,9 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipDelegate$$ExternalSyntheticLambda0;
+    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipDelegate$$0;
 
-    invoke-direct {v2, p1}, Lcom/mediatek/ims/rcs/MtkSipDelegate$$ExternalSyntheticLambda0;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, p1}, Lcom/mediatek/ims/rcs/MtkSipDelegate$$0;-><init>(Ljava/lang/String;)V
 
     invoke-interface {v1, v2}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
@@ -1746,9 +1746,9 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipDelegate$$ExternalSyntheticLambda1;
+    new-instance v2, Lcom/mediatek/ims/rcs/MtkSipDelegate$$1;
 
-    invoke-direct {v2, p1}, Lcom/mediatek/ims/rcs/MtkSipDelegate$$ExternalSyntheticLambda1;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, p1}, Lcom/mediatek/ims/rcs/MtkSipDelegate$$1;-><init>(Ljava/lang/String;)V
 
     invoke-interface {v1, v2}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 

@@ -25,7 +25,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -72,33 +72,29 @@
 
     invoke-static {v0, v1}, Ljava/lang/Math;->ulp(D)D
 
-    move-result-wide v0
+    move-result-wide v2
 
-    sput-wide v0, Lkotlin/math/Constants;->epsilon:D
+    sput-wide v2, Lkotlin/math/Constants;->epsilon:D
 
     .line 29
-    sget-wide v0, Lkotlin/math/Constants;->epsilon:D
+    sget-wide v2, Lkotlin/math/Constants;->epsilon:D
 
-    invoke-static {v0, v1}, Ljava/lang/Math;->sqrt(D)D
+    invoke-static {v2, v3}, Ljava/lang/Math;->sqrt(D)D
 
-    move-result-wide v0
+    move-result-wide v2
 
-    sput-wide v0, Lkotlin/math/Constants;->taylor_2_bound:D
+    sput-wide v2, Lkotlin/math/Constants;->taylor_2_bound:D
 
     .line 31
-    sget-wide v0, Lkotlin/math/Constants;->taylor_2_bound:D
+    sget-wide v2, Lkotlin/math/Constants;->taylor_2_bound:D
 
-    invoke-static {v0, v1}, Ljava/lang/Math;->sqrt(D)D
+    invoke-static {v2, v3}, Ljava/lang/Math;->sqrt(D)D
 
-    move-result-wide v0
+    move-result-wide v2
 
-    sput-wide v0, Lkotlin/math/Constants;->taylor_n_bound:D
+    sput-wide v2, Lkotlin/math/Constants;->taylor_n_bound:D
 
     .line 33
-    const/4 v0, 0x1
-
-    int-to-double v0, v0
-
     sget-wide v2, Lkotlin/math/Constants;->taylor_2_bound:D
 
     div-double v2, v0, v2

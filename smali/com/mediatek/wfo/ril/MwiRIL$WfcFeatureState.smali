@@ -36,7 +36,7 @@
 .method private static synthetic $values()[Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
     .locals 3
 
-    .line 340
+    .line 315
     sget-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->WFC_FEATURE_UNSUPPORTED:Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
     sget-object v1, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->WFC_FEATURE_SUPPORTED:Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
@@ -53,7 +53,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 341
+    .line 316
     new-instance v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
     const-string v1, "WFC_FEATURE_UNSUPPORTED"
@@ -64,7 +64,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->WFC_FEATURE_UNSUPPORTED:Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
-    .line 342
+    .line 317
     new-instance v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
     const-string v1, "WFC_FEATURE_SUPPORTED"
@@ -75,7 +75,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->WFC_FEATURE_SUPPORTED:Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
-    .line 343
+    .line 318
     new-instance v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
     const-string v1, "WFC_FEATURE_UNKNOWN"
@@ -86,7 +86,7 @@
 
     sput-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->WFC_FEATURE_UNKNOWN:Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
-    .line 340
+    .line 315
     invoke-static {}, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->$values()[Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
     move-result-object v0
@@ -115,7 +115,7 @@
         }
     .end annotation
 
-    .line 340
+    .line 315
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     return-void
@@ -133,7 +133,7 @@
         }
     .end annotation
 
-    .line 340
+    .line 315
     const-class v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
     invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
@@ -148,7 +148,7 @@
 .method public static values()[Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
     .locals 1
 
-    .line 340
+    .line 315
     sget-object v0, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->$VALUES:[Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
 
     invoke-virtual {v0}, [Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->clone()Ljava/lang/Object;

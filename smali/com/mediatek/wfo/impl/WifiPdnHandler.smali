@@ -280,14 +280,6 @@
     return p0
 .end method
 
-.method static bridge synthetic -$$Nest$fgetmWifiConnState(Lcom/mediatek/wfo/impl/WifiPdnHandler;)I
-    .locals 0
-
-    iget p0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiConnState:I
-
-    return p0
-.end method
-
 .method static bridge synthetic -$$Nest$fputmLastRssi(Lcom/mediatek/wfo/impl/WifiPdnHandler;I)V
     .locals 0
 
@@ -437,7 +429,7 @@
     .locals 3
     .param p1, "context"    # Landroid/content/Context;
 
-    .line 650
+    .line 646
     invoke-direct {p0}, Landroid/os/Handler;-><init>()V
 
     .line 119
@@ -555,24 +547,24 @@
     .line 230
     iput-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsMBBSupport:Z
 
-    .line 577
+    .line 573
     new-instance v0, Lcom/mediatek/wfo/impl/WifiPdnHandler$1;
 
     invoke-direct {v0, p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler$1;-><init>(Lcom/mediatek/wfo/impl/WifiPdnHandler;)V
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mReceiver:Landroid/content/BroadcastReceiver;
 
-    .line 1776
-    new-instance v0, Lcom/mediatek/wfo/impl/WifiPdnHandler$4;
+    .line 1741
+    new-instance v0, Lcom/mediatek/wfo/impl/WifiPdnHandler$3;
 
-    invoke-direct {v0, p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler$4;-><init>(Lcom/mediatek/wfo/impl/WifiPdnHandler;)V
+    invoke-direct {v0, p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler$3;-><init>(Lcom/mediatek/wfo/impl/WifiPdnHandler;)V
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mTetheringEventCallback:Landroid/net/TetheringManager$TetheringEventCallback;
 
-    .line 651
+    .line 647
     iput-object p1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
-    .line 652
+    .line 648
     return-void
 .end method
 
@@ -583,7 +575,7 @@
     .param p3, "looper"    # Landroid/os/Looper;
     .param p4, "mwiRil"    # [Lcom/mediatek/wfo/ril/MwiRIL;
 
-    .line 635
+    .line 631
     invoke-direct {p0, p3}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
     .line 119
@@ -701,68 +693,68 @@
     .line 230
     iput-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsMBBSupport:Z
 
-    .line 577
+    .line 573
     new-instance v0, Lcom/mediatek/wfo/impl/WifiPdnHandler$1;
 
     invoke-direct {v0, p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler$1;-><init>(Lcom/mediatek/wfo/impl/WifiPdnHandler;)V
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mReceiver:Landroid/content/BroadcastReceiver;
 
-    .line 1776
-    new-instance v0, Lcom/mediatek/wfo/impl/WifiPdnHandler$4;
+    .line 1741
+    new-instance v0, Lcom/mediatek/wfo/impl/WifiPdnHandler$3;
 
-    invoke-direct {v0, p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler$4;-><init>(Lcom/mediatek/wfo/impl/WifiPdnHandler;)V
+    invoke-direct {v0, p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler$3;-><init>(Lcom/mediatek/wfo/impl/WifiPdnHandler;)V
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mTetheringEventCallback:Landroid/net/TetheringManager$TetheringEventCallback;
 
-    .line 636
+    .line 632
     iput-object p1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
-    .line 637
+    .line 633
     iput p2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSimCount:I
 
-    .line 638
+    .line 634
     iput-object p4, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
-    .line 640
+    .line 636
     const/16 v0, 0x3f6
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v0
 
-    .line 641
+    .line 637
     .local v0, "initMsg":Landroid/os/Message;
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 643
+    .line 639
     const/16 v1, 0x3f8
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v1
 
-    .line 644
+    .line 640
     .local v1, "msg":Landroid/os/Message;
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 645
+    .line 641
     return-void
 .end method
 
 .method private allowWfcInAirplaneMode()V
     .locals 6
 
-    .line 1289
+    .line 1285
     const/4 v0, 0x0
 
-    .line 1290
+    .line 1286
     .local v0, "wfcInApMode":Z
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isAirPlaneMode()Z
 
     move-result v1
 
-    .line 1292
+    .line 1288
     .local v1, "isAirPlaneModeOn":Z
     const-string v2, "persist.vendor.mims_support"
 
@@ -776,29 +768,29 @@
 
     if-gt v2, v3, :cond_1
 
-    .line 1294
+    .line 1290
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMainCapabilityPhoneId()I
 
     move-result v2
 
-    .line 1295
+    .line 1291
     .local v2, "phoneId":I
     invoke-direct {p0, v4, v2, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getBooleanCarrierConfig(Ljava/lang/String;IZ)Z
 
     move-result v0
 
-    .line 1298
+    .line 1294
     if-nez v0, :cond_0
 
-    .line 1299
+    .line 1295
     invoke-direct {p0, v2, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->updateWfcCapabilityByPhoneId(IZ)V
 
-    .line 1301
+    .line 1297
     .end local v2    # "phoneId":I
     :cond_0
     goto :goto_1
 
-    .line 1302
+    .line 1298
     :cond_1
     const/4 v2, 0x0
 
@@ -808,24 +800,24 @@
 
     if-ge v2, v5, :cond_3
 
-    .line 1303
+    .line 1299
     invoke-direct {p0, v4, v2, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getBooleanCarrierConfig(Ljava/lang/String;IZ)Z
 
     move-result v0
 
-    .line 1305
+    .line 1301
     if-nez v0, :cond_2
 
-    .line 1306
+    .line 1302
     invoke-direct {p0, v2, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->updateWfcCapabilityByPhoneId(IZ)V
 
-    .line 1302
+    .line 1298
     :cond_2
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 1310
+    .line 1306
     .end local v2    # "i":I
     :cond_3
     :goto_1
@@ -836,12 +828,12 @@
     .locals 4
     .param p1, "scanImmediately"    # Z
 
-    .line 1469
+    .line 1465
     invoke-virtual {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isWifiPdnExisted()Z
 
     move-result v0
 
-    .line 1471
+    .line 1467
     .local v0, "wifiPdnExisted":Z
     iget-boolean v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
@@ -851,28 +843,28 @@
 
     if-eqz v0, :cond_2
 
-    .line 1473
+    .line 1469
     if-eqz p1, :cond_1
 
-    .line 1474
+    .line 1470
     const-string v1, "call WifiManager.startScan()"
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1475
+    .line 1471
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     if-eqz v1, :cond_0
 
-    .line 1476
+    .line 1472
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     invoke-virtual {v1}, Landroid/net/wifi/WifiManager;->startScan()Z
 
-    .line 1477
+    .line 1473
     return-void
 
-    .line 1479
+    .line 1475
     :cond_0
     const-string v1, "WifiPdnHandler"
 
@@ -880,40 +872,40 @@
 
     invoke-static {v1, v2}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1480
+    .line 1476
     nop
 
-    .line 1481
+    .line 1477
     invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object v1
 
-    .line 1480
+    .line 1476
     const/16 v2, 0x3f2
 
     invoke-virtual {p0, v2, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
 
     move-result-object v1
 
-    .line 1482
+    .line 1478
     .local v1, "msg":Landroid/os/Message;
     iget-object v3, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mLock:Ljava/lang/Object;
 
     monitor-enter v3
 
-    .line 1483
+    .line 1479
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mPendingMsgs:Ljava/util/ArrayList;
 
     invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1484
+    .line 1480
     monitor-exit v3
 
-    .line 1485
+    .line 1481
     return-void
 
-    .line 1484
+    .line 1480
     :catchall_0
     move-exception v2
 
@@ -923,7 +915,7 @@
 
     throw v2
 
-    .line 1489
+    .line 1485
     .end local v1    # "msg":Landroid/os/Message;
     :cond_1
     invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->hasMessages(I)Z
@@ -932,31 +924,31 @@
 
     if-nez v1, :cond_3
 
-    .line 1490
+    .line 1486
     const-string v1, "start 3s delay to trigger wifi scan"
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1491
+    .line 1487
     nop
 
-    .line 1492
+    .line 1488
     invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v1
 
-    .line 1491
+    .line 1487
     const-wide/16 v2, 0xbb8
 
     invoke-virtual {p0, v1, v2, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->sendMessageDelayed(Landroid/os/Message;J)Z
 
     goto :goto_0
 
-    .line 1495
+    .line 1491
     :cond_2
     invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->removeMessages(I)V
 
-    .line 1497
+    .line 1493
     :cond_3
     :goto_0
     return-void
@@ -967,7 +959,7 @@
     .param p1, "simIdx"    # I
     .param p2, "dbgMsg"    # Ljava/lang/String;
 
-    .line 1722
+    .line 1687
     if-ltz p1, :cond_1
 
     iget v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSimCount:I
@@ -976,18 +968,18 @@
 
     goto :goto_0
 
-    .line 1726
+    .line 1691
     :cond_0
     const/4 v0, 0x0
 
     return v0
 
-    .line 1723
+    .line 1688
     :cond_1
     :goto_0
     invoke-virtual {p0, p2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1724
+    .line 1689
     const/4 v0, 0x1
 
     return v0
@@ -1001,17 +993,17 @@
     .param p4, "wifiEnabled"    # Z
     .param p5, "bCause"    # Z
 
-    .line 1223
+    .line 1215
     const/4 v0, 0x0
 
-    .line 1225
+    .line 1217
     .local v0, "cause":I
     if-eqz p1, :cond_0
 
-    .line 1226
+    .line 1218
     or-int/lit8 v0, v0, 0x10
 
-    .line 1228
+    .line 1220
     :cond_0
     const/4 v1, 0x0
 
@@ -1027,13 +1019,13 @@
     :goto_0
     or-int/2addr v0, v2
 
-    .line 1230
+    .line 1222
     if-eqz p3, :cond_2
 
-    .line 1231
+    .line 1223
     or-int/lit8 v0, v0, 0x4
 
-    .line 1233
+    .line 1225
     :cond_2
     if-eqz p4, :cond_3
 
@@ -1042,10 +1034,10 @@
     :cond_3
     or-int/2addr v0, v1
 
-    .line 1235
+    .line 1227
     or-int/2addr v0, p5
 
-    .line 1237
+    .line 1229
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -1066,7 +1058,7 @@
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1238
+    .line 1230
     return v0
 .end method
 
@@ -1177,26 +1169,26 @@
     .param p2, "phoneId"    # I
     .param p3, "defaultValue"    # Z
 
-    .line 1334
+    .line 1330
     const/4 v0, 0x1
 
-    .line 1335
+    .line 1331
     .local v0, "ret":Z
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
     if-nez v1, :cond_0
 
-    .line 1336
+    .line 1332
     const-string v1, "WifiPdnHandler"
 
     const-string v2, "getBooleanCarrierConfig fail, mContext = null"
 
     invoke-static {v1, v2}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1337
+    .line 1333
     return v0
 
-    .line 1339
+    .line 1335
     :cond_0
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
@@ -1208,13 +1200,13 @@
 
     check-cast v1, Landroid/telephony/CarrierConfigManager;
 
-    .line 1341
+    .line 1337
     .local v1, "configManager":Landroid/telephony/CarrierConfigManager;
     invoke-direct {p0, p2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getSubId(I)I
 
     move-result v2
 
-    .line 1342
+    .line 1338
     .local v2, "subId":I
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -1246,36 +1238,36 @@
 
     invoke-virtual {p0, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1343
+    .line 1339
     const/4 v3, 0x0
 
-    .line 1344
+    .line 1340
     .local v3, "b":Landroid/os/PersistableBundle;
     if-eqz v1, :cond_1
 
-    .line 1345
+    .line 1341
     invoke-virtual {v1, v2}, Landroid/telephony/CarrierConfigManager;->getConfigForSubId(I)Landroid/os/PersistableBundle;
 
     move-result-object v3
 
-    .line 1347
+    .line 1343
     :cond_1
     if-eqz v3, :cond_2
 
-    .line 1348
+    .line 1344
     invoke-virtual {v3, p1, p3}, Landroid/os/PersistableBundle;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v0
 
     goto :goto_0
 
-    .line 1351
+    .line 1347
     :cond_2
     const-string v4, "getBooleanCarrierConfig: get from default config"
 
     invoke-virtual {p0, v4}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1352
+    .line 1348
     invoke-static {}, Landroid/telephony/CarrierConfigManager;->getDefaultConfig()Landroid/os/PersistableBundle;
 
     move-result-object v4
@@ -1284,7 +1276,7 @@
 
     move-result v0
 
-    .line 1354
+    .line 1350
     :goto_0
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -1326,14 +1318,14 @@
 
     invoke-virtual {p0, v4}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1355
+    .line 1351
     return v0
 .end method
 
 .method private getMainCapabilityPhoneId()I
     .locals 3
 
-    .line 1821
+    .line 1786
     const-string v0, "persist.vendor.radio.simswitch"
 
     const/4 v1, 0x1
@@ -1344,7 +1336,7 @@
 
     sub-int/2addr v0, v1
 
-    .line 1823
+    .line 1788
     .local v0, "phoneId":I
     if-ltz v0, :cond_0
 
@@ -1354,7 +1346,7 @@
 
     if-lt v0, v1, :cond_1
 
-    .line 1824
+    .line 1789
     :cond_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -1378,10 +1370,10 @@
 
     invoke-static {v2, v1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1825
+    .line 1790
     const/4 v0, -0x1
 
-    .line 1827
+    .line 1792
     :cond_1
     return v0
 .end method
@@ -1389,30 +1381,32 @@
 .method private getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
     .locals 3
 
-    .line 1831
+    .line 1796
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMainCapabilityPhoneId()I
 
     move-result v0
 
-    .line 1833
+    .line 1798
     .local v0, "phoneId":I
-    const/4 v1, -0x1
+    nop
 
-    if-ne v0, v1, :cond_0
-
-    .line 1835
+    .line 1802
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
+    .line 1798
+    const/4 v2, -0x1
+
+    if-ne v0, v2, :cond_0
+
+    .line 1800
     const/4 v2, 0x0
 
     aget-object v1, v1, v2
 
     return-object v1
 
-    .line 1837
+    .line 1802
     :cond_0
-    iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
-
     aget-object v1, v1, v0
 
     return-object v1
@@ -1422,16 +1416,16 @@
     .locals 4
     .param p1, "phoneId"    # I
 
-    .line 1370
+    .line 1366
     invoke-static {p1}, Landroid/telephony/SubscriptionManager;->getSubId(I)[I
 
     move-result-object v0
 
-    .line 1371
+    .line 1367
     .local v0, "subIds":[I
     const/4 v1, -0x1
 
-    .line 1372
+    .line 1368
     .local v1, "subId":I
     if-eqz v0, :cond_0
 
@@ -1441,12 +1435,12 @@
 
     if-lt v2, v3, :cond_0
 
-    .line 1373
+    .line 1369
     const/4 v2, 0x0
 
     aget v1, v0, v2
 
-    .line 1375
+    .line 1371
     :cond_0
     return v1
 .end method
@@ -1454,7 +1448,7 @@
 .method public static getUeWlanMacAddr()Ljava/lang/String;
     .locals 1
 
-    .line 1842
+    .line 1807
     sget-object v0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiUeMac:Ljava/lang/String;
 
     return-object v0
@@ -1709,26 +1703,20 @@
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
     .line 479
-    sget-object v1, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->WFC_FEATURE_SUPPORTED:Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;
-
-    .line 480
-    invoke-virtual {v1}, Lcom/mediatek/wfo/ril/MwiRIL$WfcFeatureState;->ordinal()I
-
-    .line 483
     .end local v0    # "result":I
     goto :goto_0
 
-    .line 484
+    .line 480
     :cond_3
     const-string v1, "ResponseWifiConnStateSupportInfo no result"
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 487
+    .line 483
     :goto_0
     iput v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mRetryCount:I
 
-    .line 489
+    .line 485
     :goto_1
     return-void
 .end method
@@ -1861,10 +1849,10 @@
     .param p1, "nc"    # Landroid/net/NetworkCapabilities;
     .param p2, "tagType"    # Ljava/lang/String;
 
-    .line 1924
+    .line 1871
     if-eqz p1, :cond_0
 
-    .line 1925
+    .line 1872
     iget-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
     if-eqz v0, :cond_0
@@ -1877,7 +1865,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 1926
+    .line 1873
     const/4 v0, 0x1
 
     invoke-virtual {p1, v0}, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
@@ -1886,7 +1874,7 @@
 
     if-eqz v1, :cond_0
 
-    .line 1927
+    .line 1874
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -1907,10 +1895,10 @@
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1928
+    .line 1875
     return v0
 
-    .line 1931
+    .line 1878
     :cond_0
     const/4 v0, 0x0
 
@@ -1920,15 +1908,15 @@
 .method private initTetheringManager()V
     .locals 3
 
-    .line 762
+    .line 758
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mTetheringManager:Landroid/net/TetheringManager;
 
     if-eqz v0, :cond_0
 
-    .line 763
+    .line 759
     return-void
 
-    .line 766
+    .line 762
     :cond_0
     const-string v0, "WifiPdnHandler"
 
@@ -1936,7 +1924,7 @@
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 767
+    .line 763
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
     const-string v1, "tethering"
@@ -1949,50 +1937,50 @@
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mTetheringManager:Landroid/net/TetheringManager;
 
-    .line 768
+    .line 764
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mTetheringManager:Landroid/net/TetheringManager;
 
     if-eqz v0, :cond_1
 
-    .line 769
+    .line 765
     invoke-virtual {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->registerTetheringEventCallback()V
 
     goto :goto_0
 
-    .line 771
+    .line 767
     :cond_1
     const-string v0, "TetheringManager null"
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 772
+    .line 768
     const/16 v0, 0x3f0
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v0
 
-    .line 773
+    .line 769
     .local v0, "msg":Landroid/os/Message;
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mLock:Ljava/lang/Object;
 
     monitor-enter v1
 
-    .line 774
+    .line 770
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mPendingMsgs:Ljava/util/ArrayList;
 
     invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 775
+    .line 771
     monitor-exit v1
 
-    .line 777
+    .line 773
     .end local v0    # "msg":Landroid/os/Message;
     :goto_0
     return-void
 
-    .line 775
+    .line 771
     .restart local v0    # "msg":Landroid/os/Message;
     :catchall_0
     move-exception v2
@@ -2007,15 +1995,15 @@
 .method private initWifiManager()V
     .locals 3
 
-    .line 730
+    .line 726
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     if-eqz v0, :cond_0
 
-    .line 731
+    .line 727
     return-void
 
-    .line 734
+    .line 730
     :cond_0
     const-string v0, "WifiPdnHandler"
 
@@ -2023,7 +2011,7 @@
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 735
+    .line 731
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
     const-string v1, "wifi"
@@ -2036,80 +2024,80 @@
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
-    .line 736
+    .line 732
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     if-eqz v0, :cond_2
 
-    .line 738
+    .line 734
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isMBBSupported()Z
 
-    .line 740
+    .line 736
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     invoke-virtual {v0}, Landroid/net/wifi/WifiManager;->isWifiEnabled()Z
 
     move-result v0
 
-    .line 741
+    .line 737
     .local v0, "isWifiEnabled":Z
     iget-boolean v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiEnabled:Z
 
     if-eq v0, v1, :cond_1
 
-    .line 742
+    .line 738
     iput-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiEnabled:Z
 
-    .line 744
+    .line 740
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->updateWifiIfName()V
 
-    .line 745
+    .line 741
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->setWifiEnabled()V
 
-    .line 747
+    .line 743
     .end local v0    # "isWifiEnabled":Z
     :cond_1
     goto :goto_0
 
-    .line 748
+    .line 744
     :cond_2
     const-string v0, "WifiManager null"
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 749
+    .line 745
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiEnabled:Z
 
-    .line 750
+    .line 746
     const/16 v0, 0x3f0
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v0
 
-    .line 751
+    .line 747
     .local v0, "msg":Landroid/os/Message;
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mLock:Ljava/lang/Object;
 
     monitor-enter v1
 
-    .line 752
+    .line 748
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mPendingMsgs:Ljava/util/ArrayList;
 
     invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 753
+    .line 749
     monitor-exit v1
 
-    .line 755
+    .line 751
     .end local v0    # "msg":Landroid/os/Message;
     :goto_0
     return-void
 
-    .line 753
+    .line 749
     .restart local v0    # "msg":Landroid/os/Message;
     :catchall_0
     move-exception v2
@@ -2124,7 +2112,7 @@
 .method private initialize()V
     .locals 3
 
-    .line 655
+    .line 651
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
     const-string v1, "connectivity"
@@ -2137,10 +2125,10 @@
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
-    .line 657
+    .line 653
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->initWifiManager()V
 
-    .line 659
+    .line 655
     new-instance v0, Lcom/mediatek/wfo/util/RssiMonitoringProcessor;
 
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
@@ -2149,7 +2137,7 @@
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mRssiMonitoringProcessor:Lcom/mediatek/wfo/util/RssiMonitoringProcessor;
 
-    .line 660
+    .line 656
     new-instance v0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;
 
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
@@ -2160,21 +2148,21 @@
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mPacketKeepAliveProcessor:Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;
 
-    .line 663
+    .line 659
     iget v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSimCount:I
 
     new-array v0, v0, [Z
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiPdnExisted:[Z
 
-    .line 665
+    .line 661
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mRssiMonitoringProcessor:Lcom/mediatek/wfo/util/RssiMonitoringProcessor;
 
     iget v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSimCount:I
 
     invoke-virtual {v0, v1}, Lcom/mediatek/wfo/util/RssiMonitoringProcessor;->initialize(I)V
 
-    .line 667
+    .line 663
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
     invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
@@ -2196,7 +2184,7 @@
     :cond_0
     iput-boolean v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsAirplaneModeOn:Z
 
-    .line 669
+    .line 665
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -2219,7 +2207,7 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 671
+    .line 667
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
     const-string v1, "phone"
@@ -2232,29 +2220,29 @@
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mTelephonyManager:Landroid/telephony/TelephonyManager;
 
-    .line 673
+    .line 669
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->registerForBroadcast()V
 
-    .line 674
+    .line 670
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->registerIndication()V
 
-    .line 676
+    .line 672
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->setupCallbacksForWifiStatus()V
 
-    .line 679
+    .line 675
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->setWifiEnabled()V
 
-    .line 681
+    .line 677
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isThinModemSupport()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    .line 682
+    .line 678
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->initTetheringManager()V
 
-    .line 684
+    .line 680
     :cond_1
     return-void
 .end method
@@ -2262,24 +2250,24 @@
 .method private isAirPlaneMode()Z
     .locals 3
 
-    .line 1359
+    .line 1355
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
     const/4 v1, 0x0
 
     if-nez v0, :cond_0
 
-    .line 1360
+    .line 1356
     const-string v0, "WifiPdnHandler"
 
     const-string v2, "isAirPlaneMode: no context!"
 
     invoke-static {v0, v2}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1361
+    .line 1357
     return v1
 
-    .line 1363
+    .line 1359
     :cond_0
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
@@ -2297,7 +2285,7 @@
 
     const/4 v1, 0x1
 
-    .line 1365
+    .line 1361
     .local v1, "isAirPlaneMode":Z
     :cond_1
     new-instance v0, Ljava/lang/StringBuilder;
@@ -2320,17 +2308,17 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1366
+    .line 1362
     return v1
 .end method
 
 .method private isEccInProgress()Z
     .locals 3
 
-    .line 1889
+    .line 1836
     const/4 v0, 0x0
 
-    .line 1890
+    .line 1837
     .local v0, "isInEcc":Z
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
@@ -2342,16 +2330,16 @@
 
     check-cast v1, Landroid/telecom/TelecomManager;
 
-    .line 1891
+    .line 1838
     .local v1, "tm":Landroid/telecom/TelecomManager;
     if-eqz v1, :cond_0
 
-    .line 1892
+    .line 1839
     invoke-virtual {v1}, Landroid/telecom/TelecomManager;->isInEmergencyCall()Z
 
     move-result v0
 
-    .line 1894
+    .line 1841
     :cond_0
     return v0
 .end method
@@ -2359,12 +2347,12 @@
 .method private isMBBSupported()Z
     .locals 2
 
-    .line 1954
+    .line 1901
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     if-eqz v0, :cond_0
 
-    .line 1955
+    .line 1902
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     invoke-virtual {v0}, Landroid/net/wifi/WifiManager;->isMakeBeforeBreakWifiSwitchingSupported()Z
@@ -2373,7 +2361,7 @@
 
     iput-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsMBBSupport:Z
 
-    .line 1956
+    .line 1903
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -2396,7 +2384,7 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1958
+    .line 1905
     :cond_0
     iget-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsMBBSupport:Z
 
@@ -2414,26 +2402,26 @@
         }
     .end annotation
 
-    .line 926
+    .line 919
     .local p1, "dnsServers":Ljava/util/List;, "Ljava/util/List<Ljava/net/InetAddress;>;"
     const/4 v0, 0x0
 
-    .line 927
+    .line 920
     .local v0, "result":Z
     if-nez p1, :cond_0
 
-    .line 928
+    .line 921
     return v0
 
-    .line 931
+    .line 924
     :cond_0
     const/4 v1, 0x0
 
-    .line 932
+    .line 925
     .local v1, "ipv6Count":I
     const/4 v2, 0x0
 
-    .line 933
+    .line 926
     .local v2, "localIpv6Count":I
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -2452,7 +2440,7 @@
 
     check-cast v4, Ljava/net/InetAddress;
 
-    .line 934
+    .line 927
     .local v4, "address":Ljava/net/InetAddress;
     if-eqz v4, :cond_1
 
@@ -2460,17 +2448,17 @@
 
     if-eqz v5, :cond_1
 
-    .line 935
+    .line 928
     add-int/lit8 v1, v1, 0x1
 
-    .line 936
+    .line 929
     invoke-virtual {v4}, Ljava/net/InetAddress;->isLinkLocalAddress()Z
 
     move-result v5
 
     if-eqz v5, :cond_1
 
-    .line 937
+    .line 930
     invoke-virtual {v4}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
 
     move-result-object v5
@@ -2483,15 +2471,15 @@
 
     if-eqz v5, :cond_1
 
-    .line 938
+    .line 931
     add-int/lit8 v2, v2, 0x1
 
-    .line 941
+    .line 934
     .end local v4    # "address":Ljava/net/InetAddress;
     :cond_1
     goto :goto_0
 
-    .line 943
+    .line 936
     :cond_2
     const/4 v3, 0x1
 
@@ -2499,10 +2487,10 @@
 
     if-ne v2, v3, :cond_3
 
-    .line 944
+    .line 937
     const/4 v0, 0x1
 
-    .line 946
+    .line 939
     :cond_3
     return v0
 .end method
@@ -2512,34 +2500,34 @@
     .param p1, "nc"    # Landroid/net/NetworkCapabilities;
     .param p2, "tagType"    # Ljava/lang/String;
 
-    .line 1935
+    .line 1882
     const/4 v0, 0x0
 
-    .line 1936
+    .line 1883
     .local v0, "wifiInfo":Landroid/net/wifi/WifiInfo;
     const/4 v1, 0x1
 
-    .line 1937
+    .line 1884
     .local v1, "isPrimary":Z
     if-eqz p1, :cond_1
 
-    .line 1938
+    .line 1885
     invoke-virtual {p1}, Landroid/net/NetworkCapabilities;->getTransportInfo()Landroid/net/TransportInfo;
 
     move-result-object v2
 
-    .line 1939
+    .line 1886
     .local v2, "transportInfo":Landroid/net/TransportInfo;
     instance-of v3, v2, Landroid/net/wifi/WifiInfo;
 
     if-eqz v3, :cond_0
 
-    .line 1940
+    .line 1887
     move-object v0, v2
 
     check-cast v0, Landroid/net/wifi/WifiInfo;
 
-    .line 1941
+    .line 1888
     if-eqz v0, :cond_1
 
     invoke-virtual {v0}, Landroid/net/wifi/WifiInfo;->isPrimary()Z
@@ -2548,10 +2536,10 @@
 
     if-nez v3, :cond_1
 
-    .line 1942
+    .line 1889
     const/4 v1, 0x0
 
-    .line 1943
+    .line 1890
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -2574,7 +2562,7 @@
 
     goto :goto_0
 
-    .line 1947
+    .line 1894
     :cond_0
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -2596,7 +2584,7 @@
 
     invoke-virtual {p0, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1950
+    .line 1897
     .end local v2    # "transportInfo":Landroid/net/TransportInfo;
     :cond_1
     :goto_0
@@ -2606,10 +2594,10 @@
 .method private isThinModemSupport()Z
     .locals 4
 
-    .line 687
+    .line 683
     const/4 v0, 0x0
 
-    .line 688
+    .line 684
     .local v0, "isSupport":Z
     const-string v1, "ro.vendor.vt.mtk_thin_md_support_mode"
 
@@ -2619,7 +2607,7 @@
 
     move-result v1
 
-    .line 689
+    .line 685
     .local v1, "value":I
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -2643,13 +2631,13 @@
 
     invoke-static {v3, v2}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 690
+    .line 686
     if-lez v1, :cond_0
 
-    .line 691
+    .line 687
     const/4 v0, 0x1
 
-    .line 693
+    .line 689
     :cond_0
     return v0
 .end method
@@ -2658,73 +2646,22 @@
     .locals 1
     .param p1, "standard"    # I
 
-    .line 950
+    .line 963
     const-string v0, "802.11n"
 
-    packed-switch p1, :pswitch_data_0
-
-    .line 970
-    :pswitch_0
     return-object v0
-
-    .line 965
-    :pswitch_1
-    const-string v0, "802.11be"
-
-    return-object v0
-
-    .line 963
-    :pswitch_2
-    const-string v0, "802.11ad"
-
-    return-object v0
-
-    .line 961
-    :pswitch_3
-    const-string v0, "802.11ax"
-
-    return-object v0
-
-    .line 959
-    :pswitch_4
-    const-string v0, "802.11ac"
-
-    return-object v0
-
-    .line 957
-    :pswitch_5
-    return-object v0
-
-    .line 967
-    :pswitch_6
-    const-string v0, "unknown"
-
-    return-object v0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_6
-        :pswitch_5
-        :pswitch_0
-        :pswitch_0
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-    .end packed-switch
 .end method
 
 .method private maskString(Ljava/lang/String;)Ljava/lang/String;
     .locals 4
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 1908
+    .line 1855
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 1909
+    .line 1856
     .local v0, "sb":Ljava/lang/StringBuilder;
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -2732,10 +2669,10 @@
 
     if-eqz v1, :cond_0
 
-    .line 1910
+    .line 1857
     return-object p1
 
-    .line 1912
+    .line 1859
     :cond_0
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -2743,7 +2680,7 @@
 
     div-int/lit8 v1, v1, 0x2
 
-    .line 1913
+    .line 1860
     .local v1, "maskLength":I
     const-string v2, "*"
 
@@ -2751,17 +2688,17 @@
 
     if-ge v1, v3, :cond_1
 
-    .line 1914
+    .line 1861
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1915
+    .line 1862
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
     return-object v2
 
-    .line 1917
+    .line 1864
     :cond_1
     const/4 v3, 0x0
 
@@ -2769,15 +2706,15 @@
     :goto_0
     if-ge v3, v1, :cond_2
 
-    .line 1918
+    .line 1865
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1917
+    .line 1864
     add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
-    .line 1920
+    .line 1867
     .end local v3    # "i":I
     :cond_2
     new-instance v2, Ljava/lang/StringBuilder;
@@ -2811,12 +2748,12 @@
     .locals 2
     .param p1, "msg"    # Landroid/os/Message;
 
-    .line 492
+    .line 488
     iget v0, p1, Landroid/os/Message;->what:I
 
     sparse-switch v0, :sswitch_data_0
 
-    .line 551
+    .line 547
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -2839,169 +2776,169 @@
 
     return-object v0
 
-    .line 549
+    .line 545
     :sswitch_0
     const-string v0, "RESPONSE_SET_PACKET_FORWARD"
 
     return-object v0
 
-    .line 547
+    .line 543
     :sswitch_1
     const-string v0, "RESPONSE_GET_WIFI_CONN_STATE_SUPPORT_INFO"
 
     return-object v0
 
-    .line 525
+    .line 521
     :sswitch_2
     const-string v0, "RESPONSE_SET_NATT_KEEP_ALIVE_STATUS"
 
     return-object v0
 
-    .line 523
+    .line 519
     :sswitch_3
     const-string v0, "RESPONSE_SET_WIFI_IP_ADDR"
 
     return-object v0
 
-    .line 521
+    .line 517
     :sswitch_4
     const-string v0, "RESPONSE_SET_WIFI_ASSOC"
 
     return-object v0
 
-    .line 519
+    .line 515
     :sswitch_5
     const-string v0, "RESPONSE_SET_WIFI_SIGNAL_LEVEL"
 
     return-object v0
 
-    .line 517
+    .line 513
     :sswitch_6
     const-string v0, "RESPONSE_SET_WIFI_ENABLED"
 
     return-object v0
 
-    .line 529
+    .line 525
     :sswitch_7
     const-string v0, "EVENT_HANDLE_AIRPLANE_MODE"
 
     return-object v0
 
-    .line 511
+    .line 507
     :sswitch_8
     const-string v0, "EVENT_ON_NATT_KEEP_ALIVE_CHANGED"
 
     return-object v0
 
-    .line 509
+    .line 505
     :sswitch_9
     const-string v0, "EVENT_ON_WIFI_PDN_ACTIVATE"
 
     return-object v0
 
-    .line 507
+    .line 503
     :sswitch_a
     const-string v0, "EVENT_ON_WIFI_MONITORING_THRESHOLD_CHANGED"
 
     return-object v0
 
-    .line 527
+    .line 523
     :sswitch_b
     const-string v0, "EVENT_GET_WIFI_CONN_STATE_SUPPORT_INFO"
 
     return-object v0
 
-    .line 545
+    .line 541
     :sswitch_c
     const-string v0, "EVENT_MULTI_SIM_CONFIG_CHANGED"
 
     return-object v0
 
-    .line 543
+    .line 539
     :sswitch_d
     const-string v0, "EVENT_INITIALIZE"
 
     return-object v0
 
-    .line 541
+    .line 537
     :sswitch_e
     const-string v0, "EVENT_WIFI_STATE_CHANGE"
 
     return-object v0
 
-    .line 539
+    .line 535
     :sswitch_f
     const-string v0, "EVENT_WIFI_SCAN_AVAILABLE"
 
     return-object v0
 
-    .line 537
+    .line 533
     :sswitch_10
     const-string v0, "EVENT_RETRY_UPDATE_LAST_RSSI"
 
     return-object v0
 
-    .line 535
+    .line 531
     :sswitch_11
     const-string v0, "EVENT_RETRY_CHECK_IF_START_WIFI_SCAN"
 
     return-object v0
 
-    .line 533
+    .line 529
     :sswitch_12
     const-string v0, "EVENT_RETRY_UPDATE_WIFI_CONNTECTED_INFO"
 
     return-object v0
 
-    .line 531
+    .line 527
     :sswitch_13
     const-string v0, "EVENT_RETRY_INIT"
 
     return-object v0
 
-    .line 515
+    .line 511
     :sswitch_14
     const-string v0, "EVENT_SET_NATT_STATUS"
 
     return-object v0
 
-    .line 513
+    .line 509
     :sswitch_15
     const-string v0, "EVENT_WIFI_SCAN"
 
     return-object v0
 
-    .line 505
+    .line 501
     :sswitch_16
     const-string v0, "EVENT_RADIO_AVAILABLE"
 
     return-object v0
 
-    .line 503
+    .line 499
     :sswitch_17
     const-string v0, "EVENT_SET_WIFI_IP_ADDR"
 
     return-object v0
 
-    .line 501
+    .line 497
     :sswitch_18
     const-string v0, "EVENT_SET_WIFI_ASSOC"
 
     return-object v0
 
-    .line 499
+    .line 495
     :sswitch_19
     const-string v0, "EVENT_SET_WIFI_ENABLED"
 
     return-object v0
 
-    .line 497
+    .line 493
     :sswitch_1a
     const-string v0, "EVENT_SET_WIFI_SIGNAL_STRENGTH"
 
     return-object v0
 
-    .line 495
+    .line 491
     :sswitch_1b
     const-string v0, "EVENT_WIFI_NETWORK_STATE_CHANGE"
 
@@ -3046,10 +2983,10 @@
     .locals 5
     .param p1, "activeModemCount"    # I
 
-    .line 703
+    .line 699
     iget v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSimCount:I
 
-    .line 705
+    .line 701
     .local v0, "prevActiveModemCount":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -3095,21 +3032,21 @@
 
     invoke-static {v2, v1}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 708
+    .line 704
     if-ne v0, p1, :cond_0
 
     return-void
 
-    .line 710
+    .line 706
     :cond_0
     iput p1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSimCount:I
 
-    .line 712
+    .line 708
     if-le v0, p1, :cond_1
 
     goto :goto_1
 
-    .line 715
+    .line 711
     :cond_1
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiPdnExisted:[Z
 
@@ -3119,19 +3056,19 @@
 
     iput-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiPdnExisted:[Z
 
-    .line 716
+    .line 712
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mRssiMonitoringProcessor:Lcom/mediatek/wfo/util/RssiMonitoringProcessor;
 
     invoke-virtual {v1, p1}, Lcom/mediatek/wfo/util/RssiMonitoringProcessor;->notifyMultiSimConfigChanged(I)V
 
-    .line 718
+    .line 714
     move v1, v0
 
     .local v1, "i":I
     :goto_0
     if-ge v1, p1, :cond_2
 
-    .line 719
+    .line 715
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
     aget-object v2, v2, v1
@@ -3142,7 +3079,7 @@
 
     invoke-virtual {v2, p0, v3, v4}, Lcom/mediatek/wfo/ril/MwiRIL;->registerRssiThresholdChanged(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 721
+    .line 717
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
     aget-object v2, v2, v1
@@ -3151,7 +3088,7 @@
 
     invoke-virtual {v2, p0, v3, v4}, Lcom/mediatek/wfo/ril/MwiRIL;->registerWifiPdnActivated(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 723
+    .line 719
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
     aget-object v2, v2, v1
@@ -3160,12 +3097,12 @@
 
     invoke-virtual {v2, p0, v3, v4}, Lcom/mediatek/wfo/ril/MwiRIL;->registerNattKeepAliveChanged(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 718
+    .line 714
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
-    .line 727
+    .line 723
     .end local v1    # "i":I
     :cond_2
     :goto_1
@@ -3176,24 +3113,24 @@
     .locals 3
     .param p1, "msg"    # Landroid/os/Message;
 
-    .line 882
+    .line 875
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 883
+    .line 876
     .local v0, "ar":Landroid/os/AsyncResult;
     iget-object v1, v0, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v1, [Ljava/lang/String;
 
-    .line 885
+    .line 878
     .local v1, "result":[Ljava/lang/String;
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mPacketKeepAliveProcessor:Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;
 
     invoke-virtual {v2, v1}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor;->handleKeepAliveChanged([Ljava/lang/String;)V
 
-    .line 886
+    .line 879
     return-void
 .end method
 
@@ -3203,12 +3140,12 @@
     .param p2, "size"    # I
     .param p3, "rssiThresholds"    # [I
 
-    .line 1503
+    .line 1499
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mRssiMonitoringProcessor:Lcom/mediatek/wfo/util/RssiMonitoringProcessor;
 
     invoke-virtual {v0, p1, p2, p3}, Lcom/mediatek/wfo/util/RssiMonitoringProcessor;->registerRssiMonitoring(II[I)V
 
-    .line 1504
+    .line 1500
     return-void
 .end method
 
@@ -3216,32 +3153,32 @@
     .locals 11
     .param p1, "msg"    # Landroid/os/Message;
 
-    .line 804
+    .line 799
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 805
+    .line 800
     .local v0, "ar":Landroid/os/AsyncResult;
     iget-object v1, v0, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v1, [I
 
-    .line 807
+    .line 802
     .local v1, "result":[I
     const-string v2, "WifiPdnHandler"
 
     if-nez v1, :cond_0
 
-    .line 808
+    .line 803
     const-string v3, "onWifiMonitoringThreshouldChanged(): result is null"
 
     invoke-static {v2, v3}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 809
+    .line 804
     return-void
 
-    .line 812
+    .line 807
     :cond_0
     const/4 v3, 0x0
 
@@ -3253,39 +3190,39 @@
 
     move v3, v5
 
-    .line 813
+    .line 808
     .local v3, "enable":Z
     :cond_1
     array-length v4, v1
 
-    .line 814
+    .line 809
     .local v4, "length":I
     add-int/lit8 v6, v4, -0x1
 
     aget v6, v1, v6
 
-    .line 816
+    .line 811
     .local v6, "simIdx":I
     if-nez v3, :cond_2
 
-    .line 817
+    .line 812
     const-string v2, "Turn off RSSI monitoring"
 
     invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 818
+    .line 813
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mRssiMonitoringProcessor:Lcom/mediatek/wfo/util/RssiMonitoringProcessor;
 
     invoke-virtual {v2, v6}, Lcom/mediatek/wfo/util/RssiMonitoringProcessor;->unregisterAllRssiMonitoring(I)V
 
-    .line 819
+    .line 814
     return-void
 
-    .line 821
+    .line 816
     :cond_2
     aget v7, v1, v5
 
-    .line 822
+    .line 817
     .local v7, "count":I
     add-int/lit8 v8, v7, 0x2
 
@@ -3293,15 +3230,15 @@
 
     if-ge v8, v4, :cond_3
 
-    .line 823
+    .line 818
     const-string v5, "onWifiMonitoringThreshouldChanged(): Bad params"
 
     invoke-static {v2, v5}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 824
+    .line 819
     return-void
 
-    .line 826
+    .line 821
     :cond_3
     const-string v2, "onWifiMonitoringThreshouldChanged: invalid SIM id"
 
@@ -3311,18 +3248,18 @@
 
     if-eqz v2, :cond_4
 
-    .line 827
+    .line 822
     return-void
 
-    .line 830
+    .line 825
     :cond_4
     new-array v2, v7, [I
 
-    .line 831
+    .line 826
     .local v2, "rssi":[I
     const/4 v5, 0x2
 
-    .line 832
+    .line 827
     .local v5, "offset":I
     const/4 v8, 0x0
 
@@ -3330,14 +3267,14 @@
     :goto_0
     if-ge v8, v7, :cond_5
 
-    .line 833
+    .line 828
     add-int v9, v8, v5
 
     aget v9, v1, v9
 
     aput v9, v2, v8
 
-    .line 834
+    .line 829
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
@@ -3360,251 +3297,242 @@
 
     invoke-virtual {p0, v9}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 832
+    .line 827
     add-int/lit8 v8, v8, 0x1
 
     goto :goto_0
 
-    .line 837
+    .line 832
     .end local v8    # "i":I
     :cond_5
     invoke-direct {p0, v6, v7, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->onRssiMonitorRequest(II[I)V
 
-    .line 840
+    .line 835
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->updateLastRssi()V
 
-    .line 841
+    .line 836
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->setWifiSignalLevel()V
 
-    .line 842
+    .line 837
     return-void
 .end method
 
 .method private onWifiPdnActivate(Landroid/os/Message;)V
-    .locals 10
+    .locals 9
     .param p1, "msg"    # Landroid/os/Message;
 
-    .line 846
+    .line 841
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Landroid/os/AsyncResult;
 
-    .line 847
+    .line 842
     .local v0, "ar":Landroid/os/AsyncResult;
     iget-object v1, v0, Landroid/os/AsyncResult;->result:Ljava/lang/Object;
 
     check-cast v1, [I
 
-    .line 848
+    .line 844
     .local v1, "result":[I
-    const/4 v2, 0x0
-
-    .line 850
-    .local v2, "preWifiPdnExited":Z
-    const-string v3, "WifiPdnHandler"
+    const-string v2, "WifiPdnHandler"
 
     if-nez v1, :cond_0
 
-    .line 851
-    const-string v4, "onWifiPdnActivate(): result is null"
+    .line 845
+    const-string v3, "onWifiPdnActivate(): result is null"
 
-    invoke-static {v3, v4}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v2, v3}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 852
+    .line 846
     return-void
 
-    .line 854
+    .line 848
     :cond_0
-    array-length v4, v1
+    array-length v3, v1
 
-    const/4 v5, 0x2
+    const/4 v4, 0x2
 
-    if-ge v4, v5, :cond_1
+    if-ge v3, v4, :cond_1
+
+    .line 849
+    const-string v3, "onWifiPdnActivate(): Bad params"
+
+    invoke-static {v2, v3}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 850
+    return-void
+
+    .line 852
+    :cond_1
+    const/4 v2, 0x0
+
+    aget v3, v1, v2
+
+    .line 853
+    .local v3, "pdnCount":I
+    const/4 v5, 0x1
+
+    aget v6, v1, v5
 
     .line 855
-    const-string v4, "onWifiPdnActivate(): Bad params"
+    .local v6, "simIdx":I
+    const-string v7, "onWifiPdnActivate(): invalid SIM id"
 
-    invoke-static {v3, v4}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-direct {p0, v6, v7}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->checkInvalidSimIdx(ILjava/lang/String;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_2
 
     .line 856
     return-void
 
-    .line 858
-    :cond_1
-    const/4 v3, 0x0
-
-    aget v4, v1, v3
-
     .line 859
-    .local v4, "pdnCount":I
-    const/4 v6, 0x1
+    :cond_2
+    const-string v7, "persist.vendor.mims_support"
 
-    aget v7, v1, v6
+    invoke-static {v7, v2}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
+
+    move-result v7
+
+    if-ge v7, v4, :cond_5
+
+    .line 860
+    const-string v4, "MIMS does not support, sync up pdn status to all slots."
+
+    invoke-virtual {p0, v4}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
     .line 861
-    .local v7, "simIdx":I
-    const-string v8, "onWifiPdnActivate(): invalid SIM id"
+    const/4 v4, 0x0
 
-    invoke-direct {p0, v7, v8}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->checkInvalidSimIdx(ILjava/lang/String;)Z
+    .local v4, "i":I
+    :goto_0
+    iget v7, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSimCount:I
 
-    move-result v8
-
-    if-eqz v8, :cond_2
+    if-ge v4, v7, :cond_4
 
     .line 862
-    return-void
+    iget-object v7, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiPdnExisted:[Z
 
-    .line 864
-    :cond_2
-    invoke-virtual {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isWifiPdnExisted()Z
+    if-lez v3, :cond_3
 
-    move-result v2
-
-    .line 866
-    const-string v8, "persist.vendor.mims_support"
-
-    invoke-static {v8, v3}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
-
-    move-result v8
-
-    if-ge v8, v5, :cond_5
-
-    .line 867
-    const-string v5, "MIMS does not support, sync up pdn status to all slots."
-
-    invoke-virtual {p0, v5}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
-
-    .line 868
-    const/4 v5, 0x0
-
-    .local v5, "i":I
-    :goto_0
-    iget v8, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSimCount:I
-
-    if-ge v5, v8, :cond_4
-
-    .line 869
-    iget-object v8, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiPdnExisted:[Z
-
-    if-lez v4, :cond_3
-
-    move v9, v6
+    move v8, v5
 
     goto :goto_1
 
     :cond_3
-    move v9, v3
+    move v8, v2
 
     :goto_1
-    aput-boolean v9, v8, v5
+    aput-boolean v8, v7, v4
 
-    .line 868
-    add-int/lit8 v5, v5, 0x1
+    .line 861
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_0
 
-    .end local v5    # "i":I
+    .end local v4    # "i":I
     :cond_4
     goto :goto_3
 
-    .line 872
+    .line 865
     :cond_5
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v8, "MIMS supported, update pdn status to specific slot["
+    const-string v7, "MIMS supported, update pdn status to specific slot["
 
-    invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v5
+    move-result-object v4
 
-    const-string v8, "]."
+    const-string v7, "]."
 
-    invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {p0, v5}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
+    invoke-virtual {p0, v4}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 873
-    iget-object v5, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiPdnExisted:[Z
+    .line 866
+    iget-object v4, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiPdnExisted:[Z
 
-    if-lez v4, :cond_6
+    if-lez v3, :cond_6
 
     goto :goto_2
 
     :cond_6
-    move v6, v3
+    move v5, v2
 
     :goto_2
-    aput-boolean v6, v5, v7
+    aput-boolean v5, v4, v6
 
-    .line 877
+    .line 870
     :goto_3
-    invoke-direct {p0, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->checkIfstartWifiScan(Z)V
+    invoke-direct {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->checkIfstartWifiScan(Z)V
 
-    .line 878
+    .line 871
     return-void
 .end method
 
 .method private registerForBroadcast()V
     .locals 3
 
-    .line 781
+    .line 776
     new-instance v0, Landroid/content/IntentFilter;
 
     invoke-direct {v0}, Landroid/content/IntentFilter;-><init>()V
 
-    .line 782
+    .line 777
     .local v0, "filter":Landroid/content/IntentFilter;
     const-string v1, "android.net.wifi.WIFI_STATE_CHANGED"
 
     invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 783
+    .line 778
     const-string v1, "android.net.wifi.STATE_CHANGE"
 
     invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 784
+    .line 779
     const-string v1, "android.intent.action.AIRPLANE_MODE"
 
     invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 785
+    .line 780
     const-string v1, "android.net.wifi.action.WIFI_SCAN_AVAILABILITY_CHANGED"
 
     invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 786
+    .line 781
     const-string v1, "android.telephony.action.CARRIER_CONFIG_CHANGED"
 
     invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    .line 787
+    .line 782
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mReceiver:Landroid/content/BroadcastReceiver;
 
     invoke-virtual {v1, v2, v0}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
 
-    .line 788
+    .line 783
     return-void
 .end method
 
 .method private registerIndication()V
     .locals 4
 
-    .line 791
+    .line 786
     const/4 v0, 0x0
 
     .local v0, "i":I
@@ -3613,7 +3541,7 @@
 
     if-ge v0, v1, :cond_0
 
-    .line 792
+    .line 787
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
     aget-object v1, v1, v0
@@ -3624,7 +3552,7 @@
 
     invoke-virtual {v1, p0, v2, v3}, Lcom/mediatek/wfo/ril/MwiRIL;->registerRssiThresholdChanged(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 794
+    .line 789
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
     aget-object v1, v1, v0
@@ -3633,7 +3561,7 @@
 
     invoke-virtual {v1, p0, v2, v3}, Lcom/mediatek/wfo/ril/MwiRIL;->registerWifiPdnActivated(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 796
+    .line 791
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
     aget-object v1, v1, v0
@@ -3642,12 +3570,12 @@
 
     invoke-virtual {v1, p0, v2, v3}, Lcom/mediatek/wfo/ril/MwiRIL;->registerNattKeepAliveChanged(Landroid/os/Handler;ILjava/lang/Object;)V
 
-    .line 791
+    .line 786
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 799
+    .line 794
     .end local v0    # "i":I
     :cond_0
     return-void
@@ -3657,26 +3585,26 @@
     .locals 9
     .param p1, "msg"    # Landroid/os/Message;
 
-    .line 1460
+    .line 1456
     const/16 v0, 0x4b4
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v8
 
-    .line 1461
+    .line 1457
     .local v8, "result":Landroid/os/Message;
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast v0, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;
 
-    .line 1462
+    .line 1458
     .local v0, "config":Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
 
     move-result-object v1
 
-    .line 1463
+    .line 1459
     invoke-virtual {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getWifiIfName()Ljava/lang/String;
 
     move-result-object v2
@@ -3685,7 +3613,7 @@
 
     move-result v3
 
-    .line 1464
+    .line 1460
     invoke-virtual {v0}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;->getSrcIp()Ljava/lang/String;
 
     move-result-object v4
@@ -3694,7 +3622,7 @@
 
     move-result v5
 
-    .line 1465
+    .line 1461
     invoke-virtual {v0}, Lcom/mediatek/wfo/util/PacketKeepAliveProcessor$KeepAliveConfig;->getDstIp()Ljava/lang/String;
 
     move-result-object v6
@@ -3703,49 +3631,49 @@
 
     move-result v7
 
-    .line 1462
+    .line 1458
     invoke-virtual/range {v1 .. v8}, Lcom/mediatek/wfo/ril/MwiRIL;->setNattKeepAliveStatus(Ljava/lang/String;ZLjava/lang/String;ILjava/lang/String;ILandroid/os/Message;)V
 
-    .line 1466
+    .line 1462
     return-void
 .end method
 
 .method private setWifiAssoc()V
     .locals 11
 
-    .line 1395
+    .line 1391
     const/16 v0, 0x4b2
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v10
 
-    .line 1396
+    .line 1392
     .local v10, "result":Landroid/os/Message;
     iget v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMtu:I
 
-    .line 1397
+    .line 1393
     .local v0, "mtu":I
     if-nez v0, :cond_0
 
-    .line 1398
+    .line 1394
     const/16 v0, 0x5dc
 
     move v6, v0
 
     goto :goto_0
 
-    .line 1397
+    .line 1393
     :cond_0
     move v6, v0
 
-    .line 1400
+    .line 1396
     .end local v0    # "mtu":I
     .local v6, "mtu":I
     :goto_0
     iget v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiConnState:I
 
-    .line 1401
+    .line 1397
     .local v0, "wifiConnState":I
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -3783,7 +3711,7 @@
 
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSsid:Ljava/lang/String;
 
-    .line 1402
+    .line 1398
     invoke-direct {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
@@ -3816,7 +3744,7 @@
 
     sget-object v2, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiUeMac:Ljava/lang/String;
 
-    .line 1403
+    .line 1399
     invoke-direct {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
@@ -3861,13 +3789,13 @@
 
     move-result-object v1
 
-    .line 1401
+    .line 1397
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1405
+    .line 1401
     iget-boolean v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
-    .line 1406
+    .line 1402
     .local v1, "isWifiConnected":Z
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSsid:Ljava/lang/String;
 
@@ -3877,10 +3805,10 @@
 
     if-eqz v2, :cond_1
 
-    .line 1407
+    .line 1403
     const/4 v1, 0x0
 
-    .line 1408
+    .line 1404
     sget-object v2, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->DISCONNECTED:Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;
 
     invoke-virtual {v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->ordinal()I
@@ -3893,13 +3821,13 @@
 
     goto :goto_1
 
-    .line 1406
+    .line 1402
     :cond_1
     move v8, v0
 
     move v3, v1
 
-    .line 1410
+    .line 1406
     .end local v0    # "wifiConnState":I
     .end local v1    # "isWifiConnected":Z
     .local v3, "isWifiConnected":Z
@@ -3923,19 +3851,19 @@
 
     invoke-virtual/range {v1 .. v10}, Lcom/mediatek/wfo/ril/MwiRIL;->setWifiAssociated(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;ILjava/lang/String;ILjava/lang/String;Landroid/os/Message;)V
 
-    .line 1413
+    .line 1409
     return-void
 .end method
 
 .method private setWifiEnabled()V
     .locals 8
 
-    .line 1242
+    .line 1234
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isEccInProgress()Z
 
     move-result v0
 
-    .line 1243
+    .line 1235
     .local v0, "isInEcc":Z
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -3981,10 +3909,10 @@
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1247
+    .line 1239
     iget-boolean v6, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiEnabled:Z
 
-    .line 1249
+    .line 1241
     .local v6, "wifiEnable":Z
     const-string v1, "persist.vendor.mtk.wfc.enable"
 
@@ -4004,7 +3932,7 @@
 
     if-nez v0, :cond_0
 
-    .line 1250
+    .line 1242
     move v7, v3
 
     goto :goto_0
@@ -4012,7 +3940,7 @@
     :cond_0
     move v7, v2
 
-    .line 1251
+    .line 1243
     .local v7, "bCause":Z
     :goto_0
     iget-boolean v4, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsAirplaneModeOn:Z
@@ -4027,84 +3955,99 @@
 
     move-result v1
 
-    .line 1254
+    .line 1246
     .local v1, "cause":I
-    const/16 v3, 0x4b0
+    if-eqz v6, :cond_1
 
-    invoke-virtual {p0, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
+    if-eqz v7, :cond_1
+
+    iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
+
+    if-eqz v2, :cond_1
+
+    .line 1247
+    iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
+
+    invoke-virtual {v2}, Lcom/mediatek/wfo/impl/WfcHandler;->updateWifiApmState()V
+
+    .line 1250
+    :cond_1
+    const/16 v2, 0x4b0
+
+    invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
+
+    move-result-object v2
+
+    .line 1251
+    .local v2, "result":Landroid/os/Message;
+    invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
 
     move-result-object v3
 
-    .line 1255
-    .local v3, "result":Landroid/os/Message;
-    invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
+    .line 1252
+    invoke-virtual {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getWifiIfName()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 1256
-    invoke-virtual {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getWifiIfName()Ljava/lang/String;
-
-    move-result-object v5
-
-    .line 1257
+    .line 1253
     nop
 
-    .line 1255
-    invoke-virtual {v4, v5, v6, v1, v3}, Lcom/mediatek/wfo/ril/MwiRIL;->setWifiEnabled(Ljava/lang/String;IILandroid/os/Message;)V
+    .line 1251
+    invoke-virtual {v3, v4, v6, v1, v2}, Lcom/mediatek/wfo/ril/MwiRIL;->setWifiEnabled(Ljava/lang/String;IILandroid/os/Message;)V
 
-    .line 1258
+    .line 1254
     return-void
 .end method
 
 .method private setWifiEnabledWithSyncAPMode()V
     .locals 10
 
-    .line 1261
+    .line 1257
     const/16 v0, 0x4b0
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v1
 
-    .line 1262
+    .line 1258
     .local v1, "result":Landroid/os/Message;
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isEccInProgress()Z
 
     move-result v2
 
-    .line 1265
+    .line 1261
     .local v2, "isInEcc":Z
     :try_start_0
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getAirplaneModeFromSettings()Z
 
     move-result v0
 
-    .line 1266
+    .line 1262
     .local v0, "isAirplaneModeOn":Z
     iget-boolean v3, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsAirplaneModeOn:Z
 
     if-eq v3, v0, :cond_0
 
-    .line 1267
+    .line 1263
     iput-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsAirplaneModeOn:Z
 
-    .line 1268
+    .line 1264
     const-string v3, "setWifiEnabledWithSyncAPMode(): update mIsAirplaneModeOn from settings"
 
     invoke-virtual {p0, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
     :try_end_0
     .catch Landroid/provider/Settings$SettingNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1272
+    .line 1268
     .end local v0    # "isAirplaneModeOn":Z
     :cond_0
     goto :goto_0
 
-    .line 1270
+    .line 1266
     :catch_0
     move-exception v0
 
-    .line 1271
+    .line 1267
     .local v0, "e":Landroid/provider/Settings$SettingNotFoundException;
     const-string v3, "WifiPdnHandler"
 
@@ -4112,7 +4055,7 @@
 
     invoke-static {v3, v4}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1274
+    .line 1270
     .end local v0    # "e":Landroid/provider/Settings$SettingNotFoundException;
     :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -4159,7 +4102,7 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1278
+    .line 1274
     const-string v0, "persist.vendor.mtk.wfc.enable"
 
     const/4 v3, 0x0
@@ -4178,7 +4121,7 @@
 
     if-nez v2, :cond_1
 
-    .line 1279
+    .line 1275
     move v3, v4
 
     goto :goto_1
@@ -4189,7 +4132,7 @@
     :goto_1
     move v6, v3
 
-    .line 1281
+    .line 1277
     .local v6, "bCause":Z
     const/4 v7, 0x1
 
@@ -4205,38 +4148,38 @@
 
     move-result v0
 
-    .line 1283
+    .line 1279
     .local v0, "cause":I
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
 
     move-result-object v3
 
-    .line 1284
+    .line 1280
     invoke-virtual {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getWifiIfName()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
-    .line 1285
-    iget-boolean v7, v4, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiEnabled:Z
+    .line 1281
+    iget-boolean v5, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiEnabled:Z
 
-    .line 1283
-    invoke-virtual {v3, v5, v7, v0, v1}, Lcom/mediatek/wfo/ril/MwiRIL;->setWifiEnabled(Ljava/lang/String;IILandroid/os/Message;)V
+    .line 1279
+    invoke-virtual {v3, v4, v5, v0, v1}, Lcom/mediatek/wfo/ril/MwiRIL;->setWifiEnabled(Ljava/lang/String;IILandroid/os/Message;)V
 
-    .line 1286
+    .line 1282
     return-void
 .end method
 
 .method private setWifiIpAddress()V
     .locals 12
 
-    .line 1416
+    .line 1412
     const/16 v0, 0x4b3
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v11
 
-    .line 1417
+    .line 1413
     .local v11, "result":Landroid/os/Message;
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -4278,7 +4221,7 @@
 
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Address:Ljava/lang/String;
 
-    .line 1418
+    .line 1414
     invoke-direct {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
@@ -4315,28 +4258,28 @@
 
     move-result-object v0
 
-    .line 1417
+    .line 1413
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1421
+    .line 1417
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
     if-eqz v0, :cond_2
 
-    .line 1422
+    .line 1418
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->size()I
 
     move-result v9
 
-    .line 1423
+    .line 1419
     .local v9, "dnsCount":I
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 1425
+    .line 1421
     .local v0, "dnsServers":Ljava/lang/StringBuilder;
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
@@ -4357,7 +4300,7 @@
 
     check-cast v2, Ljava/net/InetAddress;
 
-    .line 1426
+    .line 1422
     .local v2, "address":Ljava/net/InetAddress;
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
 
@@ -4365,30 +4308,30 @@
 
     if-lez v3, :cond_0
 
-    .line 1427
+    .line 1423
     const-string v3, ","
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1429
+    .line 1425
     :cond_0
     invoke-virtual {v2}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 1430
+    .line 1426
     .local v3, "dnsServerAddress":Ljava/lang/String;
     const-string v4, "\""
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1431
+    .line 1427
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1432
+    .line 1428
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1433
+    .line 1429
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
@@ -4409,18 +4352,18 @@
 
     invoke-virtual {p0, v4}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1434
+    .line 1430
     .end local v2    # "address":Ljava/net/InetAddress;
     goto :goto_0
 
-    .line 1436
+    .line 1432
     .end local v3    # "dnsServerAddress":Ljava/lang/String;
     :cond_1
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
 
     move-result-object v1
 
-    .line 1437
+    .line 1433
     invoke-virtual {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getWifiIfName()Ljava/lang/String;
 
     move-result-object v2
@@ -4437,20 +4380,20 @@
 
     iget-object v8, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Gateway:Ljava/lang/String;
 
-    .line 1444
+    .line 1440
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v10
 
-    .line 1436
+    .line 1432
     invoke-virtual/range {v1 .. v11}, Lcom/mediatek/wfo/ril/MwiRIL;->setWifiIpAddress(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IILjava/lang/String;Ljava/lang/String;ILjava/lang/String;Landroid/os/Message;)V
 
-    .line 1445
+    .line 1441
     .end local v0    # "dnsServers":Ljava/lang/StringBuilder;
     .end local v9    # "dnsCount":I
     goto :goto_1
 
-    .line 1446
+    .line 1442
     :cond_2
     const-string v0, "WifiPdnHandler"
 
@@ -4458,12 +4401,12 @@
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1447
+    .line 1443
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
 
     move-result-object v1
 
-    .line 1448
+    .line 1444
     invoke-virtual {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getWifiIfName()Ljava/lang/String;
 
     move-result-object v2
@@ -4480,14 +4423,14 @@
 
     iget-object v8, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Gateway:Ljava/lang/String;
 
-    .line 1447
+    .line 1443
     const/4 v9, 0x0
 
     const-string v10, "\"\""
 
     invoke-virtual/range {v1 .. v11}, Lcom/mediatek/wfo/ril/MwiRIL;->setWifiIpAddress(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IILjava/lang/String;Ljava/lang/String;ILjava/lang/String;Landroid/os/Message;)V
 
-    .line 1457
+    .line 1453
     :goto_1
     return-void
 .end method
@@ -4495,14 +4438,14 @@
 .method private setWifiSignalLevel()V
     .locals 4
 
-    .line 1379
+    .line 1375
     const/16 v0, 0x4b1
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v0
 
-    .line 1380
+    .line 1376
     .local v0, "result":Landroid/os/Message;
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -4526,7 +4469,7 @@
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1381
+    .line 1377
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
 
     move-result-object v1
@@ -4537,107 +4480,52 @@
 
     invoke-virtual {v1, v2, v3, v0}, Lcom/mediatek/wfo/ril/MwiRIL;->setWifiSignalLevel(IILandroid/os/Message;)V
 
-    .line 1382
+    .line 1378
     return-void
 .end method
 
 .method private setupCallbacksForWifiStatus()V
     .locals 3
 
-    .line 1537
+    .line 1506
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
     if-nez v0, :cond_0
 
-    .line 1538
+    .line 1507
     const-string v0, "Unexpected error, mConnectivityManager = null"
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1539
+    .line 1508
     return-void
 
-    .line 1542
+    .line 1511
     :cond_0
     new-instance v0, Landroid/net/NetworkRequest$Builder;
 
     invoke-direct {v0}, Landroid/net/NetworkRequest$Builder;-><init>()V
 
-    .line 1543
+    .line 1512
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1}, Landroid/net/NetworkRequest$Builder;->addTransportType(I)Landroid/net/NetworkRequest$Builder;
 
     move-result-object v0
 
-    .line 1544
+    .line 1513
     const/16 v1, 0x10
 
     invoke-virtual {v0, v1}, Landroid/net/NetworkRequest$Builder;->addCapability(I)Landroid/net/NetworkRequest$Builder;
-
-    move-result-object v0
-
-    .line 1545
-    invoke-virtual {v0}, Landroid/net/NetworkRequest$Builder;->build()Landroid/net/NetworkRequest;
-
-    move-result-object v0
-
-    .line 1546
-    .local v0, "request":Landroid/net/NetworkRequest;
-    iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
-
-    new-instance v2, Lcom/mediatek/wfo/impl/WifiPdnHandler$3;
-
-    invoke-direct {v2, p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler$3;-><init>(Lcom/mediatek/wfo/impl/WifiPdnHandler;)V
-
-    invoke-virtual {v1, v0, v2}, Landroid/net/ConnectivityManager;->registerNetworkCallback(Landroid/net/NetworkRequest;Landroid/net/ConnectivityManager$NetworkCallback;)V
-
-    .line 1719
-    return-void
-.end method
-
-.method private setupCallbacksForWifiStatusEx()V
-    .locals 3
-
-    .line 1507
-    iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
-
-    if-nez v0, :cond_0
-
-    .line 1508
-    const-string v0, "Unexpected error, mConnectivityManager = null"
-
-    invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
-
-    .line 1509
-    return-void
-
-    .line 1512
-    :cond_0
-    new-instance v0, Landroid/net/NetworkRequest$Builder;
-
-    invoke-direct {v0}, Landroid/net/NetworkRequest$Builder;-><init>()V
-
-    .line 1513
-    const/4 v1, 0x1
-
-    invoke-virtual {v0, v1}, Landroid/net/NetworkRequest$Builder;->addTransportType(I)Landroid/net/NetworkRequest$Builder;
 
     move-result-object v0
 
     .line 1514
-    const/16 v1, 0x10
-
-    invoke-virtual {v0, v1}, Landroid/net/NetworkRequest$Builder;->addCapability(I)Landroid/net/NetworkRequest$Builder;
-
-    move-result-object v0
-
-    .line 1515
     invoke-virtual {v0}, Landroid/net/NetworkRequest$Builder;->build()Landroid/net/NetworkRequest;
 
     move-result-object v0
 
-    .line 1516
+    .line 1515
     .local v0, "request":Landroid/net/NetworkRequest;
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
@@ -4647,51 +4535,51 @@
 
     invoke-virtual {v1, v0, v2}, Landroid/net/ConnectivityManager;->registerNetworkCallback(Landroid/net/NetworkRequest;Landroid/net/ConnectivityManager$NetworkCallback;)V
 
-    .line 1531
+    .line 1684
     return-void
 .end method
 
 .method private updateLastRssi()V
     .locals 3
 
-    .line 1740
+    .line 1705
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     if-nez v0, :cond_0
 
-    .line 1741
+    .line 1706
     const-string v0, "WifiPdnHandler"
 
     const-string v1, "updateLastRssi(): WifiManager null"
 
     invoke-static {v0, v1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1742
+    .line 1707
     const/16 v0, 0x3f3
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->obtainMessage(I)Landroid/os/Message;
 
     move-result-object v0
 
-    .line 1743
+    .line 1708
     .local v0, "msg":Landroid/os/Message;
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mLock:Ljava/lang/Object;
 
     monitor-enter v1
 
-    .line 1744
+    .line 1709
     :try_start_0
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mPendingMsgs:Ljava/util/ArrayList;
 
     invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1745
+    .line 1710
     monitor-exit v1
 
-    .line 1746
+    .line 1711
     return-void
 
-    .line 1745
+    .line 1710
     :catchall_0
     move-exception v2
 
@@ -4701,7 +4589,7 @@
 
     throw v2
 
-    .line 1749
+    .line 1714
     .end local v0    # "msg":Landroid/os/Message;
     :cond_0
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
@@ -4710,18 +4598,18 @@
 
     move-result-object v0
 
-    .line 1750
+    .line 1715
     .local v0, "wifiInfo":Landroid/net/wifi/WifiInfo;
     if-eqz v0, :cond_1
 
-    .line 1751
+    .line 1716
     invoke-virtual {v0}, Landroid/net/wifi/WifiInfo;->getRssi()I
 
     move-result v1
 
     iput v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mLastRssi:I
 
-    .line 1753
+    .line 1718
     :cond_1
     return-void
 .end method
@@ -4730,19 +4618,19 @@
     .locals 5
     .param p1, "ssid"    # Ljava/lang/String;
 
-    .line 1756
+    .line 1721
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 1757
+    .line 1722
     const-string v0, ""
 
     return-object v0
 
-    .line 1760
+    .line 1725
     :cond_0
     const-string v0, "\""
 
@@ -4758,7 +4646,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 1761
+    .line 1726
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
     move-result v0
@@ -4771,19 +4659,19 @@
 
     move-result-object p1
 
-    .line 1764
+    .line 1729
     :cond_1
     invoke-virtual {p1}, Ljava/lang/String;->getBytes()[B
 
     move-result-object v0
 
-    .line 1765
+    .line 1730
     .local v0, "bytes":[B
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 1766
+    .line 1731
     .local v1, "str":Ljava/lang/StringBuilder;
     const/4 v2, 0x0
 
@@ -4793,7 +4681,7 @@
 
     if-ge v2, v3, :cond_2
 
-    .line 1767
+    .line 1732
     aget-byte v3, v0, v2
 
     invoke-static {v3}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
@@ -4812,12 +4700,12 @@
 
     invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1766
+    .line 1731
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    .line 1769
+    .line 1734
     .end local v2    # "i":I
     :cond_2
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
@@ -4832,26 +4720,26 @@
     .param p1, "phoneId"    # I
     .param p2, "isAirPlaneModeOn"    # Z
 
-    .line 1313
+    .line 1309
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mContext:Landroid/content/Context;
 
     invoke-static {v0, p1}, Lcom/android/ims/ImsManager;->getInstance(Landroid/content/Context;I)Lcom/android/ims/ImsManager;
 
     move-result-object v0
 
-    .line 1314
+    .line 1310
     .local v0, "imsMgr":Lcom/android/ims/ImsManager;
     invoke-virtual {v0}, Lcom/android/ims/ImsManager;->isWfcEnabledByUser()Z
 
     move-result v1
 
-    .line 1315
+    .line 1311
     .local v1, "isEnabledByUser":Z
     invoke-virtual {v0}, Lcom/android/ims/ImsManager;->isWfcEnabledByPlatform()Z
 
     move-result v2
 
-    .line 1317
+    .line 1313
     .local v2, "isEnabledByPlatform":Z
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -4903,7 +4791,7 @@
 
     invoke-virtual {p0, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1321
+    .line 1317
     const/4 v3, 0x1
 
     if-nez p2, :cond_0
@@ -4919,7 +4807,7 @@
     :cond_0
     const/4 v4, 0x0
 
-    .line 1324
+    .line 1320
     .local v4, "isFeatureOn":Z
     :goto_0
     :try_start_0
@@ -4931,14 +4819,14 @@
     :try_end_0
     .catch Lcom/android/ims/ImsException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1330
+    .line 1326
     goto :goto_1
 
-    .line 1328
+    .line 1324
     :catch_0
     move-exception v3
 
-    .line 1329
+    .line 1325
     .local v3, "e":Lcom/android/ims/ImsException;
     const-string v5, "WifiPdnHandler"
 
@@ -4946,7 +4834,7 @@
 
     invoke-static {v5, v6}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1331
+    .line 1327
     .end local v3    # "e":Lcom/android/ims/ImsException;
     :goto_1
     return-void
@@ -4956,18 +4844,18 @@
     .locals 30
     .param p1, "isConnected"    # I
 
-    .line 974
+    .line 967
     move-object/from16 v1, p0
 
     move/from16 v2, p1
 
     const/4 v0, 0x0
 
-    .line 975
+    .line 968
     .local v0, "changed":Z
     const/4 v3, 0x0
 
-    .line 977
+    .line 970
     .local v3, "ipAddrChanged":Z
     sget-object v4, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->DISCONNECTED:Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;
 
@@ -4981,15 +4869,15 @@
 
     if-ne v2, v4, :cond_0
 
-    .line 978
+    .line 971
     iget-boolean v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
     if-eqz v4, :cond_2a
 
-    .line 979
+    .line 972
     iput-boolean v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
-    .line 980
+    .line 973
     sget-object v4, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->DISCONNECTED:Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;
 
     invoke-virtual {v4}, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->ordinal()I
@@ -4998,59 +4886,59 @@
 
     iput v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiConnState:I
 
-    .line 981
+    .line 974
     const-string v4, ""
 
     iput-object v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiApMac:Ljava/lang/String;
 
-    .line 982
+    .line 975
     const-string v4, ""
 
     iput-object v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv4Address:Ljava/lang/String;
 
-    .line 983
+    .line 976
     const-string v4, ""
 
     iput-object v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Address:Ljava/lang/String;
 
-    .line 984
+    .line 977
     const-string v4, ""
 
     iput-object v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv4Gateway:Ljava/lang/String;
 
-    .line 985
+    .line 978
     const-string v4, ""
 
     iput-object v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Gateway:Ljava/lang/String;
 
-    .line 986
+    .line 979
     iput v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv4PrefixLen:I
 
-    .line 987
+    .line 980
     iput v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6PrefixLen:I
 
-    .line 988
+    .line 981
     const/4 v4, 0x0
 
     iput-object v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
-    .line 991
+    .line 984
     const-string v4, ""
 
     iput-object v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSsid:Ljava/lang/String;
 
-    .line 992
+    .line 985
     iput v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMtu:I
 
-    .line 993
+    .line 986
     const/4 v0, 0x1
 
-    .line 994
+    .line 987
     const/4 v3, 0x1
 
     goto/16 :goto_13
 
-    .line 997
+    .line 990
     :cond_0
     const-string v4, ""
 
@@ -5066,39 +4954,39 @@
     .local v9, "ifName":Ljava/lang/String;
     const-string v10, ""
 
-    .line 998
+    .line 991
     .local v10, "ssid":Ljava/lang/String;
     const/4 v11, -0x1
 
-    .line 999
+    .line 992
     .local v11, "ipv4PrefixLen":I
     const/4 v12, -0x1
 
-    .line 1000
+    .line 993
     .local v12, "ipv6PrefixLen":I
     const/4 v13, 0x0
 
-    .line 1001
+    .line 994
     .local v13, "routeIpv4":Landroid/net/RouteInfo;
     const/4 v14, 0x0
 
-    .line 1002
+    .line 995
     .local v14, "routeIpv6":Landroid/net/RouteInfo;
     const-string v15, ""
 
-    .line 1003
+    .line 996
     .local v15, "ipv4Gateway":Ljava/lang/String;
     const-string v16, ""
 
-    .line 1005
+    .line 998
     .local v16, "ipv6Gateway":Ljava/lang/String;
     const/16 v17, 0x0
 
-    .line 1006
+    .line 999
     .local v17, "dnsServers":Ljava/util/List;, "Ljava/util/List<Ljava/net/InetAddress;>;"
     const/16 v18, 0x0
 
-    .line 1007
+    .line 1000
     .local v18, "mtu":I
     sget-object v19, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->DEFAULT_NETWORK_VALIDATED_CONNECTED:Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;
 
@@ -5110,19 +4998,19 @@
 
     if-ne v2, v5, :cond_2
 
-    .line 1008
+    .line 1001
     iget-boolean v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
     if-nez v5, :cond_1
 
-    .line 1009
+    .line 1002
     const/4 v0, 0x1
 
-    .line 1011
+    .line 1004
     :cond_1
     iput-boolean v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
-    .line 1013
+    .line 1006
     sget-object v5, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->VALIDATED_CONNECTED:Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;
 
     invoke-virtual {v5}, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->ordinal()I
@@ -5135,7 +5023,7 @@
 
     goto :goto_0
 
-    .line 1014
+    .line 1007
     :cond_2
     sget-object v5, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->VALIDATED_CONNECTED:Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;
 
@@ -5145,7 +5033,7 @@
 
     if-ne v2, v5, :cond_5
 
-    .line 1015
+    .line 1008
     iget v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiConnState:I
 
     sget-object v20, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->VALIDATED_CONNECTED:Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;
@@ -5156,10 +5044,10 @@
 
     if-eq v5, v6, :cond_3
 
-    .line 1016
+    .line 1009
     const/4 v0, 0x1
 
-    .line 1018
+    .line 1011
     :cond_3
     sget-object v5, Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;->VALIDATED_CONNECTED:Lcom/mediatek/wfo/impl/WifiPdnHandler$WifiConnState;
 
@@ -5169,30 +5057,30 @@
 
     iput v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiConnState:I
 
-    .line 1020
+    .line 1013
     iget-boolean v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
     if-eqz v5, :cond_4
 
-    .line 1021
+    .line 1014
     const-string v5, "updateWifiConnectedInfo: no need update"
 
     invoke-virtual {v1, v5}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1022
+    .line 1015
     return-void
 
-    .line 1020
+    .line 1013
     :cond_4
     move v5, v0
 
     goto :goto_0
 
-    .line 1014
+    .line 1007
     :cond_5
     move v5, v0
 
-    .line 1028
+    .line 1021
     .end local v0    # "changed":Z
     .local v5, "changed":Z
     :goto_0
@@ -5208,25 +5096,25 @@
 
     if-eqz v0, :cond_6
 
-    .line 1029
+    .line 1022
     const/4 v0, 0x1
 
     iput-boolean v0, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiEnabled:Z
 
-    .line 1030
+    .line 1023
     invoke-direct {v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->setWifiEnabled()V
 
-    .line 1034
+    .line 1027
     :cond_6
     const/4 v6, 0x0
 
-    .line 1035
+    .line 1028
     .local v6, "wifiInfo":Landroid/net/wifi/WifiInfo;
     iget-object v0, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     if-eqz v0, :cond_7
 
-    .line 1036
+    .line 1029
     iget-object v0, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiManager:Landroid/net/wifi/WifiManager;
 
     invoke-virtual {v0}, Landroid/net/wifi/WifiManager;->getConnectionInfo()Landroid/net/wifi/WifiInfo;
@@ -5239,7 +5127,7 @@
 
     goto :goto_1
 
-    .line 1038
+    .line 1031
     :cond_7
     const/16 v0, 0x3f1
 
@@ -5257,41 +5145,41 @@
 
     move-result-object v4
 
-    .line 1040
+    .line 1033
     .local v4, "msg":Landroid/os/Message;
     iget-object v3, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mLock:Ljava/lang/Object;
 
     monitor-enter v3
 
-    .line 1041
+    .line 1034
     :try_start_0
     iget-object v0, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mPendingMsgs:Ljava/util/ArrayList;
 
     invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    .line 1042
+    .line 1035
     monitor-exit v3
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 1045
+    .line 1038
     .end local v4    # "msg":Landroid/os/Message;
     :goto_1
     if-eqz v6, :cond_c
 
-    .line 1046
+    .line 1039
     invoke-virtual {v6}, Landroid/net/wifi/WifiInfo;->getBSSID()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 1047
+    .line 1040
     .end local v21    # "wifiApMac":Ljava/lang/String;
     .local v4, "wifiApMac":Ljava/lang/String;
     invoke-virtual {v6}, Landroid/net/wifi/WifiInfo;->getSSID()Ljava/lang/String;
 
     move-result-object v0
 
-    .line 1048
+    .line 1041
     .local v0, "tempSsid":Ljava/lang/String;
     invoke-virtual {v6}, Landroid/net/wifi/WifiInfo;->getWifiStandard()I
 
@@ -5303,7 +5191,7 @@
 
     iput-object v3, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiStandard:Ljava/lang/String;
 
-    .line 1049
+    .line 1042
     const-string v3, "<unknown ssid>"
 
     invoke-virtual {v3, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
@@ -5312,21 +5200,21 @@
 
     if-eqz v3, :cond_8
 
-    .line 1050
+    .line 1043
     const-string v0, ""
 
-    .line 1051
+    .line 1044
     const-string v3, "updateWifiConnectedInfo: <unknown ssid>"
 
     invoke-virtual {v1, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1053
+    .line 1046
     :cond_8
     invoke-direct {v1, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->updateSsidToHexString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 1055
+    .line 1048
     iget-object v3, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiApMac:Ljava/lang/String;
 
     invoke-virtual {v3, v4}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
@@ -5337,7 +5225,7 @@
 
     iget-object v3, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiApMac:Ljava/lang/String;
 
-    .line 1056
+    .line 1049
     invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -5346,7 +5234,7 @@
 
     if-eqz v4, :cond_d
 
-    .line 1057
+    .line 1050
     :cond_9
     if-nez v4, :cond_a
 
@@ -5360,10 +5248,10 @@
     :goto_2
     iput-object v3, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiApMac:Ljava/lang/String;
 
-    .line 1058
+    .line 1051
     const/4 v5, 0x1
 
-    .line 1059
+    .line 1052
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -5396,7 +5284,7 @@
 
     goto :goto_3
 
-    .line 1055
+    .line 1048
     .end local v21    # "tempSsid":Ljava/lang/String;
     .restart local v0    # "tempSsid":Ljava/lang/String;
     :cond_b
@@ -5406,13 +5294,13 @@
     .restart local v21    # "tempSsid":Ljava/lang/String;
     goto :goto_3
 
-    .line 1045
+    .line 1038
     .end local v4    # "wifiApMac":Ljava/lang/String;
     .local v21, "wifiApMac":Ljava/lang/String;
     :cond_c
     move-object/from16 v4, v21
 
-    .line 1064
+    .line 1057
     .end local v21    # "wifiApMac":Ljava/lang/String;
     .restart local v4    # "wifiApMac":Ljava/lang/String;
     :cond_d
@@ -5455,7 +5343,7 @@
 
     aget-object v3, v21, v5
 
-    .line 1065
+    .line 1058
     .local v3, "nw":Landroid/net/Network;
     move/from16 v16, v5
 
@@ -5465,7 +5353,7 @@
 
     move-result-object v5
 
-    .line 1068
+    .line 1061
     .local v5, "prop":Landroid/net/LinkProperties;
     if-eqz v5, :cond_1c
 
@@ -5475,7 +5363,7 @@
 
     if-eqz v17, :cond_1c
 
-    .line 1069
+    .line 1062
     move-object/from16 v17, v5
 
     .end local v5    # "prop":Landroid/net/LinkProperties;
@@ -5484,44 +5372,44 @@
 
     move-result-object v5
 
-    move-object/from16 v25, v6
+    move-object/from16 v25, v13
 
-    .end local v6    # "wifiInfo":Landroid/net/wifi/WifiInfo;
-    .local v25, "wifiInfo":Landroid/net/wifi/WifiInfo;
-    const-string v6, "wlan"
+    .end local v13    # "routeIpv4":Landroid/net/RouteInfo;
+    .local v25, "routeIpv4":Landroid/net/RouteInfo;
+    const-string v13, "wlan"
 
-    invoke-virtual {v5, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    invoke-virtual {v5, v13}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v5
 
     if-nez v5, :cond_e
 
-    .line 1070
+    .line 1063
     goto/16 :goto_9
 
-    .line 1073
+    .line 1066
     :cond_e
     iget-boolean v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsMBBSupport:Z
 
     if-eqz v5, :cond_f
 
-    .line 1074
+    .line 1067
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "updateWifiConnectedInfo(): ifName = "
+    const-string v13, "updateWifiConnectedInfo(): ifName = "
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
-    .line 1075
+    .line 1068
     invoke-virtual/range {v17 .. v17}, Landroid/net/LinkProperties;->getInterfaceName()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v13
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -5529,10 +5417,10 @@
 
     move-result-object v5
 
-    .line 1074
+    .line 1067
     invoke-virtual {v1, v5}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1080
+    .line 1073
     :cond_f
     iget-object v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
@@ -5540,32 +5428,32 @@
 
     move-result-object v5
 
-    .line 1081
+    .line 1074
     .local v5, "nc":Landroid/net/NetworkCapabilities;
-    const-string v6, "updateWifiConnectedInfo"
+    const-string v13, "updateWifiConnectedInfo"
 
-    invoke-direct {v1, v5, v6}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isPrimaryWifi(Landroid/net/NetworkCapabilities;Ljava/lang/String;)Z
+    invoke-direct {v1, v5, v13}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isPrimaryWifi(Landroid/net/NetworkCapabilities;Ljava/lang/String;)Z
 
-    move-result v6
+    move-result v13
 
-    if-nez v6, :cond_10
+    if-nez v13, :cond_10
 
-    .line 1082
+    .line 1075
     goto/16 :goto_9
 
-    .line 1085
+    .line 1078
     :cond_10
     invoke-virtual/range {v17 .. v17}, Landroid/net/LinkProperties;->getDnsServers()Ljava/util/List;
 
     move-result-object v2
 
-    .line 1086
+    .line 1079
     invoke-direct {v1, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isOnlyLocalIpv6DnsServer(Ljava/util/List;)Z
 
-    move-result v6
+    move-result v13
 
-    .line 1089
-    .local v6, "isLocalIpv6DnsServer":Z
+    .line 1082
+    .local v13, "isLocalIpv6DnsServer":Z
     invoke-virtual/range {v17 .. v17}, Landroid/net/LinkProperties;->getLinkAddresses()Ljava/util/List;
 
     move-result-object v18
@@ -5587,7 +5475,7 @@
 
     check-cast v26, Landroid/net/LinkAddress;
 
-    .line 1090
+    .line 1083
     .local v26, "linkAddr":Landroid/net/LinkAddress;
     move-object/from16 v27, v2
 
@@ -5597,7 +5485,7 @@
 
     move-result-object v2
 
-    .line 1091
+    .line 1084
     .local v2, "address":Ljava/net/InetAddress;
     move-object/from16 v28, v3
 
@@ -5613,12 +5501,12 @@
 
     if-nez v3, :cond_11
 
-    .line 1092
+    .line 1085
     invoke-virtual {v2}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 1093
+    .line 1086
     .end local v7    # "ipv4Address":Ljava/lang/String;
     .local v3, "ipv4Address":Ljava/lang/String;
     invoke-virtual/range {v26 .. v26}, Landroid/net/LinkAddress;->getPrefixLength()I
@@ -5633,7 +5521,7 @@
     .local v7, "ipv4PrefixLen":I
     goto/16 :goto_6
 
-    .line 1094
+    .line 1087
     .end local v3    # "ipv4Address":Ljava/lang/String;
     .local v7, "ipv4Address":Ljava/lang/String;
     .restart local v11    # "ipv4PrefixLen":I
@@ -5648,28 +5536,34 @@
 
     if-nez v3, :cond_15
 
-    .line 1095
+    .line 1088
     invoke-virtual {v2}, Ljava/net/InetAddress;->isLoopbackAddress()Z
 
     move-result v3
 
     if-nez v3, :cond_14
 
-    .line 1099
+    .line 1092
     invoke-static {v2}, Lcom/android/net/module/util/ConnectivityUtils;->isIPv6ULA(Ljava/net/InetAddress;)Z
 
     move-result v3
 
     if-nez v3, :cond_13
 
-    .line 1102
-    if-eqz v6, :cond_12
+    .line 1094
+    if-eqz v13, :cond_12
 
-    const/4 v3, -0x1
+    invoke-virtual/range {v26 .. v26}, Landroid/net/LinkAddress;->getFlags()I
 
-    if-eq v12, v3, :cond_12
+    move-result v3
 
-    .line 1103
+    sget v29, Landroid/system/OsConstants;->IFA_F_MANAGETEMPADDR:I
+
+    and-int v3, v3, v29
+
+    if-nez v3, :cond_12
+
+    .line 1095
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -5684,7 +5578,7 @@
 
     move-result-object v2
 
-    .line 1105
+    .line 1097
     invoke-virtual/range {v29 .. v29}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
 
     move-result-object v3
@@ -5701,30 +5595,30 @@
 
     move-result-object v2
 
-    .line 1103
+    .line 1095
     invoke-virtual {v1, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1106
+    .line 1098
     move-object/from16 v2, v27
 
     move-object/from16 v3, v28
 
     goto :goto_5
 
-    .line 1102
+    .line 1094
     .end local v29    # "address":Ljava/net/InetAddress;
     .restart local v2    # "address":Ljava/net/InetAddress;
     :cond_12
     move-object/from16 v29, v2
 
-    .line 1108
+    .line 1100
     .end local v2    # "address":Ljava/net/InetAddress;
     .restart local v29    # "address":Ljava/net/InetAddress;
     invoke-virtual/range {v29 .. v29}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 1109
+    .line 1101
     .end local v8    # "ipv6Address":Ljava/lang/String;
     .local v2, "ipv6Address":Ljava/lang/String;
     new-instance v3, Ljava/lang/StringBuilder;
@@ -5737,7 +5631,7 @@
 
     move-result-object v3
 
-    .line 1110
+    .line 1102
     invoke-direct {v1, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
@@ -5750,10 +5644,10 @@
 
     move-result-object v3
 
-    .line 1109
+    .line 1101
     invoke-virtual {v1, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1111
+    .line 1103
     invoke-virtual/range {v26 .. v26}, Landroid/net/LinkAddress;->getPrefixLength()I
 
     move-result v3
@@ -5766,7 +5660,7 @@
     .local v3, "ipv6PrefixLen":I
     goto :goto_6
 
-    .line 1113
+    .line 1105
     .end local v3    # "ipv6PrefixLen":I
     .end local v29    # "address":Ljava/net/InetAddress;
     .local v2, "address":Ljava/net/InetAddress;
@@ -5787,7 +5681,7 @@
 
     move-result-object v2
 
-    .line 1114
+    .line 1106
     invoke-virtual/range {v29 .. v29}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
 
     move-result-object v3
@@ -5804,12 +5698,12 @@
 
     move-result-object v2
 
-    .line 1113
+    .line 1105
     invoke-virtual {v1, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
     goto :goto_6
 
-    .line 1095
+    .line 1088
     .end local v29    # "address":Ljava/net/InetAddress;
     .restart local v2    # "address":Ljava/net/InetAddress;
     :cond_14
@@ -5819,13 +5713,13 @@
     .restart local v29    # "address":Ljava/net/InetAddress;
     goto :goto_6
 
-    .line 1094
+    .line 1087
     .end local v29    # "address":Ljava/net/InetAddress;
     .restart local v2    # "address":Ljava/net/InetAddress;
     :cond_15
     move-object/from16 v29, v2
 
-    .line 1117
+    .line 1109
     .end local v2    # "address":Ljava/net/InetAddress;
     .end local v26    # "linkAddr":Landroid/net/LinkAddress;
     :goto_6
@@ -5835,7 +5729,7 @@
 
     goto/16 :goto_5
 
-    .line 1119
+    .line 1111
     .end local v27    # "dnsServers":Ljava/util/List;, "Ljava/util/List<Ljava/net/InetAddress;>;"
     .end local v28    # "nw":Landroid/net/Network;
     .local v2, "dnsServers":Ljava/util/List;, "Ljava/util/List<Ljava/net/InetAddress;>;"
@@ -5853,7 +5747,7 @@
 
     move-result v2
 
-    .line 1121
+    .line 1113
     .end local v4    # "mtu":I
     .local v2, "mtu":I
     invoke-virtual/range {v17 .. v17}, Landroid/net/LinkProperties;->getRoutes()Ljava/util/List;
@@ -5877,7 +5771,7 @@
 
     check-cast v4, Landroid/net/RouteInfo;
 
-    .line 1122
+    .line 1114
     .local v4, "routeInfo":Landroid/net/RouteInfo;
     invoke-virtual {v4}, Landroid/net/RouteInfo;->isDefaultRoute()Z
 
@@ -5885,7 +5779,7 @@
 
     if-eqz v18, :cond_19
 
-    .line 1123
+    .line 1115
     move-object/from16 v18, v0
 
     .end local v0    # "ipv6Gateway":Ljava/lang/String;
@@ -5894,7 +5788,7 @@
 
     move-result-object v0
 
-    .line 1124
+    .line 1116
     .local v0, "gateway":Ljava/net/InetAddress;
     if-eqz v0, :cond_17
 
@@ -5906,7 +5800,7 @@
 
     if-eqz v2, :cond_18
 
-    .line 1125
+    .line 1117
     invoke-virtual {v0}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
 
     move-result-object v2
@@ -5919,14 +5813,14 @@
     .local v2, "ipv4Gateway":Ljava/lang/String;
     goto :goto_8
 
-    .line 1124
+    .line 1116
     .end local v26    # "mtu":I
     .local v2, "mtu":I
     .restart local v15    # "ipv4Gateway":Ljava/lang/String;
     :cond_17
     move/from16 v26, v2
 
-    .line 1126
+    .line 1118
     .end local v2    # "mtu":I
     .restart local v26    # "mtu":I
     :cond_18
@@ -5936,7 +5830,7 @@
 
     if-eqz v2, :cond_1a
 
-    .line 1127
+    .line 1119
     invoke-virtual {v0}, Ljava/net/InetAddress;->getHostAddress()Ljava/lang/String;
 
     move-result-object v2
@@ -5947,7 +5841,7 @@
     .local v2, "ipv6Gateway":Ljava/lang/String;
     goto :goto_8
 
-    .line 1122
+    .line 1114
     .end local v26    # "mtu":I
     .local v0, "ipv6Gateway":Ljava/lang/String;
     .local v2, "mtu":I
@@ -5956,7 +5850,7 @@
 
     move/from16 v26, v2
 
-    .line 1130
+    .line 1122
     .end local v0    # "ipv6Gateway":Ljava/lang/String;
     .end local v2    # "mtu":I
     .end local v4    # "routeInfo":Landroid/net/RouteInfo;
@@ -5972,7 +5866,7 @@
 
     goto :goto_7
 
-    .line 1132
+    .line 1124
     .end local v26    # "mtu":I
     .restart local v2    # "mtu":I
     :cond_1b
@@ -6000,10 +5894,10 @@
     .local v0, "ifName":Ljava/lang/String;
     goto :goto_9
 
-    .line 1068
+    .line 1061
     .end local v17    # "prop":Landroid/net/LinkProperties;
     .end local v18    # "ipv6Gateway":Ljava/lang/String;
-    .end local v25    # "wifiInfo":Landroid/net/wifi/WifiInfo;
+    .end local v25    # "routeIpv4":Landroid/net/RouteInfo;
     .end local v26    # "mtu":I
     .end local v27    # "dnsServers":Ljava/util/List;, "Ljava/util/List<Ljava/net/InetAddress;>;"
     .end local v28    # "nw":Landroid/net/Network;
@@ -6012,37 +5906,37 @@
     .restart local v3    # "nw":Landroid/net/Network;
     .local v4, "mtu":I
     .local v5, "prop":Landroid/net/LinkProperties;
-    .local v6, "wifiInfo":Landroid/net/wifi/WifiInfo;
     .restart local v9    # "ifName":Ljava/lang/String;
+    .local v13, "routeIpv4":Landroid/net/RouteInfo;
     :cond_1c
     move-object/from16 v28, v3
 
     move-object/from16 v17, v5
 
-    move-object/from16 v25, v6
+    move-object/from16 v25, v13
 
-    .line 1064
+    .line 1057
     .end local v3    # "nw":Landroid/net/Network;
     .end local v5    # "prop":Landroid/net/LinkProperties;
-    .end local v6    # "wifiInfo":Landroid/net/wifi/WifiInfo;
-    .restart local v25    # "wifiInfo":Landroid/net/wifi/WifiInfo;
+    .end local v13    # "routeIpv4":Landroid/net/RouteInfo;
+    .restart local v25    # "routeIpv4":Landroid/net/RouteInfo;
     :goto_9
     add-int/lit8 v5, v16, 0x1
 
     move/from16 v3, v24
 
-    move-object/from16 v6, v25
+    move-object/from16 v13, v25
 
     goto/16 :goto_4
 
-    .line 1135
-    .end local v25    # "wifiInfo":Landroid/net/wifi/WifiInfo;
-    .restart local v6    # "wifiInfo":Landroid/net/wifi/WifiInfo;
+    .line 1127
+    .end local v25    # "routeIpv4":Landroid/net/RouteInfo;
+    .restart local v13    # "routeIpv4":Landroid/net/RouteInfo;
     :cond_1d
-    move-object/from16 v25, v6
+    move-object/from16 v25, v13
 
-    .end local v6    # "wifiInfo":Landroid/net/wifi/WifiInfo;
-    .restart local v25    # "wifiInfo":Landroid/net/wifi/WifiInfo;
+    .end local v13    # "routeIpv4":Landroid/net/RouteInfo;
+    .restart local v25    # "routeIpv4":Landroid/net/RouteInfo;
     iget-object v3, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv4Address:Ljava/lang/String;
 
     invoke-virtual {v3, v7}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
@@ -6051,7 +5945,7 @@
 
     if-nez v3, :cond_1f
 
-    .line 1136
+    .line 1128
     invoke-static {v7}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -6068,36 +5962,36 @@
     :goto_a
     iput-object v3, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv4Address:Ljava/lang/String;
 
-    .line 1137
+    .line 1129
     iput v11, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv4PrefixLen:I
 
-    .line 1138
+    .line 1130
     iput-object v15, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv4Gateway:Ljava/lang/String;
 
-    .line 1139
+    .line 1131
     const/4 v3, 0x1
 
-    .line 1140
+    .line 1132
     .end local v20    # "ipAddrChanged":Z
     .local v3, "ipAddrChanged":Z
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "updateWifiConnectedInfo(): mWifiIpv4Address = "
+    const-string v13, "updateWifiConnectedInfo(): mWifiIpv4Address = "
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
-    iget-object v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv4Address:Ljava/lang/String;
+    iget-object v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv4Address:Ljava/lang/String;
 
-    .line 1141
-    invoke-direct {v1, v6}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
+    .line 1133
+    invoke-direct {v1, v13}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v13
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -6105,18 +5999,18 @@
 
     move-result-object v5
 
-    .line 1140
+    .line 1132
     invoke-virtual {v1, v5}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
     goto :goto_b
 
-    .line 1135
+    .line 1127
     .end local v3    # "ipAddrChanged":Z
     .restart local v20    # "ipAddrChanged":Z
     :cond_1f
     move/from16 v3, v20
 
-    .line 1143
+    .line 1135
     .end local v20    # "ipAddrChanged":Z
     .restart local v3    # "ipAddrChanged":Z
     :goto_b
@@ -6128,7 +6022,7 @@
 
     if-nez v5, :cond_21
 
-    .line 1144
+    .line 1136
     invoke-static {v8}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v5
@@ -6145,34 +6039,34 @@
     :goto_c
     iput-object v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Address:Ljava/lang/String;
 
-    .line 1145
+    .line 1137
     iput v12, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6PrefixLen:I
 
-    .line 1146
+    .line 1138
     iput-object v0, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Gateway:Ljava/lang/String;
 
-    .line 1147
+    .line 1139
     const/4 v3, 0x1
 
-    .line 1148
+    .line 1140
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "updateWifiConnectedInfo(): mWifiIpv6Address = "
+    const-string v13, "updateWifiConnectedInfo(): mWifiIpv6Address = "
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
-    iget-object v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Address:Ljava/lang/String;
+    iget-object v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Address:Ljava/lang/String;
 
-    .line 1149
-    invoke-direct {v1, v6}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
+    .line 1141
+    invoke-direct {v1, v13}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v13
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -6180,12 +6074,12 @@
 
     move-result-object v5
 
-    .line 1148
+    .line 1140
     invoke-virtual {v1, v5}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
     goto :goto_d
 
-    .line 1153
+    .line 1145
     :cond_21
     const/4 v5, -0x1
 
@@ -6193,27 +6087,27 @@
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result v6
+    move-result v13
 
-    if-eqz v6, :cond_22
+    if-eqz v13, :cond_22
 
-    .line 1154
-    const-string v6, "updateWifiConnectedInfo(): remove ipv6 address"
+    .line 1146
+    const-string v13, "updateWifiConnectedInfo(): remove ipv6 address"
 
-    invoke-virtual {v1, v6}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
+    invoke-virtual {v1, v13}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1155
-    const-string v6, ""
+    .line 1147
+    const-string v13, ""
 
-    iput-object v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Address:Ljava/lang/String;
+    iput-object v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6Address:Ljava/lang/String;
 
-    .line 1156
+    .line 1148
     iput v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiIpv6PrefixLen:I
 
-    .line 1157
+    .line 1149
     const/4 v3, 0x1
 
-    .line 1161
+    .line 1153
     :cond_22
     :goto_d
     iget-object v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
@@ -6224,12 +6118,12 @@
 
     if-nez v5, :cond_24
 
-    .line 1162
+    .line 1154
     iget-object v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
 
     iput-object v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mOldIfName:Ljava/lang/String;
 
-    .line 1163
+    .line 1155
     if-nez v9, :cond_23
 
     const-string v5, ""
@@ -6242,15 +6136,15 @@
     :goto_e
     iput-object v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
 
-    .line 1164
+    .line 1156
     const/4 v5, 0x1
 
-    .line 1165
+    .line 1157
     .end local v23    # "changed":Z
     .local v5, "changed":Z
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v13, Ljava/lang/StringBuilder;
 
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
 
     move-object/from16 v16, v0
 
@@ -6258,25 +6152,25 @@
     .restart local v16    # "ipv6Gateway":Ljava/lang/String;
     const-string v0, "updateWifiConnectedInfo(): mIfName = "
 
-    invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    iget-object v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
+    iget-object v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
 
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    const-string v6, " mOldIfName = "
-
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    iget-object v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mOldIfName:Ljava/lang/String;
+    const-string v13, " mOldIfName = "
 
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mOldIfName:Ljava/lang/String;
+
+    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -6288,7 +6182,7 @@
 
     goto :goto_f
 
-    .line 1161
+    .line 1153
     .end local v5    # "changed":Z
     .end local v16    # "ipv6Gateway":Ljava/lang/String;
     .restart local v0    # "ipv6Gateway":Ljava/lang/String;
@@ -6300,7 +6194,7 @@
     .restart local v16    # "ipv6Gateway":Ljava/lang/String;
     move/from16 v5, v23
 
-    .line 1169
+    .line 1161
     .end local v23    # "changed":Z
     .restart local v5    # "changed":Z
     :goto_f
@@ -6312,7 +6206,7 @@
 
     if-nez v0, :cond_26
 
-    .line 1170
+    .line 1162
     if-nez v10, :cond_25
 
     const-string v0, ""
@@ -6325,27 +6219,27 @@
     :goto_10
     iput-object v0, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSsid:Ljava/lang/String;
 
-    .line 1171
+    .line 1163
     const/4 v5, 0x1
 
-    .line 1172
+    .line 1164
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "updateWifiConnectedInfo(): mSsid = "
+    const-string v13, "updateWifiConnectedInfo(): mSsid = "
 
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    iget-object v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSsid:Ljava/lang/String;
+    iget-object v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mSsid:Ljava/lang/String;
 
-    invoke-direct {v1, v6}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct {v1, v13}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v13
 
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -6355,37 +6249,37 @@
 
     invoke-virtual {v1, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1175
+    .line 1167
     :cond_26
     if-eqz v2, :cond_28
 
-    .line 1176
+    .line 1168
     iget-object v0, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
     if-nez v0, :cond_27
 
-    .line 1177
+    .line 1169
     iput-object v2, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
-    .line 1178
+    .line 1170
     const/4 v0, 0x1
 
-    .line 1179
+    .line 1171
     .end local v3    # "ipAddrChanged":Z
     .local v0, "ipAddrChanged":Z
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "updateWifiConnectedInfo(): mDnsServers ="
+    const-string v13, "updateWifiConnectedInfo(): mDnsServers ="
 
-    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
-    iget-object v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
+    iget-object v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
-    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
@@ -6399,24 +6293,24 @@
 
     goto :goto_11
 
-    .line 1181
+    .line 1173
     .end local v0    # "ipAddrChanged":Z
     .restart local v3    # "ipAddrChanged":Z
     :cond_27
     new-instance v0, Ljava/util/ArrayList;
 
-    iget-object v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
+    iget-object v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
-    invoke-direct {v0, v6}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v0, v13}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    .line 1182
+    .line 1174
     .local v0, "common":Ljava/util/List;, "Ljava/util/List<Ljava/net/InetAddress;>;"
     invoke-interface {v0, v2}, Ljava/util/List;->retainAll(Ljava/util/Collection;)Z
 
-    .line 1183
+    .line 1175
     invoke-interface {v0}, Ljava/util/List;->size()I
 
-    move-result v6
+    move-result v13
 
     move-object/from16 v17, v0
 
@@ -6426,30 +6320,30 @@
 
     move-result v0
 
-    if-eq v6, v0, :cond_28
+    if-eq v13, v0, :cond_28
 
-    .line 1184
+    .line 1176
     const/4 v0, 0x1
 
-    .line 1185
+    .line 1177
     .end local v3    # "ipAddrChanged":Z
     .local v0, "ipAddrChanged":Z
     iput-object v2, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
-    .line 1186
+    .line 1178
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "updateWifiConnectedInfo(): mDnsServers ="
+    const-string v13, "updateWifiConnectedInfo(): mDnsServers ="
 
-    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
-    iget-object v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
+    iget-object v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mDnsServers:Ljava/util/List;
 
-    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
@@ -6461,7 +6355,7 @@
 
     move v3, v0
 
-    .line 1191
+    .line 1183
     .end local v0    # "ipAddrChanged":Z
     .end local v17    # "common":Ljava/util/List;, "Ljava/util/List<Ljava/net/InetAddress;>;"
     .restart local v3    # "ipAddrChanged":Z
@@ -6473,28 +6367,28 @@
 
     if-eq v0, v4, :cond_29
 
-    .line 1192
+    .line 1184
     iput v4, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMtu:I
 
-    .line 1193
+    .line 1185
     const/4 v0, 0x1
 
-    .line 1194
+    .line 1186
     .end local v5    # "changed":Z
     .local v0, "changed":Z
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "updateWifiConnectedInfo(): mMtu = "
+    const-string v13, "updateWifiConnectedInfo(): mMtu = "
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
-    iget v6, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMtu:I
+    iget v13, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMtu:I
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -6506,7 +6400,7 @@
 
     goto :goto_12
 
-    .line 1197
+    .line 1189
     .end local v0    # "changed":Z
     .restart local v5    # "changed":Z
     :cond_29
@@ -6517,46 +6411,44 @@
     :goto_12
     if-eqz v0, :cond_2a
 
-    .line 1198
-    iget-object v5, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
+    .line 1190
+    invoke-direct {v1, v6}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->updateWlanMacAddr(Landroid/net/wifi/WifiInfo;)V
 
-    invoke-direct {v1, v5}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->updateWlanMacAddrByIfName(Ljava/lang/String;)V
-
-    .line 1203
+    .line 1195
     .end local v2    # "dnsServers":Ljava/util/List;, "Ljava/util/List<Ljava/net/InetAddress;>;"
     .end local v4    # "mtu":I
+    .end local v6    # "wifiInfo":Landroid/net/wifi/WifiInfo;
     .end local v7    # "ipv4Address":Ljava/lang/String;
     .end local v8    # "ipv6Address":Ljava/lang/String;
     .end local v9    # "ifName":Ljava/lang/String;
     .end local v10    # "ssid":Ljava/lang/String;
     .end local v11    # "ipv4PrefixLen":I
     .end local v12    # "ipv6PrefixLen":I
-    .end local v13    # "routeIpv4":Landroid/net/RouteInfo;
     .end local v14    # "routeIpv6":Landroid/net/RouteInfo;
     .end local v15    # "ipv4Gateway":Ljava/lang/String;
     .end local v16    # "ipv6Gateway":Ljava/lang/String;
     .end local v22    # "wifiApMac":Ljava/lang/String;
-    .end local v25    # "wifiInfo":Landroid/net/wifi/WifiInfo;
+    .end local v25    # "routeIpv4":Landroid/net/RouteInfo;
     :cond_2a
     :goto_13
     const/4 v2, 0x0
 
     invoke-direct {v1, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->checkIfstartWifiScan(Z)V
 
-    .line 1205
+    .line 1197
     if-eqz v0, :cond_2b
 
-    .line 1206
+    .line 1198
     invoke-direct {v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->setWifiAssoc()V
 
-    .line 1209
+    .line 1201
     :cond_2b
     if-eqz v3, :cond_2c
 
-    .line 1210
+    .line 1202
     invoke-direct {v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->setWifiIpAddress()V
 
-    .line 1213
+    .line 1205
     :cond_2c
     iget-boolean v2, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
@@ -6566,7 +6458,7 @@
 
     if-eqz v2, :cond_2d
 
-    .line 1214
+    .line 1206
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -6589,19 +6481,19 @@
 
     invoke-virtual {v1, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1215
+    .line 1207
     invoke-direct {v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->setWifiSignalLevel()V
 
-    .line 1218
+    .line 1210
     :cond_2d
     const/4 v2, 0x0
 
     iput-boolean v2, v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mRssiChange:Z
 
-    .line 1219
+    .line 1211
     return-void
 
-    .line 1042
+    .line 1035
     .end local v0    # "changed":Z
     .end local v3    # "ipAddrChanged":Z
     .local v4, "msg":Landroid/os/Message;
@@ -6624,26 +6516,36 @@
     :catchall_0
     move-exception v0
 
+    move-object/from16 v25, v13
+
+    .end local v13    # "routeIpv4":Landroid/net/RouteInfo;
+    .restart local v25    # "routeIpv4":Landroid/net/RouteInfo;
+    :goto_14
     :try_start_1
     monitor-exit v3
     :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     throw v0
+
+    :catchall_1
+    move-exception v0
+
+    goto :goto_14
 .end method
 
 .method private updateWifiIfName()V
     .locals 10
 
-    .line 889
+    .line 882
     iget-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsMBBSupport:Z
 
     if-nez v0, :cond_0
 
-    .line 890
+    .line 883
     return-void
 
-    .line 893
+    .line 886
     :cond_0
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
@@ -6651,19 +6553,19 @@
 
     if-nez v0, :cond_1
 
-    .line 894
+    .line 887
     const-string v0, "updateWifiIfName(): mConnectivityManager null"
 
     invoke-static {v1, v0}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 895
+    .line 888
     return-void
 
-    .line 898
+    .line 891
     :cond_1
     const-string v0, ""
 
-    .line 899
+    .line 892
     .local v0, "ifName":Ljava/lang/String;
     iget-object v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
@@ -6680,7 +6582,7 @@
 
     aget-object v5, v2, v4
 
-    .line 900
+    .line 893
     .local v5, "nw":Landroid/net/Network;
     iget-object v6, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
@@ -6688,7 +6590,7 @@
 
     move-result-object v6
 
-    .line 903
+    .line 896
     .local v6, "prop":Landroid/net/LinkProperties;
     if-eqz v6, :cond_6
 
@@ -6698,7 +6600,7 @@
 
     if-eqz v7, :cond_6
 
-    .line 904
+    .line 897
     invoke-virtual {v6}, Landroid/net/LinkProperties;->getInterfaceName()Ljava/lang/String;
 
     move-result-object v7
@@ -6711,10 +6613,10 @@
 
     if-nez v7, :cond_2
 
-    .line 905
+    .line 898
     goto :goto_2
 
-    .line 907
+    .line 900
     :cond_2
     new-instance v7, Ljava/lang/StringBuilder;
 
@@ -6740,14 +6642,14 @@
 
     invoke-virtual {p0, v7}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 910
+    .line 903
     iget-object v7, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mConnectivityManager:Landroid/net/ConnectivityManager;
 
     invoke-virtual {v7, v5}, Landroid/net/ConnectivityManager;->getNetworkCapabilities(Landroid/net/Network;)Landroid/net/NetworkCapabilities;
 
     move-result-object v7
 
-    .line 911
+    .line 904
     .local v7, "nc":Landroid/net/NetworkCapabilities;
     const-string v8, "updateWifiIfName"
 
@@ -6757,16 +6659,16 @@
 
     if-nez v8, :cond_3
 
-    .line 912
+    .line 905
     goto :goto_2
 
-    .line 915
+    .line 908
     :cond_3
     invoke-virtual {v6}, Landroid/net/LinkProperties;->getInterfaceName()Ljava/lang/String;
 
     move-result-object v0
 
-    .line 916
+    .line 909
     iget-object v8, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
 
     invoke-virtual {v8, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
@@ -6775,12 +6677,12 @@
 
     if-nez v8, :cond_5
 
-    .line 917
+    .line 910
     iget-object v8, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
 
     iput-object v8, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mOldIfName:Ljava/lang/String;
 
-    .line 918
+    .line 911
     if-nez v0, :cond_4
 
     const-string v8, ""
@@ -6793,7 +6695,7 @@
     :goto_1
     iput-object v8, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
 
-    .line 920
+    .line 913
     :cond_5
     new-instance v8, Ljava/lang/StringBuilder;
 
@@ -6829,7 +6731,7 @@
 
     invoke-static {v1, v8}, Landroid/telephony/Rlog;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 899
+    .line 892
     .end local v5    # "nw":Landroid/net/Network;
     .end local v6    # "prop":Landroid/net/LinkProperties;
     .end local v7    # "nc":Landroid/net/NetworkCapabilities;
@@ -6839,184 +6741,32 @@
 
     goto/16 :goto_0
 
-    .line 923
+    .line 916
     :cond_7
     return-void
 .end method
 
-.method private updateWlanMacAddr(Ljava/lang/String;)Ljava/lang/String;
-    .locals 8
-    .param p1, "ifName"    # Ljava/lang/String;
+.method private updateWlanMacAddr(Landroid/net/wifi/WifiInfo;)V
+    .locals 4
+    .param p1, "wifiInfo"    # Landroid/net/wifi/WifiInfo;
 
-    .line 1861
-    :try_start_0
-    invoke-static {p1}, Ljava/net/NetworkInterface;->getByName(Ljava/lang/String;)Ljava/net/NetworkInterface;
+    .line 1811
+    if-eqz p1, :cond_2
 
-    move-result-object v0
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 1862
-    .local v0, "wnif":Ljava/net/NetworkInterface;
-    const-string v1, ""
-
-    if-nez v0, :cond_0
-
-    .line 1863
-    :try_start_1
-    const-string v2, "updateWlanMacAddr wnif == null"
-
-    invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
-
-    .line 1864
-    return-object v1
-
-    .line 1866
-    :cond_0
-    invoke-virtual {v0}, Ljava/net/NetworkInterface;->getHardwareAddress()[B
-
-    move-result-object v2
-
-    .line 1867
-    .local v2, "macBytes":[B
-    if-nez v2, :cond_1
-
-    .line 1868
-    const-string v3, "updateWlanMacAddr macBytes == null"
-
-    invoke-virtual {p0, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
-
-    .line 1869
-    return-object v1
-
-    .line 1872
-    :cond_1
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 1873
-    .local v1, "res1":Ljava/lang/StringBuilder;
-    array-length v3, v2
-
-    const/4 v4, 0x0
-
-    :goto_0
-    if-ge v4, v3, :cond_2
-
-    aget-byte v5, v2, v4
-
-    .line 1874
-    .local v5, "b":B
-    const-string v6, "%02X:"
-
-    invoke-static {v5}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    move-result-object v7
-
-    filled-new-array {v7}, [Ljava/lang/Object;
-
-    move-result-object v7
-
-    invoke-static {v6, v7}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 1873
-    nop
-
-    .end local v5    # "b":B
-    add-int/lit8 v4, v4, 0x1
-
-    goto :goto_0
-
-    .line 1877
-    :cond_2
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->length()I
-
-    move-result v3
-
-    if-lez v3, :cond_3
-
-    .line 1878
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->length()I
-
-    move-result v3
-
-    add-int/lit8 v3, v3, -0x1
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->deleteCharAt(I)Ljava/lang/StringBuilder;
-
-    .line 1880
-    :cond_3
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-
-    return-object v3
-
-    .line 1882
-    .end local v0    # "wnif":Ljava/net/NetworkInterface;
-    .end local v1    # "res1":Ljava/lang/StringBuilder;
-    .end local v2    # "macBytes":[B
-    :catch_0
-    move-exception v0
-
-    .line 1883
-    .local v0, "ex":Ljava/lang/Exception;
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "updateWlanMacAddr exception: "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "WifiPdnHandler"
-
-    invoke-static {v2, v1}, Landroid/telephony/Rlog;->e(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 1885
-    .end local v0    # "ex":Ljava/lang/Exception;
-    const-string v0, "02:00:00:00:00:00"
-
-    return-object v0
-.end method
-
-.method private updateWlanMacAddrByIfName(Ljava/lang/String;)V
-    .locals 3
-    .param p1, "ifName"    # Ljava/lang/String;
-
-    .line 1847
+    .line 1812
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "updateWlanMacAddrByIfName ifName: "
+    const-string v1, "updateWlanMacAddr ifName: "
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -7026,65 +6776,119 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1848
-    invoke-direct {p0, p1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->updateWlanMacAddr(Ljava/lang/String;)Ljava/lang/String;
+    .line 1815
+    const-string v0, "ro.mi.os.soc.vendor"
+
+    const-string v1, ""
+
+    invoke-static {v0, v1}, Landroid/os/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 1849
-    .local v0, "currentUeMac":Ljava/lang/String;
-    const-string v1, "02:00:00:00:00:00"
+    .line 1816
+    .local v0, "soc_value":Ljava/lang/String;
+    const-string v2, "xring"
 
-    invoke-static {v0, v1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+    invoke-static {v2, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_0
+    if-eqz v2, :cond_0
+
+    .line 1817
+    const-string v2, "ro.miui.cust_variant"
+
+    invoke-static {v2, v1}, Landroid/os/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 1818
+    .local v1, "varintStr":Ljava/lang/String;
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    const-string v2, "cn"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    .line 1819
+    const-string v2, "updateWlanMacAddr: skip getMacAddress"
+
+    invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
+
+    .line 1820
+    return-void
+
+    .line 1824
+    .end local v1    # "varintStr":Ljava/lang/String;
+    :cond_0
+    invoke-virtual {p1}, Landroid/net/wifi/WifiInfo;->getMacAddress()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 1825
+    .local v1, "currentUeMac":Ljava/lang/String;
+    const-string v2, "02:00:00:00:00:00"
+
+    invoke-static {v1, v2}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
 
     goto :goto_0
 
-    .line 1853
-    :cond_0
-    sget-object v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiUeMac:Ljava/lang/String;
-
-    invoke-static {v1, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
-    .line 1854
-    sput-object v0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiUeMac:Ljava/lang/String;
-
-    .line 1855
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v2, "updateWlanMacAddrByIfName mWifiUeMac: "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
+    .line 1828
+    :cond_1
     sget-object v2, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiUeMac:Ljava/lang/String;
 
-    invoke-direct {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    .line 1829
+    sput-object v1, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiUeMac:Ljava/lang/String;
+
+    .line 1830
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "updateWlanMacAddr mWifiUeMac: "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    sget-object v3, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiUeMac:Ljava/lang/String;
 
-    move-result-object v1
+    invoke-direct {p0, v3}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->maskString(Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v3
 
-    move-result-object v1
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
+    move-result-object v2
 
-    .line 1857
-    :cond_1
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
+
+    .line 1833
+    .end local v0    # "soc_value":Ljava/lang/String;
+    .end local v1    # "currentUeMac":Ljava/lang/String;
+    :cond_2
     :goto_0
     return-void
 .end method
@@ -7094,7 +6898,7 @@
 .method public getLastRssi()I
     .locals 1
 
-    .line 1773
+    .line 1738
     iget v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mLastRssi:I
 
     return v0
@@ -7103,7 +6907,7 @@
 .method public getWifiIfName()Ljava/lang/String;
     .locals 1
 
-    .line 1386
+    .line 1382
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
 
     if-eqz v0, :cond_1
@@ -7118,13 +6922,13 @@
 
     goto :goto_0
 
-    .line 1390
+    .line 1386
     :cond_0
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIfName:Ljava/lang/String;
 
     return-object v0
 
-    .line 1387
+    .line 1383
     :cond_1
     :goto_0
     const-string v0, "wlan0"
@@ -7686,7 +7490,7 @@
     .param p1, "simIdx"    # I
     .param p2, "intRadioState"    # I
 
-    .line 556
+    .line 552
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7707,25 +7511,25 @@
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 557
+    .line 553
     iput p2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mRadioState:I
 
-    .line 558
+    .line 554
     const/4 v0, 0x2
 
     if-eq p2, v0, :cond_3
 
-    .line 559
+    .line 555
     const-string v0, "send EVENT_RADIO_AVAILABLE"
 
     invoke-virtual {p0, v0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 560
+    .line 556
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->isEccInProgress()Z
 
     move-result v0
 
-    .line 562
+    .line 558
     .local v0, "isInEcc":Z
     const/4 v1, 0x1
 
@@ -7737,32 +7541,32 @@
 
     if-eqz v2, :cond_1
 
-    .line 564
+    .line 560
     :cond_0
     const-string v2, "Disable airplane mode if radio is on"
 
     invoke-virtual {p0, v2}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 565
+    .line 561
     const/4 v2, 0x0
 
     iput-boolean v2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsAirplaneModeOn:Z
 
-    .line 566
+    .line 562
     iput-boolean v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsAirplaneModeChange:Z
 
-    .line 569
+    .line 565
     :cond_1
     if-ne p2, v1, :cond_2
 
-    .line 570
+    .line 566
     invoke-direct {p0}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->getMwiRil()Lcom/mediatek/wfo/ril/MwiRIL;
 
     move-result-object v1
 
     invoke-virtual {v1}, Lcom/mediatek/wfo/ril/MwiRIL;->handleRadioProxyForRadioAvailable()V
 
-    .line 572
+    .line 568
     :cond_2
     const/16 v1, 0x3ed
 
@@ -7770,11 +7574,11 @@
 
     move-result-object v1
 
-    .line 573
+    .line 569
     .local v1, "msg":Landroid/os/Message;
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->sendMessage(Landroid/os/Message;)Z
 
-    .line 575
+    .line 571
     .end local v0    # "isInEcc":Z
     .end local v1    # "msg":Landroid/os/Message;
     :cond_3
@@ -7784,7 +7588,7 @@
 .method public isWifiConnected()Z
     .locals 1
 
-    .line 758
+    .line 754
     iget-boolean v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mIsWifiConnected:Z
 
     return v0
@@ -7793,7 +7597,7 @@
 .method public isWifiPdnExisted()Z
     .locals 3
 
-    .line 1730
+    .line 1695
     const/4 v0, 0x0
 
     .local v0, "i":I
@@ -7802,14 +7606,14 @@
 
     if-ge v0, v1, :cond_1
 
-    .line 1731
+    .line 1696
     iget-object v1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWifiPdnExisted:[Z
 
     aget-boolean v1, v1, v0
 
     if-eqz v1, :cond_0
 
-    .line 1732
+    .line 1697
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -7830,18 +7634,18 @@
 
     invoke-virtual {p0, v1}, Lcom/mediatek/wfo/impl/WifiPdnHandler;->log(Ljava/lang/String;)V
 
-    .line 1733
+    .line 1698
     const/4 v1, 0x1
 
     return v1
 
-    .line 1730
+    .line 1695
     :cond_0
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 1736
+    .line 1701
     .end local v0    # "i":I
     :cond_1
     const/4 v0, 0x0
@@ -7853,7 +7657,7 @@
     .locals 1
     .param p1, "s"    # Ljava/lang/String;
 
-    .line 1898
+    .line 1845
     sget-boolean v0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->USR_BUILD:Z
 
     if-eqz v0, :cond_0
@@ -7862,13 +7666,13 @@
 
     if-eqz v0, :cond_1
 
-    .line 1899
+    .line 1846
     :cond_0
     const-string v0, "WifiPdnHandler"
 
     invoke-static {v0, p1}, Landroid/telephony/Rlog;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1901
+    .line 1848
     :cond_1
     return-void
 .end method
@@ -7878,10 +7682,10 @@
     .param p1, "activeModemCount"    # I
     .param p2, "mwiRil"    # [Lcom/mediatek/wfo/ril/MwiRIL;
 
-    .line 697
+    .line 693
     iput-object p2, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mMwiRil:[Lcom/mediatek/wfo/ril/MwiRIL;
 
-    .line 698
+    .line 694
     const/16 v0, 0x3f7
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -7892,25 +7696,25 @@
 
     move-result-object v0
 
-    .line 699
+    .line 695
     .local v0, "msg":Landroid/os/Message;
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 700
+    .line 696
     return-void
 .end method
 
 .method public registerTetheringEventCallback()V
     .locals 3
 
-    .line 1810
+    .line 1775
     new-instance v0, Landroid/os/Handler;
 
     invoke-direct {v0}, Landroid/os/Handler;-><init>()V
 
     iput-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mTetheringEventHandler:Landroid/os/Handler;
 
-    .line 1811
+    .line 1776
     iget-object v0, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mTetheringManager:Landroid/net/TetheringManager;
 
     new-instance v1, Landroid/os/HandlerExecutor;
@@ -7923,7 +7727,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/net/TetheringManager;->registerTetheringEventCallback(Ljava/util/concurrent/Executor;Landroid/net/TetheringManager$TetheringEventCallback;)V
 
-    .line 1812
+    .line 1777
     return-void
 .end method
 
@@ -7931,9 +7735,9 @@
     .locals 0
     .param p1, "wfcHandler"    # Lcom/mediatek/wfo/impl/WfcHandler;
 
-    .line 1904
+    .line 1851
     iput-object p1, p0, Lcom/mediatek/wfo/impl/WifiPdnHandler;->mWfcHandler:Lcom/mediatek/wfo/impl/WfcHandler;
 
-    .line 1905
+    .line 1852
     return-void
 .end method

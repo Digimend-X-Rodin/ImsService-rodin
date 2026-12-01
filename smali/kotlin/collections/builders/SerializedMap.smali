@@ -40,7 +40,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -82,7 +82,7 @@
 .method public constructor <init>()V
     .locals 1
 
-    .line 714
+    .line 718
     invoke-static {}, Lkotlin/collections/MapsKt;->emptyMap()Ljava/util/Map;
 
     move-result-object v0
@@ -107,20 +107,20 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 710
+    .line 714
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 711
+    .line 715
     iput-object p1, p0, Lkotlin/collections/builders/SerializedMap;->map:Ljava/util/Map;
 
-    .line 710
+    .line 714
     return-void
 .end method
 
 .method private final readResolve()Ljava/lang/Object;
     .locals 1
 
-    .line 741
+    .line 745
     iget-object v0, p0, Lkotlin/collections/builders/SerializedMap;->map:Ljava/util/Map;
 
     return-object v0
@@ -136,25 +136,25 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 726
+    .line 730
     invoke-interface {p1}, Ljava/io/ObjectInput;->readByte()B
 
     move-result v0
 
-    .line 727
+    .line 731
     .local v0, "flags":I
     if-nez v0, :cond_2
 
-    .line 730
+    .line 734
     invoke-interface {p1}, Ljava/io/ObjectInput;->readInt()I
 
     move-result v1
 
-    .line 731
+    .line 735
     .local v1, "size":I
     if-ltz v1, :cond_1
 
-    .line 732
+    .line 736
     invoke-static {v1}, Lkotlin/collections/MapsKt;->createMapBuilder(I)Ljava/util/Map;
 
     move-result-object v2
@@ -164,7 +164,7 @@
     .local v3, "$this$readExternal_u24lambda_u241":Ljava/util/Map;
     const/4 v4, 0x0
 
-    .line 733
+    .line 737
     .local v4, "$i$a$-buildMap-SerializedMap$readExternal$1":I
     const/4 v5, 0x0
 
@@ -176,26 +176,26 @@
     .local v6, "it":I
     const/4 v7, 0x0
 
-    .line 734
+    .line 738
     .local v7, "$i$a$-repeat-SerializedMap$readExternal$1$1":I
     invoke-interface {p1}, Ljava/io/ObjectInput;->readObject()Ljava/lang/Object;
 
     move-result-object v8
 
-    .line 735
+    .line 739
     .local v8, "key":Ljava/lang/Object;
     invoke-interface {p1}, Ljava/io/ObjectInput;->readObject()Ljava/lang/Object;
 
     move-result-object v9
 
-    .line 736
+    .line 740
     .local v9, "value":Ljava/lang/Object;
     invoke-interface {v3, v8, v9}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 737
+    .line 741
     nop
 
-    .line 733
+    .line 737
     .end local v6    # "it":I
     .end local v7    # "$i$a$-repeat-SerializedMap$readExternal$1$1":I
     .end local v8    # "key":Ljava/lang/Object;
@@ -204,11 +204,11 @@
 
     goto :goto_0
 
-    .line 738
+    .line 742
     :cond_0
     nop
 
-    .line 732
+    .line 736
     .end local v3    # "$this$readExternal_u24lambda_u241":Ljava/util/Map;
     .end local v4    # "$i$a$-buildMap-SerializedMap$readExternal$1":I
     invoke-static {v2}, Lkotlin/collections/MapsKt;->build(Ljava/util/Map;)Ljava/util/Map;
@@ -217,10 +217,10 @@
 
     iput-object v2, p0, Lkotlin/collections/builders/SerializedMap;->map:Ljava/util/Map;
 
-    .line 739
+    .line 743
     return-void
 
-    .line 731
+    .line 735
     :cond_1
     new-instance v2, Ljava/io/InvalidObjectException;
 
@@ -252,7 +252,7 @@
 
     throw v2
 
-    .line 728
+    .line 732
     .end local v1    # "size":I
     :cond_2
     new-instance v1, Ljava/io/InvalidObjectException;
@@ -288,12 +288,12 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 717
+    .line 721
     const/4 v0, 0x0
 
     invoke-interface {p1, v0}, Ljava/io/ObjectOutput;->writeByte(I)V
 
-    .line 718
+    .line 722
     iget-object v0, p0, Lkotlin/collections/builders/SerializedMap;->map:Ljava/util/Map;
 
     invoke-interface {v0}, Ljava/util/Map;->size()I
@@ -302,7 +302,7 @@
 
     invoke-interface {p1, v0}, Ljava/io/ObjectOutput;->writeInt(I)V
 
-    .line 719
+    .line 723
     iget-object v0, p0, Lkotlin/collections/builders/SerializedMap;->map:Ljava/util/Map;
 
     invoke-interface {v0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
@@ -326,7 +326,7 @@
 
     check-cast v1, Ljava/util/Map$Entry;
 
-    .line 720
+    .line 724
     .local v1, "entry":Ljava/util/Map$Entry;
     invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
@@ -334,7 +334,7 @@
 
     invoke-interface {p1, v2}, Ljava/io/ObjectOutput;->writeObject(Ljava/lang/Object;)V
 
-    .line 721
+    .line 725
     invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v2
@@ -344,7 +344,7 @@
     .end local v1    # "entry":Ljava/util/Map$Entry;
     goto :goto_0
 
-    .line 723
+    .line 727
     :cond_0
     return-void
 .end method

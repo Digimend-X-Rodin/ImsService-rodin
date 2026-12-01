@@ -46,7 +46,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -59,7 +59,7 @@
     .param p0, "$this$toString_u2dJSWoG40"    # J
     .param p2, "radix"    # I
 
-    .line 48
+    .line 44
     invoke-static {p2}, Lkotlin/text/CharsKt;->checkRadix(I)I
 
     move-result v0
@@ -76,7 +76,7 @@
     .param p0, "$this$toString_u2dLxnNnR4"    # B
     .param p1, "radix"    # I
 
-    .line 18
+    .line 17
     and-int/lit16 v0, p0, 0xff
 
     invoke-static {p1}, Lkotlin/text/CharsKt;->checkRadix(I)I
@@ -99,7 +99,7 @@
     .param p0, "$this$toString_u2dV7xB4Y4"    # I
     .param p1, "radix"    # I
 
-    .line 39
+    .line 36
     invoke-static {p1}, Lkotlin/text/CharsKt;->checkRadix(I)I
 
     move-result v0
@@ -122,7 +122,7 @@
     .param p0, "$this$toString_u2dolVBNx4"    # S
     .param p1, "radix"    # I
 
-    .line 28
+    .line 26
     const v0, 0xffff
 
     and-int/2addr v0, p0
@@ -150,7 +150,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 57
+    .line 52
     invoke-static {p0}, Lkotlin/text/UStringsKt;->toUByteOrNull(Ljava/lang/String;)Lkotlin/UByte;
 
     move-result-object v0
@@ -182,7 +182,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 66
+    .line 60
     invoke-static {p0, p1}, Lkotlin/text/UStringsKt;->toUByteOrNull(Ljava/lang/String;I)Lkotlin/UByte;
 
     move-result-object v0
@@ -213,7 +213,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 130
+    .line 117
     const/16 v0, 0xa
 
     invoke-static {p0, v0}, Lkotlin/text/UStringsKt;->toUByteOrNull(Ljava/lang/String;I)Lkotlin/UByte;
@@ -232,7 +232,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 141
+    .line 127
     invoke-static {p0, p1}, Lkotlin/text/UStringsKt;->toUIntOrNull(Ljava/lang/String;I)Lkotlin/UInt;
 
     move-result-object v0
@@ -245,7 +245,7 @@
 
     move-result v0
 
-    .line 142
+    .line 128
     .local v0, "int":I
     const/16 v2, 0xff
 
@@ -261,7 +261,7 @@
 
     return-object v1
 
-    .line 143
+    .line 129
     :cond_0
     int-to-byte v1, v0
 
@@ -275,7 +275,7 @@
 
     return-object v1
 
-    .line 141
+    .line 127
     .end local v0    # "int":I
     :cond_1
     return-object v1
@@ -289,7 +289,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 92
+    .line 83
     invoke-static {p0}, Lkotlin/text/UStringsKt;->toUIntOrNull(Ljava/lang/String;)Lkotlin/UInt;
 
     move-result-object v0
@@ -321,7 +321,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 101
+    .line 91
     invoke-static {p0, p1}, Lkotlin/text/UStringsKt;->toUIntOrNull(Ljava/lang/String;I)Lkotlin/UInt;
 
     move-result-object v0
@@ -352,7 +352,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 174
+    .line 157
     const/16 v0, 0xa
 
     invoke-static {p0, v0}, Lkotlin/text/UStringsKt;->toUIntOrNull(Ljava/lang/String;I)Lkotlin/UInt;
@@ -371,15 +371,15 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 185
+    .line 167
     invoke-static {p1}, Lkotlin/text/CharsKt;->checkRadix(I)I
 
-    .line 187
+    .line 169
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
     move-result v0
 
-    .line 188
+    .line 170
     .local v0, "length":I
     const/4 v1, 0x0
 
@@ -387,15 +387,15 @@
 
     return-object v1
 
-    .line 190
+    .line 172
     :cond_0
     const/4 v2, -0x1
 
-    .line 191
+    .line 173
     .local v2, "limit":I
     const/4 v3, 0x0
 
-    .line 193
+    .line 175
     .local v3, "start":I
     const/4 v4, 0x0
 
@@ -403,7 +403,7 @@
 
     move-result v4
 
-    .line 194
+    .line 176
     .local v4, "firstChar":C
     const/16 v5, 0x30
 
@@ -413,7 +413,7 @@
 
     if-gez v5, :cond_3
 
-    .line 195
+    .line 177
     const/4 v5, 0x1
 
     if-eq v0, v5, :cond_2
@@ -424,40 +424,40 @@
 
     goto :goto_0
 
-    .line 196
+    .line 178
     :cond_1
     const/4 v3, 0x1
 
     goto :goto_1
 
-    .line 195
+    .line 177
     :cond_2
     :goto_0
     return-object v1
 
-    .line 198
+    .line 180
     :cond_3
     const/4 v3, 0x0
 
-    .line 201
+    .line 183
     :goto_1
     const v5, 0x71c71c7
 
-    .line 203
+    .line 185
     .local v5, "limitForMaxRadix":I
     move v6, v5
 
-    .line 204
+    .line 186
     .local v6, "limitBeforeMul":I
     invoke-static {p1}, Lkotlin/UInt;->constructor-impl(I)I
 
     move-result v7
 
-    .line 205
+    .line 187
     .local v7, "uradix":I
     const/4 v8, 0x0
 
-    .line 206
+    .line 188
     .local v8, "result":I
     move v9, v3
 
@@ -465,7 +465,7 @@
     :goto_2
     if-ge v9, v0, :cond_8
 
-    .line 207
+    .line 189
     invoke-virtual {p0, v9}, Ljava/lang/String;->charAt(I)C
 
     move-result v10
@@ -474,13 +474,13 @@
 
     move-result v10
 
-    .line 209
+    .line 191
     .local v10, "digit":I
     if-gez v10, :cond_4
 
     return-object v1
 
-    .line 210
+    .line 192
     :cond_4
     invoke-static {v8, v6}, Ljava/lang/Integer;->compareUnsigned(II)I
 
@@ -488,29 +488,29 @@
 
     if-lez v11, :cond_6
 
-    .line 211
+    .line 193
     if-ne v6, v5, :cond_5
 
-    .line 212
+    .line 194
     invoke-static {v2, v7}, Ljava/lang/Integer;->divideUnsigned(II)I
 
     move-result v6
 
-    .line 214
+    .line 196
     invoke-static {v8, v6}, Ljava/lang/Integer;->compareUnsigned(II)I
 
     move-result v11
 
     if-lez v11, :cond_6
 
-    .line 215
+    .line 197
     return-object v1
 
-    .line 218
+    .line 200
     :cond_5
     return-object v1
 
-    .line 222
+    .line 204
     :cond_6
     mul-int v11, v8, v7
 
@@ -518,10 +518,10 @@
 
     move-result v8
 
-    .line 224
+    .line 206
     move v11, v8
 
-    .line 225
+    .line 207
     .local v11, "beforeAdding":I
     invoke-static {v10}, Lkotlin/UInt;->constructor-impl(I)I
 
@@ -533,7 +533,7 @@
 
     move-result v8
 
-    .line 226
+    .line 208
     invoke-static {v8, v11}, Ljava/lang/Integer;->compareUnsigned(II)I
 
     move-result v12
@@ -542,7 +542,7 @@
 
     return-object v1
 
-    .line 206
+    .line 188
     .end local v10    # "digit":I
     .end local v11    # "beforeAdding":I
     :cond_7
@@ -550,7 +550,7 @@
 
     goto :goto_2
 
-    .line 229
+    .line 211
     .end local v9    # "i":I
     :cond_8
     invoke-static {v8}, Lkotlin/UInt;->box-impl(I)Lkotlin/UInt;
@@ -568,7 +568,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 109
+    .line 98
     invoke-static {p0}, Lkotlin/text/UStringsKt;->toULongOrNull(Ljava/lang/String;)Lkotlin/ULong;
 
     move-result-object v0
@@ -600,7 +600,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 118
+    .line 106
     invoke-static {p0, p1}, Lkotlin/text/UStringsKt;->toULongOrNull(Ljava/lang/String;I)Lkotlin/ULong;
 
     move-result-object v0
@@ -631,7 +631,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 238
+    .line 219
     const/16 v0, 0xa
 
     invoke-static {p0, v0}, Lkotlin/text/UStringsKt;->toULongOrNull(Ljava/lang/String;I)Lkotlin/ULong;
@@ -654,15 +654,15 @@
 
     invoke-static {v0, v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 249
+    .line 229
     invoke-static {v1}, Lkotlin/text/CharsKt;->checkRadix(I)I
 
-    .line 251
+    .line 231
     invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v2
 
-    .line 252
+    .line 232
     .local v2, "length":I
     const/4 v3, 0x0
 
@@ -670,15 +670,15 @@
 
     return-object v3
 
-    .line 254
+    .line 234
     :cond_0
     const-wide/16 v4, -0x1
 
-    .line 255
+    .line 235
     .local v4, "limit":J
     const/4 v6, 0x0
 
-    .line 257
+    .line 237
     .local v6, "start":I
     const/4 v7, 0x0
 
@@ -686,7 +686,7 @@
 
     move-result v7
 
-    .line 258
+    .line 238
     .local v7, "firstChar":C
     const/16 v8, 0x30
 
@@ -696,7 +696,7 @@
 
     if-gez v8, :cond_3
 
-    .line 259
+    .line 239
     const/4 v8, 0x1
 
     if-eq v2, v8, :cond_2
@@ -707,30 +707,30 @@
 
     goto :goto_0
 
-    .line 260
+    .line 240
     :cond_1
     const/4 v6, 0x1
 
     goto :goto_1
 
-    .line 259
+    .line 239
     :cond_2
     :goto_0
     return-object v3
 
-    .line 262
+    .line 242
     :cond_3
     const/4 v6, 0x0
 
-    .line 266
+    .line 246
     :goto_1
     const-wide v8, 0x71c71c71c71c71cL
 
-    .line 268
+    .line 248
     .local v8, "limitForMaxRadix":J
     move-wide v10, v8
 
-    .line 269
+    .line 249
     .local v10, "limitBeforeMul":J
     int-to-long v12, v1
 
@@ -738,11 +738,11 @@
 
     move-result-wide v12
 
-    .line 270
+    .line 250
     .local v12, "uradix":J
     const-wide/16 v14, 0x0
 
-    .line 271
+    .line 251
     .local v14, "result":J
     move/from16 v16, v6
 
@@ -756,7 +756,7 @@
     :goto_2
     if-ge v3, v2, :cond_8
 
-    .line 272
+    .line 252
     move/from16 v17, v2
 
     .end local v2    # "length":I
@@ -769,13 +769,13 @@
 
     move-result v2
 
-    .line 274
+    .line 254
     .local v2, "digit":I
     if-gez v2, :cond_4
 
     return-object v16
 
-    .line 275
+    .line 255
     :cond_4
     invoke-static {v14, v15, v10, v11}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
@@ -783,31 +783,31 @@
 
     if-lez v18, :cond_6
 
-    .line 276
+    .line 256
     cmp-long v18, v10, v8
 
     if-nez v18, :cond_5
 
-    .line 277
+    .line 257
     invoke-static {v4, v5, v12, v13}, Ljava/lang/Long;->divideUnsigned(JJ)J
 
     move-result-wide v10
 
-    .line 279
+    .line 259
     invoke-static {v14, v15, v10, v11}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
     move-result v18
 
     if-lez v18, :cond_6
 
-    .line 280
+    .line 260
     return-object v16
 
-    .line 283
+    .line 263
     :cond_5
     return-object v16
 
-    .line 287
+    .line 267
     :cond_6
     mul-long v18, v14, v12
 
@@ -815,10 +815,10 @@
 
     move-result-wide v14
 
-    .line 289
+    .line 269
     move-wide/from16 v18, v14
 
-    .line 290
+    .line 270
     .local v18, "beforeAdding":J
     invoke-static {v2}, Lkotlin/UInt;->constructor-impl(I)I
 
@@ -840,7 +840,7 @@
 
     move-result-wide v14
 
-    .line 291
+    .line 271
     move-wide/from16 v0, v18
 
     .end local v18    # "beforeAdding":J
@@ -853,7 +853,7 @@
 
     return-object v16
 
-    .line 271
+    .line 251
     .end local v0    # "beforeAdding":J
     .end local v2    # "digit":I
     :cond_7
@@ -867,7 +867,7 @@
 
     goto :goto_2
 
-    .line 294
+    .line 274
     .end local v3    # "i":I
     .end local v17    # "length":I
     .local v2, "length":I
@@ -887,7 +887,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 75
+    .line 68
     invoke-static {p0}, Lkotlin/text/UStringsKt;->toUShortOrNull(Ljava/lang/String;)Lkotlin/UShort;
 
     move-result-object v0
@@ -919,7 +919,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 84
+    .line 76
     invoke-static {p0, p1}, Lkotlin/text/UStringsKt;->toUShortOrNull(Ljava/lang/String;I)Lkotlin/UShort;
 
     move-result-object v0
@@ -950,7 +950,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 152
+    .line 137
     const/16 v0, 0xa
 
     invoke-static {p0, v0}, Lkotlin/text/UStringsKt;->toUShortOrNull(Ljava/lang/String;I)Lkotlin/UShort;
@@ -969,7 +969,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 163
+    .line 147
     invoke-static {p0, p1}, Lkotlin/text/UStringsKt;->toUIntOrNull(Ljava/lang/String;I)Lkotlin/UInt;
 
     move-result-object v0
@@ -982,7 +982,7 @@
 
     move-result v0
 
-    .line 164
+    .line 148
     .local v0, "int":I
     const v2, 0xffff
 
@@ -998,7 +998,7 @@
 
     return-object v1
 
-    .line 165
+    .line 149
     :cond_0
     int-to-short v1, v0
 
@@ -1012,7 +1012,7 @@
 
     return-object v1
 
-    .line 163
+    .line 147
     .end local v0    # "int":I
     :cond_1
     return-object v1

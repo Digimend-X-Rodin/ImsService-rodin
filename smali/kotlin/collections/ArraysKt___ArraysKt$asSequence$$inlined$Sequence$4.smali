@@ -26,7 +26,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nSequences.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Sequences.kt\nkotlin/sequences/SequencesKt__SequencesKt$Sequence$1\n+ 2 _Arrays.kt\nkotlin/collections/ArraysKt___ArraysKt\n*L\n1#1,22:1\n24126#2:23\n*E\n"
+    value = "SMAP\nSequences.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Sequences.kt\nkotlin/sequences/SequencesKt__SequencesKt$Sequence$1\n+ 2 _Arrays.kt\nkotlin/collections/ArraysKt___ArraysKt\n*L\n1#1,731:1\n24914#2:732\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -43,7 +43,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -60,7 +60,7 @@
 
     iput-object p1, p0, Lkotlin/collections/ArraysKt___ArraysKt$asSequence$$inlined$Sequence$4;->$this_asSequence$inlined:[I
 
-    .line 21
+    .line 22
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -79,10 +79,10 @@
         }
     .end annotation
 
-    .line 22
+    .line 23
     const/4 v0, 0x0
 
-    .line 23
+    .line 732
     .local v0, "$i$a$-Sequence-ArraysKt___ArraysKt$asSequence$4":I
     iget-object v1, p0, Lkotlin/collections/ArraysKt___ArraysKt$asSequence$$inlined$Sequence$4;->$this_asSequence$inlined:[I
 
@@ -92,7 +92,7 @@
 
     check-cast v1, Ljava/util/Iterator;
 
-    .line 22
+    .line 23
     .end local v0    # "$i$a$-Sequence-ArraysKt___ArraysKt$asSequence$4":I
     return-object v1
 .end method

@@ -29,7 +29,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nAbstractMap.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AbstractMap.kt\nkotlin/collections/AbstractMap\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,153:1\n1755#2,3:154\n1734#2,3:157\n295#2,2:160\n*S KotlinDebug\n*F\n+ 1 AbstractMap.kt\nkotlin/collections/AbstractMap\n*L\n28#1:154,3\n60#1:157,3\n141#1:160,2\n*E\n"
+    value = "SMAP\nAbstractMap.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AbstractMap.kt\nkotlin/collections/AbstractMap\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,153:1\n1761#2,3:154\n1740#2,3:157\n295#2,2:160\n*S KotlinDebug\n*F\n+ 1 AbstractMap.kt\nkotlin/collections/AbstractMap\n*L\n28#1:154,3\n60#1:157,3\n141#1:160,2\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -85,7 +85,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -117,16 +117,6 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$cSMFTgBg7SSFWfeB-xmWIbM6cdo(Lkotlin/collections/AbstractMap;Ljava/util/Map$Entry;)Ljava/lang/CharSequence;
-    .locals 0
-
-    invoke-static {p0, p1}, Lkotlin/collections/AbstractMap;->toString$lambda$2(Lkotlin/collections/AbstractMap;Ljava/util/Map$Entry;)Ljava/lang/CharSequence;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
 .method static constructor <clinit>()V
     .locals 2
 
@@ -301,7 +291,7 @@
     return-object v0
 .end method
 
-.method private static final toString$lambda$2(Lkotlin/collections/AbstractMap;Ljava/util/Map$Entry;)Ljava/lang/CharSequence;
+.method static final toString$lambda$2(Lkotlin/collections/AbstractMap;Ljava/util/Map$Entry;)Ljava/lang/CharSequence;
     .locals 1
     .param p0, "this$0"    # Lkotlin/collections/AbstractMap;
     .param p1, "it"    # Ljava/util/Map$Entry;
@@ -704,6 +694,14 @@
 .end method
 
 .method public abstract getEntries()Ljava/util/Set;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Set<",
+            "Ljava/util/Map$Entry<",
+            "TK;TV;>;>;"
+        }
+    .end annotation
 .end method
 
 .method public getKeys()Ljava/util/Set;
@@ -937,9 +935,9 @@
 
     check-cast v4, Ljava/lang/CharSequence;
 
-    new-instance v7, Lkotlin/collections/AbstractMap$$ExternalSyntheticLambda0;
+    new-instance v7, Lkotlin/collections/AbstractMap$$0;
 
-    invoke-direct {v7, p0}, Lkotlin/collections/AbstractMap$$ExternalSyntheticLambda0;-><init>(Lkotlin/collections/AbstractMap;)V
+    invoke-direct {v7, p0}, Lkotlin/collections/AbstractMap$$0;-><init>(Lkotlin/collections/AbstractMap;)V
 
     const/16 v8, 0x18
 

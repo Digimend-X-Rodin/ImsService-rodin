@@ -42,7 +42,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -56,16 +56,6 @@
 
 
 # direct methods
-.method public static synthetic $r8$lambda$7_ZSZkpjYYSArLmwZ5AQLW4p4EQ(Lkotlin/time/AbstractLongTimeSource;)J
-    .locals 2
-
-    invoke-static {p0}, Lkotlin/time/AbstractLongTimeSource;->zero_delegate$lambda$0(Lkotlin/time/AbstractLongTimeSource;)J
-
-    move-result-wide v0
-
-    return-wide v0
-.end method
-
 .method public constructor <init>(Lkotlin/time/DurationUnit;)V
     .locals 1
     .param p1, "unit"    # Lkotlin/time/DurationUnit;
@@ -80,9 +70,9 @@
     iput-object p1, p0, Lkotlin/time/AbstractLongTimeSource;->unit:Lkotlin/time/DurationUnit;
 
     .line 40
-    new-instance v0, Lkotlin/time/AbstractLongTimeSource$$ExternalSyntheticLambda0;
+    new-instance v0, Lkotlin/time/AbstractLongTimeSource$$0;
 
-    invoke-direct {v0, p0}, Lkotlin/time/AbstractLongTimeSource$$ExternalSyntheticLambda0;-><init>(Lkotlin/time/AbstractLongTimeSource;)V
+    invoke-direct {v0, p0}, Lkotlin/time/AbstractLongTimeSource$$0;-><init>(Lkotlin/time/AbstractLongTimeSource;)V
 
     invoke-static {v0}, Lkotlin/LazyKt;->lazy(Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
 
@@ -142,7 +132,7 @@
     return-wide v0
 .end method
 
-.method private static final zero_delegate$lambda$0(Lkotlin/time/AbstractLongTimeSource;)J
+.method static final zero_delegate$lambda$0(Lkotlin/time/AbstractLongTimeSource;)J
     .locals 2
     .param p0, "this$0"    # Lkotlin/time/AbstractLongTimeSource;
 

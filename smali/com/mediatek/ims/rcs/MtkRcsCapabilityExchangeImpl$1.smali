@@ -46,11 +46,15 @@
     .param p1, "details"    # Landroid/telephony/ims/SipDetails;
 
     .line 197
+    nop
+
+    .line 203
+    iget-object v0, p0, Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl$1;->this$0:Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl;
+
+    .line 197
     if-nez p1, :cond_0
 
     .line 198
-    iget-object v0, p0, Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl$1;->this$0:Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl;
-
     const-string v1, "details is null"
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl;->-$$Nest$mlogE(Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl;Ljava/lang/String;)V
@@ -61,8 +65,6 @@
     .line 203
     :cond_0
     :try_start_0
-    iget-object v0, p0, Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl$1;->this$0:Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl;
-
     invoke-static {v0}, Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl;->-$$Nest$fgetmCapEventListener(Lcom/mediatek/ims/rcs/MtkRcsCapabilityExchangeImpl;)Landroid/telephony/ims/stub/CapabilityExchangeEventListener;
 
     move-result-object v0

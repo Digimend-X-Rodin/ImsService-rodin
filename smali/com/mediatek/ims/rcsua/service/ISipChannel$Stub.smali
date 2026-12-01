@@ -105,7 +105,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 5
+    .locals 4
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -117,159 +117,147 @@
     .end annotation
 
     .line 68
-    const-string v0, "com.mediatek.ims.rcsua.service.ISipChannel"
+    const/4 v0, 0x1
+
+    if-lt p1, v0, :cond_0
+
+    const v1, 0xffffff
+
+    if-gt p1, v1, :cond_0
 
     .line 69
-    .local v0, "descriptor":Ljava/lang/String;
-    const/4 v1, 0x1
+    const-string v1, "com.mediatek.ims.rcsua.service.ISipChannel"
 
-    if-lt p1, v1, :cond_0
+    invoke-virtual {p2, v1}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
-    const v2, 0xffffff
-
-    if-gt p1, v2, :cond_0
-
-    .line 70
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 72
+    .line 71
     :cond_0
-    const v2, 0x5f4e5446
-
-    if-ne p1, v2, :cond_1
-
-    .line 73
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 74
-    return v1
-
-    .line 76
-    :cond_1
     packed-switch p1, :pswitch_data_0
 
-    .line 125
+    .line 120
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
-    move-result v1
+    move-result v0
 
-    return v1
+    return v0
 
-    .line 118
+    .line 113
     :pswitch_0
     invoke-virtual {p0}, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub;->readConfiguration()Lcom/mediatek/ims/rcsua/Configuration;
 
-    move-result-object v2
+    move-result-object v1
 
-    .line 119
-    .local v2, "_result":Lcom/mediatek/ims/rcsua/Configuration;
+    .line 114
+    .local v1, "_result":Lcom/mediatek/ims/rcsua/Configuration;
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 120
-    invoke-static {p3, v2, v1}, Lcom/mediatek/ims/rcsua/service/ISipChannel$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
+    .line 115
+    invoke-static {p3, v1, v0}, Lcom/mediatek/ims/rcsua/service/ISipChannel$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
 
-    .line 121
+    .line 116
     goto :goto_0
 
-    .line 111
-    .end local v2    # "_result":Lcom/mediatek/ims/rcsua/Configuration;
+    .line 106
+    .end local v1    # "_result":Lcom/mediatek/ims/rcsua/Configuration;
     :pswitch_1
     invoke-virtual {p0}, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub;->isAvailable()Z
 
-    move-result v2
+    move-result v1
 
-    .line 112
-    .local v2, "_result":Z
+    .line 107
+    .local v1, "_result":Z
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 113
-    invoke-virtual {p3, v2}, Landroid/os/Parcel;->writeInt(I)V
+    .line 108
+    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 114
+    .line 109
     goto :goto_0
 
-    .line 103
-    .end local v2    # "_result":Z
+    .line 98
+    .end local v1    # "_result":Z
     :pswitch_2
+    new-instance v1, Lcom/mediatek/ims/rcsua/service/RcsUaException;
+
+    invoke-direct {v1}, Lcom/mediatek/ims/rcsua/service/RcsUaException;-><init>()V
+
+    .line 99
+    .local v1, "_arg0":Lcom/mediatek/ims/rcsua/service/RcsUaException;
+    invoke-virtual {p0, v1}, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub;->close(Lcom/mediatek/ims/rcsua/service/RcsUaException;)V
+
+    .line 100
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    .line 101
+    invoke-static {p3, v1, v0}, Lcom/mediatek/ims/rcsua/service/ISipChannel$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
+
+    .line 102
+    goto :goto_0
+
+    .line 88
+    .end local v1    # "_arg0":Lcom/mediatek/ims/rcsua/service/RcsUaException;
+    :pswitch_3
+    invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
+
+    move-result-object v1
+
+    .line 90
+    .local v1, "_arg0":[B
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 91
+    .local v2, "_arg1":Ljava/lang/String;
+    invoke-virtual {p0, v1, v2}, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub;->sendMessageAsync([BLjava/lang/String;)V
+
+    .line 92
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    .line 93
+    goto :goto_0
+
+    .line 76
+    .end local v1    # "_arg0":[B
+    .end local v2    # "_arg1":Ljava/lang/String;
+    :pswitch_4
+    invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
+
+    move-result-object v1
+
+    .line 78
+    .restart local v1    # "_arg0":[B
     new-instance v2, Lcom/mediatek/ims/rcsua/service/RcsUaException;
 
     invoke-direct {v2}, Lcom/mediatek/ims/rcsua/service/RcsUaException;-><init>()V
 
-    .line 104
-    .local v2, "_arg0":Lcom/mediatek/ims/rcsua/service/RcsUaException;
-    invoke-virtual {p0, v2}, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub;->close(Lcom/mediatek/ims/rcsua/service/RcsUaException;)V
+    .line 79
+    .local v2, "_arg1":Lcom/mediatek/ims/rcsua/service/RcsUaException;
+    invoke-virtual {p0, v1, v2}, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub;->sendMessage([BLcom/mediatek/ims/rcsua/service/RcsUaException;)I
 
-    .line 105
+    move-result v3
+
+    .line 80
+    .local v3, "_result":I
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
-
-    .line 106
-    invoke-static {p3, v2, v1}, Lcom/mediatek/ims/rcsua/service/ISipChannel$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
-
-    .line 107
-    goto :goto_0
-
-    .line 93
-    .end local v2    # "_arg0":Lcom/mediatek/ims/rcsua/service/RcsUaException;
-    :pswitch_3
-    invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
-
-    move-result-object v2
-
-    .line 95
-    .local v2, "_arg0":[B
-    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v3
-
-    .line 96
-    .local v3, "_arg1":Ljava/lang/String;
-    invoke-virtual {p0, v2, v3}, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub;->sendMessageAsync([BLjava/lang/String;)V
-
-    .line 97
-    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
-
-    .line 98
-    goto :goto_0
 
     .line 81
-    .end local v2    # "_arg0":[B
-    .end local v3    # "_arg1":Ljava/lang/String;
-    :pswitch_4
-    invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
+    invoke-virtual {p3, v3}, Landroid/os/Parcel;->writeInt(I)V
 
-    move-result-object v2
+    .line 82
+    invoke-static {p3, v2, v0}, Lcom/mediatek/ims/rcsua/service/ISipChannel$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
 
     .line 83
-    .restart local v2    # "_arg0":[B
-    new-instance v3, Lcom/mediatek/ims/rcsua/service/RcsUaException;
-
-    invoke-direct {v3}, Lcom/mediatek/ims/rcsua/service/RcsUaException;-><init>()V
-
-    .line 84
-    .local v3, "_arg1":Lcom/mediatek/ims/rcsua/service/RcsUaException;
-    invoke-virtual {p0, v2, v3}, Lcom/mediatek/ims/rcsua/service/ISipChannel$Stub;->sendMessage([BLcom/mediatek/ims/rcsua/service/RcsUaException;)I
-
-    move-result v4
-
-    .line 85
-    .local v4, "_result":I
-    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
-
-    .line 86
-    invoke-virtual {p3, v4}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 87
-    invoke-static {p3, v3, v1}, Lcom/mediatek/ims/rcsua/service/ISipChannel$_Parcel;->-$$Nest$smwriteTypedObject(Landroid/os/Parcel;Landroid/os/Parcelable;I)V
-
-    .line 88
     nop
 
-    .line 128
-    .end local v2    # "_arg0":[B
-    .end local v3    # "_arg1":Lcom/mediatek/ims/rcsua/service/RcsUaException;
-    .end local v4    # "_result":I
+    .line 123
+    .end local v1    # "_arg0":[B
+    .end local v2    # "_arg1":Lcom/mediatek/ims/rcsua/service/RcsUaException;
+    .end local v3    # "_result":I
     :goto_0
-    return v1
+    return v0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

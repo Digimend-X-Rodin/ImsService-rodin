@@ -21,7 +21,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    .line 50
+    .line 43
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -40,7 +40,7 @@
         }
     .end annotation
 
-    .line 58
+    .line 51
     .local p1, "list":Ljava/util/List;, "Ljava/util/List<Landroid/telephony/ims/ImsExternalCallState;>;"
     return-void
 .end method

@@ -34,7 +34,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nListBuilder.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ListBuilder.kt\nkotlin/collections/builders/ListBuilder\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,718:1\n1#2:719\n*E\n"
+    value = "SMAP\nListBuilder.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ListBuilder.kt\nkotlin/collections/builders/ListBuilder\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,722:1\n1#2:723\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -131,7 +131,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -170,7 +170,7 @@
 
     sput-object v0, Lkotlin/collections/builders/ListBuilder;->Companion:Lkotlin/collections/builders/ListBuilder$Companion;
 
-    .line 18
+    .line 20
     new-instance v0, Lkotlin/collections/builders/ListBuilder;
 
     const/4 v1, 0x0
@@ -179,11 +179,11 @@
 
     move-object v1, v0
 
-    .line 719
+    .line 723
     .local v1, "it":Lkotlin/collections/builders/ListBuilder;
     const/4 v2, 0x0
 
-    .line 18
+    .line 20
     .local v2, "$i$a$-also-ListBuilder$Companion$Empty$1":I
     const/4 v3, 0x1
 
@@ -214,24 +214,24 @@
     .locals 1
     .param p1, "initialCapacity"    # I
 
-    .line 12
+    .line 14
     invoke-direct {p0}, Lkotlin/collections/AbstractMutableList;-><init>()V
 
-    .line 13
+    .line 15
     invoke-static {p1}, Lkotlin/collections/builders/ListBuilderKt;->arrayOfUninitializedElements(I)[Ljava/lang/Object;
 
     move-result-object v0
 
     iput-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
-    .line 12
+    .line 14
     return-void
 .end method
 
 .method public synthetic constructor <init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
-    .line 12
+    .line 14
     and-int/lit8 p2, p2, 0x1
 
     if-eqz p2, :cond_0
@@ -251,7 +251,7 @@
     .param p2, "elements"    # Ljava/util/Collection;
     .param p3, "n"    # I
 
-    .line 12
+    .line 14
     invoke-direct {p0, p1, p2, p3}, Lkotlin/collections/builders/ListBuilder;->addAllInternal(ILjava/util/Collection;I)V
 
     return-void
@@ -263,7 +263,7 @@
     .param p1, "i"    # I
     .param p2, "element"    # Ljava/lang/Object;
 
-    .line 12
+    .line 14
     invoke-direct {p0, p1, p2}, Lkotlin/collections/builders/ListBuilder;->addAtInternal(ILjava/lang/Object;)V
 
     return-void
@@ -273,7 +273,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/collections/builders/ListBuilder;
 
-    .line 12
+    .line 14
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     return-object v0
@@ -283,7 +283,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/collections/builders/ListBuilder;
 
-    .line 12
+    .line 14
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     return v0
@@ -293,7 +293,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/collections/builders/ListBuilder;
 
-    .line 12
+    .line 14
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->modCount:I
 
     return v0
@@ -303,7 +303,7 @@
     .locals 1
     .param p0, "$this"    # Lkotlin/collections/builders/ListBuilder;
 
-    .line 12
+    .line 14
     iget-boolean v0, p0, Lkotlin/collections/builders/ListBuilder;->isReadOnly:Z
 
     return v0
@@ -314,7 +314,7 @@
     .param p0, "$this"    # Lkotlin/collections/builders/ListBuilder;
     .param p1, "i"    # I
 
-    .line 12
+    .line 14
     invoke-direct {p0, p1}, Lkotlin/collections/builders/ListBuilder;->removeAtInternal(I)Ljava/lang/Object;
 
     move-result-object v0
@@ -328,7 +328,7 @@
     .param p1, "rangeOffset"    # I
     .param p2, "rangeLength"    # I
 
-    .line 12
+    .line 14
     invoke-direct {p0, p1, p2}, Lkotlin/collections/builders/ListBuilder;->removeRangeInternal(II)V
 
     return-void
@@ -342,7 +342,7 @@
     .param p3, "elements"    # Ljava/util/Collection;
     .param p4, "retain"    # Z
 
-    .line 12
+    .line 14
     invoke-direct {p0, p1, p2, p3, p4}, Lkotlin/collections/builders/ListBuilder;->retainOrRemoveAllInternal(IILjava/util/Collection;Z)I
 
     move-result v0
@@ -363,27 +363,27 @@
         }
     .end annotation
 
-    .line 205
+    .line 207
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->registerModification()V
 
-    .line 206
+    .line 208
     invoke-direct {p0, p1, p3}, Lkotlin/collections/builders/ListBuilder;->insertAtInternal(II)V
 
-    .line 207
+    .line 209
     const/4 v0, 0x0
 
-    .line 208
+    .line 210
     .local v0, "j":I
     invoke-interface {p2}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    .line 209
+    .line 211
     .local v1, "it":Ljava/util/Iterator;
     :goto_0
     if-ge v0, p3, :cond_0
 
-    .line 210
+    .line 212
     iget-object v2, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     add-int v3, p1, v0
@@ -394,12 +394,12 @@
 
     aput-object v4, v2, v3
 
-    .line 211
+    .line 213
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 213
+    .line 215
     :cond_0
     return-void
 .end method
@@ -414,35 +414,35 @@
         }
     .end annotation
 
-    .line 199
+    .line 201
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->registerModification()V
 
-    .line 200
+    .line 202
     const/4 v0, 0x1
 
     invoke-direct {p0, p1, v0}, Lkotlin/collections/builders/ListBuilder;->insertAtInternal(II)V
 
-    .line 201
+    .line 203
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     aput-object p2, v0, p1
 
-    .line 202
+    .line 204
     return-void
 .end method
 
 .method private final checkIsMutable()V
     .locals 1
 
-    .line 173
+    .line 175
     iget-boolean v0, p0, Lkotlin/collections/builders/ListBuilder;->isReadOnly:Z
 
     if-nez v0, :cond_0
 
-    .line 174
+    .line 176
     return-void
 
-    .line 173
+    .line 175
     :cond_0
     new-instance v0, Ljava/lang/UnsupportedOperationException;
 
@@ -462,7 +462,7 @@
         }
     .end annotation
 
-    .line 189
+    .line 191
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     const/4 v1, 0x0
@@ -480,17 +480,17 @@
     .locals 2
     .param p1, "minCapacity"    # I
 
-    .line 181
+    .line 183
     if-ltz p1, :cond_1
 
-    .line 182
+    .line 184
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     array-length v0, v0
 
     if-le p1, v0, :cond_0
 
-    .line 183
+    .line 185
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
@@ -501,7 +501,7 @@
 
     move-result v0
 
-    .line 184
+    .line 186
     .local v0, "newSize":I
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
@@ -511,12 +511,12 @@
 
     iput-object v1, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
-    .line 186
+    .line 188
     .end local v0    # "newSize":I
     :cond_0
     return-void
 
-    .line 181
+    .line 183
     :cond_1
     new-instance v0, Ljava/lang/OutOfMemoryError;
 
@@ -529,14 +529,14 @@
     .locals 1
     .param p1, "n"    # I
 
-    .line 177
+    .line 179
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     add-int/2addr v0, p1
 
     invoke-direct {p0, v0}, Lkotlin/collections/builders/ListBuilder;->ensureCapacityInternal(I)V
 
-    .line 178
+    .line 180
     return-void
 .end method
 
@@ -545,10 +545,10 @@
     .param p1, "i"    # I
     .param p2, "n"    # I
 
-    .line 193
+    .line 195
     invoke-direct {p0, p2}, Lkotlin/collections/builders/ListBuilder;->ensureExtraCapacity(I)V
 
-    .line 194
+    .line 196
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
@@ -559,28 +559,28 @@
 
     invoke-static {v0, v1, v3, p1, v2}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
-    .line 195
+    .line 197
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     add-int/2addr v0, p2
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
-    .line 196
+    .line 198
     return-void
 .end method
 
 .method private final registerModification()V
     .locals 1
 
-    .line 169
+    .line 171
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->modCount:I
 
     add-int/lit8 v0, v0, 0x1
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder;->modCount:I
 
-    .line 170
+    .line 172
     return-void
 .end method
 
@@ -593,15 +593,15 @@
         }
     .end annotation
 
-    .line 216
+    .line 218
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->registerModification()V
 
-    .line 217
+    .line 219
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     aget-object v0, v0, p1
 
-    .line 218
+    .line 220
     .local v0, "old":Ljava/lang/Object;
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
@@ -613,7 +613,7 @@
 
     invoke-static {v1, v2, p1, v3, v4}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
-    .line 219
+    .line 221
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     iget v2, p0, Lkotlin/collections/builders/ListBuilder;->length:I
@@ -622,14 +622,14 @@
 
     invoke-static {v1, v2}, Lkotlin/collections/builders/ListBuilderKt;->resetAt([Ljava/lang/Object;I)V
 
-    .line 220
+    .line 222
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     add-int/lit8 v1, v1, -0x1
 
     iput v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
-    .line 221
+    .line 223
     return-object v0
 .end method
 
@@ -638,12 +638,12 @@
     .param p1, "rangeOffset"    # I
     .param p2, "rangeLength"    # I
 
-    .line 225
+    .line 227
     if-lez p2, :cond_0
 
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->registerModification()V
 
-    .line 226
+    .line 228
     :cond_0
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
@@ -655,7 +655,7 @@
 
     invoke-static {v0, v1, p1, v2, v3}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
-    .line 227
+    .line 229
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
@@ -666,14 +666,14 @@
 
     invoke-static {v0, v1, v2}, Lkotlin/collections/builders/ListBuilderKt;->resetRange([Ljava/lang/Object;II)V
 
-    .line 228
+    .line 230
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     sub-int/2addr v0, p2
 
     iput v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
-    .line 229
+    .line 231
     return-void
 .end method
 
@@ -691,21 +691,25 @@
         }
     .end annotation
 
-    .line 233
+    .line 235
     const/4 v0, 0x0
 
-    .line 234
+    .line 236
     .local v0, "i":I
     const/4 v1, 0x0
 
-    .line 235
+    .line 237
     .local v1, "j":I
     :goto_0
-    if-ge v0, p2, :cond_1
+    nop
 
-    .line 236
+    .line 245
     iget-object v2, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
+    .line 237
+    if-ge v0, p2, :cond_1
+
+    .line 238
     add-int v3, p1, v0
 
     aget-object v2, v2, v3
@@ -716,7 +720,7 @@
 
     if-ne v2, p4, :cond_0
 
-    .line 237
+    .line 239
     iget-object v2, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     add-int/lit8 v3, v1, 0x1
@@ -743,7 +747,7 @@
 
     goto :goto_0
 
-    .line 239
+    .line 241
     .end local v3    # "j":I
     .end local v5    # "i":I
     .restart local v0    # "i":I
@@ -753,14 +757,12 @@
 
     goto :goto_0
 
-    .line 242
+    .line 244
     :cond_1
-    sub-int v2, p2, v1
+    sub-int v3, p2, v1
 
-    .line 243
-    .local v2, "removed":I
-    iget-object v3, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
-
+    .line 245
+    .local v3, "removed":I
     iget-object v4, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     add-int v5, p1, p2
@@ -769,45 +771,45 @@
 
     add-int v7, p1, v1
 
-    invoke-static {v3, v4, v7, v5, v6}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+    invoke-static {v2, v4, v7, v5, v6}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
 
-    .line 244
-    iget-object v3, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
+    .line 246
+    iget-object v2, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     iget v4, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
-    sub-int/2addr v4, v2
+    sub-int/2addr v4, v3
 
     iget v5, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
-    invoke-static {v3, v4, v5}, Lkotlin/collections/builders/ListBuilderKt;->resetRange([Ljava/lang/Object;II)V
+    invoke-static {v2, v4, v5}, Lkotlin/collections/builders/ListBuilderKt;->resetRange([Ljava/lang/Object;II)V
 
-    .line 245
-    if-lez v2, :cond_2
+    .line 247
+    if-lez v3, :cond_2
 
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->registerModification()V
 
-    .line 246
+    .line 248
     :cond_2
-    iget v3, p0, Lkotlin/collections/builders/ListBuilder;->length:I
+    iget v2, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
-    sub-int/2addr v3, v2
+    sub-int/2addr v2, v3
 
-    iput v3, p0, Lkotlin/collections/builders/ListBuilder;->length:I
+    iput v2, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
-    .line 247
-    return v2
+    .line 249
+    return v3
 .end method
 
 .method private final writeReplace()Ljava/lang/Object;
     .locals 3
 
-    .line 28
+    .line 30
     iget-boolean v0, p0, Lkotlin/collections/builders/ListBuilder;->isReadOnly:Z
 
     if-eqz v0, :cond_0
 
-    .line 29
+    .line 31
     new-instance v0, Lkotlin/collections/builders/SerializedCollection;
 
     move-object v1, p0
@@ -818,7 +820,7 @@
 
     invoke-direct {v0, v1, v2}, Lkotlin/collections/builders/SerializedCollection;-><init>(Ljava/util/Collection;I)V
 
-    .line 31
+    .line 33
     return-object v0
 
     :cond_0
@@ -843,20 +845,20 @@
         }
     .end annotation
 
-    .line 84
+    .line 86
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 85
+    .line 87
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-virtual {v0, p1, v1}, Lkotlin/collections/AbstractList$Companion;->checkPositionIndex$kotlin_stdlib(II)V
 
-    .line 86
+    .line 88
     invoke-direct {p0, p1, p2}, Lkotlin/collections/builders/ListBuilder;->addAtInternal(ILjava/lang/Object;)V
 
-    .line 87
+    .line 89
     return-void
 .end method
 
@@ -869,15 +871,15 @@
         }
     .end annotation
 
-    .line 78
+    .line 80
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 79
+    .line 81
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-direct {p0, v0, p1}, Lkotlin/collections/builders/ListBuilder;->addAtInternal(ILjava/lang/Object;)V
 
-    .line 80
+    .line 82
     const/4 v0, 0x1
 
     return v0
@@ -899,26 +901,26 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 97
+    .line 99
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 98
+    .line 100
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-virtual {v0, p1, v1}, Lkotlin/collections/AbstractList$Companion;->checkPositionIndex$kotlin_stdlib(II)V
 
-    .line 99
+    .line 101
     invoke-interface {p2}, Ljava/util/Collection;->size()I
 
     move-result v0
 
-    .line 100
+    .line 102
     .local v0, "n":I
     invoke-direct {p0, p1, p2, v0}, Lkotlin/collections/builders/ListBuilder;->addAllInternal(ILjava/util/Collection;I)V
 
-    .line 101
+    .line 103
     if-lez v0, :cond_0
 
     const/4 v1, 0x1
@@ -947,21 +949,21 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 90
+    .line 92
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 91
+    .line 93
     invoke-interface {p1}, Ljava/util/Collection;->size()I
 
     move-result v0
 
-    .line 92
+    .line 94
     .local v0, "n":I
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-direct {p0, v1, p1, v0}, Lkotlin/collections/builders/ListBuilder;->addAllInternal(ILjava/util/Collection;I)V
 
-    .line 93
+    .line 95
     if-lez v0, :cond_0
 
     const/4 v1, 0x1
@@ -985,15 +987,15 @@
         }
     .end annotation
 
-    .line 22
+    .line 24
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 23
+    .line 25
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lkotlin/collections/builders/ListBuilder;->isReadOnly:Z
 
-    .line 24
+    .line 26
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     if-lez v0, :cond_0
@@ -1016,17 +1018,17 @@
 .method public clear()V
     .locals 2
 
-    .line 105
+    .line 107
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 106
+    .line 108
     const/4 v0, 0x0
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-direct {p0, v0, v1}, Lkotlin/collections/builders/ListBuilder;->removeRangeInternal(II)V
 
-    .line 107
+    .line 109
     return-void
 .end method
 
@@ -1034,10 +1036,10 @@
     .locals 1
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 154
+    .line 156
     if-eq p1, p0, :cond_1
 
-    .line 155
+    .line 157
     instance-of v0, p1, Ljava/util/List;
 
     if-eqz v0, :cond_0
@@ -1063,7 +1065,7 @@
     :goto_0
     const/4 v0, 0x1
 
-    .line 154
+    .line 156
     :goto_1
     return v0
 .end method
@@ -1077,14 +1079,14 @@
         }
     .end annotation
 
-    .line 39
+    .line 41
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-virtual {v0, p1, v1}, Lkotlin/collections/AbstractList$Companion;->checkElementIndex$kotlin_stdlib(II)V
 
-    .line 40
+    .line 42
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     aget-object v0, v0, p1
@@ -1095,7 +1097,7 @@
 .method public getSize()I
     .locals 1
 
-    .line 34
+    .line 36
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     return v0
@@ -1104,7 +1106,7 @@
 .method public hashCode()I
     .locals 3
 
-    .line 159
+    .line 161
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     const/4 v1, 0x0
@@ -1122,17 +1124,17 @@
     .locals 2
     .param p1, "element"    # Ljava/lang/Object;
 
-    .line 52
+    .line 54
     const/4 v0, 0x0
 
-    .line 53
+    .line 55
     .local v0, "i":I
     :goto_0
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     if-ge v0, v1, :cond_1
 
-    .line 54
+    .line 56
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     aget-object v1, v1, v0
@@ -1145,13 +1147,13 @@
 
     return v0
 
-    .line 55
+    .line 57
     :cond_0
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 57
+    .line 59
     :cond_1
     const/4 v1, -0x1
 
@@ -1161,7 +1163,7 @@
 .method public isEmpty()Z
     .locals 1
 
-    .line 36
+    .line 38
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     if-nez v0, :cond_0
@@ -1187,7 +1189,7 @@
         }
     .end annotation
 
-    .line 69
+    .line 71
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Lkotlin/collections/builders/ListBuilder;->listIterator(I)Ljava/util/ListIterator;
@@ -1203,17 +1205,17 @@
     .locals 2
     .param p1, "element"    # Ljava/lang/Object;
 
-    .line 61
+    .line 63
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     add-int/lit8 v0, v0, -0x1
 
-    .line 62
+    .line 64
     .local v0, "i":I
     :goto_0
     if-ltz v0, :cond_1
 
-    .line 63
+    .line 65
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     aget-object v1, v1, v0
@@ -1226,13 +1228,13 @@
 
     return v0
 
-    .line 64
+    .line 66
     :cond_0
     add-int/lit8 v0, v0, -0x1
 
     goto :goto_0
 
-    .line 66
+    .line 68
     :cond_1
     const/4 v1, -0x1
 
@@ -1249,7 +1251,7 @@
         }
     .end annotation
 
-    .line 70
+    .line 72
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Lkotlin/collections/builders/ListBuilder;->listIterator(I)Ljava/util/ListIterator;
@@ -1270,14 +1272,14 @@
         }
     .end annotation
 
-    .line 73
+    .line 75
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-virtual {v0, p1, v1}, Lkotlin/collections/AbstractList$Companion;->checkPositionIndex$kotlin_stdlib(II)V
 
-    .line 74
+    .line 76
     new-instance v0, Lkotlin/collections/builders/ListBuilder$Itr;
 
     invoke-direct {v0, p0, p1}, Lkotlin/collections/builders/ListBuilder$Itr;-><init>(Lkotlin/collections/builders/ListBuilder;I)V
@@ -1291,21 +1293,21 @@
     .locals 2
     .param p1, "element"    # Ljava/lang/Object;
 
-    .line 116
+    .line 118
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 117
+    .line 119
     invoke-virtual {p0, p1}, Lkotlin/collections/builders/ListBuilder;->indexOf(Ljava/lang/Object;)I
 
     move-result v0
 
-    .line 118
+    .line 120
     .local v0, "i":I
     if-ltz v0, :cond_0
 
-    invoke-virtual {p0, v0}, Lkotlin/collections/builders/ListBuilder;->remove(I)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lkotlin/collections/builders/ListBuilder;->removeAt(I)Ljava/lang/Object;
 
-    .line 119
+    .line 121
     :cond_0
     if-ltz v0, :cond_1
 
@@ -1327,9 +1329,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -1337,10 +1337,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 123
+    .line 125
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 124
+    .line 126
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     const/4 v1, 0x0
@@ -1366,17 +1366,17 @@
         }
     .end annotation
 
-    .line 110
+    .line 112
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 111
+    .line 113
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-virtual {v0, p1, v1}, Lkotlin/collections/AbstractList$Companion;->checkElementIndex$kotlin_stdlib(II)V
 
-    .line 112
+    .line 114
     invoke-direct {p0, p1}, Lkotlin/collections/builders/ListBuilder;->removeAtInternal(I)Ljava/lang/Object;
 
     move-result-object v0
@@ -1391,9 +1391,7 @@
         value = {
             "(",
             "Ljava/util/Collection<",
-            "+",
-            "Ljava/lang/Object;",
-            ">;)Z"
+            "*>;)Z"
         }
     .end annotation
 
@@ -1401,10 +1399,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 128
+    .line 130
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 129
+    .line 131
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     const/4 v1, 0x0
@@ -1433,28 +1431,28 @@
         }
     .end annotation
 
-    .line 44
+    .line 46
     invoke-direct {p0}, Lkotlin/collections/builders/ListBuilder;->checkIsMutable()V
 
-    .line 45
+    .line 47
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-virtual {v0, p1, v1}, Lkotlin/collections/AbstractList$Companion;->checkElementIndex$kotlin_stdlib(II)V
 
-    .line 46
+    .line 48
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     aget-object v0, v0, p1
 
-    .line 47
+    .line 49
     .local v0, "old":Ljava/lang/Object;
     iget-object v1, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     aput-object p2, v1, p1
 
-    .line 48
+    .line 50
     return-object v0
 .end method
 
@@ -1470,14 +1468,14 @@
         }
     .end annotation
 
-    .line 133
+    .line 135
     sget-object v0, Lkotlin/collections/AbstractList;->Companion:Lkotlin/collections/AbstractList$Companion;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-virtual {v0, p1, p2, v1}, Lkotlin/collections/AbstractList$Companion;->checkRangeIndexes$kotlin_stdlib(III)V
 
-    .line 134
+    .line 136
     new-instance v2, Lkotlin/collections/builders/ListBuilder$BuilderSubList;
 
     iget-object v3, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
@@ -1502,7 +1500,7 @@
 .method public toArray()[Ljava/lang/Object;
     .locals 3
 
-    .line 150
+    .line 152
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     const/4 v1, 0x0
@@ -1531,25 +1529,27 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 139
+    .line 141
     array-length v0, p1
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
-    const/4 v2, 0x0
+    .line 145
+    iget-object v2, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
+
+    .line 141
+    const/4 v3, 0x0
 
     if-ge v0, v1, :cond_0
 
-    .line 140
-    iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
-
-    iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
+    .line 142
+    iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-static {v0, v2, v1, v3}, Ljava/util/Arrays;->copyOfRange([Ljava/lang/Object;IILjava/lang/Class;)[Ljava/lang/Object;
+    invoke-static {v2, v3, v0, v1}, Ljava/util/Arrays;->copyOfRange([Ljava/lang/Object;IILjava/lang/Class;)[Ljava/lang/Object;
 
     move-result-object v0
 
@@ -1559,15 +1559,13 @@
 
     return-object v0
 
-    .line 143
-    :cond_0
-    iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
-
-    iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I
-
-    invoke-static {v0, p1, v2, v2, v1}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
-
     .line 145
+    :cond_0
+    iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
+
+    invoke-static {v2, p1, v3, v3, v0}, Lkotlin/collections/ArraysKt;->copyInto([Ljava/lang/Object;[Ljava/lang/Object;III)[Ljava/lang/Object;
+
+    .line 147
     iget v0, p0, Lkotlin/collections/builders/ListBuilder;->length:I
 
     invoke-static {v0, p1}, Lkotlin/collections/CollectionsKt;->terminateCollectionToArray(I[Ljava/lang/Object;)[Ljava/lang/Object;
@@ -1580,7 +1578,7 @@
 .method public toString()Ljava/lang/String;
     .locals 4
 
-    .line 163
+    .line 165
     iget-object v0, p0, Lkotlin/collections/builders/ListBuilder;->backing:[Ljava/lang/Object;
 
     iget v1, p0, Lkotlin/collections/builders/ListBuilder;->length:I

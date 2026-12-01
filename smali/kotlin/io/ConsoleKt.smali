@@ -32,7 +32,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -339,7 +339,7 @@
 .method public static final readLine()Ljava/lang/String;
     .locals 4
 
-    .line 170
+    .line 173
     sget-object v0, Lkotlin/io/LineReader;->INSTANCE:Lkotlin/io/LineReader;
 
     sget-object v1, Ljava/lang/System;->in:Ljava/io/InputStream;

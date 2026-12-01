@@ -163,9 +163,9 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/MtkDynamicImsService$ImsEventCallbackExt$$ExternalSyntheticLambda0;
+    new-instance v2, Lcom/mediatek/ims/MtkDynamicImsService$ImsEventCallbackExt$$0;
 
-    invoke-direct {v2, p1}, Lcom/mediatek/ims/MtkDynamicImsService$ImsEventCallbackExt$$ExternalSyntheticLambda0;-><init>(I)V
+    invoke-direct {v2, p1}, Lcom/mediatek/ims/MtkDynamicImsService$ImsEventCallbackExt$$0;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -268,9 +268,9 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/mediatek/ims/MtkDynamicImsService$ImsEventCallbackExt$$ExternalSyntheticLambda1;
+    new-instance v2, Lcom/mediatek/ims/MtkDynamicImsService$ImsEventCallbackExt$$1;
 
-    invoke-direct {v2, p1}, Lcom/mediatek/ims/MtkDynamicImsService$ImsEventCallbackExt$$ExternalSyntheticLambda1;-><init>(I)V
+    invoke-direct {v2, p1}, Lcom/mediatek/ims/MtkDynamicImsService$ImsEventCallbackExt$$1;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

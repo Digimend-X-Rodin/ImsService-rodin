@@ -29,7 +29,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -53,15 +53,15 @@
     .param p3, "last"    # J
     .param p5, "step"    # J
 
-    .line 63
+    .line 64
     invoke-direct {p0}, Lkotlin/collections/LongIterator;-><init>()V
 
     iput-wide p5, p0, Lkotlin/ranges/LongProgressionIterator;->step:J
 
-    .line 64
+    .line 65
     iput-wide p3, p0, Lkotlin/ranges/LongProgressionIterator;->finalElement:J
 
-    .line 65
+    .line 66
     iget-wide v0, p0, Lkotlin/ranges/LongProgressionIterator;->step:J
 
     const-wide/16 v2, 0x0
@@ -94,7 +94,7 @@
     :goto_1
     iput-boolean v1, p0, Lkotlin/ranges/LongProgressionIterator;->hasNext:Z
 
-    .line 66
+    .line 67
     iget-boolean v0, p0, Lkotlin/ranges/LongProgressionIterator;->hasNext:Z
 
     if-eqz v0, :cond_2
@@ -109,7 +109,7 @@
     :goto_2
     iput-wide v0, p0, Lkotlin/ranges/LongProgressionIterator;->next:J
 
-    .line 63
+    .line 64
     return-void
 .end method
 
@@ -118,7 +118,7 @@
 .method public final getStep()J
     .locals 2
 
-    .line 63
+    .line 64
     iget-wide v0, p0, Lkotlin/ranges/LongProgressionIterator;->step:J
 
     return-wide v0
@@ -127,7 +127,7 @@
 .method public hasNext()Z
     .locals 1
 
-    .line 68
+    .line 69
     iget-boolean v0, p0, Lkotlin/ranges/LongProgressionIterator;->hasNext:Z
 
     return v0
@@ -136,10 +136,10 @@
 .method public nextLong()J
     .locals 6
 
-    .line 71
+    .line 72
     iget-wide v0, p0, Lkotlin/ranges/LongProgressionIterator;->next:J
 
-    .line 72
+    .line 73
     .local v0, "value":J
     iget-wide v2, p0, Lkotlin/ranges/LongProgressionIterator;->finalElement:J
 
@@ -147,19 +147,19 @@
 
     if-nez v2, :cond_1
 
-    .line 73
+    .line 74
     iget-boolean v2, p0, Lkotlin/ranges/LongProgressionIterator;->hasNext:Z
 
     if-eqz v2, :cond_0
 
-    .line 74
+    .line 75
     const/4 v2, 0x0
 
     iput-boolean v2, p0, Lkotlin/ranges/LongProgressionIterator;->hasNext:Z
 
     goto :goto_0
 
-    .line 73
+    .line 74
     :cond_0
     new-instance v2, Ljava/util/NoSuchElementException;
 
@@ -167,7 +167,7 @@
 
     throw v2
 
-    .line 77
+    .line 78
     :cond_1
     iget-wide v2, p0, Lkotlin/ranges/LongProgressionIterator;->next:J
 
@@ -177,7 +177,7 @@
 
     iput-wide v2, p0, Lkotlin/ranges/LongProgressionIterator;->next:J
 
-    .line 79
+    .line 80
     :goto_0
     return-wide v0
 .end method

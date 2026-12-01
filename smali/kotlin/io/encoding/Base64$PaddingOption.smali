@@ -39,7 +39,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -82,7 +82,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 98
+    .line 102
     new-instance v0, Lkotlin/io/encoding/Base64$PaddingOption;
 
     const-string v1, "PRESENT"
@@ -93,7 +93,7 @@
 
     sput-object v0, Lkotlin/io/encoding/Base64$PaddingOption;->PRESENT:Lkotlin/io/encoding/Base64$PaddingOption;
 
-    .line 108
+    .line 112
     new-instance v0, Lkotlin/io/encoding/Base64$PaddingOption;
 
     const-string v1, "ABSENT"
@@ -104,7 +104,7 @@
 
     sput-object v0, Lkotlin/io/encoding/Base64$PaddingOption;->ABSENT:Lkotlin/io/encoding/Base64$PaddingOption;
 
-    .line 120
+    .line 124
     new-instance v0, Lkotlin/io/encoding/Base64$PaddingOption;
 
     const-string v1, "PRESENT_OPTIONAL"
@@ -115,7 +115,7 @@
 
     sput-object v0, Lkotlin/io/encoding/Base64$PaddingOption;->PRESENT_OPTIONAL:Lkotlin/io/encoding/Base64$PaddingOption;
 
-    .line 132
+    .line 136
     new-instance v0, Lkotlin/io/encoding/Base64$PaddingOption;
 
     const-string v1, "ABSENT_OPTIONAL"
@@ -155,7 +155,7 @@
         }
     .end annotation
 
-    .line 85
+    .line 89
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     return-void
@@ -174,13 +174,11 @@
 
     sget-object v0, Lkotlin/io/encoding/Base64$PaddingOption;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 133
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/io/encoding/Base64$PaddingOption;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/io/encoding/Base64$PaddingOption;
 
@@ -188,7 +186,6 @@
 
     move-result-object v0
 
-    .line 133
     check-cast v0, Lkotlin/io/encoding/Base64$PaddingOption;
 
     return-object v0
@@ -203,7 +200,6 @@
 
     move-result-object v0
 
-    .line 133
     check-cast v0, [Lkotlin/io/encoding/Base64$PaddingOption;
 
     return-object v0

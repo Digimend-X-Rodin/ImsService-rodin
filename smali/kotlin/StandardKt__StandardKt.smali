@@ -41,7 +41,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -208,26 +208,26 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 154
+    .line 156
     const/4 v0, 0x0
 
     .local v0, "index":I
     :goto_0
     if-ge v0, p0, :cond_0
 
-    .line 155
+    .line 157
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
     invoke-interface {p1, v1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 154
+    .line 156
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 157
+    .line 159
     .end local v0    # "index":I
     :cond_0
     return-void

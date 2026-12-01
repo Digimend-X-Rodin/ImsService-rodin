@@ -388,7 +388,7 @@
 .end method
 
 .method private updateFeatureSupportProperty(Landroid/os/Bundle;)V
-    .locals 8
+    .locals 9
     .param p1, "bundle"    # Landroid/os/Bundle;
 
     .line 199
@@ -417,20 +417,20 @@
 
     move-result v2
 
+    .line 205
+    iget-object v5, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
+
+    .line 202
     if-eqz v2, :cond_0
 
     .line 203
-    iget-object v2, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v2, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnWfc(Landroid/os/Message;)V
+    invoke-interface {v5, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnWfc(Landroid/os/Message;)V
 
     goto :goto_0
 
     .line 205
     :cond_0
-    iget-object v2, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v2, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffWfc(Landroid/os/Message;)V
+    invoke-interface {v5, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffWfc(Landroid/os/Message;)V
 
     .line 210
     :cond_1
@@ -454,20 +454,20 @@
 
     move-result v5
 
+    .line 216
+    iget-object v6, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
+
+    .line 213
     if-eqz v5, :cond_2
 
     .line 214
-    iget-object v5, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v5, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnVolte(Landroid/os/Message;)V
+    invoke-interface {v6, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnVolte(Landroid/os/Message;)V
 
     goto :goto_1
 
     .line 216
     :cond_2
-    iget-object v5, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v5, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffVolte(Landroid/os/Message;)V
+    invoke-interface {v6, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffVolte(Landroid/os/Message;)V
 
     .line 221
     :cond_3
@@ -491,20 +491,20 @@
 
     move-result v6
 
+    .line 227
+    iget-object v7, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
+
+    .line 224
     if-eqz v6, :cond_4
 
     .line 225
-    iget-object v6, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v6, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnVilte(Landroid/os/Message;)V
+    invoke-interface {v7, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnVilte(Landroid/os/Message;)V
 
     goto :goto_2
 
     .line 227
     :cond_4
-    iget-object v6, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v6, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffVilte(Landroid/os/Message;)V
+    invoke-interface {v7, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffVilte(Landroid/os/Message;)V
 
     .line 232
     :cond_5
@@ -528,20 +528,20 @@
 
     move-result v7
 
+    .line 238
+    iget-object v8, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
+
+    .line 235
     if-eqz v7, :cond_6
 
     .line 236
-    iget-object v7, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v7, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnViwifi(Landroid/os/Message;)V
+    invoke-interface {v8, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnViwifi(Landroid/os/Message;)V
 
     goto :goto_3
 
     .line 238
     :cond_6
-    iget-object v7, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v7, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffViwifi(Landroid/os/Message;)V
+    invoke-interface {v8, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffViwifi(Landroid/os/Message;)V
 
     .line 243
     :cond_7
@@ -565,20 +565,20 @@
 
     move-result v1
 
+    .line 249
+    iget-object v3, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
+
+    .line 246
     if-eqz v1, :cond_8
 
     .line 247
-    iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v1, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnRcsUa(Landroid/os/Message;)V
+    invoke-interface {v3, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOnRcsUa(Landroid/os/Message;)V
 
     goto :goto_4
 
     .line 249
     :cond_8
-    iget-object v1, p0, Lcom/mediatek/ims/config/internal/ImsConfigEventReceiver;->mRilAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    invoke-interface {v1, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffRcsUa(Landroid/os/Message;)V
+    invoke-interface {v3, v4}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->turnOffRcsUa(Landroid/os/Message;)V
 
     .line 253
     :cond_9

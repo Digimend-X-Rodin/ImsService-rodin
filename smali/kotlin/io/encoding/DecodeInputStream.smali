@@ -50,7 +50,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -91,35 +91,35 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 77
+    .line 76
     invoke-direct {p0}, Ljava/io/InputStream;-><init>()V
 
-    .line 75
+    .line 74
     iput-object p1, p0, Lkotlin/io/encoding/DecodeInputStream;->input:Ljava/io/InputStream;
 
-    .line 76
+    .line 75
     iput-object p2, p0, Lkotlin/io/encoding/DecodeInputStream;->base64:Lkotlin/io/encoding/Base64;
 
-    .line 80
+    .line 79
     const/4 v0, 0x1
 
     new-array v0, v0, [B
 
     iput-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->singleByteBuffer:[B
 
-    .line 82
+    .line 81
     const/16 v0, 0x400
 
     new-array v1, v0, [B
 
     iput-object v1, p0, Lkotlin/io/encoding/DecodeInputStream;->symbolBuffer:[B
 
-    .line 84
+    .line 83
     new-array v0, v0, [B
 
     iput-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBuffer:[B
 
-    .line 74
+    .line 73
     return-void
 .end method
 
@@ -129,37 +129,37 @@
     .param p2, "dstOffset"    # I
     .param p3, "length"    # I
 
-    .line 183
+    .line 182
     iget-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBuffer:[B
+
+    .line 183
+    nop
 
     .line 184
     nop
 
     .line 185
-    nop
-
-    .line 186
     iget v1, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
-    .line 187
+    .line 186
     iget v2, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
     add-int/2addr v2, p3
 
-    .line 183
+    .line 182
     invoke-static {v0, p1, p2, v1, v2}, Lkotlin/collections/ArraysKt;->copyInto([B[BIII)[B
 
-    .line 189
+    .line 188
     iget v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
     add-int/2addr v0, p3
 
     iput v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
-    .line 190
+    .line 189
     invoke-direct {p0}, Lkotlin/io/encoding/DecodeInputStream;->resetByteBufferIfEmpty()V
 
-    .line 191
+    .line 190
     return-void
 .end method
 
@@ -170,27 +170,27 @@
     .param p3, "dstEndIndex"    # I
     .param p4, "symbolBufferLength"    # I
 
-    .line 168
+    .line 167
     iget v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferEndIndex:I
 
     iget-object v1, p0, Lkotlin/io/encoding/DecodeInputStream;->base64:Lkotlin/io/encoding/Base64;
 
-    .line 169
+    .line 168
     iget-object v2, p0, Lkotlin/io/encoding/DecodeInputStream;->symbolBuffer:[B
 
-    .line 170
+    .line 169
     iget-object v3, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBuffer:[B
 
-    .line 171
+    .line 170
     iget v4, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferEndIndex:I
+
+    .line 171
+    nop
 
     .line 172
     nop
 
-    .line 173
-    nop
-
-    .line 168
+    .line 167
     const/4 v5, 0x0
 
     move v6, p4
@@ -205,7 +205,7 @@
 
     iput v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferEndIndex:I
 
-    .line 176
+    .line 175
     invoke-direct {p0}, Lkotlin/io/encoding/DecodeInputStream;->getByteBufferLength()I
 
     move-result p4
@@ -216,21 +216,21 @@
 
     move-result p4
 
-    .line 177
+    .line 176
     .local p4, "bytesToCopy":I
     invoke-direct {p0, p1, p2, p4}, Lkotlin/io/encoding/DecodeInputStream;->copyByteBufferInto([BII)V
 
-    .line 178
+    .line 177
     invoke-direct {p0}, Lkotlin/io/encoding/DecodeInputStream;->shiftByteBufferToStartIfNeeded()V
 
-    .line 179
+    .line 178
     return p4
 .end method
 
 .method private final getByteBufferLength()I
     .locals 2
 
-    .line 88
+    .line 87
     iget v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferEndIndex:I
 
     iget v1, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
@@ -244,31 +244,31 @@
     .locals 4
     .param p1, "symbolBufferLength"    # I
 
-    .line 212
+    .line 211
     iget-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->symbolBuffer:[B
 
     const/16 v1, 0x3d
 
     aput-byte v1, v0, p1
 
-    .line 214
+    .line 213
     and-int/lit8 v0, p1, 0x3
 
-    .line 215
+    .line 214
     const/4 v1, 0x2
 
     if-ne v0, v1, :cond_1
 
-    .line 216
+    .line 215
     invoke-direct {p0}, Lkotlin/io/encoding/DecodeInputStream;->readNextSymbol()I
 
     move-result v0
 
-    .line 217
+    .line 216
     .local v0, "secondPad":I
     if-ltz v0, :cond_0
 
-    .line 218
+    .line 217
     iget-object v1, p0, Lkotlin/io/encoding/DecodeInputStream;->symbolBuffer:[B
 
     add-int/lit8 v2, p1, 0x1
@@ -277,18 +277,18 @@
 
     aput-byte v3, v1, v2
 
-    .line 220
+    .line 219
     :cond_0
     add-int/lit8 v0, p1, 0x2
 
     .end local v0    # "secondPad":I
     goto :goto_0
 
-    .line 223
+    .line 222
     :cond_1
     add-int/lit8 v0, p1, 0x1
 
-    .line 214
+    .line 213
     :goto_0
     return v0
 .end method
@@ -296,7 +296,7 @@
 .method private final readNextSymbol()I
     .locals 2
 
-    .line 228
+    .line 227
     iget-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->base64:Lkotlin/io/encoding/Base64;
 
     invoke-virtual {v0}, Lkotlin/io/encoding/Base64;->isMimeScheme$kotlin_stdlib()Z
@@ -305,7 +305,7 @@
 
     if-nez v0, :cond_0
 
-    .line 229
+    .line 228
     iget-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->input:Ljava/io/InputStream;
 
     invoke-virtual {v0}, Ljava/io/InputStream;->read()I
@@ -314,11 +314,11 @@
 
     return v0
 
-    .line 232
+    .line 231
     :cond_0
     const/4 v0, 0x0
 
-    .line 234
+    .line 233
     .local v0, "read":I
     :cond_1
     iget-object v1, p0, Lkotlin/io/encoding/DecodeInputStream;->input:Ljava/io/InputStream;
@@ -327,7 +327,7 @@
 
     move-result v0
 
-    .line 235
+    .line 234
     const/4 v1, -0x1
 
     if-eq v0, v1, :cond_2
@@ -338,7 +338,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 237
+    .line 236
     :cond_2
     return v0
 .end method
@@ -346,22 +346,22 @@
 .method private final resetByteBufferIfEmpty()V
     .locals 2
 
-    .line 194
+    .line 193
     iget v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
     iget v1, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferEndIndex:I
 
     if-ne v0, v1, :cond_0
 
-    .line 195
+    .line 194
     const/4 v0, 0x0
 
     iput v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
-    .line 196
+    .line 195
     iput v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferEndIndex:I
 
-    .line 198
+    .line 197
     :cond_0
     return-void
 .end method
@@ -369,7 +369,7 @@
 .method private final shiftByteBufferToStartIfNeeded()V
     .locals 7
 
-    .line 202
+    .line 201
     iget-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBuffer:[B
 
     array-length v0, v0
@@ -378,7 +378,7 @@
 
     sub-int/2addr v0, v1
 
-    .line 203
+    .line 202
     .local v0, "byteBufferCapacity":I
     iget-object v1, p0, Lkotlin/io/encoding/DecodeInputStream;->symbolBuffer:[B
 
@@ -388,11 +388,11 @@
 
     mul-int/lit8 v1, v1, 0x3
 
-    .line 204
+    .line 203
     .local v1, "symbolBufferCapacity":I
     if-le v1, v0, :cond_0
 
-    .line 205
+    .line 204
     iget-object v2, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBuffer:[B
 
     iget-object v3, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBuffer:[B
@@ -405,7 +405,7 @@
 
     invoke-static {v2, v3, v6, v4, v5}, Lkotlin/collections/ArraysKt;->copyInto([B[BIII)[B
 
-    .line 206
+    .line 205
     iget v2, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferEndIndex:I
 
     iget v3, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
@@ -414,10 +414,10 @@
 
     iput v2, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferEndIndex:I
 
-    .line 207
+    .line 206
     iput v6, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
-    .line 209
+    .line 208
     :cond_0
     return-void
 .end method
@@ -427,22 +427,22 @@
 .method public close()V
     .locals 1
 
-    .line 159
+    .line 158
     iget-boolean v0, p0, Lkotlin/io/encoding/DecodeInputStream;->isClosed:Z
 
     if-nez v0, :cond_0
 
-    .line 160
+    .line 159
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lkotlin/io/encoding/DecodeInputStream;->isClosed:Z
 
-    .line 161
+    .line 160
     iget-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->input:Ljava/io/InputStream;
 
     invoke-virtual {v0}, Ljava/io/InputStream;->close()V
 
-    .line 163
+    .line 162
     :cond_0
     return-void
 .end method
@@ -450,7 +450,7 @@
 .method public read()I
     .locals 3
 
-    .line 91
+    .line 90
     iget v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
     iget v1, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferEndIndex:I
@@ -459,7 +459,7 @@
 
     if-ge v0, v1, :cond_0
 
-    .line 92
+    .line 91
     iget-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBuffer:[B
 
     iget v1, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
@@ -468,7 +468,7 @@
 
     and-int/lit16 v0, v0, 0xff
 
-    .line 93
+    .line 92
     .local v0, "byte":I
     iget v1, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
@@ -476,13 +476,13 @@
 
     iput v1, p0, Lkotlin/io/encoding/DecodeInputStream;->byteBufferStartIndex:I
 
-    .line 94
+    .line 93
     invoke-direct {p0}, Lkotlin/io/encoding/DecodeInputStream;->resetByteBufferIfEmpty()V
 
-    .line 95
+    .line 94
     return v0
 
-    .line 97
+    .line 96
     .end local v0    # "byte":I
     :cond_0
     iget-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->singleByteBuffer:[B
@@ -495,11 +495,11 @@
 
     packed-switch v0, :pswitch_data_0
 
-    .line 99
+    .line 98
     :pswitch_0
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    .line 100
+    .line 99
     const-string v1, "Unreachable"
 
     invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -510,7 +510,7 @@
 
     throw v0
 
-    .line 99
+    .line 98
     :pswitch_1
     iget-object v0, p0, Lkotlin/io/encoding/DecodeInputStream;->singleByteBuffer:[B
 
@@ -520,11 +520,11 @@
 
     goto :goto_0
 
-    .line 98
+    .line 97
     :pswitch_2
     const/4 v0, -0x1
 
-    .line 97
+    .line 96
     :goto_0
     return v0
 
@@ -548,7 +548,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 105
+    .line 104
     if-ltz p2, :cond_a
 
     if-ltz p3, :cond_a
@@ -559,31 +559,31 @@
 
     if-gt v0, v1, :cond_a
 
-    .line 108
+    .line 107
     iget-boolean v0, p0, Lkotlin/io/encoding/DecodeInputStream;->isClosed:Z
 
     if-nez v0, :cond_9
 
-    .line 111
+    .line 110
     iget-boolean v0, p0, Lkotlin/io/encoding/DecodeInputStream;->isEOF:Z
 
     const/4 v1, -0x1
 
     if-eqz v0, :cond_0
 
-    .line 112
+    .line 111
     return v1
 
-    .line 114
+    .line 113
     :cond_0
     const/4 v0, 0x0
 
     if-nez p3, :cond_1
 
-    .line 115
+    .line 114
     return v0
 
-    .line 118
+    .line 117
     :cond_1
     invoke-direct {p0}, Lkotlin/io/encoding/DecodeInputStream;->getByteBufferLength()I
 
@@ -591,13 +591,13 @@
 
     if-lt v2, p3, :cond_2
 
-    .line 119
+    .line 118
     invoke-direct {p0, p1, p2, p3}, Lkotlin/io/encoding/DecodeInputStream;->copyByteBufferInto([BII)V
 
-    .line 120
+    .line 119
     return p3
 
-    .line 123
+    .line 122
     :cond_2
     invoke-direct {p0}, Lkotlin/io/encoding/DecodeInputStream;->getByteBufferLength()I
 
@@ -605,7 +605,7 @@
 
     sub-int v2, p3, v2
 
-    .line 124
+    .line 123
     .local v2, "bytesNeeded":I
     add-int/lit8 v3, v2, 0x3
 
@@ -615,15 +615,15 @@
 
     div-int/lit8 v3, v3, 0x3
 
-    .line 125
+    .line 124
     .local v3, "groupsNeeded":I
     mul-int/lit8 v5, v3, 0x4
 
-    .line 127
+    .line 126
     .local v5, "symbolsNeeded":I
     move v6, p2
 
-    .line 129
+    .line 128
     .local v6, "dstOffset":I
     :goto_0
     iget-boolean v7, p0, Lkotlin/io/encoding/DecodeInputStream;->isEOF:Z
@@ -632,10 +632,10 @@
 
     if-lez v5, :cond_7
 
-    .line 130
+    .line 129
     const/4 v7, 0x0
 
-    .line 131
+    .line 130
     .local v7, "symbolBufferLength":I
     iget-object v8, p0, Lkotlin/io/encoding/DecodeInputStream;->symbolBuffer:[B
 
@@ -645,7 +645,7 @@
 
     move-result v8
 
-    .line 133
+    .line 132
     .local v8, "symbolsToRead":I
     :goto_1
     iget-boolean v9, p0, Lkotlin/io/encoding/DecodeInputStream;->isEOF:Z
@@ -654,7 +654,7 @@
 
     if-ge v7, v8, :cond_3
 
-    .line 134
+    .line 133
     invoke-direct {p0}, Lkotlin/io/encoding/DecodeInputStream;->readNextSymbol()I
 
     move-result v9
@@ -662,14 +662,14 @@
     .local v9, "symbol":I
     sparse-switch v9, :sswitch_data_0
 
-    .line 142
+    .line 141
     iget-object v10, p0, Lkotlin/io/encoding/DecodeInputStream;->symbolBuffer:[B
 
     int-to-byte v11, v9
 
     aput-byte v11, v10, v7
 
-    .line 143
+    .line 142
     nop
 
     .end local v9    # "symbol":I
@@ -677,25 +677,25 @@
 
     goto :goto_1
 
-    .line 138
+    .line 137
     .restart local v9    # "symbol":I
     :sswitch_0
     invoke-direct {p0, v7}, Lkotlin/io/encoding/DecodeInputStream;->handlePaddingSymbol(I)I
 
     move-result v7
 
-    .line 139
+    .line 138
     iput-boolean v4, p0, Lkotlin/io/encoding/DecodeInputStream;->isEOF:Z
 
     goto :goto_1
 
-    .line 136
+    .line 135
     :sswitch_1
     iput-boolean v4, p0, Lkotlin/io/encoding/DecodeInputStream;->isEOF:Z
 
     goto :goto_1
 
-    .line 148
+    .line 147
     .end local v9    # "symbol":I
     :cond_3
     iget-boolean v9, p0, Lkotlin/io/encoding/DecodeInputStream;->isEOF:Z
@@ -718,10 +718,10 @@
     :goto_3
     if-eqz v9, :cond_6
 
-    .line 150
+    .line 149
     sub-int/2addr v5, v7
 
-    .line 152
+    .line 151
     add-int v9, p3, p2
 
     invoke-direct {p0, p1, v6, v9, v7}, Lkotlin/io/encoding/DecodeInputStream;->decodeSymbolBufferInto([BIII)I
@@ -734,7 +734,7 @@
     .end local v8    # "symbolsToRead":I
     goto :goto_0
 
-    .line 148
+    .line 147
     .restart local v7    # "symbolBufferLength":I
     .restart local v8    # "symbolsToRead":I
     :cond_6
@@ -746,7 +746,7 @@
 
     throw v0
 
-    .line 155
+    .line 154
     .end local v7    # "symbolBufferLength":I
     .end local v8    # "symbolsToRead":I
     :cond_7
@@ -764,7 +764,7 @@
     :goto_4
     return v1
 
-    .line 109
+    .line 108
     .end local v2    # "bytesNeeded":I
     .end local v3    # "groupsNeeded":I
     .end local v5    # "symbolsNeeded":I
@@ -778,7 +778,7 @@
 
     throw v0
 
-    .line 106
+    .line 105
     :cond_a
     new-instance v0, Ljava/lang/IndexOutOfBoundsException;
 

@@ -31,19 +31,19 @@
         }
     .end annotation
 
-    .line 468
+    .line 466
     iput-object p1, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$ImsARCallServiceImpl;->this$0:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-direct {p0}, Lcom/newcalllib/arcall/IImsARCall$Stub;-><init>()V
 
-    .line 469
+    .line 467
     const-string v0, "ImsVT Util"
 
     const-string v1, "ImsARCallServiceImpl init"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 470
+    .line 468
     return-void
 .end method
 
@@ -52,14 +52,14 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 0
 
-    .line 474
+    .line 472
     return-object p0
 .end method
 
 .method public isARAvailable()Z
     .locals 1
 
-    .line 507
+    .line 505
     const/4 v0, 0x1
 
     return v0
@@ -68,14 +68,14 @@
 .method public releaseSurface()V
     .locals 3
 
-    .line 511
+    .line 509
     const-string v0, "ImsVT Util"
 
     const-string v1, "releaseSurface"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 512
+    .line 510
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$ImsARCallServiceImpl;->this$0:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->-$$Nest$fgetmProviderById(Lcom/mediatek/ims/internal/ImsVTProviderUtil;)Ljava/util/Map;
@@ -88,7 +88,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 513
+    .line 511
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$ImsARCallServiceImpl;->this$0:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->-$$Nest$fgetmProviderById(Lcom/mediatek/ims/internal/ImsVTProviderUtil;)Ljava/util/Map;
@@ -114,7 +114,7 @@
 
     move-result-object v1
 
-    .line 514
+    .line 512
     .local v1, "p":Ljava/lang/Object;
     move-object v2, v1
 
@@ -124,22 +124,22 @@
 
     if-eqz v2, :cond_0
 
-    .line 515
+    .line 513
     move-object v0, v1
 
     check-cast v0, Lcom/mediatek/ims/internal/ImsVTProvider;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onUpdateSurfaceForARCall()V
 
-    .line 516
+    .line 514
     goto :goto_1
 
-    .line 518
+    .line 516
     .end local v1    # "p":Ljava/lang/Object;
     :cond_0
     goto :goto_0
 
-    .line 520
+    .line 518
     :cond_1
     :goto_1
     return-void
@@ -149,31 +149,31 @@
     .locals 2
     .param p1, "listener"    # Lcom/newcalllib/arcall/IImsARCallListener;
 
-    .line 478
+    .line 476
     const-string v0, "ImsVT Util"
 
     const-string v1, "setARCallListener"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 479
+    .line 477
     sput-object p1, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->mARCallListener:Lcom/newcalllib/arcall/IImsARCallListener;
 
-    .line 480
+    .line 478
     return-void
 .end method
 
 .method public startARCall()V
     .locals 3
 
-    .line 483
+    .line 481
     const-string v0, "ImsVT Util"
 
     const-string v1, "startARCall"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 484
+    .line 482
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$ImsARCallServiceImpl;->this$0:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->-$$Nest$fgetmProviderById(Lcom/mediatek/ims/internal/ImsVTProviderUtil;)Ljava/util/Map;
@@ -186,7 +186,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 485
+    .line 483
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$ImsARCallServiceImpl;->this$0:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->-$$Nest$fgetmProviderById(Lcom/mediatek/ims/internal/ImsVTProviderUtil;)Ljava/util/Map;
@@ -212,7 +212,7 @@
 
     move-result-object v1
 
-    .line 486
+    .line 484
     .local v1, "p":Ljava/lang/Object;
     move-object v2, v1
 
@@ -222,22 +222,22 @@
 
     if-eqz v2, :cond_0
 
-    .line 487
+    .line 485
     move-object v0, v1
 
     check-cast v0, Lcom/mediatek/ims/internal/ImsVTProvider;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onStartARCall()V
 
-    .line 488
+    .line 486
     goto :goto_1
 
-    .line 490
+    .line 488
     .end local v1    # "p":Ljava/lang/Object;
     :cond_0
     goto :goto_0
 
-    .line 492
+    .line 490
     :cond_1
     :goto_1
     return-void
@@ -246,14 +246,14 @@
 .method public stopARCall()V
     .locals 3
 
-    .line 495
+    .line 493
     const-string v0, "ImsVT Util"
 
     const-string v1, "stopARCall"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 496
+    .line 494
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$ImsARCallServiceImpl;->this$0:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->-$$Nest$fgetmProviderById(Lcom/mediatek/ims/internal/ImsVTProviderUtil;)Ljava/util/Map;
@@ -266,7 +266,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 497
+    .line 495
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$ImsARCallServiceImpl;->this$0:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->-$$Nest$fgetmProviderById(Lcom/mediatek/ims/internal/ImsVTProviderUtil;)Ljava/util/Map;
@@ -292,7 +292,7 @@
 
     move-result-object v1
 
-    .line 498
+    .line 496
     .local v1, "p":Ljava/lang/Object;
     move-object v2, v1
 
@@ -302,22 +302,22 @@
 
     if-eqz v2, :cond_0
 
-    .line 499
+    .line 497
     move-object v0, v1
 
     check-cast v0, Lcom/mediatek/ims/internal/ImsVTProvider;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onStopARCall()V
 
-    .line 500
+    .line 498
     goto :goto_1
 
-    .line 502
+    .line 500
     .end local v1    # "p":Ljava/lang/Object;
     :cond_0
     goto :goto_0
 
-    .line 504
+    .line 502
     :cond_1
     :goto_1
     return-void

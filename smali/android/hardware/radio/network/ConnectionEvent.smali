@@ -16,8 +16,22 @@
 
 # static fields
 .field public static final AS_SIGNALLING_5G:I = 0xb
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final AS_SIGNALLING_5G_DRB:I = 0x12
+
+.field public static final AS_SIGNALLING_5G_NON_DRB:I = 0x13
 
 .field public static final AS_SIGNALLING_LTE:I = 0x5
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final AS_SIGNALLING_LTE_DRB:I = 0x10
+
+.field public static final AS_SIGNALLING_LTE_NON_DRB:I = 0x11
 
 .field public static final CS_SIGNALLING_3G:I = 0x2
 

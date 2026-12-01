@@ -196,7 +196,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 13
+    .locals 11
     .param p1, "code"    # I
     .param p2, "data"    # Landroid/os/Parcel;
     .param p3, "reply"    # Landroid/os/Parcel;
@@ -208,113 +208,97 @@
     .end annotation
 
     .line 208
-    move-object v9, p2
+    move-object v9, p3
 
-    move-object/from16 v10, p3
-
-    sget-object v11, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->DESCRIPTOR:Ljava/lang/String;
-
-    .line 209
-    .local v11, "descriptor":Ljava/lang/String;
     const v1, 0xffffff
 
-    const/4 v12, 0x1
+    const/4 v10, 0x1
 
-    if-lt p1, v12, :cond_0
+    if-lt p1, v10, :cond_0
 
     if-gt p1, v1, :cond_0
 
-    .line 210
-    invoke-virtual {p2, v11}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    .line 209
+    sget-object v2, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->DESCRIPTOR:Ljava/lang/String;
+
+    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    .line 211
+    :cond_0
+    if-ne p1, v1, :cond_1
 
     .line 212
-    :cond_0
-    const v2, 0x5f4e5446
-
-    if-ne p1, v2, :cond_1
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     .line 213
-    invoke-virtual {v10, v11}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
-
-    .line 214
-    return v12
-
-    .line 216
-    :cond_1
-    if-ne p1, v1, :cond_2
-
-    .line 217
-    invoke-virtual {v10}, Landroid/os/Parcel;->writeNoException()V
-
-    .line 218
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->getInterfaceVersion()I
 
     move-result v1
 
-    invoke-virtual {v10, v1}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeInt(I)V
 
-    .line 219
-    return v12
+    .line 214
+    return v10
 
-    .line 221
-    :cond_2
+    .line 216
+    :cond_1
     const v1, 0xfffffe
 
-    if-ne p1, v1, :cond_3
+    if-ne p1, v1, :cond_2
 
-    .line 222
-    invoke-virtual {v10}, Landroid/os/Parcel;->writeNoException()V
+    .line 217
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
-    .line 223
+    .line 218
     invoke-virtual {p0}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->getInterfaceHash()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {v10, v1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {p3, v1}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    .line 224
-    return v12
+    .line 219
+    return v10
 
-    .line 226
-    :cond_3
+    .line 221
+    :cond_2
     packed-switch p1, :pswitch_data_0
 
-    .line 806
+    .line 801
     invoke-super/range {p0 .. p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
     move-result v1
 
     return v1
 
-    .line 795
+    .line 790
     :pswitch_0
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v1
 
-    .line 797
+    .line 792
     .local v1, "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 799
+    .line 794
     .local v2, "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 800
+    .line 795
     .local v3, "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 801
+    .line 796
     invoke-virtual {p0, v1, v2, v3}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->incomingCallSipInviteIndication(ILjava/lang/String;Ljava/lang/String;)V
 
-    .line 802
+    .line 797
     goto/16 :goto_0
 
-    .line 785
+    .line 780
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -323,23 +307,23 @@
 
     move-result v1
 
-    .line 787
+    .line 782
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createIntArray()[I
 
     move-result-object v2
 
-    .line 788
+    .line 783
     .local v2, "_arg1":[I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 789
+    .line 784
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->onSsacStatus(I[I)V
 
-    .line 790
+    .line 785
     goto/16 :goto_0
 
-    .line 777
+    .line 772
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[I
     :pswitch_2
@@ -347,52 +331,52 @@
 
     move-result v1
 
-    .line 778
+    .line 773
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 779
+    .line 774
     invoke-virtual {p0, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsCfgConfigLoaded(I)V
 
-    .line 780
+    .line 775
     goto/16 :goto_0
 
-    .line 763
+    .line 758
     .end local v1    # "_arg0":I
     :pswitch_3
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v1
 
-    .line 765
+    .line 760
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 767
+    .line 762
     .local v2, "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 769
+    .line 764
     .local v3, "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v4
 
-    .line 770
+    .line 765
     .local v4, "_arg3":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 771
+    .line 766
     invoke-virtual {p0, v1, v2, v3, v4}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsCfgFeatureChanged(IIII)V
 
-    .line 772
+    .line 767
     goto/16 :goto_0
 
-    .line 749
+    .line 744
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -402,35 +386,35 @@
 
     move-result v1
 
-    .line 751
+    .line 746
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 753
+    .line 748
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 755
+    .line 750
     .local v3, "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 756
+    .line 751
     .local v4, "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 757
+    .line 752
     invoke-virtual {p0, v1, v2, v3, v4}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsCfgConfigChanged(IILjava/lang/String;Ljava/lang/String;)V
 
-    .line 758
+    .line 753
     goto/16 :goto_0
 
-    .line 741
+    .line 736
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -440,46 +424,46 @@
 
     move-result v1
 
-    .line 742
+    .line 737
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 743
+    .line 738
     invoke-virtual {p0, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsCfgDynamicImsSwitchComplete(I)V
 
-    .line 744
+    .line 739
     goto/16 :goto_0
 
-    .line 729
+    .line 724
     .end local v1    # "_arg0":I
     :pswitch_6
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v1
 
-    .line 731
+    .line 726
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 733
+    .line 728
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 734
+    .line 729
     .local v3, "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 735
+    .line 730
     invoke-virtual {p0, v1, v2, v3}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->callRatIndication(III)V
 
-    .line 736
+    .line 731
     goto/16 :goto_0
 
-    .line 719
+    .line 714
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -488,23 +472,23 @@
 
     move-result v1
 
-    .line 721
+    .line 716
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createStringArray()[Ljava/lang/String;
 
     move-result-object v2
 
-    .line 722
+    .line 717
     .local v2, "_arg1":[Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 723
+    .line 718
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->sipHeaderReport(I[Ljava/lang/String;)V
 
-    .line 724
+    .line 719
     goto/16 :goto_0
 
-    .line 701
+    .line 696
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[Ljava/lang/String;
     :pswitch_8
@@ -512,49 +496,49 @@
 
     move-result v1
 
-    .line 703
+    .line 698
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 705
+    .line 700
     .local v2, "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 707
+    .line 702
     .local v3, "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 709
+    .line 704
     .restart local v4    # "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v5
 
-    .line 711
+    .line 706
     .local v5, "_arg4":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v6
 
-    .line 712
+    .line 707
     .local v6, "_arg5":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 713
+    .line 708
     move-object v0, p0
 
     invoke-virtual/range {v0 .. v6}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsEventPackageIndication(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 714
+    .line 709
     goto/16 :goto_0
 
-    .line 691
+    .line 686
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -566,23 +550,23 @@
 
     move-result v1
 
-    .line 693
+    .line 688
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 694
+    .line 689
     .local v2, "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 695
+    .line 690
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->speechCodecInfoIndication(II)V
 
-    .line 696
+    .line 691
     goto/16 :goto_0
 
-    .line 681
+    .line 676
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     :pswitch_a
@@ -590,23 +574,23 @@
 
     move-result v1
 
-    .line 683
+    .line 678
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 684
+    .line 679
     .local v2, "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 685
+    .line 680
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsRedialEmergencyIndication(ILjava/lang/String;)V
 
-    .line 686
+    .line 681
     goto/16 :goto_0
 
-    .line 673
+    .line 668
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     :pswitch_b
@@ -614,24 +598,24 @@
 
     move-result v1
 
-    .line 674
+    .line 669
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 675
+    .line 670
     invoke-virtual {p0, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->noEmergencyCallbackMode(I)V
 
-    .line 676
+    .line 671
     goto/16 :goto_0
 
-    .line 663
+    .line 658
     .end local v1    # "_arg0":I
     :pswitch_c
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v1
 
-    .line 665
+    .line 660
     .restart local v1    # "_arg0":I
     sget-object v2, Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;->CREATOR:Landroid/os/Parcelable$Creator;
 
@@ -641,17 +625,17 @@
 
     check-cast v2, [Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
 
-    .line 666
+    .line 661
     .local v2, "_arg1":[Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 667
+    .line 662
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsDialogIndication(I[Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;)V
 
-    .line 668
+    .line 663
     goto/16 :goto_0
 
-    .line 645
+    .line 640
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[Lvendor/mediatek/hardware/mtkradioex/voice/Dialog;
     :pswitch_d
@@ -659,49 +643,49 @@
 
     move-result v1
 
-    .line 647
+    .line 642
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 649
+    .line 644
     .local v2, "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 651
+    .line 646
     .restart local v3    # "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 653
+    .line 648
     .restart local v4    # "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v5
 
-    .line 655
+    .line 650
     .restart local v5    # "_arg4":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v6
 
-    .line 656
+    .line 651
     .restart local v6    # "_arg5":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 657
+    .line 652
     move-object v0, p0
 
     invoke-virtual/range {v0 .. v6}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->lteMessageWaitingIndication(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 658
+    .line 653
     goto/16 :goto_0
 
-    .line 635
+    .line 630
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -713,7 +697,7 @@
 
     move-result v1
 
-    .line 637
+    .line 632
     .restart local v1    # "_arg0":I
     sget-object v2, Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;->CREATOR:Landroid/os/Parcelable$Creator;
 
@@ -723,17 +707,17 @@
 
     check-cast v2, [Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;
 
-    .line 638
+    .line 633
     .local v2, "_arg1":[Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 639
+    .line 634
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsConferenceInfoIndication(I[Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;)V
 
-    .line 640
+    .line 635
     goto/16 :goto_0
 
-    .line 615
+    .line 610
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[Lvendor/mediatek/hardware/mtkradioex/ims/ImsConfParticipant;
     :pswitch_f
@@ -741,55 +725,55 @@
 
     move-result v1
 
-    .line 617
+    .line 612
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 619
+    .line 614
     .local v2, "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 621
+    .line 616
     .restart local v3    # "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 623
+    .line 618
     .restart local v4    # "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v5
 
-    .line 625
+    .line 620
     .restart local v5    # "_arg4":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v6
 
-    .line 627
+    .line 622
     .restart local v6    # "_arg5":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v7
 
-    .line 628
+    .line 623
     .local v7, "_arg6":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 629
+    .line 624
     move-object v0, p0
 
     invoke-virtual/range {v0 .. v7}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->sipCallProgressIndicator(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 630
+    .line 625
     goto/16 :goto_0
 
-    .line 595
+    .line 590
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -802,55 +786,55 @@
 
     move-result v1
 
-    .line 597
+    .line 592
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 599
+    .line 594
     .restart local v2    # "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 601
+    .line 596
     .restart local v3    # "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 603
+    .line 598
     .restart local v4    # "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v5
 
-    .line 605
+    .line 600
     .restart local v5    # "_arg4":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v6
 
-    .line 607
+    .line 602
     .restart local v6    # "_arg5":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v7
 
-    .line 608
+    .line 603
     .restart local v7    # "_arg6":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 609
+    .line 604
     move-object v0, p0
 
     invoke-virtual/range {v0 .. v7}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->econfResultIndication(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 610
+    .line 605
     goto/16 :goto_0
 
-    .line 577
+    .line 572
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -863,49 +847,49 @@
 
     move-result v1
 
-    .line 579
+    .line 574
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 581
+    .line 576
     .restart local v2    # "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 583
+    .line 578
     .restart local v3    # "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 585
+    .line 580
     .restart local v4    # "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v5
 
-    .line 587
+    .line 582
     .restart local v5    # "_arg4":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v6
 
-    .line 588
+    .line 583
     .restart local v6    # "_arg5":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 589
+    .line 584
     move-object v0, p0
 
     invoke-virtual/range {v0 .. v6}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->callmodChangeIndicator(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 590
+    .line 585
     goto/16 :goto_0
 
-    .line 567
+    .line 562
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -917,23 +901,23 @@
 
     move-result v1
 
-    .line 569
+    .line 564
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createStringArray()[Ljava/lang/String;
 
     move-result-object v2
 
-    .line 570
+    .line 565
     .local v2, "_arg1":[Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 571
+    .line 566
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->callInfoIndication(I[Ljava/lang/String;)V
 
-    .line 572
+    .line 567
     goto/16 :goto_0
 
-    .line 553
+    .line 548
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[Ljava/lang/String;
     :pswitch_13
@@ -941,35 +925,35 @@
 
     move-result v1
 
-    .line 555
+    .line 550
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 557
+    .line 552
     .local v2, "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 559
+    .line 554
     .local v3, "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v4
 
-    .line 560
+    .line 555
     .local v4, "_arg3":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 561
+    .line 556
     invoke-virtual {p0, v1, v2, v3, v4}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->ectIndication(IIII)V
 
-    .line 562
+    .line 557
     goto/16 :goto_0
 
-    .line 543
+    .line 538
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -979,23 +963,23 @@
 
     move-result v1
 
-    .line 545
+    .line 540
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createIntArray()[I
 
     move-result-object v2
 
-    .line 546
+    .line 541
     .local v2, "_arg1":[I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 547
+    .line 542
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->onMDInternetUsageInd(I[I)V
 
-    .line 548
+    .line 543
     goto/16 :goto_0
 
-    .line 533
+    .line 528
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[I
     :pswitch_15
@@ -1003,23 +987,23 @@
 
     move-result v1
 
-    .line 535
+    .line 530
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createStringArray()[Ljava/lang/String;
 
     move-result-object v2
 
-    .line 536
+    .line 531
     .local v2, "_arg1":[Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 537
+    .line 532
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->videoRingtoneEventInd(I[Ljava/lang/String;)V
 
-    .line 538
+    .line 533
     goto/16 :goto_0
 
-    .line 519
+    .line 514
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[Ljava/lang/String;
     :pswitch_16
@@ -1027,35 +1011,35 @@
 
     move-result v1
 
-    .line 521
+    .line 516
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 523
+    .line 518
     .local v2, "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 525
+    .line 520
     .local v3, "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 526
+    .line 521
     .local v4, "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 527
+    .line 522
     invoke-virtual {p0, v1, v2, v3, v4}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->videoCapabilityIndicator(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 528
+    .line 523
     goto/16 :goto_0
 
-    .line 509
+    .line 504
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -1065,23 +1049,23 @@
 
     move-result v1
 
-    .line 511
+    .line 506
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 512
+    .line 507
     .local v2, "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 513
+    .line 508
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->onVolteSubscription(II)V
 
-    .line 514
+    .line 509
     goto/16 :goto_0
 
-    .line 497
+    .line 492
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     :pswitch_18
@@ -1089,29 +1073,29 @@
 
     move-result v1
 
-    .line 499
+    .line 494
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 501
+    .line 496
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 502
+    .line 497
     .restart local v3    # "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 503
+    .line 498
     invoke-virtual {p0, v1, v2, v3}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->onUssi(IILjava/lang/String;)V
 
-    .line 504
+    .line 499
     goto/16 :goto_0
 
-    .line 483
+    .line 478
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -1120,35 +1104,35 @@
 
     move-result v1
 
-    .line 485
+    .line 480
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 487
+    .line 482
     .local v2, "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 489
+    .line 484
     .restart local v3    # "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 490
+    .line 485
     .restart local v4    # "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 491
+    .line 486
     invoke-virtual {p0, v1, v2, v3, v4}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->onXui(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 492
+    .line 487
     goto/16 :goto_0
 
-    .line 461
+    .line 456
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -1158,61 +1142,61 @@
 
     move-result v1
 
-    .line 463
+    .line 458
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 465
+    .line 460
     .restart local v2    # "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 467
+    .line 462
     .restart local v3    # "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 469
+    .line 464
     .restart local v4    # "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v5
 
-    .line 471
+    .line 466
     .restart local v5    # "_arg4":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v6
 
-    .line 473
+    .line 468
     .restart local v6    # "_arg5":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v7
 
-    .line 475
+    .line 470
     .restart local v7    # "_arg6":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v8
 
-    .line 476
+    .line 471
     .local v8, "_arg7":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 477
+    .line 472
     move-object v0, p0
 
     invoke-virtual/range {v0 .. v8}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsRtpInfo(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 478
+    .line 473
     goto/16 :goto_0
 
-    .line 451
+    .line 446
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -1226,23 +1210,23 @@
 
     move-result v1
 
-    .line 453
+    .line 448
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 454
+    .line 449
     .local v2, "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 455
+    .line 450
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsRegFlagInd(II)V
 
-    .line 456
+    .line 451
     goto/16 :goto_0
 
-    .line 441
+    .line 436
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     :pswitch_1c
@@ -1250,23 +1234,23 @@
 
     move-result v1
 
-    .line 443
+    .line 438
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createIntArray()[I
 
     move-result-object v2
 
-    .line 444
+    .line 439
     .local v2, "_arg1":[I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 445
+    .line 440
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->eregrtInfoInd(I[I)V
 
-    .line 446
+    .line 441
     goto/16 :goto_0
 
-    .line 431
+    .line 426
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[I
     :pswitch_1d
@@ -1274,23 +1258,23 @@
 
     move-result v1
 
-    .line 433
+    .line 428
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createIntArray()[I
 
     move-result-object v2
 
-    .line 434
+    .line 429
     .restart local v2    # "_arg1":[I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 435
+    .line 430
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsRegInfoInd(I[I)V
 
-    .line 436
+    .line 431
     goto/16 :goto_0
 
-    .line 421
+    .line 416
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[I
     :pswitch_1e
@@ -1298,7 +1282,7 @@
 
     move-result v1
 
-    .line 423
+    .line 418
     .restart local v1    # "_arg0":I
     sget-object v2, Lvendor/mediatek/hardware/mtkradioex/ims/ImsRegStatusInfo;->CREATOR:Landroid/os/Parcelable$Creator;
 
@@ -1308,17 +1292,17 @@
 
     check-cast v2, Lvendor/mediatek/hardware/mtkradioex/ims/ImsRegStatusInfo;
 
-    .line 424
+    .line 419
     .local v2, "_arg1":Lvendor/mediatek/hardware/mtkradioex/ims/ImsRegStatusInfo;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 425
+    .line 420
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsRegStatusReport(ILvendor/mediatek/hardware/mtkradioex/ims/ImsRegStatusInfo;)V
 
-    .line 426
+    .line 421
     goto/16 :goto_0
 
-    .line 407
+    .line 402
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Lvendor/mediatek/hardware/mtkradioex/ims/ImsRegStatusInfo;
     :pswitch_1f
@@ -1326,35 +1310,35 @@
 
     move-result v1
 
-    .line 409
+    .line 404
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 411
+    .line 406
     .local v2, "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 413
+    .line 408
     .local v3, "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createStringArray()[Ljava/lang/String;
 
     move-result-object v4
 
-    .line 414
+    .line 409
     .local v4, "_arg3":[Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 415
+    .line 410
     invoke-virtual {p0, v1, v2, v3, v4}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->sipRegInfoInd(III[Ljava/lang/String;)V
 
-    .line 416
+    .line 411
     goto/16 :goto_0
 
-    .line 397
+    .line 392
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -1364,23 +1348,23 @@
 
     move-result v1
 
-    .line 399
+    .line 394
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 400
+    .line 395
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 401
+    .line 396
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsSupportEcc(II)V
 
-    .line 402
+    .line 397
     goto/16 :goto_0
 
-    .line 385
+    .line 380
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     :pswitch_21
@@ -1388,29 +1372,29 @@
 
     move-result v1
 
-    .line 387
+    .line 382
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 389
+    .line 384
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 390
+    .line 385
     .restart local v3    # "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 391
+    .line 386
     invoke-virtual {p0, v1, v2, v3}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsRegistrationInfo(III)V
 
-    .line 392
+    .line 387
     goto/16 :goto_0
 
-    .line 375
+    .line 370
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -1419,23 +1403,23 @@
 
     move-result v1
 
-    .line 377
+    .line 372
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readBoolean()Z
 
     move-result v2
 
-    .line 378
+    .line 373
     .local v2, "_arg1":Z
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 379
+    .line 374
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->volteSetting(IZ)V
 
-    .line 380
+    .line 375
     goto/16 :goto_0
 
-    .line 365
+    .line 360
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Z
     :pswitch_23
@@ -1443,23 +1427,23 @@
 
     move-result v1
 
-    .line 367
+    .line 362
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 368
+    .line 363
     .local v2, "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 369
+    .line 364
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->sendVopsIndication(II)V
 
-    .line 370
+    .line 365
     goto/16 :goto_0
 
-    .line 353
+    .line 348
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     :pswitch_24
@@ -1467,29 +1451,29 @@
 
     move-result v1
 
-    .line 355
+    .line 350
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 357
+    .line 352
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 358
+    .line 353
     .restart local v3    # "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 359
+    .line 354
     invoke-virtual {p0, v1, v2, v3}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->audioIndication(III)V
 
-    .line 360
+    .line 355
     goto/16 :goto_0
 
-    .line 341
+    .line 336
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -1498,29 +1482,29 @@
 
     move-result v1
 
-    .line 343
+    .line 338
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 345
+    .line 340
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 346
+    .line 341
     .restart local v3    # "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 347
+    .line 342
     invoke-virtual {p0, v1, v2, v3}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->rttModifyRequestReceive(III)V
 
-    .line 348
+    .line 343
     goto/16 :goto_0
 
-    .line 323
+    .line 318
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -1529,49 +1513,49 @@
 
     move-result v1
 
-    .line 325
+    .line 320
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 327
+    .line 322
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 329
+    .line 324
     .restart local v3    # "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v4
 
-    .line 331
+    .line 326
     .local v4, "_arg3":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v5
 
-    .line 333
+    .line 328
     .local v5, "_arg4":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v6
 
-    .line 334
+    .line 329
     .local v6, "_arg5":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 335
+    .line 330
     move-object v0, p0
 
     invoke-virtual/range {v0 .. v6}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->rttCapabilityIndication(IIIIII)V
 
-    .line 336
+    .line 331
     goto/16 :goto_0
 
-    .line 309
+    .line 304
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -1583,35 +1567,35 @@
 
     move-result v1
 
-    .line 311
+    .line 306
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 313
+    .line 308
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 315
+    .line 310
     .restart local v3    # "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 316
+    .line 311
     .local v4, "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 317
+    .line 312
     invoke-virtual {p0, v1, v2, v3, v4}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->rttTextReceive(IIILjava/lang/String;)V
 
-    .line 318
+    .line 313
     goto/16 :goto_0
 
-    .line 297
+    .line 292
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -1621,29 +1605,29 @@
 
     move-result v1
 
-    .line 299
+    .line 294
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 301
+    .line 296
     .restart local v2    # "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 302
+    .line 297
     .restart local v3    # "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 303
+    .line 298
     invoke-virtual {p0, v1, v2, v3}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->rttModifyResponse(III)V
 
-    .line 304
+    .line 299
     goto :goto_0
 
-    .line 287
+    .line 282
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
@@ -1652,23 +1636,23 @@
 
     move-result v1
 
-    .line 289
+    .line 284
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
     move-result-object v2
 
-    .line 290
+    .line 285
     .local v2, "_arg1":[B
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 291
+    .line 286
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->newSmsEx(I[B)V
 
-    .line 292
+    .line 287
     goto :goto_0
 
-    .line 277
+    .line 272
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[B
     :pswitch_2a
@@ -1676,23 +1660,23 @@
 
     move-result v1
 
-    .line 279
+    .line 274
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
     move-result-object v2
 
-    .line 280
+    .line 275
     .restart local v2    # "_arg1":[B
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 281
+    .line 276
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->newSmsStatusReportEx(I[B)V
 
-    .line 282
+    .line 277
     goto :goto_0
 
-    .line 267
+    .line 262
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":[B
     :pswitch_2b
@@ -1700,7 +1684,7 @@
 
     move-result v1
 
-    .line 269
+    .line 264
     .restart local v1    # "_arg0":I
     sget-object v2, Landroid/hardware/radio/messaging/CdmaSmsMessage;->CREATOR:Landroid/os/Parcelable$Creator;
 
@@ -1710,17 +1694,17 @@
 
     check-cast v2, Landroid/hardware/radio/messaging/CdmaSmsMessage;
 
-    .line 270
+    .line 265
     .local v2, "_arg1":Landroid/hardware/radio/messaging/CdmaSmsMessage;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 271
+    .line 266
     invoke-virtual {p0, v1, v2}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->cdmaNewSmsEx(ILandroid/hardware/radio/messaging/CdmaSmsMessage;)V
 
-    .line 272
+    .line 267
     goto :goto_0
 
-    .line 253
+    .line 248
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Landroid/hardware/radio/messaging/CdmaSmsMessage;
     :pswitch_2c
@@ -1728,35 +1712,35 @@
 
     move-result v1
 
-    .line 255
+    .line 250
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 257
+    .line 252
     .local v2, "_arg1":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 259
+    .line 254
     .local v3, "_arg2":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 260
+    .line 255
     .restart local v4    # "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 261
+    .line 256
     invoke-virtual {p0, v1, v2, v3, v4}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsDataInfoNotify(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 262
+    .line 257
     goto :goto_0
 
-    .line 245
+    .line 240
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":Ljava/lang/String;
     .end local v3    # "_arg2":Ljava/lang/String;
@@ -1766,60 +1750,58 @@
 
     move-result v1
 
-    .line 246
+    .line 241
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 247
+    .line 242
     invoke-virtual {p0, v1}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsBearerInit(I)V
 
-    .line 248
+    .line 243
     goto :goto_0
 
-    .line 231
+    .line 226
     .end local v1    # "_arg0":I
     :pswitch_2e
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v1
 
-    .line 233
+    .line 228
     .restart local v1    # "_arg0":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v2
 
-    .line 235
+    .line 230
     .local v2, "_arg1":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result v3
 
-    .line 237
+    .line 232
     .local v3, "_arg2":I
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object v4
 
-    .line 238
+    .line 233
     .restart local v4    # "_arg3":Ljava/lang/String;
     invoke-virtual {p2}, Landroid/os/Parcel;->enforceNoDataAvail()V
 
-    .line 239
+    .line 234
     invoke-virtual {p0, v1, v2, v3, v4}, Lvendor/mediatek/hardware/mtkradioex/ims/IMtkRadioExImsIndication$Stub;->imsBearerStateNotify(IIILjava/lang/String;)V
 
-    .line 240
+    .line 235
     nop
 
-    .line 809
+    .line 804
     .end local v1    # "_arg0":I
     .end local v2    # "_arg1":I
     .end local v3    # "_arg2":I
     .end local v4    # "_arg3":Ljava/lang/String;
     :goto_0
-    return v12
-
-    nop
+    return v10
 
     :pswitch_data_0
     .packed-switch 0x1

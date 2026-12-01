@@ -33,7 +33,7 @@
         }
     .end annotation
 
-    .line 542
+    .line 543
     iput-object p1, p0, Lcom/mediatek/ims/ImsCallSessionProxy$VtProviderListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -55,7 +55,7 @@
     .locals 3
     .param p1, "isPause"    # Z
 
-    .line 544
+    .line 545
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$VtProviderListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fgetmCallProfile(Lcom/mediatek/ims/ImsCallSessionProxy;)Landroid/telephony/ims/ImsCallProfile;
@@ -64,10 +64,10 @@
 
     if-nez v0, :cond_0
 
-    .line 545
+    .line 546
     return-void
 
-    .line 547
+    .line 548
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$VtProviderListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
@@ -93,22 +93,22 @@
 
     invoke-static {v0, v1, v2}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mlogWithCallId(Lcom/mediatek/ims/ImsCallSessionProxy;Ljava/lang/String;I)V
 
-    .line 549
+    .line 550
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$VtProviderListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0, p1}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$fputmFwkPause(Lcom/mediatek/ims/ImsCallSessionProxy;Z)V
 
-    .line 550
+    .line 551
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$VtProviderListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mupdateVideoDirection(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 552
+    .line 553
     iget-object v0, p0, Lcom/mediatek/ims/ImsCallSessionProxy$VtProviderListener;->this$0:Lcom/mediatek/ims/ImsCallSessionProxy;
 
     invoke-static {v0}, Lcom/mediatek/ims/ImsCallSessionProxy;->-$$Nest$mnotifyCallSessionUpdated(Lcom/mediatek/ims/ImsCallSessionProxy;)V
 
-    .line 553
+    .line 554
     return-void
 .end method
 
@@ -116,6 +116,6 @@
     .locals 0
     .param p1, "usage"    # J
 
-    .line 556
+    .line 557
     return-void
 .end method

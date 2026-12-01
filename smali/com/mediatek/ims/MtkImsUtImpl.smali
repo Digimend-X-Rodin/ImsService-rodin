@@ -233,69 +233,69 @@
     .locals 1
     .param p1, "cbType"    # I
 
-    .line 458
+    .line 473
     packed-switch p1, :pswitch_data_0
 
-    .line 482
+    .line 497
     const/4 v0, 0x0
 
     return-object v0
 
-    .line 480
+    .line 495
     :pswitch_0
     const-string v0, "BS_MT"
 
     return-object v0
 
-    .line 477
+    .line 492
     :pswitch_1
     const-string v0, "AC"
 
     return-object v0
 
-    .line 475
+    .line 490
     :pswitch_2
     const-string v0, "AG"
 
     return-object v0
 
-    .line 473
+    .line 488
     :pswitch_3
     const-string v0, "AB"
 
     return-object v0
 
-    .line 471
+    .line 486
     :pswitch_4
     const-string v0, "ACR"
 
     return-object v0
 
-    .line 468
+    .line 483
     :pswitch_5
     const-string v0, "IR"
 
     return-object v0
 
-    .line 466
+    .line 481
     :pswitch_6
     const-string v0, "OX"
 
     return-object v0
 
-    .line 464
+    .line 479
     :pswitch_7
     const-string v0, "OI"
 
     return-object v0
 
-    .line 462
+    .line 477
     :pswitch_8
     const-string v0, "AO"
 
     return-object v0
 
-    .line 460
+    .line 475
     :pswitch_9
     const-string v0, "AI"
 
@@ -474,14 +474,14 @@
     .param p1, "result"    # Landroid/os/Message;
     .param p2, "target"    # Landroid/os/Messenger;
 
-    .line 287
+    .line 288
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsUtImpl;->mImsService:Lcom/mediatek/ims/ImsService;
 
     iget v1, p0, Lcom/mediatek/ims/MtkImsUtImpl;->mPhoneId:I
 
     invoke-virtual {v0, v1, p1, p2}, Lcom/mediatek/ims/ImsService;->explicitCallTransfer(ILandroid/os/Message;Landroid/os/Messenger;)V
 
-    .line 288
+    .line 289
     return-void
 .end method
 
@@ -544,7 +544,7 @@
 .method public getXcapConflictErrorMessage()Ljava/lang/String;
     .locals 3
 
-    .line 291
+    .line 292
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsUtImpl;->mOemPluginBase:Lcom/mediatek/ims/plugin/ImsSSOemPlugin;
 
     sget-object v1, Lcom/android/internal/telephony/CommandException$Error;->OEM_ERROR_25:Lcom/android/internal/telephony/CommandException$Error;
@@ -579,24 +579,24 @@
     .param p2, "number"    # Ljava/lang/String;
     .param p3, "serviceClass"    # I
 
-    .line 305
+    .line 306
     sget-object v0, Lcom/mediatek/ims/MtkImsUtImpl;->mLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 306
+    .line 307
     :try_start_0
     invoke-static {}, Lcom/mediatek/ims/ImsUtImpl;->getAndIncreaseRequestId()I
 
     move-result v1
 
-    .line 307
+    .line 308
     .local v1, "requestId":I
     monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 309
+    .line 310
     const-string v0, "MtkImsUtImpl"
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -619,7 +619,7 @@
 
     invoke-static {v0, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 312
+    .line 313
     iget-object v0, p0, Lcom/mediatek/ims/MtkImsUtImpl;->mHandler:Lcom/mediatek/ims/MtkImsUtImpl$ResultHandler;
 
     const/4 v2, 0x0
@@ -632,7 +632,7 @@
 
     move-result-object v0
 
-    .line 313
+    .line 314
     .local v0, "msg":Landroid/os/Message;
     iget-object v2, p0, Lcom/mediatek/ims/MtkImsUtImpl;->mImsRILAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
 
@@ -644,10 +644,10 @@
 
     invoke-interface {v2, v3, p3, p2, v0}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->queryCallForwardStatus(IILjava/lang/String;Landroid/os/Message;)V
 
-    .line 316
+    .line 317
     return v1
 
-    .line 307
+    .line 308
     .end local v0    # "msg":Landroid/os/Message;
     .end local v1    # "requestId":I
     :catchall_0
@@ -820,142 +820,6 @@
     .line 195
     :goto_0
     return-void
-.end method
-
-.method public updateCallBarringForServiceClass(Ljava/lang/String;II[Ljava/lang/String;I)I
-    .locals 9
-    .param p1, "password"    # Ljava/lang/String;
-    .param p2, "cbType"    # I
-    .param p3, "enable"    # I
-    .param p4, "barrList"    # [Ljava/lang/String;
-    .param p5, "serviceClass"    # I
-
-    .line 265
-    sget-object v1, Lcom/mediatek/ims/MtkImsUtImpl;->mLock:Ljava/lang/Object;
-
-    monitor-enter v1
-
-    .line 266
-    :try_start_0
-    invoke-static {}, Lcom/mediatek/ims/ImsUtImpl;->getAndIncreaseRequestId()I
-
-    move-result v0
-
-    .line 267
-    .local v0, "requestId":I
-    monitor-exit v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 269
-    const-string v1, "MtkImsUtImpl"
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v3, "updateCallBarringForServiceClass(): requestId = "
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-static {v1, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 272
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
-    if-ne p3, v2, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    move v2, v1
-
-    :goto_0
-    move v5, v2
-
-    .line 273
-    .local v5, "bEnable":Z
-    invoke-direct {p0, p2}, Lcom/mediatek/ims/MtkImsUtImpl;->getFacilityFromCBType(I)Ljava/lang/String;
-
-    move-result-object v4
-
-    .line 275
-    .local v4, "facility":Ljava/lang/String;
-    iget-object v2, p0, Lcom/mediatek/ims/MtkImsUtImpl;->mHandler:Lcom/mediatek/ims/MtkImsUtImpl$ResultHandler;
-
-    const/16 v3, 0x4b2
-
-    const/4 v6, 0x0
-
-    invoke-virtual {v2, v3, v0, v1, v6}, Lcom/mediatek/ims/MtkImsUtImpl$ResultHandler;->obtainMessage(IIILjava/lang/Object;)Landroid/os/Message;
-
-    move-result-object v8
-
-    .line 276
-    .local v8, "msg":Landroid/os/Message;
-    iget-object v3, p0, Lcom/mediatek/ims/MtkImsUtImpl;->mImsRILAdapter:Lcom/mediatek/ims/ril/ImsCommandsInterface;
-
-    move-object v6, p1
-
-    move v7, p5
-
-    .end local p1    # "password":Ljava/lang/String;
-    .end local p5    # "serviceClass":I
-    .local v6, "password":Ljava/lang/String;
-    .local v7, "serviceClass":I
-    invoke-interface/range {v3 .. v8}, Lcom/mediatek/ims/ril/ImsCommandsInterface;->setFacilityLock(Ljava/lang/String;ZLjava/lang/String;ILandroid/os/Message;)V
-
-    .line 279
-    return v0
-
-    .line 267
-    .end local v0    # "requestId":I
-    .end local v4    # "facility":Ljava/lang/String;
-    .end local v5    # "bEnable":Z
-    .end local v6    # "password":Ljava/lang/String;
-    .end local v7    # "serviceClass":I
-    .end local v8    # "msg":Landroid/os/Message;
-    .restart local p1    # "password":Ljava/lang/String;
-    .restart local p5    # "serviceClass":I
-    :catchall_0
-    move-exception v0
-
-    move-object v6, p1
-
-    move v7, p5
-
-    move-object p1, v0
-
-    .end local p1    # "password":Ljava/lang/String;
-    .end local p5    # "serviceClass":I
-    .restart local v6    # "password":Ljava/lang/String;
-    .restart local v7    # "serviceClass":I
-    :goto_1
-    :try_start_1
-    monitor-exit v1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    throw p1
-
-    :catchall_1
-    move-exception v0
-
-    move-object p1, v0
-
-    goto :goto_1
 .end method
 
 .method public updateCallForwardInTimeSlot(IILjava/lang/String;I[J)I

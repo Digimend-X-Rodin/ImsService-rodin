@@ -18,16 +18,16 @@
 # static fields
 .field public static final DESCRIPTOR:Ljava/lang/String;
 
-.field public static final HASH:Ljava/lang/String; = "2cdec96ea1c35ef811fd16a086f3b62c2811b3dd"
+.field public static final HASH:Ljava/lang/String; = "343450221c89bcee3b0e260bb10c69390c3cb226"
 
-.field public static final VERSION:I = 0x3
+.field public static final VERSION:I = 0x5
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 1283
+    .line 1425
     const/16 v0, 0x24
 
     const/16 v1, 0x2e
@@ -205,6 +205,22 @@
     .end annotation
 .end method
 
+.method public abstract setGnssMcc(ILjava/lang/String;BBI)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract setIndicationFunctionsAssist(Lvendor/mediatek/hardware/mtkradioex/assist/IAssistModemIndication;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
 .method public abstract setMaxUlSpeed(III)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -310,6 +326,14 @@
 .end method
 
 .method public abstract syncAppEventStatus(IIII)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract syncLocationInfo(IIBBBJDDDDFFFFFFFBI)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;

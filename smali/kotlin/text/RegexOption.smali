@@ -44,7 +44,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -105,7 +105,7 @@
 .method static constructor <clinit>()V
     .locals 13
 
-    .line 33
+    .line 35
     new-instance v0, Lkotlin/text/RegexOption;
 
     const/4 v5, 0x2
@@ -124,7 +124,7 @@
 
     sput-object v0, Lkotlin/text/RegexOption;->IGNORE_CASE:Lkotlin/text/RegexOption;
 
-    .line 39
+    .line 41
     new-instance v1, Lkotlin/text/RegexOption;
 
     const/4 v6, 0x2
@@ -143,7 +143,7 @@
 
     sput-object v1, Lkotlin/text/RegexOption;->MULTILINE:Lkotlin/text/RegexOption;
 
-    .line 47
+    .line 49
     new-instance v2, Lkotlin/text/RegexOption;
 
     const/4 v7, 0x2
@@ -162,7 +162,7 @@
 
     sput-object v2, Lkotlin/text/RegexOption;->LITERAL:Lkotlin/text/RegexOption;
 
-    .line 54
+    .line 56
     new-instance v3, Lkotlin/text/RegexOption;
 
     const/4 v8, 0x2
@@ -181,7 +181,7 @@
 
     sput-object v3, Lkotlin/text/RegexOption;->UNIX_LINES:Lkotlin/text/RegexOption;
 
-    .line 57
+    .line 59
     new-instance v4, Lkotlin/text/RegexOption;
 
     const/4 v9, 0x2
@@ -200,7 +200,7 @@
 
     sput-object v4, Lkotlin/text/RegexOption;->COMMENTS:Lkotlin/text/RegexOption;
 
-    .line 60
+    .line 62
     new-instance v5, Lkotlin/text/RegexOption;
 
     const/4 v10, 0x2
@@ -219,7 +219,7 @@
 
     sput-object v5, Lkotlin/text/RegexOption;->DOT_MATCHES_ALL:Lkotlin/text/RegexOption;
 
-    .line 63
+    .line 65
     new-instance v6, Lkotlin/text/RegexOption;
 
     const/4 v11, 0x2
@@ -269,7 +269,7 @@
         }
     .end annotation
 
-    .line 29
+    .line 31
     invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     iput p3, p0, Lkotlin/text/RegexOption;->value:I
@@ -282,7 +282,7 @@
 .method synthetic constructor <init>(Ljava/lang/String;IIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
-    .line 29
+    .line 31
     and-int/lit8 p5, p5, 0x2
 
     if-eqz p5, :cond_0
@@ -308,13 +308,11 @@
 
     sget-object v0, Lkotlin/text/RegexOption;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 64
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/text/RegexOption;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/text/RegexOption;
 
@@ -322,7 +320,6 @@
 
     move-result-object v0
 
-    .line 64
     check-cast v0, Lkotlin/text/RegexOption;
 
     return-object v0
@@ -337,7 +334,6 @@
 
     move-result-object v0
 
-    .line 64
     check-cast v0, [Lkotlin/text/RegexOption;
 
     return-object v0
@@ -348,7 +344,7 @@
 .method public getMask()I
     .locals 1
 
-    .line 29
+    .line 31
     iget v0, p0, Lkotlin/text/RegexOption;->mask:I
 
     return v0
@@ -357,7 +353,7 @@
 .method public getValue()I
     .locals 1
 
-    .line 29
+    .line 31
     iget v0, p0, Lkotlin/text/RegexOption;->value:I
 
     return v0

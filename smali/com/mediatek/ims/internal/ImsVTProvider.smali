@@ -675,10 +675,10 @@
     .param p1, "fromProfile"    # Landroid/telecom/VideoProfile;
     .param p2, "toProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 2130
+    .line 2135
     const/4 v0, 0x0
 
-    .line 2131
+    .line 2136
     .local v0, "callModeChanged":Z
     invoke-virtual {p1}, Landroid/telecom/VideoProfile;->getVideoState()I
 
@@ -690,7 +690,7 @@
 
     if-eqz v1, :cond_0
 
-    .line 2132
+    .line 2137
     invoke-virtual {p2}, Landroid/telecom/VideoProfile;->getVideoState()I
 
     move-result v1
@@ -701,12 +701,12 @@
 
     if-eqz v1, :cond_0
 
-    .line 2133
+    .line 2138
     const/4 v0, 0x1
 
     goto :goto_0
 
-    .line 2134
+    .line 2139
     :cond_0
     invoke-virtual {p1}, Landroid/telecom/VideoProfile;->getVideoState()I
 
@@ -718,7 +718,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 2135
+    .line 2140
     invoke-virtual {p2}, Landroid/telecom/VideoProfile;->getVideoState()I
 
     move-result v1
@@ -729,10 +729,10 @@
 
     if-eqz v1, :cond_1
 
-    .line 2136
+    .line 2141
     const/4 v0, 0x1
 
-    .line 2138
+    .line 2143
     :cond_1
     :goto_0
     return v0
@@ -741,7 +741,7 @@
 .method private isOP07()Z
     .locals 2
 
-    .line 2159
+    .line 2164
     sget-object v0, Lcom/mediatek/ims/OperatorUtils$OPID;->OP07:Lcom/mediatek/ims/OperatorUtils$OPID;
 
     iget v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSimId:I
@@ -756,7 +756,7 @@
 .method private isOP08()Z
     .locals 2
 
-    .line 2155
+    .line 2160
     sget-object v0, Lcom/mediatek/ims/OperatorUtils$OPID;->OP08:Lcom/mediatek/ims/OperatorUtils$OPID;
 
     iget v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSimId:I
@@ -771,7 +771,7 @@
 .method private isOP12()Z
     .locals 2
 
-    .line 2163
+    .line 2168
     sget-object v0, Lcom/mediatek/ims/OperatorUtils$OPID;->OP12:Lcom/mediatek/ims/OperatorUtils$OPID;
 
     iget v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSimId:I
@@ -842,7 +842,7 @@
     .param p6, "obj2"    # Ljava/lang/Object;
     .param p7, "obj3"    # Ljava/lang/Object;
 
-    .line 2272
+    .line 2277
     move/from16 v1, p0
 
     move/from16 v2, p1
@@ -857,7 +857,7 @@
 
     move-result-object v5
 
-    .line 2274
+    .line 2279
     .local v5, "vp":Lcom/mediatek/ims/internal/ImsVTProvider;
     const-string v6, "ImsVT"
 
@@ -875,15 +875,15 @@
 
     if-eq v1, v0, :cond_0
 
-    .line 2278
+    .line 2283
     const-string v0, "Error: post event to Call is already release or has happen error before!"
 
     invoke-static {v6, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2279
+    .line 2284
     return-void
 
-    .line 2282
+    .line 2287
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -915,7 +915,7 @@
 
     invoke-static {v6, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2283
+    .line 2288
     const-string v8, "Error: sensor resolution = NULL"
 
     const/4 v0, 0x3
@@ -934,144 +934,144 @@
 
     sparse-switch v1, :sswitch_data_0
 
-    .line 3085
+    .line 3090
     const-string v0, "postEventFromNative : msg = UNKNOWB"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     goto/16 :goto_c
 
-    .line 3005
+    .line 3010
     :sswitch_0
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_ERROR_BIND_PORT"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3007
+    .line 3012
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleMaErrorProcess()V
 
-    .line 3008
+    .line 3013
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 3009
+    .line 3014
     goto/16 :goto_c
 
-    .line 3024
+    .line 3029
     :sswitch_1
     const-string v0, "postEventFromNative : msg = MSG_ERROR_CAMERA_SET_IGNORED"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3026
+    .line 3031
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 3027
+    .line 3032
     goto/16 :goto_c
 
-    .line 3018
+    .line 3023
     :sswitch_2
     const-string v0, "postEventFromNative : msg = MSG_ERROR_REC"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3020
+    .line 3025
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 3021
+    .line 3026
     goto/16 :goto_c
 
-    .line 3012
+    .line 3017
     :sswitch_3
     const-string v0, "postEventFromNative : msg = MSG_ERROR_CODEC"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3014
+    .line 3019
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 3015
+    .line 3020
     goto/16 :goto_c
 
-    .line 2998
+    .line 3003
     :sswitch_4
     const-string v0, "postEventFromNative : msg = MSG_ERROR_CAMERA_CRASHED"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3000
+    .line 3005
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleMaErrorProcess()V
 
-    .line 3001
+    .line 3006
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 3002
+    .line 3007
     goto/16 :goto_c
 
-    .line 2986
+    .line 2991
     :sswitch_5
     const-string v0, "postEventFromNative : msg = MSG_ERROR_SERVER_DIED"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2988
+    .line 2993
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->releaseVTSourceAll()V
 
-    .line 2990
+    .line 2995
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->quitAllThread()V
 
-    .line 2991
+    .line 2996
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->recordRemoveAll()V
 
-    .line 2992
+    .line 2997
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProvider;->updateDefaultId()V
 
-    .line 2994
+    .line 2999
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->getInstance()Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     move-result-object v0
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->reInitRefVTP()V
 
-    .line 2995
+    .line 3000
     goto/16 :goto_c
 
-    .line 2974
+    .line 2979
     :sswitch_6
     const-string v0, "postEventFromNative : msg = MSG_ERROR_SERVICE"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2977
+    .line 2982
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/VTSource;->release()V
 
-    .line 2978
+    .line 2983
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->releaseVTSource()V
 
-    .line 2979
+    .line 2984
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-virtual {v0, v2}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->recordRemove(I)V
 
-    .line 2980
+    .line 2985
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProvider;->updateDefaultId()V
 
-    .line 2982
+    .line 2987
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2983
+    .line 2988
     goto/16 :goto_c
 
-    .line 3081
+    .line 3086
     :sswitch_7
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
@@ -1079,10 +1079,10 @@
 
     invoke-virtual {v0, v3}, Lcom/mediatek/ims/internal/VTSource;->setMaxFps(I)V
 
-    .line 3082
+    .line 3087
     goto/16 :goto_c
 
-    .line 3077
+    .line 3082
     :sswitch_8
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -1104,10 +1104,10 @@
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3078
+    .line 3083
     goto/16 :goto_c
 
-    .line 3069
+    .line 3074
     :sswitch_9
     move-object/from16 v0, p7
 
@@ -1115,17 +1115,17 @@
 
     iput-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mARCallRecordSurface:Landroid/view/Surface;
 
-    .line 3073
+    .line 3078
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
 
     invoke-virtual {v0, v13}, Lcom/mediatek/ims/internal/VTSource;->setRecordSurface(Landroid/view/Surface;)V
 
-    .line 3074
+    .line 3079
     goto/16 :goto_c
 
-    .line 3061
+    .line 3066
     :sswitch_a
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
@@ -1137,17 +1137,17 @@
 
     invoke-virtual {v0, v6}, Lcom/mediatek/ims/internal/VTSource;->setScreenRecordingSurface(Landroid/view/Surface;)V
 
-    .line 3065
+    .line 3070
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
 
     invoke-virtual {v0, v13}, Lcom/mediatek/ims/internal/VTSource;->setRecordSurface(Landroid/view/Surface;)V
 
-    .line 3066
+    .line 3071
     goto/16 :goto_c
 
-    .line 3057
+    .line 3062
     :sswitch_b
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
@@ -1159,19 +1159,19 @@
 
     invoke-virtual {v0, v6}, Lcom/mediatek/ims/internal/VTSource;->setPauseImageSurface(Landroid/view/Surface;)V
 
-    .line 3058
+    .line 3063
     goto/16 :goto_c
 
-    .line 2749
+    .line 2754
     :sswitch_c
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_PACKET_LOSS_RATE"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2754
+    .line 2759
     move/from16 v0, p2
 
-    .line 2755
+    .line 2760
     .local v0, "lossRate":I
     new-instance v7, Ljava/lang/StringBuilder;
 
@@ -1199,26 +1199,26 @@
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2757
+    .line 2762
     const/4 v7, 0x5
 
     if-ltz v0, :cond_1
 
     if-gt v0, v7, :cond_1
 
-    .line 2758
+    .line 2763
     const-string v7, "Packet loss rate low, notify: 4023"
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2759
+    .line 2764
     const/16 v6, 0xfb7
 
     invoke-virtual {v5, v6}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
     goto :goto_0
 
-    .line 2761
+    .line 2766
     :cond_1
     const/16 v8, 0xa
 
@@ -1226,41 +1226,41 @@
 
     if-gt v0, v8, :cond_2
 
-    .line 2762
+    .line 2767
     const-string v7, "Packet loss rate medium, notify: 4022"
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2763
+    .line 2768
     const/16 v6, 0xfb6
 
     invoke-virtual {v5, v6}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
     goto :goto_0
 
-    .line 2765
+    .line 2770
     :cond_2
     if-ge v8, v0, :cond_3
 
-    .line 2766
+    .line 2771
     const-string v7, "Packet loss rate high, notify: 4021"
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2767
+    .line 2772
     const/16 v6, 0xfb5
 
     invoke-virtual {v5, v6}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
     goto :goto_0
 
-    .line 2770
+    .line 2775
     :cond_3
     const-string v7, "Packet loss rate incorrect"
 
     invoke-static {v6, v7}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2776
+    .line 2781
     :goto_0
     const-string v6, "persist.vendor.vt.RTPInfo"
 
@@ -1274,11 +1274,11 @@
 
     move-result v6
 
-    .line 2777
+    .line 2782
     .local v6, "RTP_DBG_ON":Z
     if-eqz v6, :cond_39
 
-    .line 2778
+    .line 2783
     mul-int/lit8 v7, v0, -0x1
 
     int-to-long v7, v7
@@ -1287,7 +1287,7 @@
 
     goto/16 :goto_c
 
-    .line 2808
+    .line 2813
     .end local v0    # "lossRate":I
     .end local v6    # "RTP_DBG_ON":Z
     :sswitch_d
@@ -1295,65 +1295,65 @@
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2810
+    .line 2815
     goto/16 :goto_c
 
-    .line 3039
+    .line 3044
     :sswitch_e
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_GET_SENSOR_INFO"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3041
+    .line 3046
     invoke-static {}, Lcom/mediatek/ims/internal/VTSource;->getAllCameraResolutions()[Lcom/mediatek/ims/internal/VTSource$Resolution;
 
     move-result-object v0
 
-    .line 3042
+    .line 3047
     .local v0, "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     if-nez v0, :cond_4
 
-    .line 3043
+    .line 3048
     invoke-static {v6, v8}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3046
+    .line 3051
     :cond_4
     invoke-static {v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetCameraParametersOnly([Lcom/mediatek/ims/internal/VTSource$Resolution;)I
 
-    .line 3048
+    .line 3053
     goto/16 :goto_c
 
-    .line 3052
+    .line 3057
     .end local v0    # "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     :sswitch_f
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RESTART_CAMERA"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3053
+    .line 3058
     const-string v0, "don\'t restart camera anymore"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3054
+    .line 3059
     goto/16 :goto_c
 
-    .line 2880
+    .line 2885
     :sswitch_10
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_UPLINK_STATE_CHANGE"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2881
+    .line 2886
     iput v3, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkState:I
 
-    .line 2883
+    .line 2888
     packed-switch v3, :pswitch_data_0
 
-    .line 2949
+    .line 2954
     goto/16 :goto_c
 
-    .line 2931
+    .line 2936
     :pswitch_0
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
@@ -1361,17 +1361,17 @@
 
     if-eqz v0, :cond_6
 
-    .line 2932
+    .line 2937
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/VTSource;->stopRecordingAndPreview()V
 
-    .line 2939
+    .line 2944
     if-nez v4, :cond_5
 
-    .line 2940
+    .line 2945
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
@@ -1380,32 +1380,32 @@
 
     goto :goto_1
 
-    .line 2942
+    .line 2947
     :cond_5
     const-string v0, "stop record&preview because of pausing MA, should not clear surface here."
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2945
+    .line 2950
     :cond_6
     :goto_1
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->clearPauseMode()V
 
-    .line 2946
+    .line 2951
     goto/16 :goto_c
 
-    .line 2922
+    .line 2927
     :pswitch_1
     invoke-virtual {v5, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->resetPauseMode(I)V
 
-    .line 2925
+    .line 2930
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->hasPauseMode()Z
 
     move-result v0
 
     if-nez v0, :cond_39
 
-    .line 2926
+    .line 2931
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
@@ -1414,7 +1414,7 @@
 
     goto/16 :goto_c
 
-    .line 2905
+    .line 2910
     :pswitch_2
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->hasPauseMode()Z
 
@@ -1422,14 +1422,14 @@
 
     if-nez v0, :cond_8
 
-    .line 2908
+    .line 2913
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCurrentProfile:Landroid/telecom/VideoProfile;
 
     if-eqz v0, :cond_7
 
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCurrentProfile:Landroid/telecom/VideoProfile;
 
-    .line 2909
+    .line 2914
     invoke-virtual {v0}, Landroid/telecom/VideoProfile;->getVideoState()I
 
     move-result v0
@@ -1440,7 +1440,7 @@
 
     if-eqz v0, :cond_7
 
-    .line 2910
+    .line 2915
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
@@ -1449,7 +1449,7 @@
 
     goto :goto_2
 
-    .line 2914
+    .line 2919
     :cond_7
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
@@ -1457,19 +1457,19 @@
 
     invoke-virtual {v0, v11}, Lcom/mediatek/ims/internal/VTSource;->stopRecording(Z)V
 
-    .line 2918
+    .line 2923
     :cond_8
     :goto_2
     invoke-virtual {v5, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->setPauseMode(I)V
 
-    .line 2919
+    .line 2924
     goto/16 :goto_c
 
-    .line 2902
+    .line 2907
     :pswitch_3
     goto/16 :goto_c
 
-    .line 2885
+    .line 2890
     :pswitch_4
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
@@ -1477,34 +1477,34 @@
 
     if-eqz v0, :cond_9
 
-    .line 2888
+    .line 2893
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
 
     invoke-virtual {v0, v14}, Lcom/mediatek/ims/internal/VTSource;->stopRecording(Z)V
 
-    .line 2889
+    .line 2894
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
 
     invoke-virtual {v0, v13}, Lcom/mediatek/ims/internal/VTSource;->setRecordSurface(Landroid/view/Surface;)V
 
-    .line 2891
+    .line 2896
     :cond_9
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->clearPauseMode()V
 
-    .line 2892
+    .line 2897
     goto/16 :goto_c
 
-    .line 2867
+    .line 2872
     :sswitch_11
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_LOCAL_BUFFER"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2872
+    .line 2877
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
@@ -1515,35 +1515,35 @@
 
     invoke-virtual {v0, v6}, Lcom/mediatek/ims/internal/VTSource;->setRecordSurface(Landroid/view/Surface;)V
 
-    .line 2876
+    .line 2881
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->clearPauseMode()V
 
-    .line 2877
+    .line 2882
     goto/16 :goto_c
 
-    .line 2814
+    .line 2819
     :sswitch_12
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_GET_CAP"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2816
+    .line 2821
     const/4 v0, 0x0
 
-    .line 2817
+    .line 2822
     .restart local v0    # "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     sget-boolean v7, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->sIsNoCameraMode:Z
 
     if-eqz v7, :cond_a
 
-    .line 2818
+    .line 2823
     invoke-static {}, Lcom/mediatek/ims/internal/VTDummySource;->getAllCameraResolutions()[Lcom/mediatek/ims/internal/VTSource$Resolution;
 
     move-result-object v0
 
     goto :goto_4
 
-    .line 2822
+    .line 2827
     :cond_a
     const/4 v7, 0x0
 
@@ -1551,14 +1551,14 @@
 
     move-object v7, v0
 
-    .line 2824
+    .line 2829
     .end local v0    # "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     .local v7, "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     .local v9, "tryCnt":I
     :cond_b
     if-lez v9, :cond_c
 
-    .line 2826
+    .line 2831
     const-wide/16 v10, 0x1f4
 
     :try_start_0
@@ -1566,24 +1566,24 @@
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 2828
+    .line 2833
     goto :goto_3
 
-    .line 2827
+    .line 2832
     :catch_0
     move-exception v0
 
-    .line 2830
+    .line 2835
     :cond_c
     :goto_3
     invoke-static {}, Lcom/mediatek/ims/internal/VTSource;->getAllCameraResolutions()[Lcom/mediatek/ims/internal/VTSource$Resolution;
 
     move-result-object v7
 
-    .line 2831
+    .line 2836
     add-int/lit8 v9, v9, 0x1
 
-    .line 2832
+    .line 2837
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1604,14 +1604,14 @@
 
     invoke-static {v6, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2833
+    .line 2838
     if-nez v7, :cond_d
 
     sget v0, Lcom/mediatek/ims/internal/ImsVTProvider;->GET_CAMERA_TRY_MAX:I
 
     if-le v9, v0, :cond_b
 
-    .line 2837
+    .line 2842
     .end local v9    # "tryCnt":I
     :cond_d
     move-object v0, v7
@@ -1625,7 +1625,7 @@
 
     move-object v7, v0
 
-    .line 2838
+    .line 2843
     .end local v0    # "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     .restart local v7    # "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     .local v9, "count":I
@@ -1636,7 +1636,7 @@
 
     if-ge v9, v0, :cond_f
 
-    .line 2840
+    .line 2845
     const-wide/16 v10, 0xc8
 
     :try_start_1
@@ -1644,32 +1644,32 @@
     :try_end_1
     .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_1
 
-    .line 2844
+    .line 2849
     goto :goto_6
 
-    .line 2841
+    .line 2846
     :catch_1
     move-exception v0
 
-    .line 2842
+    .line 2847
     .local v0, "ex":Ljava/lang/InterruptedException;
     invoke-virtual {v0}, Ljava/lang/InterruptedException;->printStackTrace()V
 
-    .line 2843
+    .line 2848
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
     move-result-object v10
 
     invoke-virtual {v10}, Ljava/lang/Thread;->interrupt()V
 
-    .line 2845
+    .line 2850
     .end local v0    # "ex":Ljava/lang/InterruptedException;
     :goto_6
     sget-boolean v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->sIsNoCameraMode:Z
 
     if-eqz v0, :cond_e
 
-    .line 2846
+    .line 2851
     invoke-static {}, Lcom/mediatek/ims/internal/VTDummySource;->getAllCameraResolutions()[Lcom/mediatek/ims/internal/VTSource$Resolution;
 
     move-result-object v0
@@ -1680,7 +1680,7 @@
     .local v0, "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     goto :goto_7
 
-    .line 2848
+    .line 2853
     .end local v0    # "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     .restart local v7    # "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     :cond_e
@@ -1690,13 +1690,13 @@
 
     move-object v7, v0
 
-    .line 2850
+    .line 2855
     :goto_7
     add-int/lit8 v9, v9, 0x1
 
     goto :goto_5
 
-    .line 2852
+    .line 2857
     :cond_f
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -1728,20 +1728,20 @@
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2855
+    .line 2860
     if-nez v7, :cond_10
 
-    .line 2856
+    .line 2861
     invoke-static {v6, v8}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2859
+    .line 2864
     :cond_10
     invoke-static {v2, v7}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetCameraParameters(I[Lcom/mediatek/ims/internal/VTSource$Resolution;)I
 
-    .line 2860
+    .line 2865
     if-nez v7, :cond_39
 
-    .line 2861
+    .line 2866
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->getInstance()Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     move-result-object v0
@@ -1750,7 +1750,7 @@
 
     goto/16 :goto_c
 
-    .line 2955
+    .line 2960
     .end local v7    # "cams_info":[Lcom/mediatek/ims/internal/VTSource$Resolution;
     .end local v9    # "count":I
     :sswitch_13
@@ -1784,107 +1784,107 @@
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2956
+    .line 2961
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     if-eqz v0, :cond_11
 
-    .line 2957
+    .line 2962
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iput v3, v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
 
-    .line 2958
+    .line 2963
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iput v4, v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->height:I
 
-    .line 2960
+    .line 2965
     :cond_11
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     if-eqz v0, :cond_12
 
-    .line 2961
+    .line 2966
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iput v3, v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
 
-    .line 2962
+    .line 2967
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iput v4, v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->height:I
 
-    .line 2964
+    .line 2969
     :cond_12
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, v3, v4}, Lcom/mediatek/ims/internal/VTSource;->setPauseImageSize(II)V
 
-    .line 2966
+    .line 2971
     if-le v3, v4, :cond_13
 
-    .line 2967
+    .line 2972
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, v4, v3}, Lcom/mediatek/ims/internal/VTSource;->setScreenShareSize(II)V
 
     goto/16 :goto_c
 
-    .line 2969
+    .line 2974
     :cond_13
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, v3, v4}, Lcom/mediatek/ims/internal/VTSource;->setScreenShareSize(II)V
 
-    .line 2971
+    .line 2976
     goto/16 :goto_c
 
-    .line 3031
+    .line 3036
     :sswitch_14
     const-string v0, "postEventFromNative : msg = EVENT_DATA_PATH_CHANGED"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3033
+    .line 3038
     sget-boolean v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->sIsNoCameraMode:Z
 
     if-nez v0, :cond_39
 
-    .line 3034
+    .line 3039
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
     goto/16 :goto_c
 
-    .line 2524
+    .line 2529
     :sswitch_15
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RECV_ENHANCE_SESSION_IND"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2526
+    .line 2531
     if-nez v3, :cond_14
 
-    .line 2527
+    .line 2532
     const-string v0, "SESSION_INDICATION_CANCEL"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2528
+    .line 2533
     invoke-virtual {v5, v11}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2530
+    .line 2535
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     invoke-virtual {v0, v10}, Landroid/os/Handler;->removeMessages(I)V
 
     goto :goto_9
 
-    .line 2532
+    .line 2537
     :cond_14
     if-ne v14, v3, :cond_17
 
-    .line 2533
+    .line 2538
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1905,27 +1905,27 @@
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2535
+    .line 2540
     if-nez v4, :cond_15
 
-    .line 2536
+    .line 2541
     iput-boolean v11, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mDuringEarlyMedia:Z
 
     goto :goto_8
 
-    .line 2537
+    .line 2542
     :cond_15
     if-ne v4, v14, :cond_16
 
-    .line 2538
+    .line 2543
     iput-boolean v14, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mDuringEarlyMedia:Z
 
-    .line 2543
+    .line 2548
     :cond_16
     :goto_8
     return-void
 
-    .line 2546
+    .line 2551
     :cond_17
     :goto_9
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -1938,7 +1938,7 @@
 
     move-result-object v0
 
-    .line 2548
+    .line 2553
     .local v0, "IndicationProfile":Landroid/telecom/VideoProfile;
     sget-object v7, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
@@ -1952,46 +1952,46 @@
 
     if-eqz v7, :cond_18
 
-    .line 2549
+    .line 2554
     const-string v7, "postEventFromNative, change cancel request to response for GMS dialer"
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2550
+    .line 2555
     const/4 v6, 0x4
 
     invoke-virtual {v5, v6, v0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyResponseInternal(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
     goto/16 :goto_c
 
-    .line 2555
+    .line 2560
     :cond_18
     invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyRequest(Landroid/telecom/VideoProfile;)V
 
-    .line 2558
+    .line 2563
     goto/16 :goto_c
 
-    .line 2784
+    .line 2789
     .end local v0    # "IndicationProfile":Landroid/telecom/VideoProfile;
     :sswitch_16
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_BAD_DATA_BITRATE"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2785
+    .line 2790
     iget-boolean v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallConnected:Z
 
     if-nez v0, :cond_19
 
-    .line 2786
+    .line 2791
     const-string v0, "call not connected, ignore"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2787
+    .line 2792
     goto/16 :goto_c
 
-    .line 2789
+    .line 2794
     :cond_19
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
@@ -2005,23 +2005,23 @@
 
     if-eqz v0, :cond_1a
 
-    .line 2790
+    .line 2795
     sget-boolean v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->sIsNoCameraMode:Z
 
     if-nez v0, :cond_39
 
-    .line 2791
+    .line 2796
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
     goto/16 :goto_c
 
-    .line 2794
+    .line 2799
     :cond_1a
     const-string v0, "handle BAD_DATA_BITRATE in FW"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2796
+    .line 2801
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->getInstance()Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     move-result-object v0
@@ -2034,96 +2034,96 @@
 
     move-result v0
 
-    .line 2799
+    .line 2804
     .local v0, "isNeedDowngrade":Z
     if-eqz v0, :cond_1b
 
-    .line 2800
+    .line 2805
     const-string v7, "downgrade if bad bitrate"
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2801
+    .line 2806
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleBadBitrateProcess()V
 
-    .line 2805
+    .line 2810
     .end local v0    # "isNeedDowngrade":Z
     :cond_1b
     goto/16 :goto_c
 
-    .line 2745
+    .line 2750
     :sswitch_17
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_DATA_USAGE_CHANGED"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2746
+    .line 2751
     goto/16 :goto_c
 
-    .line 2699
+    .line 2704
     :sswitch_18
     const-string v7, "postEventFromNative : msg = SESSION_EVENT_LOCAL_SIZE_CHANGED"
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2701
+    .line 2706
     iget v7, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
     if-ne v7, v14, :cond_1c
 
-    .line 2702
+    .line 2707
     const-string v0, "setPauseImageSize in pause image mode only, don\'t change preview size"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2703
+    .line 2708
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, v3, v4}, Lcom/mediatek/ims/internal/VTSource;->setPauseImageSize(II)V
 
-    .line 2704
+    .line 2709
     goto/16 :goto_c
 
-    .line 2707
+    .line 2712
     :cond_1c
     iget v7, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
     if-ne v7, v12, :cond_1d
 
-    .line 2708
+    .line 2713
     const-string v0, "setScreenShareSize in screen share mode only, don\'t change preview size"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2709
+    .line 2714
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, v3, v4}, Lcom/mediatek/ims/internal/VTSource;->setScreenShareSize(II)V
-
-    .line 2710
-    goto/16 :goto_c
-
-    .line 2713
-    :cond_1d
-    iget v7, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
-
-    if-ne v7, v0, :cond_1e
-
-    .line 2714
-    const-string v0, "in AR call mode, don\'t change preview size"
-
-    invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 2715
     goto/16 :goto_c
 
     .line 2718
+    :cond_1d
+    iget v7, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
+
+    if-ne v7, v0, :cond_1e
+
+    .line 2719
+    const-string v0, "in AR call mode, don\'t change preview size"
+
+    invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 2720
+    goto/16 :goto_c
+
+    .line 2723
     :cond_1e
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     if-eqz v0, :cond_20
 
-    .line 2719
+    .line 2724
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iget v0, v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
@@ -2136,26 +2136,26 @@
 
     if-ne v0, v4, :cond_1f
 
-    .line 2720
+    .line 2725
     const-string v0, "local size no change => Do not notify!"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2721
+    .line 2726
     goto/16 :goto_c
 
-    .line 2723
+    .line 2728
     :cond_1f
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iput v3, v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
 
-    .line 2724
+    .line 2729
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iput v4, v0, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->height:I
 
-    .line 2725
+    .line 2730
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -2196,90 +2196,90 @@
 
     goto :goto_a
 
-    .line 2727
+    .line 2732
     :cond_20
     const-string v0, "error: mPreviewSize was cleared already"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2730
+    .line 2735
     :goto_a
     iget-boolean v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallConnected:Z
 
     if-nez v0, :cond_21
 
-    .line 2731
+    .line 2736
     const-string v0, "not connected, only update preview size, not reconfig camera session"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2732
+    .line 2737
     goto/16 :goto_c
 
-    .line 2736
+    .line 2741
     :cond_21
     iget-boolean v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mHasRequestCamCap:Z
 
     if-ne v14, v0, :cond_22
 
-    .line 2737
+    .line 2742
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->onRequestCameraCapabilities()V
 
     goto/16 :goto_c
 
-    .line 2739
+    .line 2744
     :cond_22
     const-string v0, "Not request yet, just only update default w/h"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2741
+    .line 2746
     goto/16 :goto_c
 
-    .line 2694
+    .line 2699
     :sswitch_19
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_PEER_SIZE_CHANGED"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2695
+    .line 2700
     invoke-virtual {v5, v3, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->changePeerDimensions(II)V
 
-    .line 2696
+    .line 2701
     goto/16 :goto_c
 
-    .line 2688
+    .line 2693
     :sswitch_1a
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_HANDLE_CALL_SESSION_EVT"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2690
+    .line 2695
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2691
+    .line 2696
     goto/16 :goto_c
 
-    .line 2561
+    .line 2566
     :sswitch_1b
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RECV_SESSION_CONFIG_RSP"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2563
+    .line 2568
     iget v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     if-ne v0, v9, :cond_23
 
-    .line 2564
+    .line 2569
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RECV_SESSION_CONFIG_RSP (call end)"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2565
+    .line 2570
     return-void
 
-    .line 2568
+    .line 2573
     :cond_23
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
@@ -2291,11 +2291,11 @@
 
     move-result-object v0
 
-    .line 2569
+    .line 2574
     .local v0, "responseProfile":Landroid/telecom/VideoProfile;
     const/4 v8, 0x2
 
-    .line 2572
+    .line 2577
     .local v8, "state":I
     invoke-virtual {v0}, Landroid/telecom/VideoProfile;->getVideoState()I
 
@@ -2313,49 +2313,49 @@
 
     if-ne v9, v10, :cond_24
 
-    .line 2574
+    .line 2579
     const/16 v6, 0xc8
 
-    .line 2576
+    .line 2581
     .end local v8    # "state":I
     .local v6, "state":I
     packed-switch v3, :pswitch_data_1
 
-    .line 2589
+    .line 2594
     :pswitch_5
     const/16 v6, 0xc8
 
-    .line 2591
+    .line 2596
     goto/16 :goto_b
 
-    .line 2585
+    .line 2590
     :pswitch_6
     const/16 v6, 0xca
 
-    .line 2587
+    .line 2592
     goto/16 :goto_b
 
-    .line 2581
+    .line 2586
     :pswitch_7
     const/16 v6, 0xc9
 
-    .line 2583
+    .line 2588
     goto/16 :goto_b
 
-    .line 2578
+    .line 2583
     :pswitch_8
     const/4 v6, 0x1
 
-    .line 2579
+    .line 2584
     goto/16 :goto_b
 
-    .line 2596
+    .line 2601
     .end local v6    # "state":I
     .restart local v8    # "state":I
     :cond_24
     packed-switch v3, :pswitch_data_2
 
-    .line 2674
+    .line 2679
     :pswitch_9
     const/4 v6, 0x2
 
@@ -2363,16 +2363,16 @@
     .restart local v6    # "state":I
     goto/16 :goto_b
 
-    .line 2669
+    .line 2674
     .end local v6    # "state":I
     .restart local v8    # "state":I
     :pswitch_a
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->reSendLastSessionModify()V
 
-    .line 2670
+    .line 2675
     return-void
 
-    .line 2657
+    .line 2662
     :pswitch_b
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->isDuringNotAppDowngrade()Z
 
@@ -2380,55 +2380,55 @@
 
     if-eqz v6, :cond_25
 
-    .line 2658
+    .line 2663
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->reSendLastSessionModify()V
 
-    .line 2659
+    .line 2664
     return-void
 
-    .line 2662
+    .line 2667
     :cond_25
     const/4 v6, 0x5
 
-    .line 2664
+    .line 2669
     .end local v8    # "state":I
     .restart local v6    # "state":I
     goto/16 :goto_b
 
-    .line 2652
+    .line 2657
     .end local v6    # "state":I
     .restart local v8    # "state":I
     :pswitch_c
     const/4 v6, 0x4
 
-    .line 2653
+    .line 2658
     .end local v8    # "state":I
     .restart local v6    # "state":I
     goto/16 :goto_b
 
-    .line 2649
+    .line 2654
     .end local v6    # "state":I
     .restart local v8    # "state":I
     :pswitch_d
     const/4 v6, 0x3
 
-    .line 2650
+    .line 2655
     .end local v8    # "state":I
     .restart local v6    # "state":I
     goto/16 :goto_b
 
-    .line 2646
+    .line 2651
     .end local v6    # "state":I
     .restart local v8    # "state":I
     :pswitch_e
     const/4 v6, 0x1
 
-    .line 2647
+    .line 2652
     .end local v8    # "state":I
     .restart local v6    # "state":I
     goto/16 :goto_b
 
-    .line 2628
+    .line 2633
     .end local v6    # "state":I
     .restart local v8    # "state":I
     :pswitch_f
@@ -2436,15 +2436,15 @@
 
     if-eqz v7, :cond_26
 
-    .line 2629
+    .line 2634
     const-string v7, "postEventFromNative : msg = SESSION_EVENT_RECV_SESSION_CONFIG_RSP (during early media)"
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2631
+    .line 2636
     const/4 v6, 0x1
 
-    .line 2632
+    .line 2637
     .end local v8    # "state":I
     .restart local v6    # "state":I
     sget-object v7, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -2453,7 +2453,7 @@
 
     check-cast v8, Ljava/lang/String;
 
-    .line 2634
+    .line 2639
     invoke-virtual {v7, v8}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->unPackToVdoProfile(Ljava/lang/String;)Landroid/telecom/VideoProfile;
 
     move-result-object v7
@@ -2464,27 +2464,27 @@
 
     check-cast v9, Ljava/lang/String;
 
-    .line 2635
+    .line 2640
     invoke-virtual {v8, v9}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->unPackToVdoProfile(Ljava/lang/String;)Landroid/telecom/VideoProfile;
 
     move-result-object v8
 
-    .line 2632
+    .line 2637
     invoke-virtual {v5, v6, v7, v8}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyResponseInternal(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
-    .line 2636
+    .line 2641
     return-void
 
-    .line 2640
+    .line 2645
     .end local v6    # "state":I
     .restart local v8    # "state":I
     :cond_26
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->reSendLastSessionModify()V
 
-    .line 2641
+    .line 2646
     return-void
 
-    .line 2599
+    .line 2604
     :pswitch_10
     invoke-virtual {v0}, Landroid/telecom/VideoProfile;->getVideoState()I
 
@@ -2496,7 +2496,7 @@
 
     if-eqz v9, :cond_2a
 
-    .line 2600
+    .line 2605
     iget v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
     invoke-virtual {v5, v9, v12}, Lcom/mediatek/ims/internal/ImsVTProvider;->hasState(II)Z
@@ -2505,19 +2505,19 @@
 
     if-eqz v9, :cond_27
 
-    .line 2602
+    .line 2607
     new-instance v9, Landroid/telecom/VideoProfile;
 
     invoke-direct {v9, v11, v12}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 2603
+    .line 2608
     .local v9, "audioProfile":Landroid/telecom/VideoProfile;
     iput-object v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 2604
+    .line 2609
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->reSendLastSessionModify()V
 
-    .line 2606
+    .line 2611
     new-instance v10, Ljava/lang/StringBuilder;
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
@@ -2552,10 +2552,10 @@
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2607
+    .line 2612
     return-void
 
-    .line 2608
+    .line 2613
     .end local v9    # "audioProfile":Landroid/telecom/VideoProfile;
     :cond_27
     sget-object v9, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -2570,14 +2570,14 @@
 
     iget v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
-    .line 2609
+    .line 2614
     invoke-virtual {v5, v9, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->hasState(II)Z
 
     move-result v9
 
     if-eqz v9, :cond_2a
 
-    .line 2612
+    .line 2617
     :cond_28
     iget v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallRat:I
 
@@ -2593,20 +2593,20 @@
 
     if-nez v9, :cond_2a
 
-    .line 2613
+    .line 2618
     :cond_29
     new-instance v9, Landroid/telecom/VideoProfile;
 
     invoke-direct {v9, v11, v12}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 2614
+    .line 2619
     .restart local v9    # "audioProfile":Landroid/telecom/VideoProfile;
     iput-object v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 2615
+    .line 2620
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->reSendLastSessionModify()V
 
-    .line 2617
+    .line 2622
     new-instance v10, Ljava/lang/StringBuilder;
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
@@ -2641,20 +2641,20 @@
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2618
+    .line 2623
     return-void
 
-    .line 2623
+    .line 2628
     .end local v9    # "audioProfile":Landroid/telecom/VideoProfile;
     :cond_2a
     const/4 v6, 0x1
 
-    .line 2624
+    .line 2629
     .end local v8    # "state":I
     .restart local v6    # "state":I
     nop
 
-    .line 2679
+    .line 2684
     :goto_b
     sget-object v7, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
@@ -2662,7 +2662,7 @@
 
     check-cast v8, Ljava/lang/String;
 
-    .line 2681
+    .line 2686
     invoke-virtual {v7, v8}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->unPackToVdoProfile(Ljava/lang/String;)Landroid/telecom/VideoProfile;
 
     move-result-object v7
@@ -2673,18 +2673,18 @@
 
     check-cast v9, Ljava/lang/String;
 
-    .line 2682
+    .line 2687
     invoke-virtual {v8, v9}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->unPackToVdoProfile(Ljava/lang/String;)Landroid/telecom/VideoProfile;
 
     move-result-object v8
 
-    .line 2679
+    .line 2684
     invoke-virtual {v5, v6, v7, v8}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyResponseInternal(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
-    .line 2684
+    .line 2689
     goto/16 :goto_c
 
-    .line 2386
+    .line 2391
     .end local v0    # "responseProfile":Landroid/telecom/VideoProfile;
     .end local v6    # "state":I
     :sswitch_1c
@@ -2692,12 +2692,12 @@
 
     invoke-static {v6, v8}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2389
+    .line 2394
     new-instance v8, Landroid/telecom/VideoProfile;
 
     invoke-direct {v8, v0, v12}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 2390
+    .line 2395
     .local v8, "currentProfile":Landroid/telecom/VideoProfile;
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
@@ -2709,7 +2709,7 @@
 
     move-result-object v0
 
-    .line 2392
+    .line 2397
     .local v0, "requestProfile":Landroid/telecom/VideoProfile;
     invoke-virtual {v0}, Landroid/telecom/VideoProfile;->getVideoState()I
 
@@ -2721,7 +2721,7 @@
 
     if-eqz v9, :cond_2f
 
-    .line 2393
+    .line 2398
     iget v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
     invoke-virtual {v5, v9, v12}, Lcom/mediatek/ims/internal/ImsVTProvider;->hasState(II)Z
@@ -2730,24 +2730,24 @@
 
     if-eqz v9, :cond_2b
 
-    .line 2395
+    .line 2400
     new-instance v9, Landroid/telecom/VideoProfile;
 
     invoke-direct {v9, v11, v12}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 2396
+    .line 2401
     .restart local v9    # "audioProfile":Landroid/telecom/VideoProfile;
     iput-object v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 2397
+    .line 2402
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2398
+    .line 2403
     iget-object v10, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
     invoke-virtual {v5, v10}, Lcom/mediatek/ims/internal/ImsVTProvider;->onSendSessionModifyResponse(Landroid/telecom/VideoProfile;)V
 
-    .line 2399
+    .line 2404
     new-instance v10, Ljava/lang/StringBuilder;
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
@@ -2782,10 +2782,10 @@
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2400
+    .line 2405
     return-void
 
-    .line 2402
+    .line 2407
     .end local v9    # "audioProfile":Landroid/telecom/VideoProfile;
     :cond_2b
     sget-object v9, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -2800,14 +2800,14 @@
 
     iget v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
-    .line 2403
+    .line 2408
     invoke-virtual {v5, v9, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->hasState(II)Z
 
     move-result v9
 
     if-eqz v9, :cond_2f
 
-    .line 2406
+    .line 2411
     :cond_2c
     iget v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallRat:I
 
@@ -2823,25 +2823,25 @@
 
     if-nez v9, :cond_2f
 
-    .line 2407
+    .line 2412
     :cond_2d
     new-instance v9, Landroid/telecom/VideoProfile;
 
     invoke-direct {v9, v11, v12}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 2408
+    .line 2413
     .restart local v9    # "audioProfile":Landroid/telecom/VideoProfile;
     iput-object v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 2409
+    .line 2414
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2410
+    .line 2415
     iget-object v10, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
     invoke-virtual {v5, v10}, Lcom/mediatek/ims/internal/ImsVTProvider;->onSendSessionModifyResponse(Landroid/telecom/VideoProfile;)V
 
-    .line 2411
+    .line 2416
     new-instance v10, Ljava/lang/StringBuilder;
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
@@ -2876,14 +2876,14 @@
 
     invoke-static {v6, v10}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2412
+    .line 2417
     invoke-direct {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->isOP12()Z
 
     move-result v10
 
     if-eqz v10, :cond_2e
 
-    .line 2413
+    .line 2418
     new-instance v10, Ljava/lang/StringBuilder;
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
@@ -2912,42 +2912,42 @@
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2414
+    .line 2419
     const/16 v6, 0x1389
 
     invoke-virtual {v5, v6}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2417
+    .line 2422
     :cond_2e
     return-void
 
-    .line 2422
+    .line 2427
     .end local v9    # "audioProfile":Landroid/telecom/VideoProfile;
     :cond_2f
     invoke-virtual {v5, v11, v8, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->doSessionModifyDecision(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)I
 
     move-result v9
 
-    .line 2424
+    .line 2429
     .local v9, "decision":I
     if-ne v14, v9, :cond_31
 
-    .line 2426
+    .line 2431
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2427
+    .line 2432
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
     if-eqz v6, :cond_30
 
-    .line 2428
+    .line 2433
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
     invoke-virtual {v5, v6}, Lcom/mediatek/ims/internal/ImsVTProvider;->onSendSessionModifyResponse(Landroid/telecom/VideoProfile;)V
 
     goto/16 :goto_c
 
-    .line 2430
+    .line 2435
     :cond_30
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCurrentProfile:Landroid/telecom/VideoProfile;
 
@@ -2955,14 +2955,14 @@
 
     goto/16 :goto_c
 
-    .line 2433
+    .line 2438
     :cond_31
     if-nez v9, :cond_37
 
-    .line 2435
+    .line 2440
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitSessionOperationComplete()V
 
-    .line 2437
+    .line 2442
     invoke-virtual {v0}, Landroid/telecom/VideoProfile;->getVideoState()I
 
     move-result v11
@@ -2971,37 +2971,37 @@
 
     packed-switch v11, :pswitch_data_3
 
-    .line 2507
+    .line 2512
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2508
+    .line 2513
     invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onSendSessionModifyResponse(Landroid/telecom/VideoProfile;)V
 
-    .line 2509
+    .line 2514
     goto/16 :goto_c
 
-    .line 2491
+    .line 2496
     :pswitch_11
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2492
+    .line 2497
     invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyRequest(Landroid/telecom/VideoProfile;)V
 
-    .line 2495
+    .line 2500
     invoke-direct {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->isOP08()Z
 
     move-result v6
 
     if-eqz v6, :cond_32
 
-    .line 2496
+    .line 2501
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     invoke-virtual {v6, v10, v12, v13}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
     goto/16 :goto_c
 
-    .line 2499
+    .line 2504
     :cond_32
     invoke-direct {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->isOP07()Z
 
@@ -3009,7 +3009,7 @@
 
     if-eqz v6, :cond_39
 
-    .line 2500
+    .line 2505
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const-wide/16 v11, 0x2ee0
@@ -3018,7 +3018,7 @@
 
     goto/16 :goto_c
 
-    .line 2468
+    .line 2473
     :pswitch_12
     const-string v11, "persist.vendor.operator.optr"
 
@@ -3036,7 +3036,7 @@
 
     if-eqz v11, :cond_33
 
-    .line 2469
+    .line 2474
     new-instance v10, Ljava/lang/StringBuilder;
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
@@ -3065,37 +3065,37 @@
 
     invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2470
-    invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
-
-    .line 2471
-    invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onSendSessionModifyResponse(Landroid/telecom/VideoProfile;)V
-
-    .line 2472
-    goto/16 :goto_c
-
     .line 2475
-    :cond_33
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
     .line 2476
+    invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onSendSessionModifyResponse(Landroid/telecom/VideoProfile;)V
+
+    .line 2477
+    goto/16 :goto_c
+
+    .line 2480
+    :cond_33
+    invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
+
+    .line 2481
     invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyRequest(Landroid/telecom/VideoProfile;)V
 
-    .line 2479
+    .line 2484
     invoke-direct {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->isOP08()Z
 
     move-result v6
 
     if-eqz v6, :cond_34
 
-    .line 2480
+    .line 2485
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     invoke-virtual {v6, v10, v12, v13}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
     goto/16 :goto_c
 
-    .line 2483
+    .line 2488
     :cond_34
     invoke-direct {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->isOP07()Z
 
@@ -3103,7 +3103,7 @@
 
     if-eqz v6, :cond_39
 
-    .line 2484
+    .line 2489
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const-wide/16 v11, 0x2ee0
@@ -3112,7 +3112,7 @@
 
     goto/16 :goto_c
 
-    .line 2445
+    .line 2450
     :pswitch_13
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCurrentProfile:Landroid/telecom/VideoProfile;
 
@@ -3126,27 +3126,27 @@
 
     if-eqz v6, :cond_36
 
-    .line 2446
+    .line 2451
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2447
+    .line 2452
     invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyRequest(Landroid/telecom/VideoProfile;)V
 
-    .line 2450
+    .line 2455
     invoke-direct {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->isOP08()Z
 
     move-result v6
 
     if-eqz v6, :cond_35
 
-    .line 2451
+    .line 2456
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     invoke-virtual {v6, v10, v12, v13}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
     goto/16 :goto_c
 
-    .line 2454
+    .line 2459
     :cond_35
     invoke-direct {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->isOP07()Z
 
@@ -3154,7 +3154,7 @@
 
     if-eqz v6, :cond_39
 
-    .line 2455
+    .line 2460
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const-wide/16 v11, 0x2ee0
@@ -3163,32 +3163,32 @@
 
     goto/16 :goto_c
 
-    .line 2460
+    .line 2465
     :cond_36
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2461
+    .line 2466
     invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onSendSessionModifyResponse(Landroid/telecom/VideoProfile;)V
 
-    .line 2463
+    .line 2468
     goto/16 :goto_c
 
-    .line 2439
+    .line 2444
     :pswitch_14
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2440
+    .line 2445
     invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onSendSessionModifyResponse(Landroid/telecom/VideoProfile;)V
 
-    .line 2441
+    .line 2446
     const/16 v6, 0xfb9
 
     invoke-virtual {v5, v6}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2442
+    .line 2447
     goto/16 :goto_c
 
-    .line 2515
+    .line 2520
     :cond_37
     new-instance v10, Ljava/lang/StringBuilder;
 
@@ -3218,16 +3218,16 @@
 
     invoke-static {v6, v7}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2516
+    .line 2521
     invoke-virtual {v5, v14}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 2517
+    .line 2522
     invoke-virtual {v5, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onSendSessionModifyResponse(Landroid/telecom/VideoProfile;)V
 
-    .line 2520
+    .line 2525
     goto/16 :goto_c
 
-    .line 2380
+    .line 2385
     .end local v0    # "requestProfile":Landroid/telecom/VideoProfile;
     .end local v8    # "currentProfile":Landroid/telecom/VideoProfile;
     .end local v9    # "decision":I
@@ -3236,93 +3236,93 @@
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2382
+    .line 2387
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2383
+    .line 2388
     goto/16 :goto_c
 
-    .line 2374
+    .line 2379
     :sswitch_1e
     const-string v0, "postEventFromNative : msg = MSG_PEER_CAMERA_CLOSE"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2376
+    .line 2381
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2377
+    .line 2382
     goto/16 :goto_c
 
-    .line 2368
+    .line 2373
     :sswitch_1f
     const-string v0, "postEventFromNative : msg = MSG_PEER_CAMERA_OPEN"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2370
+    .line 2375
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2371
+    .line 2376
     goto/16 :goto_c
 
-    .line 2362
+    .line 2367
     :sswitch_20
     const-string v0, "postEventFromNative : msg = MSG_START_COUNTER"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2364
+    .line 2369
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2365
+    .line 2370
     goto/16 :goto_c
 
-    .line 2332
+    .line 2337
     :sswitch_21
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_CALL_END / SESSION_EVENT_CALL_ABNORMAL_END"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2336
+    .line 2341
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSource()Lcom/mediatek/ims/internal/VTSource;
 
     move-result-object v0
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/VTSource;->release()V
 
-    .line 2337
+    .line 2342
     invoke-virtual {v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->releaseVTSource()V
 
-    .line 2339
+    .line 2344
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-virtual {v0, v2}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->recordRemove(I)V
 
-    .line 2340
+    .line 2345
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProvider;->updateDefaultId()V
 
-    .line 2342
+    .line 2347
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2344
+    .line 2349
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandlerThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v0}, Landroid/os/HandlerThread;->quitSafely()Z
 
-    .line 2345
+    .line 2350
     iput-object v13, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
-    .line 2346
+    .line 2351
     iput-object v13, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
-    .line 2347
+    .line 2352
     iput-object v13, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
-    .line 2349
+    .line 2354
     iput v9, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
-    .line 2351
+    .line 2356
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mTelephonyManager:Landroid/telephony/TelephonyManager;
 
     if-eqz v0, :cond_38
@@ -3331,116 +3331,116 @@
 
     if-eqz v0, :cond_38
 
-    .line 2352
+    .line 2357
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mTelephonyManager:Landroid/telephony/TelephonyManager;
 
     iget-object v6, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mTelephonyCallback:Lcom/mediatek/ims/internal/ImsVTProvider$ImsVTProviderTelephonyCallback;
 
     invoke-virtual {v0, v6}, Landroid/telephony/TelephonyManager;->unregisterTelephonyCallback(Landroid/telephony/TelephonyCallback;)V
 
-    .line 2354
+    .line 2359
     :cond_38
     iput-object v13, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mTelephonyManager:Landroid/telephony/TelephonyManager;
 
-    .line 2355
+    .line 2360
     iput-object v13, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mTelephonyCallback:Lcom/mediatek/ims/internal/ImsVTProvider$ImsVTProviderTelephonyCallback;
 
-    .line 2356
+    .line 2361
     iget-object v0, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallbackHandlerThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v0}, Landroid/os/HandlerThread;->quitSafely()Z
 
-    .line 2357
+    .line 2362
     iput-object v13, v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallbackHandlerThread:Landroid/os/HandlerThread;
 
-    .line 2359
+    .line 2364
     goto :goto_c
 
-    .line 2324
+    .line 2329
     :sswitch_22
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RECORDER_EVENT_INFO_COMPLETE"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2327
+    .line 2332
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2328
+    .line 2333
     goto :goto_c
 
-    .line 2317
+    .line 2322
     :sswitch_23
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RECORDER_EVENT_INFO_NO_I_FRAME"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2320
+    .line 2325
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2321
+    .line 2326
     goto :goto_c
 
-    .line 2310
+    .line 2315
     :sswitch_24
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RECORDER_EVENT_INFO_REACH_MAX_FILESIZE"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2313
+    .line 2318
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2314
+    .line 2319
     goto :goto_c
 
-    .line 2303
+    .line 2308
     :sswitch_25
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RECORDER_EVENT_INFO_REACH_MAX_DURATION"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2306
+    .line 2311
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2307
+    .line 2312
     goto :goto_c
 
-    .line 2297
+    .line 2302
     :sswitch_26
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RECORDER_EVENT_INFO_UNKNOWN"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2299
+    .line 2304
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2300
+    .line 2305
     goto :goto_c
 
-    .line 2291
+    .line 2296
     :sswitch_27
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_SNAPSHOT_DONE"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2293
+    .line 2298
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2294
+    .line 2299
     goto :goto_c
 
-    .line 2285
+    .line 2290
     :sswitch_28
     const-string v0, "postEventFromNative : msg = SESSION_EVENT_RECEIVE_FIRSTFRAME"
 
     invoke-static {v6, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2287
+    .line 2292
     invoke-virtual {v5, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2288
+    .line 2293
     nop
 
-    .line 3088
+    .line 3093
     :cond_39
     :goto_c
     return-void
@@ -3542,7 +3542,7 @@
 .method protected static updateDefaultId()V
     .locals 2
 
-    .line 901
+    .line 905
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     sget v1, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultId:I
@@ -3553,7 +3553,7 @@
 
     if-nez v0, :cond_1
 
-    .line 902
+    .line 906
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->recordSize()I
@@ -3562,7 +3562,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 903
+    .line 907
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->recordPopId()I
@@ -3571,16 +3571,16 @@
 
     sput v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultId:I
 
-    .line 904
+    .line 908
     return-void
 
-    .line 906
+    .line 910
     :cond_0
     const/16 v0, -0x2710
 
     sput v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultId:I
 
-    .line 908
+    .line 912
     :cond_1
     return-void
 .end method
@@ -3591,24 +3591,24 @@
     .locals 1
     .param p1, "listener"    # Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;
 
-    .line 2055
+    .line 2060
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mListeners:Ljava/util/Set;
 
     invoke-interface {v0, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
-    .line 2056
+    .line 2061
     return-void
 .end method
 
 .method public clearPauseMode()V
     .locals 2
 
-    .line 701
+    .line 705
     const/4 v0, 0x0
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPauseMode:I
 
-    .line 702
+    .line 706
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -3633,7 +3633,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 703
+    .line 707
     return-void
 .end method
 
@@ -3643,7 +3643,7 @@
     .param p2, "fromProfile"    # Landroid/telecom/VideoProfile;
     .param p3, "toProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 1865
+    .line 1870
     const/4 v0, 0x1
 
     const/4 v1, 0x0
@@ -3652,22 +3652,22 @@
 
     if-nez p1, :cond_6
 
-    .line 1867
+    .line 1872
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getMaCrash()Z
 
     move-result v3
 
     if-eqz v3, :cond_0
 
-    .line 1869
+    .line 1874
     const-string v1, "doSessionModifyDecision : new_action : from APP, reject due to during MA crash"
 
     invoke-static {v2, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1871
+    .line 1876
     return v0
 
-    .line 1873
+    .line 1878
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDataOff()Z
 
@@ -3675,7 +3675,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 1875
+    .line 1880
     invoke-virtual {p3}, Landroid/telecom/VideoProfile;->getVideoState()I
 
     move-result v3
@@ -3686,15 +3686,15 @@
 
     if-nez v3, :cond_5
 
-    .line 1877
+    .line 1882
     const-string v1, "doSessionModifyDecision : new_action : from APP, reject due to during data off and not downgrade"
 
     invoke-static {v2, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1879
+    .line 1884
     return v0
 
-    .line 1882
+    .line 1887
     :cond_1
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->isDuringSessionModify()Z
 
@@ -3702,10 +3702,10 @@
 
     if-eqz v3, :cond_5
 
-    .line 1884
+    .line 1889
     const/4 v1, 0x0
 
-    .line 1886
+    .line 1891
     .local v1, "isCancelUpgrade":Z
     invoke-virtual {p3}, Landroid/telecom/VideoProfile;->getVideoState()I
 
@@ -3723,62 +3723,62 @@
 
     if-ne v3, v4, :cond_2
 
-    .line 1888
+    .line 1893
     const-string v3, "doSessionModifyDecision : new_action : from APP, isCancelUpgrade is true"
 
     invoke-static {v2, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1889
+    .line 1894
     const/4 v1, 0x1
 
-    .line 1892
+    .line 1897
     :cond_2
     const-string v3, "doSessionModifyDecision : new_action : from APP, reject due to during App action"
 
     if-eqz v1, :cond_4
 
-    .line 1894
+    .line 1899
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRemoteRequest()Z
 
     move-result v4
 
     if-eqz v4, :cond_3
 
-    .line 1895
+    .line 1900
     invoke-static {v2, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1896
+    .line 1901
     return v0
 
-    .line 1899
+    .line 1904
     :cond_3
     const-string v0, "doSessionModifyDecision : new_action : from APP, send cancel request"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1900
+    .line 1905
     const/4 v0, 0x4
 
     return v0
 
-    .line 1906
+    .line 1911
     :cond_4
     invoke-static {v2, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1907
+    .line 1912
     return v0
 
-    .line 1911
+    .line 1916
     .end local v1    # "isCancelUpgrade":Z
     :cond_5
     const-string v0, "doSessionModifyDecision : new_action : from APP, wait"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1913
+    .line 1918
     return v1
 
-    .line 1915
+    .line 1920
     :cond_6
     const/4 v3, 0x2
 
@@ -3786,22 +3786,22 @@
 
     if-ne v0, p1, :cond_b
 
-    .line 1917
+    .line 1922
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getMaCrash()Z
 
     move-result v0
 
     if-eqz v0, :cond_7
 
-    .line 1919
+    .line 1924
     const-string v0, "doSessionModifyDecision : new_action : Data off, skip due to during MA crash"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1921
+    .line 1926
     return v4
 
-    .line 1923
+    .line 1928
     :cond_7
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDataOff()Z
 
@@ -3809,15 +3809,15 @@
 
     if-eqz v0, :cond_8
 
-    .line 1925
+    .line 1930
     const-string v0, "doSessionModifyDecision : new_action : Data off, reject due to data off"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1927
+    .line 1932
     return v4
 
-    .line 1929
+    .line 1934
     :cond_8
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->isDuringSessionModify()Z
 
@@ -3825,22 +3825,22 @@
 
     if-eqz v0, :cond_a
 
-    .line 1931
+    .line 1936
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRequest()Z
 
     move-result v0
 
     if-eqz v0, :cond_9
 
-    .line 1933
+    .line 1938
     const-string v0, "doSessionModifyDecision : new_action : Data off, wait for App action"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1935
+    .line 1940
     return v1
 
-    .line 1937
+    .line 1942
     :cond_9
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRemoteRequest()Z
 
@@ -3848,43 +3848,43 @@
 
     if-eqz v0, :cond_a
 
-    .line 1939
+    .line 1944
     const-string v0, "doSessionModifyDecision : new_action : Data off, reject previous due to data off downgrade"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1941
+    .line 1946
     return v3
 
-    .line 1945
+    .line 1950
     :cond_a
     const-string v0, "doSessionModifyDecision : new_action : Data off, wait"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1947
+    .line 1952
     return v1
 
-    .line 1949
+    .line 1954
     :cond_b
     if-ne v3, p1, :cond_10
 
-    .line 1951
+    .line 1956
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getMaCrash()Z
 
     move-result v0
 
     if-eqz v0, :cond_c
 
-    .line 1953
+    .line 1958
     const-string v0, "doSessionModifyDecision : new_action : MA crash, skip due to during MA crash"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1955
+    .line 1960
     return v4
 
-    .line 1957
+    .line 1962
     :cond_c
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDataOff()Z
 
@@ -3892,15 +3892,15 @@
 
     if-eqz v0, :cond_d
 
-    .line 1959
+    .line 1964
     const-string v0, "doSessionModifyDecision : new_action : MA crash, skip due to during data off"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1961
+    .line 1966
     return v4
 
-    .line 1963
+    .line 1968
     :cond_d
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->isDuringSessionModify()Z
 
@@ -3908,22 +3908,22 @@
 
     if-eqz v0, :cond_f
 
-    .line 1965
+    .line 1970
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRequest()Z
 
     move-result v0
 
     if-eqz v0, :cond_e
 
-    .line 1967
+    .line 1972
     const-string v0, "doSessionModifyDecision : new_action : MA crash, wait for App action"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1969
+    .line 1974
     return v1
 
-    .line 1971
+    .line 1976
     :cond_e
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRemoteRequest()Z
 
@@ -3931,43 +3931,43 @@
 
     if-eqz v0, :cond_f
 
-    .line 1973
+    .line 1978
     const-string v0, "doSessionModifyDecision : new_action : MA crash, reject previous due to MA crash"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1975
+    .line 1980
     return v3
 
-    .line 1979
+    .line 1984
     :cond_f
     const-string v0, "doSessionModifyDecision : new_action : MA crash, wait"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1981
+    .line 1986
     return v1
 
-    .line 1983
+    .line 1988
     :cond_10
     if-ne v4, p1, :cond_15
 
-    .line 1985
+    .line 1990
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getMaCrash()Z
 
     move-result v0
 
     if-eqz v0, :cond_11
 
-    .line 1987
+    .line 1992
     const-string v0, "doSessionModifyDecision : new_action : Bad bitrate, skip due to during MA crash"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1989
+    .line 1994
     return v4
 
-    .line 1991
+    .line 1996
     :cond_11
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDataOff()Z
 
@@ -3975,15 +3975,15 @@
 
     if-eqz v0, :cond_12
 
-    .line 1993
+    .line 1998
     const-string v0, "doSessionModifyDecision : new_action : Bad bitrate, skip due to data off"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1995
+    .line 2000
     return v4
 
-    .line 1997
+    .line 2002
     :cond_12
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->isDuringSessionModify()Z
 
@@ -3991,22 +3991,22 @@
 
     if-eqz v0, :cond_14
 
-    .line 1999
+    .line 2004
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRequest()Z
 
     move-result v0
 
     if-eqz v0, :cond_13
 
-    .line 2001
+    .line 2006
     const-string v0, "doSessionModifyDecision : new_action : Bad bitrate, wait for App action"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2003
+    .line 2008
     return v1
 
-    .line 2005
+    .line 2010
     :cond_13
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRemoteRequest()Z
 
@@ -4014,37 +4014,37 @@
 
     if-eqz v0, :cond_14
 
-    .line 2007
+    .line 2012
     const-string v0, "doSessionModifyDecision : new_action : Bad bitrate, reject previous due to data off downgrade"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2009
+    .line 2014
     return v3
 
-    .line 2013
+    .line 2018
     :cond_14
     const-string v0, "doSessionModifyDecision : new_action : Bad bitrate, wait"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2015
+    .line 2020
     return v1
 
-    .line 2019
+    .line 2024
     :cond_15
     const-string v0, "doSessionModifyDecision : new_action : wait"
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2021
+    .line 2026
     return v1
 .end method
 
 .method public getDataOff()Z
     .locals 1
 
-    .line 756
+    .line 760
     iget-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsDataOff:Z
 
     return v0
@@ -4053,7 +4053,7 @@
 .method public getDuringSessionRemoteRequest()Z
     .locals 1
 
-    .line 734
+    .line 738
     iget-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDuringSessionRemoteRequestOperation:Z
 
     return v0
@@ -4062,7 +4062,7 @@
 .method public getDuringSessionRequest()Z
     .locals 1
 
-    .line 722
+    .line 726
     iget-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDuringSessionRequestOperation:Z
 
     return v0
@@ -4071,7 +4071,7 @@
 .method public getId()I
     .locals 1
 
-    .line 653
+    .line 655
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     return v0
@@ -4080,7 +4080,7 @@
 .method public getIsAudioCall()Z
     .locals 1
 
-    .line 767
+    .line 771
     iget-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsAudioCall:Z
 
     return v0
@@ -4089,7 +4089,7 @@
 .method public getMaCrash()Z
     .locals 1
 
-    .line 745
+    .line 749
     iget-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsMaCrashed:Z
 
     return v0
@@ -4100,10 +4100,10 @@
     .param p1, "fromProfile"    # Landroid/telecom/VideoProfile;
     .param p2, "toProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 2117
+    .line 2122
     const/4 v0, -0x1
 
-    .line 2121
+    .line 2126
     .local v0, "result":I
     iget v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
@@ -4121,12 +4121,12 @@
 
     if-eqz v1, :cond_0
 
-    .line 2122
+    .line 2127
     const/4 v0, 0x1
 
     goto :goto_0
 
-    .line 2123
+    .line 2128
     :cond_0
     iget v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
@@ -4142,10 +4142,10 @@
 
     if-nez v1, :cond_1
 
-    .line 2124
+    .line 2129
     const/4 v0, 0x0
 
-    .line 2126
+    .line 2131
     :cond_1
     :goto_0
     return v0
@@ -4154,7 +4154,7 @@
 .method public getSimId()I
     .locals 1
 
-    .line 664
+    .line 668
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSimId:I
 
     return v0
@@ -4163,17 +4163,17 @@
 .method public getSource()Lcom/mediatek/ims/internal/VTSource;
     .locals 2
 
-    .line 877
+    .line 881
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     if-eqz v0, :cond_0
 
-    .line 878
+    .line 882
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     return-object v0
 
-    .line 880
+    .line 884
     :cond_0
     const-string v0, "ImsVT"
 
@@ -4181,7 +4181,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 881
+    .line 885
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDummySource:Lcom/mediatek/ims/internal/VTDummySource;
 
     return-object v0
@@ -4190,7 +4190,7 @@
 .method public getState()I
     .locals 1
 
-    .line 668
+    .line 672
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
     return v0
@@ -4199,7 +4199,7 @@
 .method public handleBadBitrateProcess()V
     .locals 9
 
-    .line 821
+    .line 825
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -4230,14 +4230,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 823
+    .line 827
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 824
+    .line 828
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -4264,14 +4264,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 825
+    .line 829
     return-void
 
-    .line 828
+    .line 832
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCurrentProfile:Landroid/telecom/VideoProfile;
 
-    .line 829
+    .line 833
     .local v0, "currentProfile":Landroid/telecom/VideoProfile;
     new-instance v3, Landroid/telecom/VideoProfile;
 
@@ -4281,7 +4281,7 @@
 
     invoke-direct {v3, v4, v5}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 831
+    .line 835
     .local v3, "reqestProfile":Landroid/telecom/VideoProfile;
     const/4 v6, 0x3
 
@@ -4289,36 +4289,36 @@
 
     move-result v7
 
-    .line 833
+    .line 837
     .local v7, "decision":I
     if-ne v5, v7, :cond_1
 
-    .line 836
+    .line 840
     new-instance v6, Landroid/telecom/VideoProfile;
 
     invoke-direct {v6, v4, v5}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 838
+    .line 842
     .local v6, "audioResponseProfile":Landroid/telecom/VideoProfile;
     iget v5, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v8, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
-    .line 839
+    .line 843
     invoke-virtual {v8, v6}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->packFromVdoProfile(Landroid/telecom/VideoProfile;)Ljava/lang/String;
 
     move-result-object v8
 
-    .line 838
+    .line 842
     invoke-static {v5, v8}, Lcom/mediatek/ims/internal/ImsVTProvider;->nResponseLocalConfig(ILjava/lang/String;)I
 
-    .line 840
+    .line 844
     invoke-virtual {p0, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 842
+    .line 846
     iput-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 843
+    .line 847
     iget v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -4329,14 +4329,14 @@
 
     invoke-static {v4, v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->nRequestPeerConfig(ILjava/lang/String;)I
 
-    .line 845
+    .line 849
     .end local v6    # "audioResponseProfile":Landroid/telecom/VideoProfile;
     goto :goto_0
 
     :cond_1
     if-ne v6, v7, :cond_2
 
-    .line 847
+    .line 851
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
@@ -4365,17 +4365,17 @@
 
     goto :goto_0
 
-    .line 849
+    .line 853
     :cond_2
     if-nez v7, :cond_3
 
-    .line 851
+    .line 855
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitSessionOperationComplete()V
 
-    .line 853
+    .line 857
     iput-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 854
+    .line 858
     iget v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -4386,7 +4386,7 @@
 
     invoke-static {v4, v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->nRequestPeerConfig(ILjava/lang/String;)I
 
-    .line 857
+    .line 861
     :cond_3
     :goto_0
     new-instance v4, Ljava/lang/StringBuilder;
@@ -4415,14 +4415,14 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 859
+    .line 863
     return-void
 .end method
 
 .method public handleMaErrorProcess()V
     .locals 10
 
-    .line 772
+    .line 776
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -4453,14 +4453,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 774
+    .line 778
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 775
+    .line 779
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -4487,10 +4487,10 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 776
+    .line 780
     return-void
 
-    .line 780
+    .line 784
     :cond_0
     new-instance v0, Landroid/telecom/VideoProfile;
 
@@ -4500,7 +4500,7 @@
 
     invoke-direct {v0, v3, v4}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 781
+    .line 785
     .local v0, "currentProfile":Landroid/telecom/VideoProfile;
     new-instance v5, Landroid/telecom/VideoProfile;
 
@@ -4508,58 +4508,58 @@
 
     invoke-direct {v5, v6, v4}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 783
+    .line 787
     .local v5, "reqestProfile":Landroid/telecom/VideoProfile;
     invoke-virtual {p0, v4, v0, v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->doSessionModifyDecision(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)I
 
     move-result v7
 
-    .line 785
+    .line 789
     .local v7, "decision":I
     const/4 v8, 0x1
 
     if-ne v8, v7, :cond_1
 
-    .line 787
+    .line 791
     const-string v3, "[handleMaErrorProcess] : should not in this case"
 
     invoke-static {v2, v3}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
     goto :goto_0
 
-    .line 789
+    .line 793
     :cond_1
     if-ne v4, v7, :cond_2
 
-    .line 792
+    .line 796
     new-instance v3, Landroid/telecom/VideoProfile;
 
     invoke-direct {v3, v6, v4}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 794
+    .line 798
     .local v3, "audioResponseProfile":Landroid/telecom/VideoProfile;
     iget v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v9, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
-    .line 795
+    .line 799
     invoke-virtual {v9, v3}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->packFromVdoProfile(Landroid/telecom/VideoProfile;)Ljava/lang/String;
 
     move-result-object v9
 
-    .line 794
+    .line 798
     invoke-static {v4, v9}, Lcom/mediatek/ims/internal/ImsVTProvider;->nResponseLocalConfig(ILjava/lang/String;)I
 
-    .line 796
+    .line 800
     invoke-virtual {p0, v6}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 798
+    .line 802
     invoke-virtual {p0, v8}, Lcom/mediatek/ims/internal/ImsVTProvider;->setMaCrash(Z)V
 
-    .line 799
+    .line 803
     iput-object v5, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 800
+    .line 804
     iget v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v6, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -4570,14 +4570,14 @@
 
     invoke-static {v4, v6}, Lcom/mediatek/ims/internal/ImsVTProvider;->nRequestPeerConfig(ILjava/lang/String;)I
 
-    .line 802
+    .line 806
     .end local v3    # "audioResponseProfile":Landroid/telecom/VideoProfile;
     goto :goto_0
 
     :cond_2
     if-ne v3, v7, :cond_3
 
-    .line 804
+    .line 808
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -4606,20 +4606,20 @@
 
     goto :goto_0
 
-    .line 806
+    .line 810
     :cond_3
     if-nez v7, :cond_4
 
-    .line 808
+    .line 812
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitSessionOperationComplete()V
 
-    .line 810
+    .line 814
     invoke-virtual {p0, v8}, Lcom/mediatek/ims/internal/ImsVTProvider;->setMaCrash(Z)V
 
-    .line 811
+    .line 815
     iput-object v5, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 812
+    .line 816
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v4, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -4630,7 +4630,7 @@
 
     invoke-static {v3, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->nRequestPeerConfig(ILjava/lang/String;)I
 
-    .line 815
+    .line 819
     :cond_4
     :goto_0
     new-instance v3, Ljava/lang/StringBuilder;
@@ -4659,14 +4659,14 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 817
+    .line 821
     return-void
 .end method
 
 .method public hasPauseMode()Z
     .locals 1
 
-    .line 710
+    .line 714
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPauseMode:I
 
     if-eqz v0, :cond_0
@@ -4686,7 +4686,7 @@
     .locals 1
     .param p1, "mode"    # I
 
-    .line 706
+    .line 710
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPauseMode:I
 
     and-int/2addr v0, p1
@@ -4709,7 +4709,7 @@
     .param p1, "state"    # I
     .param p2, "vtp_state"    # I
 
-    .line 677
+    .line 681
     and-int v0, p1, p2
 
     if-ne v0, p2, :cond_0
@@ -4728,14 +4728,14 @@
 .method protected isDuringNotAppDowngrade()Z
     .locals 1
 
-    .line 2108
+    .line 2113
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getMaCrash()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    .line 2109
+    .line 2114
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDataOff()Z
 
     move-result v0
@@ -4756,13 +4756,13 @@
 
     goto :goto_0
 
-    .line 2112
+    .line 2117
     :cond_0
     const/4 v0, 0x0
 
     return v0
 
-    .line 2110
+    .line 2115
     :cond_1
     :goto_0
     const/4 v0, 0x1
@@ -4773,7 +4773,7 @@
 .method protected isDuringSessionModify()Z
     .locals 1
 
-    .line 2100
+    .line 2105
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRequest()Z
 
     move-result v0
@@ -4788,13 +4788,13 @@
 
     goto :goto_0
 
-    .line 2103
+    .line 2108
     :cond_0
     const/4 v0, 0x0
 
     return v0
 
-    .line 2101
+    .line 2106
     :cond_1
     :goto_0
     const/4 v0, 0x1
@@ -4805,14 +4805,14 @@
 .method public notifyResume()V
     .locals 0
 
-    .line 1826
+    .line 1831
     return-void
 .end method
 
 .method public notifyVideoPauseStateChange()V
     .locals 7
 
-    .line 2064
+    .line 2069
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -4843,21 +4843,21 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2066
+    .line 2071
     const/4 v0, 0x0
 
-    .line 2068
+    .line 2073
     .local v0, "isVideoStatePause":Z
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     if-nez v3, :cond_0
 
-    .line 2069
+    .line 2074
     const/4 v0, 0x0
 
     goto :goto_0
 
-    .line 2070
+    .line 2075
     :cond_0
     const/4 v3, 0x1
 
@@ -4865,10 +4865,10 @@
 
     if-ne v3, v4, :cond_1
 
-    .line 2071
+    .line 2076
     const/4 v0, 0x1
 
-    .line 2074
+    .line 2079
     :cond_1
     :goto_0
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mListeners:Ljava/util/Set;
@@ -4890,14 +4890,14 @@
 
     check-cast v4, Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;
 
-    .line 2075
+    .line 2080
     .local v4, "listener":Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;
     if-eqz v4, :cond_2
 
-    .line 2076
+    .line 2081
     invoke-interface {v4, v0}, Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;->onReceivePauseState(Z)V
 
-    .line 2077
+    .line 2082
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -4928,12 +4928,12 @@
 
     invoke-static {v2, v5}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2079
+    .line 2084
     .end local v4    # "listener":Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;
     :cond_2
     goto :goto_1
 
-    .line 2081
+    .line 2086
     :cond_3
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -4961,7 +4961,7 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2083
+    .line 2088
     return-void
 .end method
 
@@ -4969,7 +4969,7 @@
     .locals 4
     .param p1, "usage"    # J
 
-    .line 2087
+    .line 2092
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5004,7 +5004,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2089
+    .line 2094
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mListeners:Ljava/util/Set;
 
     invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
@@ -5024,19 +5024,19 @@
 
     check-cast v3, Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;
 
-    .line 2090
+    .line 2095
     .local v3, "listener":Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;
     if-eqz v3, :cond_0
 
-    .line 2091
+    .line 2096
     invoke-interface {v3, p1, p2}, Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;->onReceiveWiFiUsage(J)V
 
-    .line 2093
+    .line 2098
     .end local v3    # "listener":Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;
     :cond_0
     goto :goto_0
 
-    .line 2095
+    .line 2100
     :cond_1
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -5064,14 +5064,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2097
+    .line 2102
     return-void
 .end method
 
 .method public onError()V
     .locals 3
 
-    .line 2027
+    .line 2032
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5102,15 +5102,15 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2029
+    .line 2034
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleMaErrorProcess()V
 
-    .line 2030
+    .line 2035
     const/16 v0, 0x1f43
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2032
+    .line 2037
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5137,14 +5137,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2034
+    .line 2039
     return-void
 .end method
 
 .method public onOpenFail()V
     .locals 3
 
-    .line 2047
+    .line 2052
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5175,12 +5175,12 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2049
+    .line 2054
     const/4 v0, 0x5
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2051
+    .line 2056
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5207,14 +5207,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2052
+    .line 2057
     return-void
 .end method
 
 .method public onOpenSuccess()V
     .locals 3
 
-    .line 2038
+    .line 2043
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5245,12 +5245,12 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2040
+    .line 2045
     const/4 v0, 0x6
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2042
+    .line 2047
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5277,7 +5277,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2043
+    .line 2048
     return-void
 .end method
 
@@ -5285,12 +5285,12 @@
     .locals 3
     .param p1, "event"    # I
 
-    .line 1005
+    .line 1009
     invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
 
     move-result-object v0
 
-    .line 1006
+    .line 1010
     .local v0, "args":Lcom/android/internal/os/SomeArgs;
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -5298,7 +5298,7 @@
 
     iput-object v1, v0, Lcom/android/internal/os/SomeArgs;->arg1:Ljava/lang/Object;
 
-    .line 1007
+    .line 1011
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/16 v2, 0x2c1
@@ -5309,17 +5309,35 @@
 
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 1008
+    .line 1012
     return-void
 .end method
 
 .method public onRequestCallDataUsage()V
     .locals 2
 
-    .line 967
+    .line 971
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/16 v1, 0xa
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
+
+    .line 972
+    return-void
+.end method
+
+.method public onRequestCameraCapabilities()V
+    .locals 2
+
+    .line 967
+    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
+
+    const/16 v1, 0x9
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
 
@@ -5331,28 +5349,10 @@
     return-void
 .end method
 
-.method public onRequestCameraCapabilities()V
-    .locals 2
-
-    .line 963
-    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
-
-    const/16 v1, 0x9
-
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
-
-    .line 964
-    return-void
-.end method
-
 .method public onResetWrapper()V
     .locals 2
 
-    .line 989
+    .line 993
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/16 v1, 0x2bf
@@ -5363,7 +5363,7 @@
 
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 990
+    .line 994
     return-void
 .end method
 
@@ -5372,19 +5372,19 @@
     .param p1, "fromProfile"    # Landroid/telecom/VideoProfile;
     .param p2, "toProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 949
+    .line 953
     invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
 
     move-result-object v0
 
-    .line 950
+    .line 954
     .local v0, "args":Lcom/android/internal/os/SomeArgs;
     iput-object p1, v0, Lcom/android/internal/os/SomeArgs;->arg1:Ljava/lang/Object;
 
-    .line 951
+    .line 955
     iput-object p2, v0, Lcom/android/internal/os/SomeArgs;->arg2:Ljava/lang/Object;
 
-    .line 952
+    .line 956
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/4 v2, 0x7
@@ -5395,7 +5395,7 @@
 
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 953
+    .line 957
     return-void
 .end method
 
@@ -5403,14 +5403,14 @@
     .locals 2
     .param p1, "responseProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 957
+    .line 961
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/16 v1, 0x2c3
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->removeMessages(I)V
 
-    .line 958
+    .line 962
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/16 v1, 0x8
@@ -5419,10 +5419,10 @@
 
     move-result-object v0
 
-    .line 959
+    .line 963
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 960
+    .line 964
     return-void
 .end method
 
@@ -5430,7 +5430,7 @@
     .locals 2
     .param p1, "cameraId"    # Ljava/lang/String;
 
-    .line 929
+    .line 933
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/4 v1, 0x2
@@ -5441,7 +5441,7 @@
 
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 930
+    .line 934
     return-void
 .end method
 
@@ -5449,7 +5449,7 @@
     .locals 3
     .param p1, "rotation"    # I
 
-    .line 941
+    .line 945
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/4 v1, 0x5
@@ -5462,7 +5462,7 @@
 
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 942
+    .line 946
     return-void
 .end method
 
@@ -5470,10 +5470,80 @@
     .locals 2
     .param p1, "surface"    # Landroid/view/Surface;
 
-    .line 937
+    .line 941
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/4 v1, 0x4
+
+    invoke-virtual {v0, v1, p1}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
+
+    .line 942
+    return-void
+.end method
+
+.method public onSetOemFps(I)V
+    .locals 3
+    .param p1, "fps"    # I
+
+    .line 1030
+    invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
+
+    move-result-object v0
+
+    .line 1031
+    .local v0, "args":Lcom/android/internal/os/SomeArgs;
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/android/internal/os/SomeArgs;->arg1:Ljava/lang/Object;
+
+    .line 1032
+    iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
+
+    const/16 v2, 0x2c8
+
+    invoke-virtual {v1, v2, v0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
+
+    .line 1033
+    return-void
+.end method
+
+.method public onSetPauseImage(Landroid/net/Uri;)V
+    .locals 2
+    .param p1, "uri"    # Landroid/net/Uri;
+
+    .line 975
+    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
+
+    const/16 v1, 0xb
+
+    invoke-virtual {v0, v1, p1}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
+
+    .line 976
+    return-void
+.end method
+
+.method public onSetPreviewSurface(Landroid/view/Surface;)V
+    .locals 2
+    .param p1, "surface"    # Landroid/view/Surface;
+
+    .line 937
+    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
+
+    const/4 v1, 0x3
 
     invoke-virtual {v0, v1, p1}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
 
@@ -5485,81 +5555,11 @@
     return-void
 .end method
 
-.method public onSetOemFps(I)V
-    .locals 3
-    .param p1, "fps"    # I
-
-    .line 1026
-    invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
-
-    move-result-object v0
-
-    .line 1027
-    .local v0, "args":Lcom/android/internal/os/SomeArgs;
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    iput-object v1, v0, Lcom/android/internal/os/SomeArgs;->arg1:Ljava/lang/Object;
-
-    .line 1028
-    iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
-
-    const/16 v2, 0x2c8
-
-    invoke-virtual {v1, v2, v0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
-
-    .line 1029
-    return-void
-.end method
-
-.method public onSetPauseImage(Landroid/net/Uri;)V
-    .locals 2
-    .param p1, "uri"    # Landroid/net/Uri;
-
-    .line 971
-    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
-
-    const/16 v1, 0xb
-
-    invoke-virtual {v0, v1, p1}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
-
-    .line 972
-    return-void
-.end method
-
-.method public onSetPreviewSurface(Landroid/view/Surface;)V
-    .locals 2
-    .param p1, "surface"    # Landroid/view/Surface;
-
-    .line 933
-    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
-
-    const/4 v1, 0x3
-
-    invoke-virtual {v0, v1, p1}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
-
-    .line 934
-    return-void
-.end method
-
 .method public onSetUIMode(I)V
     .locals 3
     .param p1, "mode"    # I
 
-    .line 975
+    .line 979
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/16 v1, 0x2bd
@@ -5574,17 +5574,17 @@
 
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 976
+    .line 980
     const/high16 v0, 0x10000
 
     if-ne p1, v0, :cond_0
 
-    .line 977
+    .line 981
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsDestroying:Z
 
-    .line 979
+    .line 983
     :cond_0
     return-void
 .end method
@@ -5593,7 +5593,7 @@
     .locals 3
     .param p1, "value"    # F
 
-    .line 945
+    .line 949
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/4 v1, 0x6
@@ -5608,19 +5608,19 @@
 
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    .line 946
+    .line 950
     return-void
 .end method
 
 .method public onStartARCall()V
     .locals 3
 
-    .line 1011
+    .line 1015
     invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
 
     move-result-object v0
 
-    .line 1012
+    .line 1016
     .local v0, "args":Lcom/android/internal/os/SomeArgs;
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
@@ -5632,19 +5632,19 @@
 
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 1013
+    .line 1017
     return-void
 .end method
 
 .method public onStopARCall()V
     .locals 3
 
-    .line 1016
+    .line 1020
     invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
 
     move-result-object v0
 
-    .line 1017
+    .line 1021
     .local v0, "args":Lcom/android/internal/os/SomeArgs;
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
@@ -5656,7 +5656,7 @@
 
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 1018
+    .line 1022
     return-void
 .end method
 
@@ -5665,12 +5665,12 @@
     .param p1, "feature"    # I
     .param p2, "on"    # Z
 
-    .line 982
+    .line 986
     invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
 
     move-result-object v0
 
-    .line 983
+    .line 987
     .local v0, "args":Lcom/android/internal/os/SomeArgs;
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -5678,14 +5678,14 @@
 
     iput-object v1, v0, Lcom/android/internal/os/SomeArgs;->arg1:Ljava/lang/Object;
 
-    .line 984
+    .line 988
     invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object v1
 
     iput-object v1, v0, Lcom/android/internal/os/SomeArgs;->arg2:Ljava/lang/Object;
 
-    .line 985
+    .line 989
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/16 v2, 0x2be
@@ -5696,7 +5696,7 @@
 
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 986
+    .line 990
     return-void
 .end method
 
@@ -5704,12 +5704,12 @@
     .locals 3
     .param p1, "rat"    # I
 
-    .line 999
+    .line 1003
     invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
 
     move-result-object v0
 
-    .line 1000
+    .line 1004
     .local v0, "args":Lcom/android/internal/os/SomeArgs;
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -5717,7 +5717,7 @@
 
     iput-object v1, v0, Lcom/android/internal/os/SomeArgs;->arg1:Ljava/lang/Object;
 
-    .line 1001
+    .line 1005
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/16 v2, 0x2c2
@@ -5728,7 +5728,7 @@
 
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 1002
+    .line 1006
     return-void
 .end method
 
@@ -5736,12 +5736,12 @@
     .locals 3
     .param p1, "state"    # I
 
-    .line 993
+    .line 997
     invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
 
     move-result-object v0
 
-    .line 994
+    .line 998
     .local v0, "args":Lcom/android/internal/os/SomeArgs;
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -5749,7 +5749,7 @@
 
     iput-object v1, v0, Lcom/android/internal/os/SomeArgs;->arg1:Ljava/lang/Object;
 
-    .line 995
+    .line 999
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     const/16 v2, 0x2c0
@@ -5760,19 +5760,19 @@
 
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 996
+    .line 1000
     return-void
 .end method
 
 .method public onUpdateSurfaceForARCall()V
     .locals 3
 
-    .line 1021
+    .line 1025
     invoke-static {}, Lcom/android/internal/os/SomeArgs;->obtain()Lcom/android/internal/os/SomeArgs;
 
     move-result-object v0
 
-    .line 1022
+    .line 1026
     .local v0, "args":Lcom/android/internal/os/SomeArgs;
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
@@ -5784,31 +5784,31 @@
 
     invoke-virtual {v1}, Landroid/os/Message;->sendToTarget()V
 
-    .line 1023
+    .line 1027
     return-void
 .end method
 
 .method public quitThread()V
     .locals 1
 
-    .line 872
+    .line 876
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandlerThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v0}, Landroid/os/HandlerThread;->quitSafely()Z
 
-    .line 873
+    .line 877
     const/4 v0, 0x0
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandlerThread:Landroid/os/HandlerThread;
 
-    .line 874
+    .line 878
     return-void
 .end method
 
 .method protected reSendLastSessionModify()V
     .locals 3
 
-    .line 2143
+    .line 2148
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5849,7 +5849,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2146
+    .line 2151
     const-wide/16 v0, 0x1f4
 
     :try_start_0
@@ -5857,14 +5857,14 @@
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 2148
+    .line 2153
     goto :goto_0
 
-    .line 2147
+    .line 2152
     :catch_0
     move-exception v0
 
-    .line 2150
+    .line 2155
     :goto_0
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
@@ -5878,7 +5878,7 @@
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->nRequestPeerConfig(ILjava/lang/String;)I
 
-    .line 2151
+    .line 2156
     return-void
 .end method
 
@@ -5886,7 +5886,7 @@
     .locals 5
     .param p1, "event"    # I
 
-    .line 1798
+    .line 1803
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -5921,19 +5921,19 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1800
+    .line 1805
     sparse-switch p1, :sswitch_data_0
 
     goto :goto_0
 
-    .line 1802
+    .line 1807
     :sswitch_0
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->notifyResume()V
 
-    .line 1803
+    .line 1808
     goto :goto_0
 
-    .line 1806
+    .line 1811
     :sswitch_1
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
@@ -5965,28 +5965,28 @@
 
     if-eq v0, v4, :cond_1
 
-    .line 1809
+    .line 1814
     :cond_0
     const-string v0, "mCallConnected, and preview size changed, notify camera cap with new size"
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1810
+    .line 1815
     iget-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mHasRequestCamCap:Z
 
     if-ne v3, v0, :cond_1
 
-    .line 1811
+    .line 1816
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->onRequestCameraCapabilities()V
 
-    .line 1814
+    .line 1819
     :cond_1
     iput-boolean v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallConnected:Z
 
-    .line 1815
+    .line 1820
     nop
 
-    .line 1821
+    .line 1826
     :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -6014,7 +6014,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1823
+    .line 1828
     return-void
 
     nop
@@ -6032,10 +6032,10 @@
     .param p2, "requestedProfile"    # Landroid/telecom/VideoProfile;
     .param p3, "responseProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 1444
+    .line 1448
     invoke-virtual {p0, p1, p2, p3}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyResponse(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
-    .line 1446
+    .line 1450
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getMaCrash()Z
 
     move-result v0
@@ -6044,15 +6044,15 @@
 
     if-eqz v0, :cond_0
 
-    .line 1447
+    .line 1451
     const/4 v0, 0x2
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->setState(I)V
 
-    .line 1448
+    .line 1452
     invoke-virtual {p0, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->setMaCrash(Z)V
 
-    .line 1451
+    .line 1455
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDataOff()Z
 
@@ -6062,12 +6062,12 @@
 
     if-eqz v0, :cond_3
 
-    .line 1452
+    .line 1456
     invoke-virtual {p3}, Landroid/telecom/VideoProfile;->getVideoState()I
 
     move-result v0
 
-    .line 1453
+    .line 1457
     .local v0, "responseState":I
     invoke-static {v0}, Landroid/telecom/VideoProfile;->isPaused(I)Z
 
@@ -6086,27 +6086,27 @@
 
     iget v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSimId:I
 
-    .line 1454
+    .line 1458
     invoke-virtual {v3, v4}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->isVideoCallOn(I)Z
 
     move-result v3
 
     if-nez v3, :cond_2
 
-    .line 1455
+    .line 1459
     invoke-virtual {p0, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->setState(I)V
 
     goto :goto_0
 
-    .line 1457
+    .line 1461
     :cond_2
     invoke-virtual {p0, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->resetState(I)V
 
-    .line 1459
+    .line 1463
     :goto_0
     invoke-virtual {p0, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDataOff(Z)V
 
-    .line 1462
+    .line 1466
     .end local v0    # "responseState":I
     :cond_3
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRequest()Z
@@ -6115,14 +6115,14 @@
 
     if-eqz v0, :cond_4
 
-    .line 1463
+    .line 1467
     invoke-virtual {p0, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRequest(Z)V
 
-    .line 1467
+    .line 1471
     :cond_4
     if-ne p1, v2, :cond_6
 
-    .line 1468
+    .line 1472
     invoke-virtual {p3}, Landroid/telecom/VideoProfile;->getVideoState()I
 
     move-result v0
@@ -6133,16 +6133,16 @@
 
     if-eqz v0, :cond_5
 
-    .line 1469
+    .line 1473
     invoke-virtual {p0, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->setIsAudioCall(Z)V
 
     goto :goto_1
 
-    .line 1471
+    .line 1475
     :cond_5
     invoke-virtual {p0, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->setIsAudioCall(Z)V
 
-    .line 1474
+    .line 1478
     :cond_6
     :goto_1
     return-void
@@ -6154,22 +6154,22 @@
     .param p2, "requestedProfile"    # Landroid/telecom/VideoProfile;
     .param p3, "responseProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 1478
+    .line 1482
     invoke-virtual {p0, p1, p2, p3}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyResponse(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
-    .line 1479
+    .line 1483
     return-void
 .end method
 
 .method public releaseVTSource()V
     .locals 1
 
-    .line 886
+    .line 890
     const/4 v0, 0x0
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
-    .line 887
+    .line 891
     return-void
 .end method
 
@@ -6177,19 +6177,19 @@
     .locals 1
     .param p1, "listener"    # Lcom/mediatek/ims/internal/ImsVTProvider$VideoProviderStateListener;
 
-    .line 2059
+    .line 2064
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mListeners:Ljava/util/Set;
 
     invoke-interface {v0, p1}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
 
-    .line 2060
+    .line 2065
     return-void
 .end method
 
 .method public requestCallDataUsageInternal()V
     .locals 4
 
-    .line 1541
+    .line 1545
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6220,20 +6220,23 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1543
+    .line 1547
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1545
+    .line 1549
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v1, 0x10000
 
-    if-ne v0, v1, :cond_0
+    if-eq v0, v1, :cond_2
 
-    .line 1546
-    return-void
+    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUsager:Lcom/mediatek/ims/internal/ImsVTUsageManager;
 
-    .line 1549
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    .line 1553
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUsager:Lcom/mediatek/ims/internal/ImsVTUsageManager;
 
@@ -6241,11 +6244,11 @@
 
     move-result-object v0
 
-    .line 1551
+    .line 1555
     .local v0, "usage":Lcom/mediatek/ims/internal/ImsVTUsageManager$ImsVTUsage;
     if-eqz v0, :cond_1
 
-    .line 1552
+    .line 1556
     const/4 v1, 0x3
 
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/internal/ImsVTUsageManager$ImsVTUsage;->getLteUsage(I)J
@@ -6254,22 +6257,28 @@
 
     invoke-virtual {p0, v2, v3}, Lcom/mediatek/ims/internal/ImsVTProvider;->changeCallDataUsage(J)V
 
-    .line 1553
+    .line 1557
     invoke-virtual {v0, v1}, Lcom/mediatek/ims/internal/ImsVTUsageManager$ImsVTUsage;->getWifiUsage(I)J
 
     move-result-wide v1
 
     invoke-virtual {p0, v1, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->notifyWifiUsageChange(J)V
 
-    .line 1555
+    .line 1559
     :cond_1
+    return-void
+
+    .line 1550
+    .end local v0    # "usage":Lcom/mediatek/ims/internal/ImsVTUsageManager$ImsVTUsage;
+    :cond_2
+    :goto_0
     return-void
 .end method
 
 .method public requestCameraCapabilitiesInternal()V
     .locals 9
 
-    .line 1483
+    .line 1487
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6300,34 +6309,34 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1485
+    .line 1489
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1487
+    .line 1491
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1488
+    .line 1492
     return-void
 
-    .line 1491
+    .line 1495
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCameraId:Ljava/lang/String;
 
     if-nez v0, :cond_1
 
-    .line 1492
+    .line 1496
     const-string v0, "onRequestCameraCapabilities: not set camera yet"
 
     invoke-static {v2, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1493
+    .line 1497
     return-void
 
-    .line 1496
+    .line 1500
     :cond_1
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
@@ -6343,15 +6352,15 @@
 
     goto/16 :goto_3
 
-    .line 1501
+    .line 1505
     :cond_2
     const/high16 v0, 0x3f800000    # 1.0f
 
-    .line 1502
+    .line 1506
     .local v0, "zoom_max":F
     const/4 v3, 0x0
 
-    .line 1504
+    .line 1508
     .local v3, "zoom_support":Z
     iget-object v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
@@ -6359,18 +6368,18 @@
 
     move-result-object v4
 
-    .line 1505
+    .line 1509
     .local v4, "camera_cs":Landroid/hardware/camera2/CameraCharacteristics;
     if-nez v4, :cond_3
 
-    .line 1506
+    .line 1510
     const-string v5, "onRequestCameraCapabilities: camera_cs null! Use default value."
 
     invoke-static {v2, v5}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     goto :goto_0
 
-    .line 1508
+    .line 1512
     :cond_3
     sget-object v5, Landroid/hardware/camera2/CameraCharacteristics;->SCALER_AVAILABLE_MAX_DIGITAL_ZOOM:Landroid/hardware/camera2/CameraCharacteristics$Key;
 
@@ -6384,7 +6393,7 @@
 
     move-result v0
 
-    .line 1510
+    .line 1514
     :goto_0
     const/high16 v5, 0x3f800000    # 1.0f
 
@@ -6401,24 +6410,26 @@
     :cond_4
     const/4 v5, 0x0
 
-    .line 1512
+    .line 1516
     .end local v3    # "zoom_support":Z
     .local v5, "zoom_support":Z
     :goto_1
     iget-boolean v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallConnected:Z
 
+    .line 1520
+    iget-object v7, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
+
+    .line 1516
     if-nez v3, :cond_5
 
-    .line 1513
-    iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
+    .line 1517
+    iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
-    iget-object v7, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
+    iget v3, v3, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
 
-    iget v7, v7, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
+    iput v3, v7, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
 
-    iput v7, v3, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
-
-    .line 1514
+    .line 1518
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iget-object v7, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
@@ -6429,11 +6440,9 @@
 
     goto :goto_2
 
-    .line 1516
+    .line 1520
     :cond_5
-    iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
-
-    iget v3, v3, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
+    iget v3, v7, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
 
     iget-object v7, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
@@ -6451,7 +6460,7 @@
 
     if-eq v3, v7, :cond_7
 
-    .line 1518
+    .line 1522
     :cond_6
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -6479,12 +6488,12 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1519
+    .line 1523
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v3, v6}, Lcom/mediatek/ims/internal/VTSource;->setForceUpdateSurface(Z)V
 
-    .line 1521
+    .line 1525
     :cond_7
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
@@ -6494,7 +6503,7 @@
 
     iput v7, v3, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->width:I
 
-    .line 1522
+    .line 1526
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iget-object v7, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
@@ -6503,7 +6512,7 @@
 
     iput v7, v3, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->height:I
 
-    .line 1525
+    .line 1529
     :goto_2
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -6573,7 +6582,7 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1529
+    .line 1533
     new-instance v3, Landroid/telecom/VideoProfile$CameraCapabilities;
 
     iget-object v7, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInUsedPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
@@ -6586,14 +6595,14 @@
 
     invoke-direct {v3, v7, v8, v5, v0}, Landroid/telecom/VideoProfile$CameraCapabilities;-><init>(IIZF)V
 
-    .line 1532
+    .line 1536
     .local v3, "camCap":Landroid/telecom/VideoProfile$CameraCapabilities;
     invoke-virtual {p0, v3}, Lcom/mediatek/ims/internal/ImsVTProvider;->changeCameraCapabilities(Landroid/telecom/VideoProfile$CameraCapabilities;)V
 
-    .line 1534
+    .line 1538
     iput-boolean v6, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mHasRequestCamCap:Z
 
-    .line 1536
+    .line 1540
     new-instance v6, Ljava/lang/StringBuilder;
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
@@ -6620,10 +6629,10 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1537
+    .line 1541
     return-void
 
-    .line 1497
+    .line 1501
     .end local v0    # "zoom_max":F
     .end local v3    # "camCap":Landroid/telecom/VideoProfile$CameraCapabilities;
     .end local v4    # "camera_cs":Landroid/hardware/camera2/CameraCharacteristics;
@@ -6656,7 +6665,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1498
+    .line 1502
     return-void
 .end method
 
@@ -6664,7 +6673,7 @@
     .locals 3
     .param p1, "mode"    # I
 
-    .line 695
+    .line 699
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6689,7 +6698,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 696
+    .line 700
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPauseMode:I
 
     not-int v2, p1
@@ -6698,7 +6707,7 @@
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPauseMode:I
 
-    .line 697
+    .line 701
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6721,7 +6730,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 698
+    .line 702
     return-void
 .end method
 
@@ -6729,7 +6738,7 @@
     .locals 3
     .param p1, "state"    # I
 
-    .line 682
+    .line 686
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6754,7 +6763,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 684
+    .line 688
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
     not-int v2, p1
@@ -6763,7 +6772,7 @@
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
-    .line 686
+    .line 690
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6786,14 +6795,14 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 687
+    .line 691
     return-void
 .end method
 
 .method public resetWrapperInternal()V
     .locals 4
 
-    .line 1769
+    .line 1774
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6824,20 +6833,20 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1771
+    .line 1776
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1773
+    .line 1778
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1774
+    .line 1779
     return-void
 
-    .line 1777
+    .line 1782
     :cond_0
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
@@ -6845,12 +6854,12 @@
 
     if-ne v3, v0, :cond_1
 
-    .line 1778
+    .line 1783
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0, v3}, Lcom/mediatek/ims/internal/ImsVTProvider;->setUIModeInternal(IZ)V
 
-    .line 1781
+    .line 1786
     :cond_1
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -6878,7 +6887,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1783
+    .line 1788
     return-void
 .end method
 
@@ -6889,34 +6898,34 @@
     .param p3, "mode"    # I
     .param p4, "needNotify"    # Z
 
-    .line 1356
+    .line 1360
     invoke-virtual {p0, p3, p4}, Lcom/mediatek/ims/internal/ImsVTProvider;->setUIModeInternal(IZ)V
 
-    .line 1357
+    .line 1361
     return-void
 .end method
 
 .method public sendRejectUpgradeResponseInternal()V
     .locals 3
 
-    .line 2167
+    .line 2172
     const-string v0, "ImsVT"
 
     const-string v1, "auto reject the video upgrade request"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2168
+    .line 2173
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCurrentProfile:Landroid/telecom/VideoProfile;
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 2169
+    .line 2174
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->sendSessionModifyResponseInternal(Landroid/telecom/VideoProfile;)V
 
-    .line 2170
+    .line 2175
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
@@ -6925,7 +6934,7 @@
 
     invoke-virtual {p0, v2, v0, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->receiveSessionModifyResponseInternal(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
-    .line 2174
+    .line 2179
     return-void
 .end method
 
@@ -6934,7 +6943,7 @@
     .param p1, "fromProfile"    # Landroid/telecom/VideoProfile;
     .param p2, "toProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 1361
+    .line 1365
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -6957,7 +6966,7 @@
 
     move-result-object v0
 
-    .line 1362
+    .line 1366
     invoke-virtual {p1}, Landroid/telecom/VideoProfile;->toString()Ljava/lang/String;
 
     move-result-object v2
@@ -6984,19 +6993,19 @@
 
     move-result-object v0
 
-    .line 1361
+    .line 1365
     const-string v2, "ImsVT"
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1364
+    .line 1368
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1365
+    .line 1369
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7023,16 +7032,16 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1366
+    .line 1370
     return-void
 
-    .line 1369
+    .line 1373
     :cond_0
     invoke-virtual {p2}, Landroid/telecom/VideoProfile;->getVideoState()I
 
     move-result v0
 
-    .line 1370
+    .line 1374
     .local v0, "newState":I
     sget-object v3, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
@@ -7044,18 +7053,18 @@
 
     move-result v3
 
-    .line 1372
+    .line 1376
     .local v3, "realNewState":I
     new-instance v4, Landroid/telecom/VideoProfile;
 
-    .line 1374
+    .line 1378
     invoke-virtual {p2}, Landroid/telecom/VideoProfile;->getQuality()I
 
     move-result v5
 
     invoke-direct {v4, v3, v5}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 1376
+    .line 1380
     .local v4, "newToProfile":Landroid/telecom/VideoProfile;
     const/4 v5, 0x1
 
@@ -7063,20 +7072,20 @@
 
     move-result v6
 
-    .line 1378
+    .line 1382
     .local v6, "decision":I
     const/4 v7, 0x2
 
     if-ne v7, v6, :cond_1
 
-    .line 1380
+    .line 1384
     new-instance v8, Landroid/telecom/VideoProfile;
 
     const/4 v9, 0x0
 
     invoke-direct {v8, v9, v7}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 1382
+    .line 1386
     .local v8, "audioResponseProfile":Landroid/telecom/VideoProfile;
     iget v7, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
@@ -7088,16 +7097,16 @@
 
     invoke-static {v7, v10}, Lcom/mediatek/ims/internal/ImsVTProvider;->nResponseLocalConfig(ILjava/lang/String;)I
 
-    .line 1383
+    .line 1387
     invoke-virtual {p0, v9}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 1385
+    .line 1389
     invoke-virtual {p0, v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDataOff(Z)V
 
-    .line 1386
+    .line 1390
     iput-object v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 1387
+    .line 1391
     iget v5, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v7, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -7108,7 +7117,7 @@
 
     invoke-static {v5, v7}, Lcom/mediatek/ims/internal/ImsVTProvider;->nRequestPeerConfig(ILjava/lang/String;)I
 
-    .line 1389
+    .line 1393
     .end local v8    # "audioResponseProfile":Landroid/telecom/VideoProfile;
     goto :goto_0
 
@@ -7117,7 +7126,7 @@
 
     if-ne v7, v6, :cond_2
 
-    .line 1391
+    .line 1395
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -7146,20 +7155,20 @@
 
     goto :goto_0
 
-    .line 1393
+    .line 1397
     :cond_2
     if-nez v6, :cond_3
 
-    .line 1395
+    .line 1399
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitSessionOperationComplete()V
 
-    .line 1397
+    .line 1401
     invoke-virtual {p0, v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDataOff(Z)V
 
-    .line 1398
+    .line 1402
     iput-object v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 1399
+    .line 1403
     iget v5, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v7, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -7172,7 +7181,7 @@
 
     goto :goto_0
 
-    .line 1403
+    .line 1407
     :cond_3
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -7200,7 +7209,7 @@
 
     invoke-static {v2, v5}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1407
+    .line 1411
     :goto_0
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -7228,7 +7237,7 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1408
+    .line 1412
     return-void
 .end method
 
@@ -7237,7 +7246,7 @@
     .param p1, "fromProfile"    # Landroid/telecom/VideoProfile;
     .param p2, "toProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 1266
+    .line 1270
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->getImsExtCallUtil()Lcom/mediatek/ims/plugin/impl/ImsCallPluginBase;
@@ -7258,7 +7267,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 1268
+    .line 1272
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7285,13 +7294,13 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1270
+    .line 1274
     invoke-virtual {p0, p1, p2}, Lcom/mediatek/ims/internal/ImsVTProvider;->sendSessionModifyRequestByImsInternal(Landroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
-    .line 1271
+    .line 1275
     return-void
 
-    .line 1274
+    .line 1278
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -7313,7 +7322,7 @@
 
     move-result-object v0
 
-    .line 1275
+    .line 1279
     invoke-virtual {p1}, Landroid/telecom/VideoProfile;->toString()Ljava/lang/String;
 
     move-result-object v3
@@ -7340,20 +7349,20 @@
 
     move-result-object v0
 
-    .line 1274
+    .line 1278
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1277
+    .line 1281
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1279
+    .line 1283
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_1
 
-    .line 1280
+    .line 1284
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7380,16 +7389,16 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1281
+    .line 1285
     return-void
 
-    .line 1284
+    .line 1288
     :cond_1
     invoke-virtual {p0, p1, p2}, Lcom/mediatek/ims/internal/ImsVTProvider;->getSessionModifyAction(Landroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)I
 
     move-result v0
 
-    .line 1285
+    .line 1289
     .local v0, "mode":I
     const/4 v3, -0x1
 
@@ -7397,20 +7406,20 @@
 
     if-eq v0, v3, :cond_2
 
-    .line 1286
+    .line 1290
     invoke-direct {p0, p1, p2}, Lcom/mediatek/ims/internal/ImsVTProvider;->IsCallModeChanged(Landroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)Z
 
     move-result v3
 
     if-nez v3, :cond_2
 
-    .line 1287
+    .line 1291
     invoke-virtual {p0, p1, p2, v0, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->sendFgBgSessionModifyRequestInternal(Landroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;IZ)V
 
-    .line 1288
+    .line 1292
     return-void
 
-    .line 1291
+    .line 1295
     :cond_2
     invoke-virtual {p2}, Landroid/telecom/VideoProfile;->getVideoState()I
 
@@ -7424,7 +7433,7 @@
 
     if-eqz v3, :cond_6
 
-    .line 1292
+    .line 1296
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
     invoke-virtual {p0, v3, v5}, Lcom/mediatek/ims/internal/ImsVTProvider;->hasState(II)Z
@@ -7433,10 +7442,10 @@
 
     if-eqz v3, :cond_3
 
-    .line 1295
+    .line 1299
     invoke-virtual {p0, v5, p2, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->rejectSessionModifyInternal(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
-    .line 1299
+    .line 1303
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -7469,10 +7478,10 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1300
+    .line 1304
     return-void
 
-    .line 1302
+    .line 1306
     :cond_3
     sget-object v3, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
@@ -7486,14 +7495,14 @@
 
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
-    .line 1303
+    .line 1307
     invoke-virtual {p0, v3, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->hasState(II)Z
 
     move-result v3
 
     if-eqz v3, :cond_6
 
-    .line 1306
+    .line 1310
     :cond_4
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallRat:I
 
@@ -7509,11 +7518,11 @@
 
     if-nez v3, :cond_6
 
-    .line 1307
+    .line 1311
     :cond_5
     invoke-virtual {p0, v5, p2, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->rejectSessionModifyInternal(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
-    .line 1311
+    .line 1315
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -7546,10 +7555,10 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1312
+    .line 1316
     return-void
 
-    .line 1317
+    .line 1321
     :cond_6
     const/4 v3, 0x0
 
@@ -7557,22 +7566,22 @@
 
     move-result v3
 
-    .line 1319
+    .line 1323
     .local v3, "decision":I
     if-ne v4, v3, :cond_7
 
-    .line 1321
+    .line 1325
     invoke-virtual {p0, v5, p2, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->rejectSessionModifyInternal(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
     goto :goto_0
 
-    .line 1326
+    .line 1330
     :cond_7
     const/4 v6, 0x4
 
     if-ne v6, v3, :cond_8
 
-    .line 1328
+    .line 1332
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -7599,13 +7608,13 @@
 
     invoke-static {v2, v5}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1329
+    .line 1333
     invoke-virtual {p0, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRequest(Z)V
 
-    .line 1330
+    .line 1334
     iput-object p2, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 1331
+    .line 1335
     iget v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -7618,20 +7627,20 @@
 
     goto :goto_0
 
-    .line 1333
+    .line 1337
     :cond_8
     if-nez v3, :cond_9
 
-    .line 1335
+    .line 1339
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitSessionOperationComplete()V
 
-    .line 1337
+    .line 1341
     invoke-virtual {p0, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRequest(Z)V
 
-    .line 1338
+    .line 1342
     iput-object p2, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mLastRequestVideoProfile:Landroid/telecom/VideoProfile;
 
-    .line 1339
+    .line 1343
     iget v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v5, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -7644,7 +7653,7 @@
 
     goto :goto_0
 
-    .line 1343
+    .line 1347
     :cond_9
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -7672,10 +7681,10 @@
 
     invoke-static {v2, v4}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1345
+    .line 1349
     invoke-virtual {p0, v5, p2, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->rejectSessionModifyInternal(ILandroid/telecom/VideoProfile;Landroid/telecom/VideoProfile;)V
 
-    .line 1351
+    .line 1355
     :goto_0
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -7703,7 +7712,7 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1352
+    .line 1356
     return-void
 .end method
 
@@ -7711,7 +7720,7 @@
     .locals 5
     .param p1, "responseProfile"    # Landroid/telecom/VideoProfile;
 
-    .line 1412
+    .line 1416
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7734,7 +7743,7 @@
 
     move-result-object v0
 
-    .line 1413
+    .line 1417
     invoke-virtual {p1}, Landroid/telecom/VideoProfile;->toString()Ljava/lang/String;
 
     move-result-object v2
@@ -7747,22 +7756,22 @@
 
     move-result-object v0
 
-    .line 1412
+    .line 1416
     const-string v2, "ImsVT"
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1415
+    .line 1419
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1417
+    .line 1421
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1418
+    .line 1422
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7789,10 +7798,10 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1419
+    .line 1423
     return-void
 
-    .line 1422
+    .line 1426
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->getDuringSessionRemoteRequest()Z
 
@@ -7802,7 +7811,7 @@
 
     if-eqz v0, :cond_2
 
-    .line 1423
+    .line 1427
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sget-object v4, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
@@ -7813,7 +7822,7 @@
 
     invoke-static {v0, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->nResponseLocalConfig(ILjava/lang/String;)I
 
-    .line 1424
+    .line 1428
     invoke-virtual {p1}, Landroid/telecom/VideoProfile;->getVideoState()I
 
     move-result v0
@@ -7824,20 +7833,20 @@
 
     if-eqz v0, :cond_1
 
-    .line 1425
+    .line 1429
     const/4 v0, 0x1
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->setIsAudioCall(Z)V
 
     goto :goto_0
 
-    .line 1427
+    .line 1431
     :cond_1
     invoke-virtual {p0, v3}, Lcom/mediatek/ims/internal/ImsVTProvider;->setIsAudioCall(Z)V
 
     goto :goto_0
 
-    .line 1434
+    .line 1438
     :cond_2
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -7865,11 +7874,11 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1437
+    .line 1441
     :goto_0
     invoke-virtual {p0, v3}, Lcom/mediatek/ims/internal/ImsVTProvider;->setDuringSessionRemoteRequest(Z)V
 
-    .line 1439
+    .line 1443
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7896,7 +7905,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1440
+    .line 1444
     return-void
 .end method
 
@@ -7904,7 +7913,7 @@
     .locals 7
     .param p1, "cameraId"    # Ljava/lang/String;
 
-    .line 1033
+    .line 1037
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7939,20 +7948,20 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1035
+    .line 1039
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1037
+    .line 1041
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1038
+    .line 1042
     return-void
 
-    .line 1042
+    .line 1046
     :cond_0
     iget-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsDestroying:Z
 
@@ -7960,7 +7969,7 @@
 
     if-eqz p1, :cond_1
 
-    .line 1043
+    .line 1047
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -7987,23 +7996,23 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1044
+    .line 1048
     return-void
 
-    .line 1047
+    .line 1051
     :cond_1
     const/4 v0, 0x0
 
-    .line 1049
+    .line 1053
     .local v0, "count":I
     const/4 v3, 0x0
 
     if-nez p1, :cond_2
 
-    .line 1050
+    .line 1054
     iput-boolean v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mHasRequestCamCap:Z
 
-    .line 1054
+    .line 1058
     :cond_2
     iget v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
@@ -8013,10 +8022,10 @@
 
     if-eqz p1, :cond_3
 
-    .line 1055
+    .line 1059
     iput-object p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mARCallCameraId:Ljava/lang/String;
 
-    .line 1056
+    .line 1060
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -8043,7 +8052,7 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1057
+    .line 1061
     iget v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
@@ -8056,10 +8065,10 @@
 
     invoke-static {v1, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetCamera(II)I
 
-    .line 1058
+    .line 1062
     return-void
 
-    .line 1061
+    .line 1065
     :cond_3
     iget v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
@@ -8077,17 +8086,17 @@
 
     if-nez v4, :cond_4
 
-    .line 1062
+    .line 1066
     iput v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
-    .line 1063
+    .line 1067
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     const/4 v4, 0x5
 
     invoke-static {v3, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetUIMode(II)I
 
-    .line 1064
+    .line 1068
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -8114,7 +8123,7 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1067
+    .line 1071
     :cond_4
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
@@ -8122,7 +8131,7 @@
 
     if-ne v3, v6, :cond_7
 
-    .line 1068
+    .line 1072
     if-eqz p1, :cond_6
 
     const-string v3, ""
@@ -8133,15 +8142,15 @@
 
     if-eqz v3, :cond_6
 
-    .line 1070
+    .line 1074
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
     if-ne v3, v4, :cond_5
 
-    .line 1071
+    .line 1075
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->stopScreenRecordingInternal()V
 
-    .line 1072
+    .line 1076
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -8172,10 +8181,10 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1073
+    .line 1077
     return-void
 
-    .line 1075
+    .line 1079
     :cond_5
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -8203,10 +8212,10 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1076
+    .line 1080
     return-void
 
-    .line 1079
+    .line 1083
     :cond_6
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -8240,7 +8249,7 @@
 
     goto/16 :goto_2
 
-    .line 1083
+    .line 1087
     :cond_7
     if-eqz p1, :cond_8
 
@@ -8250,7 +8259,7 @@
 
     if-eqz v3, :cond_8
 
-    .line 1084
+    .line 1088
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -8277,23 +8286,23 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1085
+    .line 1089
     iget-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v1}, Lcom/mediatek/ims/internal/VTSource;->close()V
 
-    .line 1086
+    .line 1090
     const/4 v1, 0x0
 
     iput-object v1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCameraId:Ljava/lang/String;
 
-    .line 1087
+    .line 1091
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->startScreenRecordingInternal()V
 
-    .line 1088
+    .line 1092
     return-void
 
-    .line 1090
+    .line 1094
     :cond_8
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
@@ -8301,14 +8310,14 @@
 
     if-eqz p1, :cond_9
 
-    .line 1091
+    .line 1095
     invoke-virtual {p1, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
     if-nez v3, :cond_9
 
-    .line 1092
+    .line 1096
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -8335,14 +8344,14 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1093
+    .line 1097
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->stopScreenRecordingInternal()V
 
-    .line 1096
+    .line 1100
     :cond_9
     if-eqz p1, :cond_f
 
-    .line 1100
+    .line 1104
     :goto_0
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkState:I
 
@@ -8354,12 +8363,12 @@
 
     if-eqz v3, :cond_b
 
-    .line 1102
+    .line 1106
     const/16 v3, 0xa
 
     if-ge v0, v3, :cond_a
 
-    .line 1103
+    .line 1107
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -8386,7 +8395,7 @@
 
     invoke-static {v2, v3}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1131
+    .line 1135
     const-wide/16 v5, 0xc8
 
     :try_start_0
@@ -8394,20 +8403,20 @@
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 1133
+    .line 1137
     goto :goto_1
 
-    .line 1132
+    .line 1136
     :catch_0
     move-exception v3
 
-    .line 1134
+    .line 1138
     :goto_1
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 1108
+    .line 1112
     :cond_a
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -8435,15 +8444,15 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1109
+    .line 1113
     const/16 v1, 0x1f46
 
     invoke-virtual {p0, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 1110
+    .line 1114
     return-void
 
-    .line 1113
+    .line 1117
     :cond_b
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkState:I
 
@@ -8458,7 +8467,7 @@
     :cond_c
     if-lez v0, :cond_d
 
-    .line 1115
+    .line 1119
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -8485,10 +8494,10 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1116
+    .line 1120
     return-void
 
-    .line 1120
+    .line 1124
     :cond_d
     sget-object v3, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
@@ -8496,17 +8505,17 @@
 
     invoke-virtual {v3, v4}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->updateCameraUsage(I)V
 
-    .line 1123
+    .line 1127
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     if-eqz v3, :cond_e
 
-    .line 1124
+    .line 1128
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v3, p1}, Lcom/mediatek/ims/internal/VTSource;->open(Ljava/lang/String;)V
 
-    .line 1126
+    .line 1130
     :cond_e
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
@@ -8520,26 +8529,26 @@
 
     invoke-static {v3, v4}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetCamera(II)I
 
-    .line 1127
+    .line 1131
     goto :goto_2
 
-    .line 1138
+    .line 1142
     :cond_f
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     if-eqz v3, :cond_10
 
-    .line 1139
+    .line 1143
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v3}, Lcom/mediatek/ims/internal/VTSource;->close()V
 
-    .line 1143
+    .line 1147
     :cond_10
     :goto_2
     iput-object p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCameraId:Ljava/lang/String;
 
-    .line 1145
+    .line 1149
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -8566,7 +8575,7 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1147
+    .line 1151
     return-void
 .end method
 
@@ -8574,7 +8583,7 @@
     .locals 3
     .param p1, "fps"    # I
 
-    .line 1835
+    .line 1840
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8609,12 +8618,12 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1836
+    .line 1841
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/internal/VTSource;->setOemFps(I)V
 
-    .line 1837
+    .line 1842
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8641,7 +8650,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1838
+    .line 1843
     return-void
 .end method
 
@@ -8649,10 +8658,10 @@
     .locals 2
     .param p1, "b"    # Z
 
-    .line 750
+    .line 754
     iput-boolean p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsDataOff:Z
 
-    .line 751
+    .line 755
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8677,7 +8686,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 752
+    .line 756
     return-void
 .end method
 
@@ -8685,7 +8694,7 @@
     .locals 6
     .param p1, "rotation"    # I
 
-    .line 1223
+    .line 1227
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8720,14 +8729,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1225
+    .line 1229
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1226
+    .line 1230
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8754,19 +8763,19 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1227
+    .line 1231
     return-void
 
-    .line 1230
+    .line 1234
     :cond_0
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1232
+    .line 1236
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOrientation:I
 
     if-eq v0, p1, :cond_1
 
-    .line 1234
+    .line 1238
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8809,22 +8818,22 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1236
+    .line 1240
     iput p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOrientation:I
 
-    .line 1238
+    .line 1242
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOrientationRunnable:Ljava/lang/Runnable;
 
     invoke-virtual {v0, v3}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    .line 1240
+    .line 1244
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mProviderHandler:Landroid/os/Handler;
 
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOrientationRunnable:Ljava/lang/Runnable;
 
-    .line 1241
+    .line 1245
     const-string v4, "persist.vendor.vt.rotate_delay"
 
     const/16 v5, 0x1f4
@@ -8835,10 +8844,10 @@
 
     int-to-long v4, v4
 
-    .line 1240
+    .line 1244
     invoke-virtual {v0, v3, v4, v5}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    .line 1244
+    .line 1248
     :cond_1
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -8866,7 +8875,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1246
+    .line 1250
     return-void
 .end method
 
@@ -8874,7 +8883,7 @@
     .locals 7
     .param p1, "surface"    # Landroid/view/Surface;
 
-    .line 1182
+    .line 1186
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8909,17 +8918,17 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1184
+    .line 1188
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1186
+    .line 1190
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1187
+    .line 1191
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8946,10 +8955,10 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1188
+    .line 1192
     return-void
 
-    .line 1191
+    .line 1195
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOriginalDisplaySurface:Landroid/view/Surface;
 
@@ -8957,7 +8966,7 @@
 
     if-nez p1, :cond_1
 
-    .line 1192
+    .line 1196
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8984,10 +8993,10 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1194
+    .line 1198
     return-void
 
-    .line 1199
+    .line 1203
     :cond_1
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOriginalDisplaySurface:Landroid/view/Surface;
 
@@ -8995,7 +9004,7 @@
 
     if-eqz p1, :cond_2
 
-    .line 1200
+    .line 1204
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOriginalDisplaySurface:Landroid/view/Surface;
 
     invoke-virtual {v0}, Landroid/view/Surface;->toString()Ljava/lang/String;
@@ -9008,7 +9017,7 @@
 
     move-result-object v0
 
-    .line 1201
+    .line 1205
     .local v0, "oriSurfaceToken":[Ljava/lang/String;
     invoke-virtual {p1}, Landroid/view/Surface;->toString()Ljava/lang/String;
 
@@ -9018,7 +9027,7 @@
 
     move-result-object v3
 
-    .line 1202
+    .line 1206
     .local v3, "newSurfaceToken":[Ljava/lang/String;
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -9066,7 +9075,7 @@
 
     invoke-static {v2, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1205
+    .line 1209
     aget-object v4, v3, v5
 
     if-eqz v4, :cond_2
@@ -9079,14 +9088,14 @@
 
     aget-object v5, v0, v5
 
-    .line 1206
+    .line 1210
     invoke-virtual {v4, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result v4
 
     if-eqz v4, :cond_2
 
-    .line 1207
+    .line 1211
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
@@ -9113,21 +9122,21 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1209
+    .line 1213
     return-void
 
-    .line 1213
+    .line 1217
     .end local v0    # "oriSurfaceToken":[Ljava/lang/String;
     .end local v3    # "newSurfaceToken":[Ljava/lang/String;
     :cond_2
     iput-object p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOriginalDisplaySurface:Landroid/view/Surface;
 
-    .line 1215
+    .line 1219
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     invoke-static {v0, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetDisplaySurface(ILandroid/view/Surface;)I
 
-    .line 1217
+    .line 1221
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9154,7 +9163,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1219
+    .line 1223
     return-void
 .end method
 
@@ -9162,16 +9171,16 @@
     .locals 4
     .param p1, "b"    # Z
 
-    .line 727
+    .line 731
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSessionOperationFlagLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 728
+    .line 732
     :try_start_0
     iput-boolean p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDuringSessionRemoteRequestOperation:Z
 
-    .line 729
+    .line 733
     const-string v1, "ImsVT"
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -9196,13 +9205,13 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 730
+    .line 734
     monitor-exit v0
 
-    .line 731
+    .line 735
     return-void
 
-    .line 730
+    .line 734
     :catchall_0
     move-exception v1
 
@@ -9217,16 +9226,16 @@
     .locals 4
     .param p1, "b"    # Z
 
-    .line 715
+    .line 719
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSessionOperationFlagLock:Ljava/lang/Object;
 
     monitor-enter v0
 
-    .line 716
+    .line 720
     :try_start_0
     iput-boolean p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDuringSessionRequestOperation:Z
 
-    .line 717
+    .line 721
     const-string v1, "ImsVT"
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -9251,13 +9260,13 @@
 
     invoke-static {v1, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 718
+    .line 722
     monitor-exit v0
 
-    .line 719
+    .line 723
     return-void
 
-    .line 718
+    .line 722
     :catchall_0
     move-exception v1
 
@@ -9313,22 +9322,28 @@
     .line 645
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUsager:Lcom/mediatek/ims/internal/ImsVTUsageManager;
 
+    if-eqz v0, :cond_0
+
+    .line 646
+    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUsager:Lcom/mediatek/ims/internal/ImsVTUsageManager;
+
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/internal/ImsVTUsageManager;->setId(I)V
 
-    .line 647
+    .line 649
+    :cond_0
     sget v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultId:I
 
     const/16 v1, -0x2710
 
-    if-ne v0, v1, :cond_0
+    if-ne v0, v1, :cond_1
 
-    .line 648
+    .line 650
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     sput v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mDefaultId:I
 
-    .line 650
-    :cond_0
+    .line 652
+    :cond_1
     return-void
 .end method
 
@@ -9336,10 +9351,10 @@
     .locals 2
     .param p1, "result"    # Z
 
-    .line 761
+    .line 765
     iput-boolean p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsAudioCall:Z
 
-    .line 762
+    .line 766
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9364,7 +9379,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 763
+    .line 767
     return-void
 .end method
 
@@ -9372,10 +9387,10 @@
     .locals 2
     .param p1, "b"    # Z
 
-    .line 739
+    .line 743
     iput-boolean p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsMaCrashed:Z
 
-    .line 740
+    .line 744
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9400,7 +9415,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 741
+    .line 745
     return-void
 .end method
 
@@ -9408,7 +9423,7 @@
     .locals 4
     .param p1, "uri"    # Landroid/net/Uri;
 
-    .line 1559
+    .line 1563
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9443,13 +9458,13 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1561
+    .line 1565
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1563
+    .line 1567
     if-nez p1, :cond_0
 
-    .line 1564
+    .line 1568
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9486,10 +9501,10 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1565
+    .line 1569
     return-void
 
-    .line 1568
+    .line 1572
     :cond_0
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
@@ -9497,16 +9512,16 @@
 
     if-ne v0, v3, :cond_1
 
-    .line 1569
+    .line 1573
     return-void
 
-    .line 1572
+    .line 1576
     :cond_1
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCameraId:Ljava/lang/String;
 
     if-eqz v0, :cond_2
 
-    .line 1573
+    .line 1577
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9533,10 +9548,10 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1574
+    .line 1578
     return-void
 
-    .line 1577
+    .line 1581
     :cond_2
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
@@ -9544,7 +9559,7 @@
 
     if-ne v0, v3, :cond_3
 
-    .line 1578
+    .line 1582
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9571,30 +9586,30 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1579
+    .line 1583
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/VTSource;->stopScreenRecording()V
 
-    .line 1582
+    .line 1586
     :cond_3
     const/4 v0, 0x1
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
-    .line 1584
+    .line 1588
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     const/4 v3, 0x4
 
     invoke-static {v0, v3}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetUIMode(II)I
 
-    .line 1585
+    .line 1589
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/internal/VTSource;->setPauseImage(Landroid/net/Uri;)V
 
-    .line 1587
+    .line 1591
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9621,7 +9636,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1588
+    .line 1592
     return-void
 .end method
 
@@ -9629,14 +9644,14 @@
     .locals 2
     .param p1, "mode"    # I
 
-    .line 690
+    .line 694
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPauseMode:I
 
     or-int/2addr v0, p1
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPauseMode:I
 
-    .line 691
+    .line 695
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9661,7 +9676,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 692
+    .line 696
     return-void
 .end method
 
@@ -9669,7 +9684,7 @@
     .locals 4
     .param p1, "surface"    # Landroid/view/Surface;
 
-    .line 1151
+    .line 1155
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9704,17 +9719,17 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1153
+    .line 1157
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1155
+    .line 1159
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1156
+    .line 1160
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9741,10 +9756,10 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1157
+    .line 1161
     return-void
 
-    .line 1160
+    .line 1164
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOriginalPreviewSurface:Landroid/view/Surface;
 
@@ -9752,7 +9767,7 @@
 
     if-nez p1, :cond_1
 
-    .line 1161
+    .line 1165
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9779,43 +9794,43 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1163
+    .line 1167
     return-void
 
-    .line 1166
+    .line 1170
     :cond_1
     if-nez p1, :cond_2
 
-    .line 1167
+    .line 1171
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     invoke-static {v0, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetPreviewSurface(ILandroid/view/Surface;)I
 
-    .line 1168
+    .line 1172
     iput-object p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOriginalPreviewSurface:Landroid/view/Surface;
 
-    .line 1169
+    .line 1173
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/internal/VTSource;->setPreviewSurface(Landroid/view/Surface;)V
 
     goto :goto_0
 
-    .line 1171
+    .line 1175
     :cond_2
     iput-object p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mOriginalPreviewSurface:Landroid/view/Surface;
 
-    .line 1172
+    .line 1176
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/internal/VTSource;->setPreviewSurface(Landroid/view/Surface;)V
 
-    .line 1173
+    .line 1177
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     invoke-static {v0, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetPreviewSurface(ILandroid/view/Surface;)I
 
-    .line 1176
+    .line 1180
     :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -9843,7 +9858,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1178
+    .line 1182
     return-void
 .end method
 
@@ -9851,7 +9866,7 @@
     .locals 2
     .param p1, "simid"    # I
 
-    .line 657
+    .line 659
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9874,15 +9889,21 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 659
+    .line 661
     iput p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSimId:I
 
-    .line 660
+    .line 662
+    iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUsager:Lcom/mediatek/ims/internal/ImsVTUsageManager;
+
+    if-eqz v0, :cond_0
+
+    .line 663
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUsager:Lcom/mediatek/ims/internal/ImsVTUsageManager;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/internal/ImsVTUsageManager;->setSimId(I)V
 
-    .line 661
+    .line 665
+    :cond_0
     return-void
 .end method
 
@@ -9890,14 +9911,14 @@
     .locals 2
     .param p1, "state"    # I
 
-    .line 672
+    .line 676
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
     or-int/2addr v0, p1
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mState:I
 
-    .line 673
+    .line 677
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9922,7 +9943,7 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 674
+    .line 678
     return-void
 .end method
 
@@ -9931,7 +9952,7 @@
     .param p1, "mode"    # I
     .param p2, "needNotify"    # Z
 
-    .line 1635
+    .line 1639
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -9966,14 +9987,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1637
+    .line 1641
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1638
+    .line 1642
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10000,10 +10021,10 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1639
+    .line 1643
     return-void
 
-    .line 1642
+    .line 1646
     :cond_0
     const/4 v0, 0x2
 
@@ -10015,48 +10036,53 @@
 
     goto/16 :goto_1
 
-    .line 1732
+    .line 1736
     :sswitch_0
     iget-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mInitComplete:Z
 
     if-ne v4, v0, :cond_1
 
-    .line 1733
+    .line 1737
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->requestCallDataUsageInternal()V
 
-    .line 1736
+    .line 1740
     :cond_1
     iput p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
-    .line 1737
+    .line 1741
     iput-boolean v5, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsDestroying:Z
 
-    .line 1738
+    .line 1742
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     invoke-static {v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->nFinalization(I)I
 
-    .line 1740
+    .line 1744
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->quitThread()V
 
-    .line 1741
+    .line 1745
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUsager:Lcom/mediatek/ims/internal/ImsVTUsageManager;
+
+    .line 1746
     goto/16 :goto_1
 
-    .line 1696
+    .line 1700
     :sswitch_1
     iget v6, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     if-eq v6, v3, :cond_3
 
-    .line 1697
+    .line 1701
     iput v5, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
-    .line 1699
+    .line 1703
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
     if-ne v3, v0, :cond_2
 
-    .line 1700
+    .line 1704
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10083,20 +10109,20 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1701
+    .line 1705
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/VTSource;->stopScreenRecording()V
 
-    .line 1703
+    .line 1707
     :cond_2
     iput v5, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
-    .line 1706
+    .line 1710
     :cond_3
     iput-boolean v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsDuringResetMode:Z
 
-    .line 1707
+    .line 1711
     new-instance v0, Ljava/lang/Thread;
 
     new-instance v3, Lcom/mediatek/ims/internal/ImsVTProvider$3;
@@ -10105,26 +10131,26 @@
 
     invoke-direct {v0, v3}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    .line 1720
+    .line 1724
     .local v0, "resetModeRecoverThread":Ljava/lang/Thread;
     invoke-virtual {v0}, Ljava/lang/Thread;->start()V
 
-    .line 1722
+    .line 1726
     if-eqz p2, :cond_d
 
-    .line 1723
+    .line 1727
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->notifyVideoPauseStateChange()V
 
     goto/16 :goto_1
 
-    .line 1677
+    .line 1681
     .end local v0    # "resetModeRecoverThread":Ljava/lang/Thread;
     :sswitch_2
     iget-boolean v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mIsDuringResetMode:Z
 
     if-eqz v0, :cond_4
 
-    .line 1678
+    .line 1682
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10151,61 +10177,61 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1679
+    .line 1683
     goto/16 :goto_1
 
-    .line 1682
+    .line 1686
     :cond_4
     iput p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
-    .line 1683
+    .line 1687
     if-eqz p2, :cond_5
 
-    .line 1684
+    .line 1688
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->notifyVideoPauseStateChange()V
 
-    .line 1688
+    .line 1692
     :cond_5
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     if-eqz v0, :cond_6
 
-    .line 1689
+    .line 1693
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/VTSource;->close()V
 
-    .line 1691
+    .line 1695
     :cond_6
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     invoke-static {v0, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetUIMode(II)I
 
-    .line 1692
+    .line 1696
     goto/16 :goto_1
 
-    .line 1644
+    .line 1648
     :sswitch_3
     iput p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
-    .line 1645
+    .line 1649
     if-eqz p2, :cond_7
 
-    .line 1646
+    .line 1650
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->notifyVideoPauseStateChange()V
 
-    .line 1649
+    .line 1653
     :cond_7
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCameraId:Ljava/lang/String;
 
     if-eqz v3, :cond_b
 
-    .line 1650
+    .line 1654
     iget v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
     if-ne v3, v0, :cond_8
 
-    .line 1651
+    .line 1655
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10232,15 +10258,15 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1652
+    .line 1656
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     invoke-static {v0, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetUIMode(II)I
 
-    .line 1653
+    .line 1657
     goto :goto_1
 
-    .line 1656
+    .line 1660
     :cond_8
     sget-object v0, Lcom/mediatek/ims/internal/ImsVTProvider;->mVTProviderUtil:Lcom/mediatek/ims/internal/ImsVTProviderUtil;
 
@@ -10248,14 +10274,14 @@
 
     invoke-virtual {v0, v3}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->updateCameraUsage(I)V
 
-    .line 1659
+    .line 1663
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
     const/4 v3, 0x3
 
     if-ne v0, v3, :cond_9
 
-    .line 1660
+    .line 1664
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10284,20 +10310,20 @@
 
     goto :goto_0
 
-    .line 1662
+    .line 1666
     :cond_9
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     if-eqz v0, :cond_a
 
-    .line 1663
+    .line 1667
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     iget-object v3, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCameraId:Ljava/lang/String;
 
     invoke-virtual {v0, v3}, Lcom/mediatek/ims/internal/VTSource;->open(Ljava/lang/String;)V
 
-    .line 1665
+    .line 1669
     :cond_a
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
@@ -10315,28 +10341,28 @@
 
     goto :goto_0
 
-    .line 1668
+    .line 1672
     :cond_b
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     if-eqz v0, :cond_c
 
-    .line 1669
+    .line 1673
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/VTSource;->close()V
 
-    .line 1673
+    .line 1677
     :cond_c
     :goto_0
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     invoke-static {v0, p1}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetUIMode(II)I
 
-    .line 1674
+    .line 1678
     nop
 
-    .line 1747
+    .line 1752
     :cond_d
     :goto_1
     new-instance v0, Ljava/lang/StringBuilder;
@@ -10365,10 +10391,8 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1748
+    .line 1753
     return-void
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -10383,7 +10407,7 @@
     .locals 4
     .param p1, "value"    # F
 
-    .line 1250
+    .line 1254
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10418,26 +10442,26 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1252
+    .line 1256
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1254
+    .line 1258
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1255
+    .line 1259
     return-void
 
-    .line 1258
+    .line 1262
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0, p1}, Lcom/mediatek/ims/internal/VTSource;->setZoom(F)V
 
-    .line 1260
+    .line 1264
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10464,14 +10488,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1262
+    .line 1266
     return-void
 .end method
 
 .method public startARCallInternal()V
     .locals 3
 
-    .line 2183
+    .line 2188
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCameraId:Ljava/lang/String;
 
     const-string v1, "ImsVT"
@@ -10490,29 +10514,29 @@
 
     goto :goto_1
 
-    .line 2187
+    .line 2192
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCameraId:Ljava/lang/String;
 
     iput-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mARCallCameraId:Ljava/lang/String;
 
-    .line 2191
+    .line 2196
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->setCameraInternal(Ljava/lang/String;)V
 
-    .line 2192
+    .line 2197
     const/4 v0, 0x3
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
-    .line 2198
+    .line 2203
     :try_start_0
     new-instance v0, Lcom/newcalllib/arcall/ImsARCallParams;
 
     invoke-direct {v0}, Lcom/newcalllib/arcall/ImsARCallParams;-><init>()V
 
-    .line 2199
+    .line 2204
     .local v0, "ARParams":Lcom/newcalllib/arcall/ImsARCallParams;
     iget-object v2, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
@@ -10520,19 +10544,19 @@
 
     iput v2, v0, Lcom/newcalllib/arcall/ImsARCallParams;->width:I
 
-    .line 2200
+    .line 2205
     iget-object v2, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mPreviewSize:Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;
 
     iget v2, v2, Lcom/mediatek/ims/internal/ImsVTProviderUtil$Size;->height:I
 
     iput v2, v0, Lcom/newcalllib/arcall/ImsARCallParams;->height:I
 
-    .line 2201
+    .line 2206
     const/16 v2, 0x1e
 
     iput v2, v0, Lcom/newcalllib/arcall/ImsARCallParams;->fps:I
 
-    .line 2203
+    .line 2208
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->getARCallListener()Lcom/newcalllib/arcall/IImsARCallListener;
 
     move-result-object v2
@@ -10541,41 +10565,41 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 2207
+    .line 2212
     .end local v0    # "ARParams":Lcom/newcalllib/arcall/ImsARCallParams;
     goto :goto_0
 
-    .line 2204
+    .line 2209
     :catch_0
     move-exception v0
 
-    .line 2205
+    .line 2210
     .local v0, "e":Landroid/os/RemoteException;
     const-string v2, "startARCallInternal exception"
 
     invoke-static {v1, v2, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    .line 2206
+    .line 2211
     invoke-virtual {v0}, Landroid/os/RemoteException;->printStackTrace()V
 
-    .line 2208
+    .line 2213
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_0
     const/16 v0, 0x138b
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2209
+    .line 2214
     return-void
 
-    .line 2184
+    .line 2189
     :cond_1
     :goto_1
     const-string v0, "no camera opened, error"
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2185
+    .line 2190
     return-void
 .end method
 
@@ -10693,7 +10717,7 @@
 .method public startScreenRecordingInternal()V
     .locals 4
 
-    .line 1592
+    .line 1596
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10724,26 +10748,26 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1594
+    .line 1598
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1596
+    .line 1600
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1597
+    .line 1601
     return-void
 
-    .line 1600
+    .line 1604
     :cond_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCameraId:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
-    .line 1601
+    .line 1605
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10770,28 +10794,28 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1602
+    .line 1606
     return-void
 
-    .line 1605
+    .line 1609
     :cond_1
     const/4 v0, 0x2
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
-    .line 1607
+    .line 1611
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     const/4 v3, 0x6
 
     invoke-static {v0, v3}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetUIMode(II)I
 
-    .line 1608
+    .line 1612
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/VTSource;->startScreenRecording()V
 
-    .line 1610
+    .line 1614
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10818,14 +10842,14 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1611
+    .line 1615
     return-void
 .end method
 
 .method public stopARCallInternal()V
     .locals 5
 
-    .line 2212
+    .line 2217
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
     const/4 v1, 0x3
@@ -10838,37 +10862,37 @@
 
     if-eq v0, v1, :cond_0
 
-    .line 2213
+    .line 2218
     const-string v0, "not in AR mode, maybe downgrade already, nothing to stop, just clear flag"
 
     invoke-static {v3, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2214
+    .line 2219
     invoke-virtual {p0, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2215
+    .line 2220
     iput-object v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mARCallCameraId:Ljava/lang/String;
 
-    .line 2216
+    .line 2221
     iput-object v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mARCallRecordSurface:Landroid/view/Surface;
 
-    .line 2217
+    .line 2222
     return-void
 
-    .line 2220
+    .line 2225
     :cond_0
     const-string v0, "restart MA before open camera when stop AR call, becasue source image fomat changed."
 
     invoke-static {v3, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2222
+    .line 2227
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     const/16 v1, 0x9
 
     invoke-static {v0, v1}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetUIMode(II)I
 
-    .line 2228
+    .line 2233
     const-wide/16 v0, 0xc8
 
     :try_start_0
@@ -10876,46 +10900,46 @@
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 2230
+    .line 2235
     goto :goto_0
 
-    .line 2229
+    .line 2234
     :catch_0
     move-exception v0
 
-    .line 2231
+    .line 2236
     :goto_0
     const-string v0, "wait 200ms for SDK to disconnect bufferqueue producer"
 
     invoke-static {v3, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2233
+    .line 2238
     invoke-virtual {p0, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->handleCallSessionEvent(I)V
 
-    .line 2236
+    .line 2241
     const/4 v0, 0x0
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
-    .line 2237
+    .line 2242
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mARCallCameraId:Ljava/lang/String;
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->setCameraInternal(Ljava/lang/String;)V
 
-    .line 2238
+    .line 2243
     iput-object v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mARCallCameraId:Ljava/lang/String;
 
-    .line 2239
+    .line 2244
     iput-object v4, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mARCallRecordSurface:Landroid/view/Surface;
 
-    .line 2240
+    .line 2245
     return-void
 .end method
 
 .method public stopScreenRecordingInternal()V
     .locals 4
 
-    .line 1615
+    .line 1619
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -10946,38 +10970,38 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1617
+    .line 1621
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1619
+    .line 1623
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1620
+    .line 1624
     return-void
 
-    .line 1623
+    .line 1627
     :cond_0
     const/4 v0, 0x0
 
     iput v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mUplinkSource:I
 
-    .line 1625
+    .line 1629
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
     invoke-virtual {v0}, Lcom/mediatek/ims/internal/VTSource;->stopScreenRecording()V
 
-    .line 1626
+    .line 1630
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     const/4 v3, 0x7
 
     invoke-static {v0, v3}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetUIMode(II)I
 
-    .line 1628
+    .line 1632
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -11004,7 +11028,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1629
+    .line 1633
     return-void
 .end method
 
@@ -11013,7 +11037,7 @@
     .param p1, "feature"    # I
     .param p2, "on"    # Z
 
-    .line 1752
+    .line 1757
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -11058,29 +11082,29 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1754
+    .line 1759
     invoke-virtual {p0}, Lcom/mediatek/ims/internal/ImsVTProvider;->waitInitComplete()V
 
-    .line 1756
+    .line 1761
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mMode:I
 
     const/high16 v3, 0x10000
 
     if-ne v0, v3, :cond_0
 
-    .line 1757
+    .line 1762
     return-void
 
-    .line 1760
+    .line 1765
     :cond_0
     if-eqz p2, :cond_1
 
-    .line 1761
+    .line 1766
     const/4 v0, 0x1
 
     invoke-virtual {p0, v0}, Lcom/mediatek/ims/internal/ImsVTProvider;->resetState(I)V
 
-    .line 1763
+    .line 1768
     :cond_1
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -11108,28 +11132,28 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1764
+    .line 1769
     return-void
 .end method
 
 .method public upateSurfaceForARCallInternal()V
     .locals 5
 
-    .line 2244
+    .line 2249
     const-string v0, "restart MA before provide surface, becasue source image fomat changed."
 
     const-string v1, "ImsVT"
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2245
+    .line 2250
     iget v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mId:I
 
     const/16 v2, 0x8
 
     invoke-static {v0, v2}, Lcom/mediatek/ims/internal/ImsVTProvider;->nSetUIMode(II)I
 
-    .line 2248
+    .line 2253
     :try_start_0
     iget-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mSource:Lcom/mediatek/ims/internal/VTSource;
 
@@ -11137,7 +11161,7 @@
 
     move-result-object v0
 
-    .line 2249
+    .line 2254
     .local v0, "PreviewSurface":Landroid/view/Surface;
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->getARCallListener()Lcom/newcalllib/arcall/IImsARCallListener;
 
@@ -11145,12 +11169,12 @@
 
     invoke-interface {v2, v0}, Lcom/newcalllib/arcall/IImsARCallListener;->onGetSurfacePreview(Landroid/view/Surface;)V
 
-    .line 2251
+    .line 2256
     iget-object v2, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mARCallRecordSurface:Landroid/view/Surface;
 
     if-eqz v2, :cond_0
 
-    .line 2252
+    .line 2257
     invoke-static {}, Lcom/mediatek/ims/internal/ImsVTProviderUtil;->getARCallListener()Lcom/newcalllib/arcall/IImsARCallListener;
 
     move-result-object v2
@@ -11163,7 +11187,7 @@
 
     goto :goto_0
 
-    .line 2254
+    .line 2259
     :cond_0
     const-string v2, "mARCallRecordSurface is null"
 
@@ -11171,25 +11195,25 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 2259
+    .line 2264
     .end local v0    # "PreviewSurface":Landroid/view/Surface;
     :goto_0
     goto :goto_1
 
-    .line 2256
+    .line 2261
     :catch_0
     move-exception v0
 
-    .line 2257
+    .line 2262
     .local v0, "e":Landroid/os/RemoteException;
     const-string v2, "upateSurfaceForARCallInternal exception"
 
     invoke-static {v1, v2, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    .line 2258
+    .line 2263
     invoke-virtual {v0}, Landroid/os/RemoteException;->printStackTrace()V
 
-    .line 2260
+    .line 2265
     .end local v0    # "e":Landroid/os/RemoteException;
     :goto_1
     return-void
@@ -11199,7 +11223,7 @@
     .locals 3
     .param p1, "callRat"    # I
 
-    .line 1829
+    .line 1834
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -11234,10 +11258,10 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1830
+    .line 1835
     iput p1, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCallRat:I
 
-    .line 1831
+    .line 1836
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -11264,7 +11288,7 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1832
+    .line 1837
     return-void
 .end method
 
@@ -11272,7 +11296,7 @@
     .locals 4
     .param p1, "state"    # I
 
-    .line 1787
+    .line 1792
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -11307,18 +11331,18 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1789
+    .line 1794
     new-instance v0, Landroid/telecom/VideoProfile;
 
     const/4 v3, 0x2
 
     invoke-direct {v0, p1, v3}, Landroid/telecom/VideoProfile;-><init>(II)V
 
-    .line 1790
+    .line 1795
     .local v0, "newVideoprofile":Landroid/telecom/VideoProfile;
     iput-object v0, p0, Lcom/mediatek/ims/internal/ImsVTProvider;->mCurrentProfile:Landroid/telecom/VideoProfile;
 
-    .line 1792
+    .line 1797
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
@@ -11345,14 +11369,14 @@
 
     invoke-static {v2, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1794
+    .line 1799
     return-void
 .end method
 
 .method public waitInitComplete()V
     .locals 2
 
-    .line 890
+    .line 894
     nop
 
     :goto_0
@@ -11366,7 +11390,7 @@
 
     if-eq v0, v1, :cond_0
 
-    .line 892
+    .line 896
     :try_start_0
     const-string v0, "ImsVT"
 
@@ -11374,7 +11398,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 893
+    .line 897
     const-wide/16 v0, 0x1f4
 
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
@@ -11383,15 +11407,15 @@
 
     goto :goto_1
 
-    .line 894
+    .line 898
     :catch_0
     move-exception v0
 
-    .line 895
+    .line 899
     :goto_1
     goto :goto_0
 
-    .line 897
+    .line 901
     :cond_0
     return-void
 .end method
@@ -11399,7 +11423,7 @@
 .method public waitSessionOperationComplete()V
     .locals 2
 
-    .line 862
+    .line 866
     nop
 
     :goto_0
@@ -11415,11 +11439,11 @@
 
     goto :goto_1
 
-    .line 869
+    .line 873
     :cond_0
     return-void
 
-    .line 864
+    .line 868
     :cond_1
     :goto_1
     :try_start_0
@@ -11429,7 +11453,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 865
+    .line 869
     const-wide/16 v0, 0x1f4
 
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
@@ -11438,11 +11462,11 @@
 
     goto :goto_2
 
-    .line 866
+    .line 870
     :catch_0
     move-exception v0
 
-    .line 867
+    .line 871
     :goto_2
     goto :goto_0
 .end method

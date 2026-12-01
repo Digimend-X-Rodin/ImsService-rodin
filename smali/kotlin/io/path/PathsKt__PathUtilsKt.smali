@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nPathUtils.kt\nKotlin\n*S Kotlin\n*F\n+ 1 PathUtils.kt\nkotlin/io/path/PathsKt__PathUtilsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,1253:1\n1#2:1254\n1863#3,2:1255\n*S KotlinDebug\n*F\n+ 1 PathUtils.kt\nkotlin/io/path/PathsKt__PathUtilsKt\n*L\n440#1:1255,2\n*E\n"
+    value = "SMAP\nPathUtils.kt\nKotlin\n*S Kotlin\n*F\n+ 1 PathUtils.kt\nkotlin/io/path/PathsKt__PathUtilsKt\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 3 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,1195:1\n1#2:1196\n1869#3,2:1197\n*S KotlinDebug\n*F\n+ 1 PathUtils.kt\nkotlin/io/path/PathsKt__PathUtilsKt\n*L\n415#1:1197,2\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -161,7 +161,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -186,7 +186,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1019
+    .line 963
     const/4 v0, 0x0
 
     new-array v0, v0, [Ljava/lang/String;
@@ -215,7 +215,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1031
+    .line 974
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -243,7 +243,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 96
+    .line 90
     invoke-interface {p0}, Ljava/nio/file/Path;->toAbsolutePath()Ljava/nio/file/Path;
 
     move-result-object v0
@@ -263,7 +263,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 110
+    .line 103
     invoke-interface {p0}, Ljava/nio/file/Path;->toAbsolutePath()Ljava/nio/file/Path;
 
     move-result-object v0
@@ -294,7 +294,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 221
+    .line 210
     const/4 v0, 0x0
 
     if-eqz p2, :cond_0
@@ -312,7 +312,7 @@
     :cond_0
     new-array v1, v0, [Ljava/nio/file/CopyOption;
 
-    .line 222
+    .line 211
     .local v1, "options":[Ljava/nio/file/CopyOption;
     :goto_0
     array-length v0, v1
@@ -357,7 +357,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 261
+    .line 249
     array-length v0, p2
 
     invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -388,15 +388,15 @@
         }
     .end annotation
 
-    .line 216
+    .line 206
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_0
 
-    .line 220
+    .line 209
     const/4 p2, 0x0
 
-    .line 216
+    .line 206
     :cond_0
     const-string p3, "<this>"
 
@@ -406,7 +406,7 @@
 
     invoke-static {p1, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 221
+    .line 210
     const/4 p3, 0x0
 
     if-eqz p2, :cond_1
@@ -424,7 +424,7 @@
     :cond_1
     new-array p4, p3, [Ljava/nio/file/CopyOption;
 
-    .line 222
+    .line 211
     .local p4, "options":[Ljava/nio/file/CopyOption;
     :goto_0
     array-length p3, p4
@@ -475,7 +475,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 538
+    .line 508
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -524,7 +524,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 511
+    .line 482
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -573,7 +573,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 903
+    .line 854
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -611,7 +611,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 848
+    .line 802
     invoke-static {p0, p1}, Ljava/nio/file/Files;->createLink(Ljava/nio/file/Path;Ljava/nio/file/Path;)Ljava/nio/file/Path;
 
     move-result-object v0
@@ -652,19 +652,19 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 565
+    .line 535
     move-object v0, p0
 
     .local v0, "it":Ljava/nio/file/Path;
     const/4 v1, 0x0
 
-    .line 566
+    .line 536
     .local v1, "$i$a$-also-PathsKt__PathUtilsKt$createParentDirectories$1":I
     invoke-interface {v0}, Ljava/nio/file/Path;->getParent()Ljava/nio/file/Path;
 
     move-result-object v2
 
-    .line 567
+    .line 537
     .local v2, "parent":Ljava/nio/file/Path;
     if-eqz v2, :cond_1
 
@@ -684,10 +684,10 @@
 
     if-nez v4, :cond_1
 
-    .line 568
+    .line 538
     nop
 
-    .line 569
+    .line 539
     :try_start_0
     array-length v4, p1
 
@@ -717,11 +717,11 @@
 
     goto :goto_0
 
-    .line 570
+    .line 540
     :catch_0
     move-exception v4
 
-    .line 571
+    .line 541
     .local v4, "e":Ljava/nio/file/FileAlreadyExistsException;
     new-array v5, v3, [Ljava/nio/file/LinkOption;
 
@@ -742,19 +742,19 @@
     :cond_0
     throw v4
 
-    .line 574
+    .line 544
     .end local v4    # "e":Ljava/nio/file/FileAlreadyExistsException;
     :cond_1
     :goto_0
     nop
 
-    .line 565
+    .line 535
     .end local v0    # "it":Ljava/nio/file/Path;
     .end local v1    # "$i$a$-also-PathsKt__PathUtilsKt$createParentDirectories$1":I
     .end local v2    # "parent":Ljava/nio/file/Path;
     nop
 
-    .line 574
+    .line 544
     return-object p0
 .end method
 
@@ -793,7 +793,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 868
+    .line 821
     array-length v0, p2
 
     invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -838,7 +838,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 963
+    .line 911
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -885,12 +885,12 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 982
+    .line 929
     const-string v0, "createTempDirectory(...)"
 
     if-eqz p0, :cond_0
 
-    .line 983
+    .line 930
     array-length v1, p2
 
     invoke-static {p2, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -907,7 +907,7 @@
 
     goto :goto_0
 
-    .line 985
+    .line 932
     :cond_0
     array-length v1, p2
 
@@ -937,21 +937,21 @@
         }
     .end annotation
 
-    .line 958
+    .line 907
     and-int/lit8 p2, p2, 0x1
 
     if-eqz p2, :cond_0
 
-    .line 962
+    .line 910
     const/4 p0, 0x0
 
-    .line 958
+    .line 907
     :cond_0
     const-string p2, "attributes"
 
     invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 963
+    .line 911
     array-length p2, p1
 
     invoke-static {p1, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -979,15 +979,15 @@
         }
     .end annotation
 
-    .line 978
+    .line 926
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_0
 
-    .line 981
+    .line 928
     const/4 p1, 0x0
 
-    .line 978
+    .line 926
     :cond_0
     invoke-static {p0, p1, p2}, Lkotlin/io/path/PathsKt;->createTempDirectory(Ljava/nio/file/Path;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
 
@@ -1023,7 +1023,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 922
+    .line 872
     array-length v0, p2
 
     invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -1072,12 +1072,12 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 942
+    .line 891
     const-string v0, "createTempFile(...)"
 
     if-eqz p0, :cond_0
 
-    .line 943
+    .line 892
     array-length v1, p3
 
     invoke-static {p3, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -1094,7 +1094,7 @@
 
     goto :goto_0
 
-    .line 945
+    .line 894
     :cond_0
     array-length v1, p3
 
@@ -1125,30 +1125,30 @@
         }
     .end annotation
 
-    .line 917
+    .line 868
     and-int/lit8 p4, p3, 0x1
 
     if-eqz p4, :cond_0
 
-    .line 921
+    .line 871
     const/4 p0, 0x0
 
-    .line 917
+    .line 868
     :cond_0
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_1
 
-    .line 921
+    .line 871
     const/4 p1, 0x0
 
-    .line 917
+    .line 868
     :cond_1
     const-string p3, "attributes"
 
     invoke-static {p2, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 922
+    .line 872
     array-length p3, p2
 
     invoke-static {p2, p3}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -1176,26 +1176,26 @@
         }
     .end annotation
 
-    .line 938
+    .line 888
     and-int/lit8 p5, p4, 0x2
 
     const/4 v0, 0x0
 
     if-eqz p5, :cond_0
 
-    .line 941
+    .line 890
     move-object p1, v0
 
-    .line 938
+    .line 888
     :cond_0
     and-int/lit8 p4, p4, 0x4
 
     if-eqz p4, :cond_1
 
-    .line 941
+    .line 890
     move-object p2, v0
 
-    .line 938
+    .line 888
     :cond_1
     invoke-static {p0, p1, p2, p3}, Lkotlin/io/path/PathsKt;->createTempFile(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
 
@@ -1217,10 +1217,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 469
+    .line 442
     invoke-static {p0}, Ljava/nio/file/Files;->delete(Ljava/nio/file/Path;)V
 
-    .line 470
+    .line 443
     return-void
 .end method
 
@@ -1237,7 +1237,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 486
+    .line 458
     invoke-static {p0}, Ljava/nio/file/Files;->deleteIfExists(Ljava/nio/file/Path;)Z
 
     move-result v0
@@ -1258,7 +1258,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1007
+    .line 952
     invoke-interface {p0, p1}, Ljava/nio/file/Path;->resolve(Ljava/lang/String;)Ljava/nio/file/Path;
 
     move-result-object v0
@@ -1283,7 +1283,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 996
+    .line 942
     invoke-interface {p0, p1}, Ljava/nio/file/Path;->resolve(Ljava/nio/file/Path;)Ljava/nio/file/Path;
 
     move-result-object v0
@@ -1308,7 +1308,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 277
+    .line 264
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -1346,7 +1346,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 708
+    .line 671
     new-instance v0, Ljava/lang/UnsupportedOperationException;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -1412,7 +1412,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 704
+    .line 667
     const/4 v0, 0x4
 
     const-string v1, "V"
@@ -1487,7 +1487,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 688
+    .line 652
     const/4 v0, 0x4
 
     const-string v1, "V"
@@ -1528,7 +1528,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 454
+    .line 428
     invoke-static {p0}, Ljava/nio/file/Files;->size(Ljava/nio/file/Path;)J
 
     move-result-wide v0
@@ -1549,7 +1549,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 630
+    .line 597
     invoke-static {p0}, Ljava/nio/file/Files;->getFileStore(Ljava/nio/file/Path;)Ljava/nio/file/FileStore;
 
     move-result-object v0
@@ -1582,7 +1582,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1251
+    .line 1193
     new-instance v0, Lkotlin/io/path/FileVisitorBuilderImpl;
 
     invoke-direct {v0}, Lkotlin/io/path/FileVisitorBuilderImpl;-><init>()V
@@ -1597,7 +1597,7 @@
 .end method
 
 .method private static final forEachDirectoryEntry(Ljava/nio/file/Path;Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V
-    .locals 9
+    .locals 7
     .param p0, "$this$forEachDirectoryEntry"    # Ljava/nio/file/Path;
     .param p1, "glob"    # Ljava/lang/String;
     .param p2, "action"    # Lkotlin/jvm/functions/Function1;
@@ -1632,104 +1632,85 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 440
+    .line 415
     invoke-static {p0, p1}, Ljava/nio/file/Files;->newDirectoryStream(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/DirectoryStream;
 
     move-result-object v0
 
     check-cast v0, Ljava/io/Closeable;
 
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
     :try_start_0
-    move-object v3, v0
+    move-object v1, v0
 
-    check-cast v3, Ljava/nio/file/DirectoryStream;
+    check-cast v1, Ljava/nio/file/DirectoryStream;
 
-    .line 1254
-    .local v3, "it":Ljava/nio/file/DirectoryStream;
+    .line 1196
+    .local v1, "it":Ljava/nio/file/DirectoryStream;
+    const/4 v2, 0x0
+
+    .line 415
+    .local v2, "$i$a$-use-PathsKt__PathUtilsKt$forEachDirectoryEntry$1":I
+    invoke-static {v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    move-object v3, v1
+
+    check-cast v3, Ljava/lang/Iterable;
+
+    .local v3, "$this$forEach$iv":Ljava/lang/Iterable;
     const/4 v4, 0x0
 
-    .line 440
-    .local v4, "$i$a$-use-PathsKt__PathUtilsKt$forEachDirectoryEntry$1":I
-    invoke-static {v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+    .line 1197
+    .local v4, "$i$f$forEach":I
+    invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-object v5, v3
-
-    check-cast v5, Ljava/lang/Iterable;
-
-    .local v5, "$this$forEach$iv":Ljava/lang/Iterable;
-    const/4 v6, 0x0
-
-    .line 1255
-    .local v6, "$i$f$forEach":I
-    invoke-interface {v5}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v7
+    move-result-object v5
 
     :goto_0
-    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v8
+    move-result v6
 
-    if-eqz v8, :cond_0
+    if-eqz v6, :cond_0
 
-    invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v6
 
-    .local v8, "element$iv":Ljava/lang/Object;
-    invoke-interface {p2, v8}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .local v6, "element$iv":Ljava/lang/Object;
+    invoke-interface {p2, v6}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_0
 
-    .line 1256
-    .end local v8    # "element$iv":Ljava/lang/Object;
+    .line 1198
+    .end local v6    # "element$iv":Ljava/lang/Object;
     :cond_0
     nop
 
-    .line 440
-    .end local v5    # "$this$forEach$iv":Ljava/lang/Iterable;
-    .end local v6    # "$i$f$forEach":I
+    .line 415
+    .end local v3    # "$this$forEach$iv":Ljava/lang/Iterable;
+    .end local v4    # "$i$f$forEach":I
     nop
 
-    .end local v3    # "it":Ljava/nio/file/DirectoryStream;
-    .end local v4    # "$i$a$-use-PathsKt__PathUtilsKt$forEachDirectoryEntry$1":I
-    sget-object v3, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+    .end local v1    # "it":Ljava/nio/file/DirectoryStream;
+    .end local v2    # "$i$a$-use-PathsKt__PathUtilsKt$forEachDirectoryEntry$1":I
+    sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    invoke-static {v2, v2, v1}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
 
     const/4 v1, 0x0
 
     invoke-static {v0, v1}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    goto :goto_1
-
-    :cond_1
-    if-eqz v0, :cond_2
-
-    invoke-interface {v0}, Ljava/io/Closeable;->close()V
-
-    :cond_2
-    :goto_1
     return-void
 
     :catchall_0
-    move-exception v3
+    move-exception v1
 
     .end local p0    # "$this$forEachDirectoryEntry":Ljava/nio/file/Path;
     .end local p1    # "glob":Ljava/lang/String;
     .end local p2    # "action":Lkotlin/jvm/functions/Function1;
     :try_start_1
-    throw v3
+    throw v1
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1737,38 +1718,15 @@
     .restart local p1    # "glob":Ljava/lang/String;
     .restart local p2    # "action":Lkotlin/jvm/functions/Function1;
     :catchall_1
-    move-exception v4
+    move-exception v2
 
-    invoke-static {v2, v2, v1}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
+    invoke-static {v0, v1}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    move-result v1
-
-    if-nez v1, :cond_3
-
-    if-eqz v0, :cond_4
-
-    :try_start_2
-    invoke-interface {v0}, Ljava/io/Closeable;->close()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    goto :goto_2
-
-    :catchall_2
-    move-exception v0
-
-    goto :goto_2
-
-    :cond_3
-    invoke-static {v0, v3}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    :cond_4
-    :goto_2
-    throw v4
+    throw v2
 .end method
 
 .method static synthetic forEachDirectoryEntry$default(Ljava/nio/file/Path;Ljava/lang/String;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
-    .locals 7
+    .locals 5
     .param p0, "$this$forEachDirectoryEntry_u24default"    # Ljava/nio/file/Path;
     .param p1, "glob"    # Ljava/lang/String;
     .param p2, "action"    # Lkotlin/jvm/functions/Function1;
@@ -1778,17 +1736,15 @@
         }
     .end annotation
 
-    .line 435
-    const/4 p4, 0x1
-
-    and-int/2addr p3, p4
+    .line 411
+    and-int/lit8 p3, p3, 0x1
 
     if-eqz p3, :cond_0
 
-    .line 439
+    .line 414
     const-string p1, "*"
 
-    .line 435
+    .line 411
     :cond_0
     const-string p3, "<this>"
 
@@ -1802,102 +1758,85 @@
 
     invoke-static {p2, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 440
+    .line 415
     invoke-static {p0, p1}, Ljava/nio/file/Files;->newDirectoryStream(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/DirectoryStream;
 
     move-result-object p3
 
     check-cast p3, Ljava/io/Closeable;
 
+    :try_start_0
+    move-object p4, p3
+
+    check-cast p4, Ljava/nio/file/DirectoryStream;
+
+    .line 1196
+    .local p4, "it":Ljava/nio/file/DirectoryStream;
     const/4 v0, 0x0
 
-    :try_start_0
-    move-object v1, p3
+    .line 415
+    .local v0, "$i$a$-use-PathsKt__PathUtilsKt$forEachDirectoryEntry$1":I
+    invoke-static {p4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
 
-    check-cast v1, Ljava/nio/file/DirectoryStream;
+    move-object v1, p4
 
-    .line 1254
-    .local v1, "it":Ljava/nio/file/DirectoryStream;
+    check-cast v1, Ljava/lang/Iterable;
+
+    .local v1, "$this$forEach$iv":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 440
-    .local v2, "$i$a$-use-PathsKt__PathUtilsKt$forEachDirectoryEntry$1":I
-    invoke-static {v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+    .line 1197
+    .local v2, "$i$f$forEach":I
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-object v3, v1
-
-    check-cast v3, Ljava/lang/Iterable;
-
-    .local v3, "$this$forEach$iv":Ljava/lang/Iterable;
-    const/4 v4, 0x0
-
-    .line 1255
-    .local v4, "$i$f$forEach":I
-    invoke-interface {v3}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v5
+    move-result-object v3
 
     :goto_0
-    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v6
+    move-result v4
 
-    if-eqz v6, :cond_1
+    if-eqz v4, :cond_1
 
-    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v4
 
-    .local v6, "element$iv":Ljava/lang/Object;
-    invoke-interface {p2, v6}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .local v4, "element$iv":Ljava/lang/Object;
+    invoke-interface {p2, v4}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_0
 
-    .line 1256
-    .end local v6    # "element$iv":Ljava/lang/Object;
+    .line 1198
+    .end local v4    # "element$iv":Ljava/lang/Object;
     :cond_1
     nop
 
-    .line 440
-    .end local v3    # "$this$forEach$iv":Ljava/lang/Iterable;
-    .end local v4    # "$i$f$forEach":I
+    .line 415
+    .end local v1    # "$this$forEach$iv":Ljava/lang/Iterable;
+    .end local v2    # "$i$f$forEach":I
     nop
 
-    .end local v1    # "it":Ljava/nio/file/DirectoryStream;
-    .end local v2    # "$i$a$-use-PathsKt__PathUtilsKt$forEachDirectoryEntry$1":I
-    sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+    .end local v0    # "$i$a$-use-PathsKt__PathUtilsKt$forEachDirectoryEntry$1":I
+    .end local p4    # "it":Ljava/nio/file/DirectoryStream;
+    sget-object p4, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    invoke-static {p4, p4, v0}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result p4
-
-    if-eqz p4, :cond_2
 
     const/4 p4, 0x0
 
     invoke-static {p3, p4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    goto :goto_1
-
-    :cond_2
-    if-eqz p3, :cond_3
-
-    invoke-interface {p3}, Ljava/io/Closeable;->close()V
-
-    :cond_3
-    :goto_1
     return-void
 
     :catchall_0
-    move-exception v1
+    move-exception p4
 
     .end local p0    # "$this$forEachDirectoryEntry_u24default":Ljava/nio/file/Path;
     .end local p1    # "glob":Ljava/lang/String;
     .end local p2    # "action":Lkotlin/jvm/functions/Function1;
     :try_start_1
-    throw v1
+    throw p4
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1905,34 +1844,11 @@
     .restart local p1    # "glob":Ljava/lang/String;
     .restart local p2    # "action":Lkotlin/jvm/functions/Function1;
     :catchall_1
-    move-exception v2
+    move-exception v0
 
-    invoke-static {p4, p4, v0}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
+    invoke-static {p3, p4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    move-result p4
-
-    if-nez p4, :cond_4
-
-    if-eqz p3, :cond_5
-
-    :try_start_2
-    invoke-interface {p3}, Ljava/io/Closeable;->close()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    goto :goto_2
-
-    :catchall_2
-    move-exception p3
-
-    goto :goto_2
-
-    :cond_4
-    invoke-static {p3, v1}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    :cond_5
-    :goto_2
-    throw v2
+    throw v0
 .end method
 
 .method private static final varargs getAttribute(Ljava/nio/file/Path;Ljava/lang/String;[Ljava/nio/file/LinkOption;)Ljava/lang/Object;
@@ -1958,7 +1874,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 650
+    .line 616
     array-length v0, p2
 
     invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -1982,7 +1898,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 47
+    .line 44
     invoke-interface {p0}, Ljava/nio/file/Path;->getFileName()Ljava/nio/file/Path;
 
     move-result-object v0
@@ -2029,7 +1945,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 81
+    .line 76
     invoke-static {p0}, Lkotlin/io/path/PathsKt;->getInvariantSeparatorsPathString(Ljava/nio/file/Path;)Ljava/lang/String;
 
     move-result-object v0
@@ -2059,7 +1975,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 71
+    .line 66
     invoke-interface {p0}, Ljava/nio/file/Path;->getFileSystem()Ljava/nio/file/FileSystem;
 
     move-result-object v0
@@ -2068,7 +1984,7 @@
 
     move-result-object v2
 
-    .line 72
+    .line 67
     .local v2, "separator":Ljava/lang/String;
     const-string v0, "/"
 
@@ -2131,7 +2047,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 759
+    .line 719
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -2159,7 +2075,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 29
+    .line 28
     invoke-interface {p0}, Ljava/nio/file/Path;->getFileName()Ljava/nio/file/Path;
 
     move-result-object v0
@@ -2198,7 +2114,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 38
+    .line 36
     invoke-interface {p0}, Ljava/nio/file/Path;->getFileName()Ljava/nio/file/Path;
 
     move-result-object v0
@@ -2254,7 +2170,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 787
+    .line 745
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -2278,7 +2194,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 61
+    .line 57
     invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v0
@@ -2323,7 +2239,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 815
+    .line 771
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -2356,7 +2272,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 318
+    .line 302
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -2380,7 +2296,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 338
+    .line 320
     invoke-static {p0}, Ljava/nio/file/Files;->isExecutable(Ljava/nio/file/Path;)Z
 
     move-result v0
@@ -2401,7 +2317,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 352
+    .line 333
     invoke-static {p0}, Ljava/nio/file/Files;->isHidden(Ljava/nio/file/Path;)Z
 
     move-result v0
@@ -2417,7 +2333,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 362
+    .line 342
     invoke-static {p0}, Ljava/nio/file/Files;->isReadable(Ljava/nio/file/Path;)Z
 
     move-result v0
@@ -2438,7 +2354,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 304
+    .line 289
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -2472,7 +2388,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 383
+    .line 361
     invoke-static {p0, p1}, Ljava/nio/file/Files;->isSameFile(Ljava/nio/file/Path;Ljava/nio/file/Path;)Z
 
     move-result v0
@@ -2488,7 +2404,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 328
+    .line 311
     invoke-static {p0}, Ljava/nio/file/Files;->isSymbolicLink(Ljava/nio/file/Path;)Z
 
     move-result v0
@@ -2504,7 +2420,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 372
+    .line 351
     invoke-static {p0}, Ljava/nio/file/Files;->isWritable(Ljava/nio/file/Path;)Z
 
     move-result v0
@@ -2542,7 +2458,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 400
+    .line 377
     invoke-static {p0, p1}, Ljava/nio/file/Files;->newDirectoryStream(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/DirectoryStream;
 
     move-result-object v0
@@ -2554,11 +2470,11 @@
 
     check-cast v1, Ljava/nio/file/DirectoryStream;
 
-    .line 1254
+    .line 1196
     .local v1, "it":Ljava/nio/file/DirectoryStream;
     const/4 v2, 0x0
 
-    .line 400
+    .line 377
     .local v2, "$i$a$-use-PathsKt__PathUtilsKt$listDirectoryEntries$1":I
     invoke-static {v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
 
@@ -2608,15 +2524,15 @@
         }
     .end annotation
 
-    .line 396
+    .line 374
     and-int/lit8 p2, p2, 0x1
 
     if-eqz p2, :cond_0
 
-    .line 399
+    .line 376
     const-string p1, "*"
 
-    .line 396
+    .line 374
     :cond_0
     invoke-static {p0, p1}, Lkotlin/io/path/PathsKt;->listDirectoryEntries(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/util/List;
 
@@ -2644,7 +2560,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 616
+    .line 584
     const/4 v0, 0x0
 
     if-eqz p2, :cond_0
@@ -2662,7 +2578,7 @@
     :cond_0
     new-array v1, v0, [Ljava/nio/file/CopyOption;
 
-    .line 617
+    .line 585
     .local v1, "options":[Ljava/nio/file/CopyOption;
     :goto_0
     array-length v0, v1
@@ -2707,7 +2623,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 595
+    .line 564
     array-length v0, p2
 
     invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -2738,15 +2654,15 @@
         }
     .end annotation
 
-    .line 611
+    .line 580
     and-int/lit8 p3, p3, 0x2
 
     if-eqz p3, :cond_0
 
-    .line 615
+    .line 583
     const/4 p2, 0x0
 
-    .line 611
+    .line 580
     :cond_0
     const-string p3, "<this>"
 
@@ -2756,7 +2672,7 @@
 
     invoke-static {p1, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 616
+    .line 584
     const/4 p3, 0x0
 
     if-eqz p2, :cond_1
@@ -2774,7 +2690,7 @@
     :cond_1
     new-array p4, p3, [Ljava/nio/file/CopyOption;
 
-    .line 617
+    .line 585
     .local p4, "options":[Ljava/nio/file/CopyOption;
     :goto_0
     array-length p3, p4
@@ -2809,7 +2725,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 292
+    .line 278
     array-length v0, p1
 
     invoke-static {p1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -2855,7 +2771,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 723
+    .line 685
     const/4 v0, 0x4
 
     const-string v1, "A"
@@ -2929,7 +2845,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 745
+    .line 706
     array-length v0, p2
 
     invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -2962,7 +2878,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 884
+    .line 836
     invoke-static {p0}, Ljava/nio/file/Files;->readSymbolicLink(Ljava/nio/file/Path;)Ljava/nio/file/Path;
 
     move-result-object v0
@@ -2987,10 +2903,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 124
+    .line 116
     nop
 
-    .line 125
+    .line 117
     :try_start_0
     sget-object v0, Lkotlin/io/path/PathRelativizer;->INSTANCE:Lkotlin/io/path/PathRelativizer;
 
@@ -3000,14 +2916,14 @@
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 128
+    .line 120
     return-object v0
 
-    .line 126
+    .line 118
     :catch_0
     move-exception v0
 
-    .line 127
+    .line 119
     .local v0, "e":Ljava/lang/IllegalArgumentException;
     new-instance v1, Ljava/lang/IllegalArgumentException;
 
@@ -3069,10 +2985,10 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 153
+    .line 143
     nop
 
-    .line 154
+    .line 144
     :try_start_0
     sget-object v0, Lkotlin/io/path/PathRelativizer;->INSTANCE:Lkotlin/io/path/PathRelativizer;
 
@@ -3084,17 +3000,17 @@
 
     goto :goto_0
 
-    .line 155
+    .line 145
     :catch_0
     move-exception v0
 
-    .line 156
+    .line 146
     .local v0, "e":Ljava/lang/IllegalArgumentException;
     const/4 v1, 0x0
 
     move-object v0, v1
 
-    .line 157
+    .line 147
     .end local v0    # "e":Ljava/lang/IllegalArgumentException;
     :goto_0
     return-object v0
@@ -3113,7 +3029,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 141
+    .line 132
     invoke-static {p0, p1}, Lkotlin/io/path/PathsKt;->relativeToOrNull(Ljava/nio/file/Path;Ljava/nio/file/Path;)Ljava/nio/file/Path;
 
     move-result-object v0
@@ -3150,7 +3066,7 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 672
+    .line 637
     array-length v0, p3
 
     invoke-static {p3, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -3188,7 +3104,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 773
+    .line 732
     invoke-static {p0, p1}, Ljava/nio/file/Files;->setLastModifiedTime(Ljava/nio/file/Path;Ljava/nio/file/attribute/FileTime;)Ljava/nio/file/Path;
 
     move-result-object v0
@@ -3218,7 +3134,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 801
+    .line 758
     invoke-static {p0, p1}, Ljava/nio/file/Files;->setOwner(Ljava/nio/file/Path;Ljava/nio/file/attribute/UserPrincipal;)Ljava/nio/file/Path;
 
     move-result-object v0
@@ -3260,7 +3176,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 829
+    .line 784
     invoke-static {p0, p1}, Ljava/nio/file/Files;->setPosixFilePermissions(Ljava/nio/file/Path;Ljava/util/Set;)Ljava/nio/file/Path;
 
     move-result-object v0
@@ -3280,7 +3196,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1042
+    .line 984
     invoke-static {p0}, Ljava/nio/file/Paths;->get(Ljava/net/URI;)Ljava/nio/file/Path;
 
     move-result-object v0
@@ -3293,7 +3209,7 @@
 .end method
 
 .method private static final useDirectoryEntries(Ljava/nio/file/Path;Ljava/lang/String;Lkotlin/jvm/functions/Function1;)Ljava/lang/Object;
-    .locals 6
+    .locals 4
     .param p0, "$this$useDirectoryEntries"    # Ljava/nio/file/Path;
     .param p1, "glob"    # Ljava/lang/String;
     .param p2, "block"    # Lkotlin/jvm/functions/Function1;
@@ -3331,166 +3247,23 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 421
+    .line 397
     invoke-static {p0, p1}, Ljava/nio/file/Files;->newDirectoryStream(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/DirectoryStream;
 
     move-result-object v0
 
     check-cast v0, Ljava/io/Closeable;
 
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
     :try_start_0
-    move-object v3, v0
-
-    check-cast v3, Ljava/nio/file/DirectoryStream;
-
-    .line 1254
-    .local v3, "it":Ljava/nio/file/DirectoryStream;
-    const/4 v4, 0x0
-
-    .line 421
-    .local v4, "$i$a$-use-PathsKt__PathUtilsKt$useDirectoryEntries$1":I
-    invoke-static {v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
-
-    move-object v5, v3
-
-    check-cast v5, Ljava/lang/Iterable;
-
-    invoke-static {v5}, Lkotlin/collections/CollectionsKt;->asSequence(Ljava/lang/Iterable;)Lkotlin/sequences/Sequence;
-
-    move-result-object v5
-
-    invoke-interface {p2, v5}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v5
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .end local v3    # "it":Ljava/nio/file/DirectoryStream;
-    .end local v4    # "$i$a$-use-PathsKt__PathUtilsKt$useDirectoryEntries$1":I
-    invoke-static {v2, v2, v1}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    const/4 v1, 0x0
-
-    invoke-static {v0, v1}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    goto :goto_0
-
-    :cond_0
-    if-eqz v0, :cond_1
-
-    invoke-interface {v0}, Ljava/io/Closeable;->close()V
-
-    :cond_1
-    :goto_0
-    return-object v5
-
-    :catchall_0
-    move-exception v3
-
-    .end local p0    # "$this$useDirectoryEntries":Ljava/nio/file/Path;
-    .end local p1    # "glob":Ljava/lang/String;
-    .end local p2    # "block":Lkotlin/jvm/functions/Function1;
-    :try_start_1
-    throw v3
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    .restart local p0    # "$this$useDirectoryEntries":Ljava/nio/file/Path;
-    .restart local p1    # "glob":Ljava/lang/String;
-    .restart local p2    # "block":Lkotlin/jvm/functions/Function1;
-    :catchall_1
-    move-exception v4
-
-    invoke-static {v2, v2, v1}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
-
-    if-eqz v0, :cond_3
-
-    :try_start_2
-    invoke-interface {v0}, Ljava/io/Closeable;->close()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    goto :goto_1
-
-    :catchall_2
-    move-exception v0
-
-    goto :goto_1
-
-    :cond_2
-    invoke-static {v0, v3}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    :cond_3
-    :goto_1
-    throw v4
-.end method
-
-.method static synthetic useDirectoryEntries$default(Ljava/nio/file/Path;Ljava/lang/String;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/Object;
-    .locals 4
-    .param p0, "$this$useDirectoryEntries_u24default"    # Ljava/nio/file/Path;
-    .param p1, "glob"    # Ljava/lang/String;
-    .param p2, "block"    # Lkotlin/jvm/functions/Function1;
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    .line 416
-    const/4 p4, 0x1
-
-    and-int/2addr p3, p4
-
-    if-eqz p3, :cond_0
-
-    .line 420
-    const-string p1, "*"
-
-    .line 416
-    :cond_0
-    const-string p3, "<this>"
-
-    invoke-static {p0, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string p3, "glob"
-
-    invoke-static {p1, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string p3, "block"
-
-    invoke-static {p2, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 421
-    invoke-static {p0, p1}, Ljava/nio/file/Files;->newDirectoryStream(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/DirectoryStream;
-
-    move-result-object p3
-
-    check-cast p3, Ljava/io/Closeable;
-
-    const/4 v0, 0x0
-
-    :try_start_0
-    move-object v1, p3
+    move-object v1, v0
 
     check-cast v1, Ljava/nio/file/DirectoryStream;
 
-    .line 1254
+    .line 1196
     .local v1, "it":Ljava/nio/file/DirectoryStream;
     const/4 v2, 0x0
 
-    .line 421
+    .line 397
     .local v2, "$i$a$-use-PathsKt__PathUtilsKt$useDirectoryEntries$1":I
     invoke-static {v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
 
@@ -3510,31 +3283,16 @@
 
     .end local v1    # "it":Ljava/nio/file/DirectoryStream;
     .end local v2    # "$i$a$-use-PathsKt__PathUtilsKt$useDirectoryEntries$1":I
-    invoke-static {p4, p4, v0}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
+    const/4 v1, 0x0
 
-    move-result p4
+    invoke-static {v0, v1}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    if-eqz p4, :cond_1
-
-    const/4 p4, 0x0
-
-    invoke-static {p3, p4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    goto :goto_0
-
-    :cond_1
-    if-eqz p3, :cond_2
-
-    invoke-interface {p3}, Ljava/io/Closeable;->close()V
-
-    :cond_2
-    :goto_0
     return-object v3
 
     :catchall_0
     move-exception v1
 
-    .end local p0    # "$this$useDirectoryEntries_u24default":Ljava/nio/file/Path;
+    .end local p0    # "$this$useDirectoryEntries":Ljava/nio/file/Path;
     .end local p1    # "glob":Ljava/lang/String;
     .end local p2    # "block":Lkotlin/jvm/functions/Function1;
     :try_start_1
@@ -3542,38 +3300,112 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    .restart local p0    # "$this$useDirectoryEntries_u24default":Ljava/nio/file/Path;
+    .restart local p0    # "$this$useDirectoryEntries":Ljava/nio/file/Path;
     .restart local p1    # "glob":Ljava/lang/String;
     .restart local p2    # "block":Lkotlin/jvm/functions/Function1;
     :catchall_1
     move-exception v2
 
-    invoke-static {p4, p4, v0}, Lkotlin/internal/PlatformImplementationsKt;->apiVersionIsAtLeast(III)Z
+    invoke-static {v0, v1}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    move-result p4
-
-    if-nez p4, :cond_3
-
-    if-eqz p3, :cond_4
-
-    :try_start_2
-    invoke-interface {p3}, Ljava/io/Closeable;->close()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
-
-    goto :goto_1
-
-    :catchall_2
-    move-exception p3
-
-    goto :goto_1
-
-    :cond_3
-    invoke-static {p3, v1}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    :cond_4
-    :goto_1
     throw v2
+.end method
+
+.method static synthetic useDirectoryEntries$default(Ljava/nio/file/Path;Ljava/lang/String;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+    .param p0, "$this$useDirectoryEntries_u24default"    # Ljava/nio/file/Path;
+    .param p1, "glob"    # Ljava/lang/String;
+    .param p2, "block"    # Lkotlin/jvm/functions/Function1;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 393
+    and-int/lit8 p3, p3, 0x1
+
+    if-eqz p3, :cond_0
+
+    .line 396
+    const-string p1, "*"
+
+    .line 393
+    :cond_0
+    const-string p3, "<this>"
+
+    invoke-static {p0, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p3, "glob"
+
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p3, "block"
+
+    invoke-static {p2, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 397
+    invoke-static {p0, p1}, Ljava/nio/file/Files;->newDirectoryStream(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/DirectoryStream;
+
+    move-result-object p3
+
+    check-cast p3, Ljava/io/Closeable;
+
+    :try_start_0
+    move-object p4, p3
+
+    check-cast p4, Ljava/nio/file/DirectoryStream;
+
+    .line 1196
+    .local p4, "it":Ljava/nio/file/DirectoryStream;
+    const/4 v0, 0x0
+
+    .line 397
+    .local v0, "$i$a$-use-PathsKt__PathUtilsKt$useDirectoryEntries$1":I
+    invoke-static {p4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    move-object v1, p4
+
+    check-cast v1, Ljava/lang/Iterable;
+
+    invoke-static {v1}, Lkotlin/collections/CollectionsKt;->asSequence(Ljava/lang/Iterable;)Lkotlin/sequences/Sequence;
+
+    move-result-object v1
+
+    invoke-interface {p2, v1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .end local v0    # "$i$a$-use-PathsKt__PathUtilsKt$useDirectoryEntries$1":I
+    .end local p4    # "it":Ljava/nio/file/DirectoryStream;
+    const/4 p4, 0x0
+
+    invoke-static {p3, p4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+
+    return-object v1
+
+    :catchall_0
+    move-exception p4
+
+    .end local p0    # "$this$useDirectoryEntries_u24default":Ljava/nio/file/Path;
+    .end local p1    # "glob":Ljava/lang/String;
+    .end local p2    # "block":Lkotlin/jvm/functions/Function1;
+    :try_start_1
+    throw p4
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .restart local p0    # "$this$useDirectoryEntries_u24default":Ljava/nio/file/Path;
+    .restart local p1    # "glob":Ljava/lang/String;
+    .restart local p2    # "block":Lkotlin/jvm/functions/Function1;
+    :catchall_1
+    move-exception v0
+
+    invoke-static {p3, p4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+
+    throw v0
 .end method
 
 .method public static final visitFileTree(Ljava/nio/file/Path;IZLkotlin/jvm/functions/Function1;)V
@@ -3603,14 +3435,14 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1201
+    .line 1143
     invoke-static {p3}, Lkotlin/io/path/PathsKt;->fileVisitor(Lkotlin/jvm/functions/Function1;)Ljava/nio/file/FileVisitor;
 
     move-result-object v0
 
     invoke-static {p0, v0, p1, p2}, Lkotlin/io/path/PathsKt;->visitFileTree(Ljava/nio/file/Path;Ljava/nio/file/FileVisitor;IZ)V
 
-    .line 1202
+    .line 1144
     return-void
 .end method
 
@@ -3638,7 +3470,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1146
+    .line 1088
     if-eqz p3, :cond_0
 
     sget-object v0, Ljava/nio/file/FileVisitOption;->FOLLOW_LINKS:Ljava/nio/file/FileVisitOption;
@@ -3654,36 +3486,36 @@
 
     move-result-object v0
 
-    .line 1147
+    .line 1089
     .local v0, "options":Ljava/util/Set;
     :goto_0
     invoke-static {p0, v0, p2, p1}, Ljava/nio/file/Files;->walkFileTree(Ljava/nio/file/Path;Ljava/util/Set;ILjava/nio/file/FileVisitor;)Ljava/nio/file/Path;
 
-    .line 1148
+    .line 1090
     return-void
 .end method
 
 .method public static synthetic visitFileTree$default(Ljava/nio/file/Path;IZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
     .locals 0
 
-    .line 1193
+    .line 1135
     and-int/lit8 p5, p4, 0x1
 
     if-eqz p5, :cond_0
 
-    .line 1196
+    .line 1138
     const p1, 0x7fffffff
 
-    .line 1193
+    .line 1135
     :cond_0
     and-int/lit8 p4, p4, 0x2
 
     if-eqz p4, :cond_1
 
-    .line 1197
+    .line 1139
     const/4 p2, 0x0
 
-    .line 1193
+    .line 1135
     :cond_1
     invoke-static {p0, p1, p2, p3}, Lkotlin/io/path/PathsKt;->visitFileTree(Ljava/nio/file/Path;IZLkotlin/jvm/functions/Function1;)V
 
@@ -3693,24 +3525,24 @@
 .method public static synthetic visitFileTree$default(Ljava/nio/file/Path;Ljava/nio/file/FileVisitor;IZILjava/lang/Object;)V
     .locals 0
 
-    .line 1143
+    .line 1085
     and-int/lit8 p5, p4, 0x2
 
     if-eqz p5, :cond_0
 
-    .line 1145
+    .line 1087
     const p2, 0x7fffffff
 
-    .line 1143
+    .line 1085
     :cond_0
     and-int/lit8 p4, p4, 0x4
 
     if-eqz p4, :cond_1
 
-    .line 1145
+    .line 1087
     const/4 p3, 0x0
 
-    .line 1143
+    .line 1085
     :cond_1
     invoke-static {p0, p1, p2, p3}, Lkotlin/io/path/PathsKt;->visitFileTree(Ljava/nio/file/Path;Ljava/nio/file/FileVisitor;IZ)V
 
@@ -3742,7 +3574,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1100
+    .line 1042
     new-instance v0, Lkotlin/io/path/PathTreeWalk;
 
     invoke-direct {v0, p0, p1}, Lkotlin/io/path/PathTreeWalk;-><init>(Ljava/nio/file/Path;[Lkotlin/io/path/PathWalkOption;)V

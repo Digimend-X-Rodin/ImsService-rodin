@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nRegex.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Regex.kt\nkotlin/text/RegexKt\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,397:1\n1797#2,3:398\n*S KotlinDebug\n*F\n+ 1 Regex.kt\nkotlin/text/RegexKt\n*L\n19#1:398,3\n*E\n"
+    value = "SMAP\nRegex.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Regex.kt\nkotlin/text/RegexKt\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,404:1\n1803#2,3:405\n*S KotlinDebug\n*F\n+ 1 Regex.kt\nkotlin/text/RegexKt\n*L\n21#1:405,3\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -38,7 +38,7 @@
     k = 0x2
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -116,7 +116,7 @@
     .param p1, "from"    # I
     .param p2, "input"    # Ljava/lang/CharSequence;
 
-    .line 343
+    .line 350
     invoke-virtual {p0, p1}, Ljava/util/regex/Matcher;->find(I)Z
 
     move-result v0
@@ -155,7 +155,7 @@
 
     const/4 v0, 0x0
 
-    .line 22
+    .line 24
     .local v0, "$i$f$fromInt":I
     const/4 v1, 0x4
 
@@ -180,7 +180,7 @@
     .local v2, "$this$fromInt_u24lambda_u241":Ljava/util/EnumSet;
     const/4 v3, 0x0
 
-    .line 23
+    .line 25
     .local v3, "$i$a$-apply-RegexKt$fromInt$1":I
     invoke-static {v2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
 
@@ -198,10 +198,10 @@
 
     invoke-static {v4, v5}, Lkotlin/collections/CollectionsKt;->retainAll(Ljava/lang/Iterable;Lkotlin/jvm/functions/Function1;)Z
 
-    .line 24
+    .line 26
     nop
 
-    .line 22
+    .line 24
     .end local v2    # "$this$fromInt_u24lambda_u241":Ljava/util/EnumSet;
     .end local v3    # "$i$a$-apply-RegexKt$fromInt$1":I
     check-cast v1, Ljava/util/Set;
@@ -218,7 +218,7 @@
 
     check-cast v2, Ljava/util/Set;
 
-    .line 24
+    .line 26
     return-object v1
 .end method
 
@@ -227,7 +227,7 @@
     .param p0, "$this$matchEntire"    # Ljava/util/regex/Matcher;
     .param p1, "input"    # Ljava/lang/CharSequence;
 
-    .line 347
+    .line 354
     invoke-virtual {p0}, Ljava/util/regex/Matcher;->matches()Z
 
     move-result v0
@@ -253,7 +253,7 @@
     .locals 2
     .param p0, "$this$range"    # Ljava/util/regex/MatchResult;
 
-    .line 395
+    .line 402
     invoke-interface {p0}, Ljava/util/regex/MatchResult;->start()I
 
     move-result v0
@@ -274,7 +274,7 @@
     .param p0, "$this$range"    # Ljava/util/regex/MatchResult;
     .param p1, "groupIndex"    # I
 
-    .line 396
+    .line 403
     invoke-interface {p0, p1}, Ljava/util/regex/MatchResult;->start(I)I
 
     move-result v0
@@ -303,7 +303,7 @@
         }
     .end annotation
 
-    .line 19
+    .line 21
     const/4 v0, 0x0
 
     .local v0, "initial$iv":I
@@ -312,11 +312,11 @@
     .local v1, "$this$fold$iv":Ljava/lang/Iterable;
     const/4 v2, 0x0
 
-    .line 398
+    .line 405
     .local v2, "$i$f$fold":I
     move v3, v0
 
-    .line 399
+    .line 406
     .local v3, "accumulator$iv":I
     invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -344,7 +344,7 @@
     .local v7, "value":I
     const/4 v8, 0x0
 
-    .line 19
+    .line 21
     .local v8, "$i$a$-fold-RegexKt$toInt$1":I
     invoke-interface {v6}, Lkotlin/text/FlagEnum;->getValue()I
 
@@ -352,7 +352,7 @@
 
     or-int v6, v7, v9
 
-    .line 399
+    .line 406
     .end local v6    # "option":Lkotlin/text/FlagEnum;
     .end local v7    # "value":I
     .end local v8    # "$i$a$-fold-RegexKt$toInt$1":I
@@ -361,11 +361,11 @@
     .end local v5    # "element$iv":Ljava/lang/Object;
     goto :goto_0
 
-    .line 400
+    .line 407
     :cond_0
     nop
 
-    .line 19
+    .line 21
     .end local v0    # "initial$iv":I
     .end local v1    # "$this$fold$iv":Ljava/lang/Iterable;
     .end local v2    # "$i$f$fold":I

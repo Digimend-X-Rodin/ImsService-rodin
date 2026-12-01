@@ -21,7 +21,7 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nMapWithDefault.kt\nKotlin\n*S Kotlin\n*F\n+ 1 MapWithDefault.kt\nkotlin/collections/MapWithDefaultImpl\n+ 2 Maps.kt\nkotlin/collections/MapsKt__MapsKt\n*L\n1#1,104:1\n350#2,6:105\n*S KotlinDebug\n*F\n+ 1 MapWithDefault.kt\nkotlin/collections/MapWithDefaultImpl\n*L\n80#1:105,6\n*E\n"
+    value = "SMAP\nMapWithDefault.kt\nKotlin\n*S Kotlin\n*F\n+ 1 MapWithDefault.kt\nkotlin/collections/MapWithDefaultImpl\n+ 2 Maps.kt\nkotlin/collections/MapsKt__MapsKt\n*L\n1#1,111:1\n348#2,6:112\n*S KotlinDebug\n*F\n+ 1 MapWithDefault.kt\nkotlin/collections/MapWithDefaultImpl\n*L\n87#1:112,6\n*E\n"
 .end annotation
 
 .annotation runtime Lkotlin/Metadata;
@@ -79,7 +79,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -129,7 +129,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 67
+    .line 74
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lkotlin/collections/MapWithDefaultImpl;->map:Ljava/util/Map;
@@ -157,7 +157,7 @@
     .locals 1
     .param p1, "key"    # Ljava/lang/Object;
 
-    .line 73
+    .line 80
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -173,7 +173,7 @@
     .locals 1
     .param p1, "value"    # Ljava/lang/Object;
 
-    .line 74
+    .line 81
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -196,7 +196,7 @@
         }
     .end annotation
 
-    .line 67
+    .line 74
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getEntries()Ljava/util/Set;
 
     move-result-object v0
@@ -208,7 +208,7 @@
     .locals 1
     .param p1, "other"    # Ljava/lang/Object;
 
-    .line 68
+    .line 75
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -231,7 +231,7 @@
         }
     .end annotation
 
-    .line 75
+    .line 82
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -254,7 +254,7 @@
         }
     .end annotation
 
-    .line 78
+    .line 85
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -276,7 +276,7 @@
         }
     .end annotation
 
-    .line 76
+    .line 83
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -298,7 +298,7 @@
         }
     .end annotation
 
-    .line 67
+    .line 74
     iget-object v0, p0, Lkotlin/collections/MapWithDefaultImpl;->map:Ljava/util/Map;
 
     return-object v0
@@ -313,7 +313,7 @@
         }
     .end annotation
 
-    .line 80
+    .line 87
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -321,13 +321,13 @@
     .local v0, "$this$getOrElseNullable$iv":Ljava/util/Map;
     const/4 v1, 0x0
 
-    .line 105
+    .line 112
     .local v1, "$i$f$getOrElseNullable":I
     invoke-interface {v0, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
-    .line 106
+    .line 113
     .local v2, "value$iv":Ljava/lang/Object;
     if-nez v2, :cond_0
 
@@ -337,10 +337,10 @@
 
     if-nez v3, :cond_0
 
-    .line 107
+    .line 114
     const/4 v3, 0x0
 
-    .line 80
+    .line 87
     .local v3, "$i$a$-getOrElseNullable-MapWithDefaultImpl$getOrImplicitDefault$1":I
     iget-object v4, p0, Lkotlin/collections/MapWithDefaultImpl;->default:Lkotlin/jvm/functions/Function1;
 
@@ -348,17 +348,17 @@
 
     move-result-object v3
 
-    .line 107
+    .line 114
     .end local v3    # "$i$a$-getOrElseNullable-MapWithDefaultImpl$getOrImplicitDefault$1":I
     move-object v2, v3
 
     goto :goto_0
 
-    .line 110
+    .line 117
     :cond_0
     nop
 
-    .line 80
+    .line 87
     .end local v0    # "$this$getOrElseNullable$iv":Ljava/util/Map;
     .end local v1    # "$i$f$getOrElseNullable":I
     .end local v2    # "value$iv":Ljava/lang/Object;
@@ -369,7 +369,7 @@
 .method public getSize()I
     .locals 1
 
-    .line 71
+    .line 78
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -391,7 +391,7 @@
         }
     .end annotation
 
-    .line 77
+    .line 84
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -406,7 +406,7 @@
 .method public hashCode()I
     .locals 1
 
-    .line 69
+    .line 76
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -421,7 +421,7 @@
 .method public isEmpty()Z
     .locals 1
 
-    .line 72
+    .line 79
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -443,7 +443,7 @@
         }
     .end annotation
 
-    .line 67
+    .line 74
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getKeys()Ljava/util/Set;
 
     move-result-object v0
@@ -506,10 +506,22 @@
     throw v0
 .end method
 
+.method public remove(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .locals 2
+
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    const-string v1, "Operation is not supported for read-only collection"
+
+    invoke-direct {v0, v1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
 .method public final bridge size()I
     .locals 1
 
-    .line 67
+    .line 74
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getSize()I
 
     move-result v0
@@ -520,7 +532,7 @@
 .method public toString()Ljava/lang/String;
     .locals 1
 
-    .line 70
+    .line 77
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getMap()Ljava/util/Map;
 
     move-result-object v0
@@ -542,7 +554,7 @@
         }
     .end annotation
 
-    .line 67
+    .line 74
     invoke-virtual {p0}, Lkotlin/collections/MapWithDefaultImpl;->getValues()Ljava/util/Collection;
 
     move-result-object v0

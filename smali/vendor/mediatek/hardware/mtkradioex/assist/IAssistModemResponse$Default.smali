@@ -32,7 +32,7 @@
 .method public asBinder()Landroid/os/IBinder;
     .locals 1
 
-    .line 36
+    .line 42
     const/4 v0, 0x0
 
     return-object v0
@@ -41,7 +41,7 @@
 .method public getInterfaceHash()Ljava/lang/String;
     .locals 1
 
-    .line 32
+    .line 38
     const-string v0, ""
 
     return-object v0
@@ -50,10 +50,23 @@
 .method public getInterfaceVersion()I
     .locals 1
 
-    .line 28
+    .line 34
     const/4 v0, 0x0
 
     return v0
+.end method
+
+.method public setGnssMccResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .locals 0
+    .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 31
+    return-void
 .end method
 
 .method public syncAppEventStatusResponse(Landroid/hardware/radio/RadioResponseInfo;)V
@@ -66,5 +79,18 @@
     .end annotation
 
     .line 25
+    return-void
+.end method
+
+.method public syncLocationInfoResponse(Landroid/hardware/radio/RadioResponseInfo;)V
+    .locals 0
+    .param p1, "info"    # Landroid/hardware/radio/RadioResponseInfo;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 28
     return-void
 .end method

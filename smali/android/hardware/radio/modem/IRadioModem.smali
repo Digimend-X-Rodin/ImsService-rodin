@@ -18,16 +18,16 @@
 # static fields
 .field public static final DESCRIPTOR:Ljava/lang/String;
 
-.field public static final HASH:Ljava/lang/String; = "787419262f7c39ea36c0fbe22681bada95d1f97b"
+.field public static final HASH:Ljava/lang/String; = "4a8f76d92aa7ad468df8def63815c0bce7332fbd"
 
-.field public static final VERSION:I = 0x4
+.field public static final VERSION:I = 0x5
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 3
 
-    .line 677
+    .line 688
     const/16 v0, 0x24
 
     const/16 v1, 0x2e
@@ -77,6 +77,9 @@
         value = {
             Landroid/os/RemoteException;
         }
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 .end method
 
@@ -144,6 +147,9 @@
         value = {
             Landroid/os/RemoteException;
         }
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 .end method
 

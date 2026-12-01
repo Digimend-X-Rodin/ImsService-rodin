@@ -55,7 +55,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -97,31 +97,31 @@
 
     iput-object p1, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->this$0:Lkotlin/sequences/GeneratorSequence;
 
-    .line 604
+    .line 637
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 606
+    .line 639
     const/4 v0, -0x2
 
     iput v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
-    .line 604
+    .line 637
     return-void
 .end method
 
 .method private final calcNext()V
-    .locals 2
+    .locals 3
 
-    .line 609
+    .line 642
     iget v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
-    const/4 v1, -0x2
+    iget-object v1, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->this$0:Lkotlin/sequences/GeneratorSequence;
 
-    if-ne v0, v1, :cond_0
+    const/4 v2, -0x2
 
-    iget-object v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->this$0:Lkotlin/sequences/GeneratorSequence;
+    if-ne v0, v2, :cond_0
 
-    invoke-static {v0}, Lkotlin/sequences/GeneratorSequence;->access$getGetInitialValue$p(Lkotlin/sequences/GeneratorSequence;)Lkotlin/jvm/functions/Function0;
+    invoke-static {v1}, Lkotlin/sequences/GeneratorSequence;->access$getGetInitialValue$p(Lkotlin/sequences/GeneratorSequence;)Lkotlin/jvm/functions/Function0;
 
     move-result-object v0
 
@@ -132,9 +132,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->this$0:Lkotlin/sequences/GeneratorSequence;
-
-    invoke-static {v0}, Lkotlin/sequences/GeneratorSequence;->access$getGetNextValue$p(Lkotlin/sequences/GeneratorSequence;)Lkotlin/jvm/functions/Function1;
+    invoke-static {v1}, Lkotlin/sequences/GeneratorSequence;->access$getGetNextValue$p(Lkotlin/sequences/GeneratorSequence;)Lkotlin/jvm/functions/Function1;
 
     move-result-object v0
 
@@ -149,7 +147,7 @@
     :goto_0
     iput-object v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
-    .line 610
+    .line 643
     iget-object v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
     if-nez v0, :cond_1
@@ -164,7 +162,7 @@
     :goto_1
     iput v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
-    .line 611
+    .line 644
     return-void
 .end method
 
@@ -178,7 +176,7 @@
         }
     .end annotation
 
-    .line 605
+    .line 638
     iget-object v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
     return-object v0
@@ -187,7 +185,7 @@
 .method public final getNextState()I
     .locals 1
 
-    .line 606
+    .line 639
     iget v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
     return v0
@@ -196,15 +194,15 @@
 .method public hasNext()Z
     .locals 2
 
-    .line 626
+    .line 659
     iget v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
     if-gez v0, :cond_0
 
-    .line 627
+    .line 660
     invoke-direct {p0}, Lkotlin/sequences/GeneratorSequence$iterator$1;->calcNext()V
 
-    .line 628
+    .line 661
     :cond_0
     iget v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
@@ -229,37 +227,37 @@
         }
     .end annotation
 
-    .line 614
+    .line 647
     iget v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
     if-gez v0, :cond_0
 
-    .line 615
+    .line 648
     invoke-direct {p0}, Lkotlin/sequences/GeneratorSequence$iterator$1;->calcNext()V
 
-    .line 617
+    .line 650
     :cond_0
     iget v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
     if-eqz v0, :cond_1
 
-    .line 619
+    .line 652
     iget-object v0, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
     const-string v1, "null cannot be cast to non-null type T of kotlin.sequences.GeneratorSequence"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 621
+    .line 654
     .local v0, "result":Ljava/lang/Object;
     const/4 v1, -0x1
 
     iput v1, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
-    .line 622
+    .line 655
     return-object v0
 
-    .line 618
+    .line 651
     .end local v0    # "result":Ljava/lang/Object;
     :cond_1
     new-instance v0, Ljava/util/NoSuchElementException;
@@ -290,7 +288,7 @@
         }
     .end annotation
 
-    .line 605
+    .line 638
     iput-object p1, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextItem:Ljava/lang/Object;
 
     return-void
@@ -300,7 +298,7 @@
     .locals 0
     .param p1, "<set-?>"    # I
 
-    .line 606
+    .line 639
     iput p1, p0, Lkotlin/sequences/GeneratorSequence$iterator$1;->nextState:I
 
     return-void

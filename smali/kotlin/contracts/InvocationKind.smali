@@ -30,7 +30,7 @@
     k = 0x1
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -165,13 +165,11 @@
 
     sget-object v0, Lkotlin/contracts/InvocationKind;->$ENTRIES:Lkotlin/enums/EnumEntries;
 
-    .line 123
     return-object v0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lkotlin/contracts/InvocationKind;
     .locals 1
-    .param p0, "value"    # Ljava/lang/String;
 
     const-class v0, Lkotlin/contracts/InvocationKind;
 
@@ -179,7 +177,6 @@
 
     move-result-object v0
 
-    .line 123
     check-cast v0, Lkotlin/contracts/InvocationKind;
 
     return-object v0
@@ -194,7 +191,6 @@
 
     move-result-object v0
 
-    .line 123
     check-cast v0, [Lkotlin/contracts/InvocationKind;
 
     return-object v0

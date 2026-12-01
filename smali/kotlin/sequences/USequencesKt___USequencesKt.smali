@@ -26,7 +26,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -59,10 +59,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 60
+    .line 57
     const/4 v0, 0x0
 
-    .line 61
+    .line 58
     .local v0, "sum":I
     invoke-interface {p0}, Lkotlin/sequences/Sequence;->iterator()Ljava/util/Iterator;
 
@@ -85,7 +85,7 @@
 
     move-result v2
 
-    .line 62
+    .line 59
     .local v2, "element":B
     and-int/lit16 v3, v2, 0xff
 
@@ -102,7 +102,7 @@
     .end local v2    # "element":B
     goto :goto_0
 
-    .line 64
+    .line 61
     :cond_0
     return v0
 .end method
@@ -123,10 +123,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 28
+    .line 27
     const/4 v0, 0x0
 
-    .line 29
+    .line 28
     .local v0, "sum":I
     invoke-interface {p0}, Lkotlin/sequences/Sequence;->iterator()Ljava/util/Iterator;
 
@@ -149,7 +149,7 @@
 
     move-result v2
 
-    .line 30
+    .line 29
     .local v2, "element":I
     add-int v3, v0, v2
 
@@ -160,7 +160,7 @@
     .end local v2    # "element":I
     goto :goto_0
 
-    .line 32
+    .line 31
     :cond_0
     return v0
 .end method
@@ -181,10 +181,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 44
+    .line 42
     const-wide/16 v0, 0x0
 
-    .line 45
+    .line 43
     .local v0, "sum":J
     invoke-interface {p0}, Lkotlin/sequences/Sequence;->iterator()Ljava/util/Iterator;
 
@@ -207,7 +207,7 @@
 
     move-result-wide v3
 
-    .line 46
+    .line 44
     .local v3, "element":J
     add-long v5, v0, v3
 
@@ -218,7 +218,7 @@
     .end local v3    # "element":J
     goto :goto_0
 
-    .line 48
+    .line 46
     :cond_0
     return-wide v0
 .end method
@@ -239,10 +239,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 76
+    .line 72
     const/4 v0, 0x0
 
-    .line 77
+    .line 73
     .local v0, "sum":I
     invoke-interface {p0}, Lkotlin/sequences/Sequence;->iterator()Ljava/util/Iterator;
 
@@ -265,7 +265,7 @@
 
     move-result v2
 
-    .line 78
+    .line 74
     .local v2, "element":S
     const v3, 0xffff
 
@@ -284,7 +284,7 @@
     .end local v2    # "element":S
     goto :goto_0
 
-    .line 80
+    .line 76
     :cond_0
     return v0
 .end method

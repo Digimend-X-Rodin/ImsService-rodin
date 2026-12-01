@@ -82,7 +82,7 @@
     k = 0x5
     mv = {
         0x2,
-        0x1,
+        0x2,
         0x0
     }
     xi = 0x31
@@ -217,9 +217,9 @@
     .line 211
     const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
 
-    cmpg-double v0, p0, v0
+    cmpg-double v2, p0, v0
 
-    if-gez v0, :cond_0
+    if-gez v2, :cond_0
 
     const-wide/high16 v0, 0x7ff8000000000000L    # Double.NaN
 
@@ -227,11 +227,11 @@
 
     .line 213
     :cond_0
-    sget-wide v0, Lkotlin/math/Constants;->upper_taylor_2_bound:D
+    sget-wide v2, Lkotlin/math/Constants;->upper_taylor_2_bound:D
 
-    cmpl-double v0, p0, v0
+    cmpl-double v2, p0, v2
 
-    if-lez v0, :cond_1
+    if-lez v2, :cond_1
 
     .line 215
     invoke-static {p0, p1}, Ljava/lang/Math;->log(D)D
@@ -246,10 +246,6 @@
 
     .line 217
     :cond_1
-    const/4 v0, 0x1
-
-    int-to-double v0, v0
-
     sub-double v2, p0, v0
 
     sget-wide v4, Lkotlin/math/Constants;->taylor_n_bound:D
@@ -300,9 +296,7 @@
 
     mul-double/2addr v4, v0
 
-    const/16 v6, 0xc
-
-    int-to-double v6, v6
+    const-wide/high16 v6, 0x4028000000000000L    # 12.0
 
     div-double/2addr v4, v6
 
@@ -372,7 +366,7 @@
 .end method
 
 .method public static final asinh(D)D
-    .locals 6
+    .locals 7
     .param p0, "x"    # D
 
     .line 172
@@ -390,14 +384,14 @@
 
     cmpl-double v0, p0, v0
 
-    const/4 v1, 0x1
+    const-wide/high16 v1, 0x3ff0000000000000L    # 1.0
 
     if-lez v0, :cond_1
 
     .line 175
-    sget-wide v2, Lkotlin/math/Constants;->upper_taylor_2_bound:D
+    sget-wide v3, Lkotlin/math/Constants;->upper_taylor_2_bound:D
 
-    cmpl-double v0, p0, v2
+    cmpl-double v0, p0, v3
 
     if-lez v0, :cond_0
 
@@ -414,21 +408,17 @@
 
     .line 180
     :cond_0
-    const/4 v0, 0x2
+    const-wide/high16 v3, 0x4000000000000000L    # 2.0
 
-    int-to-double v2, v0
+    mul-double v5, p0, v3
 
-    mul-double v4, p0, v2
+    mul-double/2addr v3, p0
 
-    int-to-double v0, v1
+    div-double/2addr v1, v3
 
-    mul-double/2addr v2, p0
+    add-double/2addr v5, v1
 
-    div-double/2addr v0, v2
-
-    add-double/2addr v4, v0
-
-    invoke-static {v4, v5}, Ljava/lang/Math;->log(D)D
+    invoke-static {v5, v6}, Ljava/lang/Math;->log(D)D
 
     move-result-wide v0
 
@@ -436,13 +426,11 @@
 
     .line 183
     :cond_1
-    mul-double v2, p0, p0
+    mul-double v3, p0, p0
 
-    int-to-double v0, v1
+    add-double/2addr v3, v1
 
-    add-double/2addr v2, v0
-
-    invoke-static {v2, v3}, Ljava/lang/Math;->sqrt(D)D
+    invoke-static {v3, v4}, Ljava/lang/Math;->sqrt(D)D
 
     move-result-wide v0
 
@@ -495,9 +483,7 @@
 
     mul-double/2addr v2, p0
 
-    const/4 v4, 0x6
-
-    int-to-double v4, v4
+    const-wide/high16 v4, 0x4018000000000000L    # 6.0
 
     div-double/2addr v2, v4
 
@@ -624,9 +610,7 @@
 
     mul-double/2addr v2, p0
 
-    const/4 v4, 0x3
-
-    int-to-double v4, v4
+    const-wide/high16 v4, 0x4008000000000000L    # 3.0
 
     div-double/2addr v2, v4
 
@@ -639,9 +623,7 @@
     .line 253
     .end local v0    # "result":D
     :cond_1
-    const/4 v0, 0x1
-
-    int-to-double v0, v0
+    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
 
     add-double v2, v0, p0
 
@@ -653,9 +635,7 @@
 
     move-result-wide v0
 
-    const/4 v2, 0x2
-
-    int-to-double v2, v2
+    const-wide/high16 v2, 0x4000000000000000L    # 2.0
 
     div-double/2addr v0, v2
 
